@@ -271,15 +271,49 @@ read a u16 class reference, then the [name record](#named-nodes). Code 1500 uses
 and 8-bit characters after the name reference. Don't hard-code the feature IDs. The first
 one can be 1, 2 or 3.
 
-Four f64 values at byte 9 after the last vector give two pairs of limits. Some files have a
-centre at byte 56 as three f64 values. These records describe a larger rectangle than the
-part on the cube controls. Don't use them as exact bounds.
+Four f64 values at byte 9 after the last vector give two pairs of limits. Earlier this page
+called the three f64 values at byte 56 the rectangle centre. In `678a73af` the limits are
+asymmetric, so the centre differs. Call this vector C and use the correction below.
+
+## Lightweight plane and axis records
+
+Read `Config-N-LWDATA` as a little-endian stream. A u32 and eleven f64 values precede a
+`gcXhatch_c` class declaration and an MFC Unicode string. From byte 4, read three triples.
+The second and third give maxima and minima. Don't assume the first is their midpoint:
+[EXP-175][exp175] found 13 exceptions.
+
+After the string, skip 28 bytes through save code 10000 or 40 from 11000 on. Read the
+plane group, then the axis group. Each starts with a u16 count. Within each group, read
+a full MFC class declaration once and a u16 class reference for each later member. Read
+two counted Unicode strings for the target class and feature name. Offsets below start
+at the u32 feature ID that follows the strings.
+
+| Plane offset | Fields |
+|---|---|
+| 12 | Origin, unit normal, rectangle centre, maximum, minimum. Each is a triple of f64 values. Lengths are in metres. |
+| 132 | Half-diagonal in metres, f64 |
+| 140 | Matrix R, nine f64 values in row order. Its third column is the normal. |
+| 220 | Translation, three f64 values. Multiply the origin by −Rᵀ. |
+| 264 | Four limits a, b, c, d in metres, all f64 |
+| 296 | MFC string for the plane data class. The record ends after the string. |
+
+With U and V the first two columns of R, the centre of a default plane is
+`C + U (a + b)/2 + V (c + d)/2`. The width along axis i is
+`abs(U[i] (a − b)) + abs(V[i] (c − d))`. Either pair of limits may need an absolute
+difference. The rectangle can be larger than the part.
+
+For an axis, read 22 f64 values at byte 12: two endpoints, an unknown triple, the
+unit direction from first to second, then the centre, maximum, minimum and half-diagonal.
+The axis record ends at 188 bytes. The [same experiment][exp175] gives the trailer and
+the rarer point and coordinate system layouts.
 
 ## Embedded databases
 
 [EXP-172][exp172] found UnQLite hash databases in `Contents/PMISemanticDataDB`,
 `Contents/3DExperienceExchange2` and `Contents/3DExperienceExchange_ConfigHeader`.
 Check the UnQLite signature before reading one. Parse each value as a MessagePack map.
+The similarly named `3DXExperienceExchange` has an extra X. Its five examples are
+[ZIP archives][exp176], each with one deflated 3DXML member.
 
 For a `moRefPlane_c` map, `transform.elems[6:9]` gives the plane normal and `[9:12]` a point on
 the plane. These slices count from zero and exclude the upper bound. In a PMI record,
@@ -315,3 +349,5 @@ their links. Parts of Config-N, Header, CMgr and Definition also remain open.
 [exp171]: https://github.com/blussyya/sldprt-research-dump/blob/e754449a6a5467b78f4151343e9f2996b0342aef/knowledge/evidence/2026-12-17_v0.5-EXP171.md
 [exp172]: https://github.com/blussyya/sldprt-research-dump/blob/e754449a6a5467b78f4151343e9f2996b0342aef/knowledge/evidence/2026-12-17_v0.5-EXP172.md
 [exp173]: https://github.com/blussyya/sldprt-research-dump/blob/e216774d42c3ef3676a46c988e0b0afdecbfac29/knowledge/evidence/2026-12-17_v0.5-EXP173.md
+[exp175]: https://github.com/blussyya/sldprt-research-dump/blob/7edba59fd7e331983fecf1d2b0f89cec92adc210/knowledge/evidence/2026-12-17_v0.5-EXP175.md
+[exp176]: https://github.com/blussyya/sldprt-research-dump/blob/7edba59fd7e331983fecf1d2b0f89cec92adc210/knowledge/evidence/2026-12-17_v0.5-EXP176.md

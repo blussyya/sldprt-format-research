@@ -21,12 +21,12 @@ sorry i know that i restructured it multiple times now but this will the last ti
 | the whole file on one page | [format/](format/README.md) |
 | how it's packed: streams, names, CRC, versions | [1. Container](format/1-container.md) |
 | the mesh SolidWorks draws | [2. Display mesh](format/2-display-mesh.md) |
-| the exact solid inside every part | [3. Parasolid body](format/3-parasolid-body.md) |
+| the native body when present | [3. Parasolid body](format/3-parasolid-body.md) |
 | how the mesh and the solid point at each other | [4. Mesh and body together](format/4-mesh-and-body.md) |
 | files from before 2011 | [5. Files older than 2011](format/5-pre-2011.md) |
 | which SolidWorks release saved a file | [6. Version history](format/6-version-history.md) |
 | exact STEP and exact volume from the solid | [export/exact-step.md](export/exact-step.md), [export/exact-volume.md](export/exact-volume.md) |
-| proof that it's right | [research/validation.md](research/validation.md) |
+| what the tests cover | [research/validation.md](research/validation.md) |
 | the story, including everything we got wrong | [research/history.md](research/history.md) |
 | what nobody knows yet | [research/open-questions.md](research/open-questions.md) |
 | to run the code | [using-the-code.md](using-the-code.md) |
@@ -34,18 +34,23 @@ sorry i know that i restructured it multiple times now but this will the last ti
 
 ## What's known
 
+Earlier this table said the body was decoded in every version. The [byte maps](research/validation.md#byte-maps)
+cover the sampled parts only. They locate the native records and list the ranges still open.
+A file can have no solid at all.
+
 | part of the file | status | more |
 |---|---|---|
 | Modern container (SolidWorks 2015+) | decoded, CRC-32 checked on every stream | [container](format/1-container.md) |
 | Legacy OLE2 container (SolidWorks 2011) | decoded | [container](format/1-container.md#legacy-container-solidworks-2011) |
 | Display mesh: triangles, normals, which edges are face boundaries | decoded, modern and 2011 | [display mesh](format/2-display-mesh.md) |
 | Surface type, parameters and bounding box per face | modern, and the bounding box on 2011 too | [display mesh](format/2-display-mesh.md#surface-record-modern-only) |
-| The Parasolid body: topology, analytic surfaces, B-splines, intersection curves | decoded in every version, and it matches SolidWorks' own STEP export | [Parasolid body](format/3-parasolid-body.md) |
+| The Parasolid body: topology, analytic surfaces, B-splines, intersection curves | native sections read to the end in the mapped sample. Some fields and state choices remain open | [Parasolid body](format/3-parasolid-body.md) |
 | The link between the mesh and the body | face and edge IDs match on 1,414 of 1,414 faces, and every version joins by edge ID | [mesh and body](format/4-mesh-and-body.md) |
 | Which release saved the file | release code and every save with its build date, 1997–2024 files | [version history](format/6-version-history.md) |
 | Files older than 2011 | mesh and body both decoded, including Parasolid 9 bodies from around 2000 | [pre-2011](format/5-pre-2011.md) |
 | Exact STEP | written from the body: exact where STEP can hold it, fitted to 1e-5 mm where it can't. 64 of 64 match SolidWorks' own export | [exact STEP](export/exact-step.md) |
 | Exact volume | straight from the surfaces, no mesh involved | [exact volume](export/exact-volume.md) |
+| Default planes and lightweight reference geometry | normal, transform and rectangle limits checked across the sample | [plane records](format/1-container.md#default-planes) |
 | Feature tree, sketches, configurations | in progress: sketches decode on the 2022 controlled models | [open questions](research/open-questions.md#feature-tree) |
 | Assemblies, drawings | not looked at yet | |
 

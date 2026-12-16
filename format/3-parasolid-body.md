@@ -170,7 +170,7 @@ section, one with two and one with eight. Between sections sits a 10-byte record
 layout as the old header, with flag 0 and the next section's size word + 5. All 289 sections end
 in eight zero bytes.
 
-Correction, 2026-12-17. This page left the multi-section entries unresolved. [EXP-174](https://github.com/blussyya/sldprt-research-dump/blob/e216774d42c3ef3676a46c988e0b0afdecbfac29/knowledge/evidence/2026-12-17_v0.5-EXP174.md)
+Correction, 2026-12-17. This page left the multi-section entries unresolved. [EXP-174](https://github.com/blussyya/sldprt-research-dump/blob/f5654dee698db1e3499a12ae67d4da64237b7cc8/knowledge/evidence/2026-12-17_v0.5-EXP174.md)
 checked every section. The entries with two bodies (`34fe5ff1`) and eight (`2e6e140a`)
 lack BODY_IN_LIGHTWEIGHT_PERM throughout. Six single-body entries also lack it. That gives
 eight entries but sixteen bodies without the attribute.

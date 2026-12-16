@@ -34,8 +34,15 @@ matched none. The [preview check](https://github.com/blussyya/sldprt-research-du
 chunk. The [database check](https://github.com/blussyya/sldprt-research-dump/blob/e754449a6a5467b78f4151343e9f2996b0342aef/knowledge/evidence/2026-12-17_v0.5-EXP172.md) followed every hash bucket and checked
 each value boundary. [EXP-173](https://github.com/blussyya/sldprt-research-dump/blob/e216774d42c3ef3676a46c988e0b0afdecbfac29/knowledge/evidence/2026-12-17_v0.5-EXP173.md)
 located the [default planes](../format/1-container.md#default-planes) in 260 archives.
-After the plane groups and named node tails, 58,103,238 extracted bytes remain outside
-the selected records. That count excludes unknown fields inside the records.
+The [lightweight records](../format/1-container.md#lightweight-plane-and-axis-records)
+agree with the default planes on all 759 comparable matrices.
+
+[EXP-176](https://github.com/blussyya/sldprt-research-dump/blob/7edba59fd7e331983fecf1d2b0f89cec92adc210/knowledge/evidence/2026-12-17_v0.5-EXP176.md) publishes the
+[stream map](https://github.com/blussyya/sldprt-research-dump/blob/7edba59fd7e331983fecf1d2b0f89cec92adc210/knowledge/evidence/scripts/EXP176/ledger.json.gz) and
+[gap list](https://github.com/blussyya/sldprt-research-dump/blob/7edba59fd7e331983fecf1d2b0f89cec92adc210/knowledge/evidence/scripts/EXP176/gaps.json.gz).
+Of 178,721,829 extracted bytes, 50,936,161 fall outside the selected records.
+There are gaps at every tested save code. The count excludes unknown fields
+inside records. It doesn't estimate how much of the format we understand.
 
 ## Display mesh
 
