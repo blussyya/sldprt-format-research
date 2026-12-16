@@ -229,6 +229,52 @@ The next u32 gives the candidate ID. Check the name and ID together against the 
 [EXP-170][exp170] found candidates that don't occur there. A match doesn't give the length
 of the rest of the object.
 
+## Default planes
+
+The default planes occur together, with normals along positive Z, Y and X in that order.
+Look in Definition at save code 629, Config-N in the 1500 to 4400 samples, then
+Config-N-ResolvedFeatures. Use the [last save code](6-version-history.md), which can
+differ from the display version.
+
+Find the class declaration for `moDefaultRefPlnData_c`. The table gives the distance in
+bytes from the end of the plane ID to the data tag, then the distance from the end of the
+last vector to the next object. These are the [observed layouts][exp173]. Codes absent from
+the table haven't been tested.
+
+| Save codes | ID end to data tag | After vector |
+|---|---:|---:|
+| 629 | 65 | 56 |
+| 1500, 1950 | 107 | 56 |
+| 3400 | 219 | 80 |
+| 4400 | 249 | 88 |
+| 4700 | 259 | 88 |
+| 6000 | 265 | 88 |
+| 7000, 8000, 9000 | 269 | 90 |
+| 10000 | 277 | 90 |
+| 11000 | 281 | 90 |
+| 12000 | 281 | 96 |
+| 13000 through 19000 in steps of 1000 | 285 | 96 |
+
+The first data tag is the full class declaration. Each later tag is a u16 class reference.
+Read the following fields in little-endian order:
+
+| Offset in bytes after tag | Field |
+|---|---|
+| 0 | Three f64 values, the origin |
+| 24 | Three f64 values, the normal |
+| 48 | u8, 0 for identity, 1 for a matrix |
+| 49 | Nine f64 values if the flag is 1. Transpose before comparing with the [database](#embedded-databases). |
+| 49 or 121 | Three f64 zeros, purpose unknown |
+
+The next object is another plane twice, then `moOriginProfileFeature_c`. At each new plane,
+read a u16 class reference, then the [name record](#named-nodes). Code 1500 uses a u8 length
+and 8-bit characters after the name reference. Don't hard-code the feature IDs. The first
+one can be 1, 2 or 3.
+
+Four f64 values at byte 9 after the last vector give two pairs of limits. Some files have a
+centre at byte 56 as three f64 values. These records describe a larger rectangle than the
+part on the cube controls. Don't use them as exact bounds.
+
 ## Embedded databases
 
 [EXP-172][exp172] found UnQLite hash databases in `Contents/PMISemanticDataDB`,
@@ -268,3 +314,4 @@ their links. Parts of Config-N, Header, CMgr and Definition also remain open.
 [exp170]: https://github.com/blussyya/sldprt-research-dump/blob/e754449a6a5467b78f4151343e9f2996b0342aef/knowledge/evidence/2026-12-17_v0.5-EXP170.md
 [exp171]: https://github.com/blussyya/sldprt-research-dump/blob/e754449a6a5467b78f4151343e9f2996b0342aef/knowledge/evidence/2026-12-17_v0.5-EXP171.md
 [exp172]: https://github.com/blussyya/sldprt-research-dump/blob/e754449a6a5467b78f4151343e9f2996b0342aef/knowledge/evidence/2026-12-17_v0.5-EXP172.md
+[exp173]: https://github.com/blussyya/sldprt-research-dump/blob/e216774d42c3ef3676a46c988e0b0afdecbfac29/knowledge/evidence/2026-12-17_v0.5-EXP173.md

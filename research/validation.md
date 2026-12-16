@@ -32,8 +32,10 @@ On the same inputs, the [name check](https://github.com/blussyya/sldprt-research
 7,109 distinct nonnegative feature ID and name pairs from the index. A shifted ID read
 matched none. The [preview check](https://github.com/blussyya/sldprt-research-dump/blob/e754449a6a5467b78f4151343e9f2996b0342aef/knowledge/evidence/2026-12-17_v0.5-EXP171.md) consumed every bitmap row and PNG
 chunk. The [database check](https://github.com/blussyya/sldprt-research-dump/blob/e754449a6a5467b78f4151343e9f2996b0342aef/knowledge/evidence/2026-12-17_v0.5-EXP172.md) followed every hash bucket and checked
-each value boundary. These tests leave 59,534,153 extracted bytes outside the selected
-records. That count excludes uninterpreted bytes inside the records themselves.
+each value boundary. [EXP-173](https://github.com/blussyya/sldprt-research-dump/blob/e216774d42c3ef3676a46c988e0b0afdecbfac29/knowledge/evidence/2026-12-17_v0.5-EXP173.md)
+located the [default planes](../format/1-container.md#default-planes) in 260 archives.
+After the plane groups and named node tails, 58,103,238 extracted bytes remain outside
+the selected records. That count excludes unknown fields inside the records.
 
 ## Display mesh
 

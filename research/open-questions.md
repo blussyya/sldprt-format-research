@@ -66,11 +66,9 @@ Still open:
   ([page 3](../format/3-parasolid-body.md#resolvedfeatures-one-face-bodies)). Still open: the owner
   of the other 26, and which object types own the one-face sections that aren't sketch supports
   (one sits beside `moSingleFaceRef_w`).
-- LocalBodies entries with several sections: EXP-096 puts all ten bodies of the two such entries in
-  the missing-attribute case, EXP-097 and EXP-101 count 8 entries with the attribute missing, and
-  the write-ups don't say whether those include the two
-  ([page 3](../format/3-parasolid-body.md#localbodies-entries)). Also the meaning of the 10- and
-  18-byte entry header fields other than the flag and section count.
+- The [LocalBodies flag](../format/3-parasolid-body.md#localbodies-entries) now checks out
+  on all sections, including the two multi-section entries. How does a feature distinguish
+  separate sections of the same named import?
 - Which configuration was active, in files without `Config-N-ModelHeader` (before about
   SolidWorks 2020). From 2020 on, `Header2` says so. Before that, the display's face count and
   box pick the geometry, not the configuration, and no part has a known answer to check against

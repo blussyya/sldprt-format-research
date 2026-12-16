@@ -151,7 +151,7 @@ files) end exactly after their last entry: 281 entries and 289 sections. Blind-c
 
 ```
 entry:
-  MFC CString name     ff fe ff, a length, UTF-16LE: the imported file's name
+  MFC CString name     ff fe ff, a length, UTF-16LE: the import entry name
   header               10 or 18 bytes
   section              the section frame above
   (section)            more sections of the same entry, each after a 10-byte record
@@ -170,13 +170,10 @@ section, one with two and one with eight. Between sections sits a 10-byte record
 layout as the old header, with flag 0 and the next section's size word + 5. All 289 sections end
 in eight zero bytes.
 
-**Multi-section entries and the flag: unresolved.** The two entries with several sections are the
-motherboard import in `34fe5ff1` (two sections) and `ST3215_C018_04.step<1>` in `2e6e140a` (eight).
-EXP-096 counts bodies and says all ten bodies in these two entries use the missing-attribute case
-(so they are flag 0 by default). EXP-097 and EXP-101 count entries, and find the attribute missing in
-8 flag-0 entries. The write-ups don't say whether the two multi-section entries are among those 8,
-and EXP-101 leaves out their later sections, so the two accounts haven't been reconciled. EXP-096's own split (258 bodies with value 1, 16 with the attribute missing) was
-superseded by EXP-101's entry counts below.
+Correction, 2026-12-17. This page left the multi-section entries unresolved. [EXP-174](https://github.com/blussyya/sldprt-research-dump/blob/e216774d42c3ef3676a46c988e0b0afdecbfac29/knowledge/evidence/2026-12-17_v0.5-EXP174.md)
+checked every section. The entries with two bodies (`34fe5ff1`) and eight (`2e6e140a`)
+lack BODY_IN_LIGHTWEIGHT_PERM throughout. Six single-body entries also lack it. That gives
+eight entries but sixteen bodies without the attribute.
 
 **The flag** is 1 on 8 entries and 0 on 273. It is 1 exactly when the body's
 `BODY_IN_LIGHTWEIGHT_PERM` is explicitly 0 ([EXP-096][exp096], second reader
@@ -191,7 +188,13 @@ superseded by EXP-101's entry counts below.
 
 The second reader chose the flag byte's position because it gave 8 ones, so what it checks
 independently is the agreement with the decoded value on the 273 entries that carry the attribute.
-It did not confirm that the value's owner pointer names the entry's own body.
+EXP-174 also checked that each type 81 instance points to its section's own body.
+
+Match the entry name against the [binary feature names](1-container.md#named-nodes).
+Try the exact name first. If it ends in `_0` and has no match, remove that suffix once.
+Require a unique feature. In `d0d61cde`, the names in both LocalBodies streams match
+Config-1-ResolvedFeatures. Their compressed sections differ. The name alone doesn't
+tell you which body belongs to the saved configuration.
 
 ### The other partition streams
 
