@@ -323,6 +323,27 @@ lengths in millimetres and others in inches. Some values don't match either scal
 Don't use `TOC.model.configid` to select the active configuration. Both multi-partition
 examples in the database sample contradict the [header test](3-parasolid-body.md#which-body-is-the-part).
 
+## VisualStates keys
+
+A nonempty key table occupies the end of `VisualStates`. In `VisualStates__ZLB`, read
+the joined output of the compressed chunks. The count and the values are little-endian.
+
+```
+u32  number of entries
+repeat:
+  ff fe ff, u8 character count, UTF-16LE key
+  u16 value
+```
+
+The key has 36 characters in GUID form or 43 with the prefix `COPIED-`. Keep the prefix.
+To locate the table, try four bytes before the first such string. Walk the declared
+number of entries in strictly increasing, case-sensitive order. Require the last value
+to end at the stream boundary. Trailing zeros alone don't establish an empty table.
+
+[EXP-177][exp177] checked the layout against ResolvedFeatures strings. Some keys
+[identify native faces or bodies](3-parasolid-body.md#internal-names). The u16 can
+repeat across different faces. Its meaning remains open.
+
 ## Preview images
 
 `Preview` starts with a little-endian u32 size that excludes the size word itself.
@@ -351,3 +372,4 @@ their links. Parts of Config-N, Header, CMgr and Definition also remain open.
 [exp173]: https://github.com/blussyya/sldprt-research-dump/blob/e216774d42c3ef3676a46c988e0b0afdecbfac29/knowledge/evidence/2026-12-17_v0.5-EXP173.md
 [exp175]: https://github.com/blussyya/sldprt-research-dump/blob/7edba59fd7e331983fecf1d2b0f89cec92adc210/knowledge/evidence/2026-12-17_v0.5-EXP175.md
 [exp176]: https://github.com/blussyya/sldprt-research-dump/blob/7edba59fd7e331983fecf1d2b0f89cec92adc210/knowledge/evidence/2026-12-17_v0.5-EXP176.md
+[exp177]: https://github.com/blussyya/sldprt-research-dump/blob/4a8d9bdba424615052306457df0711aceeaede22/knowledge/evidence/2026-12-17_v0.5-EXP177.md

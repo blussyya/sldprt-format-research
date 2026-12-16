@@ -196,6 +196,20 @@ Require a unique feature. In `d0d61cde`, the names in both LocalBodies streams m
 Config-1-ResolvedFeatures. Their compressed sections differ. The name alone doesn't
 tell you which body belongs to the saved configuration.
 
+### Internal names
+
+`SW_INTERNAL_BODY_NAME` can belong to a face. For an XT type 81 instance, follow
+`definition` to type 80 and `identifier` to type 79. Check that name before reading
+the instance's first field as type 84 text. Follow the instance's `owner` pointer.
+For a face, take the body from `FACE.shell` then `SHELL.body`. The path through
+`SHELL.region` and `REGION.body` should give the same body.
+
+Compare the entire string with the [VisualStates key](1-container.md#visualstates-keys)
+in the same file. In a delta, resolve pointers after applying all changes at that stage.
+[EXP-178][exp178] found a key in LocalBodies and again in a delta at a different XT
+index. Both had face ID 46. A face ID on its own can pick several bodies, even in the
+same partition. Some names have no match in either VisualStates or ResolvedFeatures.
+
 ### The other partition streams
 
 **The ghost partition never holds the solid.** In 61 of the 73 files, `Config-0-GhostPartition`
@@ -596,3 +610,4 @@ references and types differ ([EXP-072][exp072]).
 [exp098]: https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-11-06_v0.5-EXP098.md
 [exp101]: https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/scripts/EXP101/findings.md
 [exp102]: https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-11-09_v0.5-EXP102.md
+[exp178]: https://github.com/blussyya/sldprt-research-dump/blob/4a8d9bdba424615052306457df0711aceeaede22/knowledge/evidence/2026-12-17_v0.5-EXP178.md
