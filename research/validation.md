@@ -28,6 +28,13 @@ Of the 19 inputs without readable display faces, 15 had faces in LocalBodies alo
 faces in a primary partition alone. The other two were the master sketch and SW2000-s01.
 These counts test where a reader can find faces. They don't measure export accuracy.
 
+On the same inputs, the [name check](https://github.com/blussyya/sldprt-research-dump/blob/e754449a6a5467b78f4151343e9f2996b0342aef/knowledge/evidence/2026-12-17_v0.5-EXP170.md) recovered all
+7,109 distinct nonnegative feature ID and name pairs from the index. A shifted ID read
+matched none. The [preview check](https://github.com/blussyya/sldprt-research-dump/blob/e754449a6a5467b78f4151343e9f2996b0342aef/knowledge/evidence/2026-12-17_v0.5-EXP171.md) consumed every bitmap row and PNG
+chunk. The [database check](https://github.com/blussyya/sldprt-research-dump/blob/e754449a6a5467b78f4151343e9f2996b0342aef/knowledge/evidence/2026-12-17_v0.5-EXP172.md) followed every hash bucket and checked
+each value boundary. These tests leave 59,534,153 extracted bytes outside the selected
+records. That count excludes uninterpreted bytes inside the records themselves.
+
 ## Display mesh
 
 | check | result |

@@ -158,8 +158,9 @@ reads as a tree of objects.
 
 Decoding the fields has started, and it's in progress in the dump:
 
-- `swXmlContents/KeyWords` is a plain XML index of the tree: every feature's ID, name and type,
-  and some dimension values ([EXP-079][exp079]).
+- Earlier this described KeyWords as plain XML with every feature ID. One index lacks IDs,
+  and others have a byte before the XML. The [name records](../format/1-container.md#named-nodes)
+  cover the indexed names. Which binary nodes does the index omit?
 - Sketches decode on every SolidWorks 2022 controlled model, and a sequential reader gets through
   all 24 of those models to the end of the stream ([EXP-079][exp079]).
 - Per-feature times: a FILETIME on every feature node and a unix-second stamp in each History item
@@ -180,9 +181,8 @@ Decoding the fields has started, and it's in progress in the dump:
   often byte 3, so the growth doesn't point to a length field. No layout is decoded
   ([EXP-089][exp089]).
 
-None of that is written up here yet. Rebuilding a part from its history would need every feature
-type SolidWorks has, which is a far bigger job than the geometry. Nothing in exact STEP or STL
-depends on it.
+A reader can use the saved boundary representation without replaying the feature history.
+Rebuilding from that history would require each feature type in the part.
 
 [next]: https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/NEXT_QUESTIONS.md
 [exp079]: https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-10-04_v0.5-EXP079.md

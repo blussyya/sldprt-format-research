@@ -211,12 +211,51 @@ minus the size word in front: same GUID, same chunks, same eight zeros at the en
 several; the 2013 head_back and head_face parts need them joined ([EXP-084][exp084]). The reference
 reader rejects any other frame and checks each chunk's inflated length.
 
+## Named nodes
+
+Read `swXmlContents/KeyWords` after extraction. For `KeyWords__ZLB`, expand the
+[chunk frame](#the-compressed-stream-frame) first. If the stream starts with hex `85` or
+`86`, skip that byte before parsing XML. The older index in `05187d94` starts at byte zero
+and lacks feature IDs.
+
+The binary name records span two archives. Match the configuration number regardless of case.
+In Config-N, find `ff ff 01 00 0d 00` and the ASCII class name `moEnvFolder_c` directly after
+it. The next little-endian u16 is the name record's class reference. Check it against the
+word after the first class name in Config-N-ResolvedFeatures, if that stream exists.
+
+Look for that reference followed by `ff fe ff` in both archives. Read a count of UTF-16LE
+code units: u8, or u16 after `ff`, or u32 after `ff ff ff`. Skip the string and two u32 words.
+The next u32 gives the candidate ID. Check the name and ID together against the index.
+[EXP-170][exp170] found candidates that don't occur there. A match doesn't give the length
+of the rest of the object.
+
+## Embedded databases
+
+[EXP-172][exp172] found UnQLite hash databases in `Contents/PMISemanticDataDB`,
+`Contents/3DExperienceExchange2` and `Contents/3DExperienceExchange_ConfigHeader`.
+Check the UnQLite signature before reading one. Parse each value as a MessagePack map.
+
+For a `moRefPlane_c` map, `transform.elems[6:9]` gives the plane normal and `[9:12]` a point on
+the plane. These slices count from zero and exclude the upper bound. In a PMI record,
+`cadText` can link `dimItems[0].value` to a dimension in KeyWords. The index displays some
+lengths in millimetres and others in inches. Some values don't match either scale.
+
+Don't use `TOC.model.configid` to select the active configuration. Both multi-partition
+examples in the database sample contradict the [header test](3-parasolid-body.md#which-body-is-the-part).
+
+## Preview images
+
+`Preview` starts with a little-endian u32 size that excludes the size word itself.
+A 40-byte bitmap header and a 256-entry palette precede the RLE8 runs at byte 1068.
+`PreviewPNG` starts with the PNG signature. Read its dimensions separately. This also
+applies to configuration previews ([EXP-171][exp171]).
+
 ## What isn't read
 
-The feature tree and the other MFC-serialised streams (`Config-0`, `Header`, `CMgr`,
-`History`, `Definition`), in every version. Work on them has started, see
-[open questions](../research/open-questions.md#feature-tree). `Biography` is read, see
-[page 6](6-version-history.md#the-biography-stream).
+Earlier this said the feature tree and History were unread in every version. That missed
+the [named nodes](#named-nodes) and the [save list](6-version-history.md). A complete
+[feature tree](../research/open-questions.md#feature-tree) still needs the unnamed records and
+their links. Parts of Config-N, Header, CMgr and Definition also remain open.
 
 [modern.js]: https://github.com/blussyya/solidworks-converters/blob/main/src/container/modern.js
 [ole.js]: https://github.com/blussyya/solidworks-converters/blob/main/src/container/ole.js
@@ -226,3 +265,6 @@ The feature tree and the other MFC-serialised streams (`Config-0`, `Header`, `CM
 [exp112]: https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-11-09_v0.5-EXP112.md
 [exp095]: https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-11-05_v0.5-EXP095.md
 [exp097]: https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-11-06_v0.5-EXP097.md
+[exp170]: https://github.com/blussyya/sldprt-research-dump/blob/e754449a6a5467b78f4151343e9f2996b0342aef/knowledge/evidence/2026-12-17_v0.5-EXP170.md
+[exp171]: https://github.com/blussyya/sldprt-research-dump/blob/e754449a6a5467b78f4151343e9f2996b0342aef/knowledge/evidence/2026-12-17_v0.5-EXP171.md
+[exp172]: https://github.com/blussyya/sldprt-research-dump/blob/e754449a6a5467b78f4151343e9f2996b0342aef/knowledge/evidence/2026-12-17_v0.5-EXP172.md
