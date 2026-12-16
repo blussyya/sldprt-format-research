@@ -14,6 +14,20 @@ research corpus (see its [test/README.md][tests]).
 
 That's 73 SLDPRT files. The corpus lives in the [research dump][dump].
 
+## Byte maps
+
+[EXP-169](https://github.com/blussyya/sldprt-research-dump/blob/68dbc6bafe2016f5b04f8008089d3d0af7068e41/knowledge/evidence/2026-12-17_v0.5-EXP169.md) checked 217 distinct part files across 20 saved document codes. The
+physical ranges cover every byte without overlap. This includes free sectors and unknown gaps.
+The maps distinguish those ranges from the field spans inside an expanded native section.
+
+The reader followed all 257 [delta histories](../format/3-parasolid-body.md#delta-histories).
+Every non-null pointer resolved after each change. Plain bodies detached from a partition can
+still have `next` and `previous` targets outside their section.
+
+Of the 19 inputs without readable display faces, 15 had faces in LocalBodies alone. Two had
+faces in a primary partition alone. The other two were the master sketch and SW2000-s01.
+These counts test where a reader can find faces. They don't measure export accuracy.
+
 ## Display mesh
 
 | check | result |

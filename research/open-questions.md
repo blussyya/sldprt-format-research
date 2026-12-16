@@ -53,7 +53,10 @@ Still open:
 
 ## Partition streams
 
-- What the `(deltas)` section after each partition encodes, and whether it ever changes the body.
+- Which saved state uses each [delta history](../format/3-parasolid-body.md#delta-histories)?
+  The node lists replay, but the pointer tag and the excess in the word before replacements
+  remain unexplained. An earlier version left all the record boundaries open. The linked
+  section gives the new checks.
 - The ghost partition holds feature inputs (profile sketches, section planes, reference surfaces),
   never the solid ([page 3](../format/3-parasolid-body.md#the-other-partition-streams)). Still
   open: which feature each body belongs to, and what the single default vertex in most files

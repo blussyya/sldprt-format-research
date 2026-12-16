@@ -213,8 +213,42 @@ So the ghost partition holds what features were built from: profile sketches, se
 reference surfaces. Which feature each body belongs to, and what the lone default vertex stands
 for, are still open.
 
-The `(deltas)` section is read as a section, but what it's for hasn't been worked out
-([open questions](../research/open-questions.md#partition-streams)).
+### Delta histories
+
+A delta stream can fork. Following the successor alone skips stored changes in `05187d94` and
+`4803f393`. [EXP-169](https://github.com/blussyya/sldprt-research-dump/blob/68dbc6bafe2016f5b04f8008089d3d0af7068e41/knowledge/evidence/2026-12-17_v0.5-EXP169.md) checked each change against the live node indices in its partition.
+An earlier version of this page left the section unread beyond its frame. The record boundaries
+below were checked on 2026-12-17. Which state a feature or a saved view uses remains open.
+
+Start with the expanded second section of `Config-N-Partition`. Read the neutral binary XT header
+and a type 3 record: a big-endian 16-bit type, `ff`, an encoded index, the first stage pointer
+and a 32-bit word of unknown meaning. Then read type 4 records:
+
+| Field | Encoding |
+|---|---|
+| Type | Big-endian 16-bit 4, then `ff` on first use only |
+| Links | Five XT pointers: index, successor, predecessor, sibling and back link |
+| Header | Four big-endian 32-bit words, a byte, one more big-endian 32-bit word |
+| Changes | Present when the successor is nonzero |
+
+A final pair of big-endian `0001` words follows the records. Read all stages before following the
+links: storage order can differ from replay order.
+
+Each change starts with typed nodes to insert, then two `0001` words. Read pairs of encoded index
+and 16-bit type to remove. Stop at a null pointer (`0001`). A leading `0004` here encodes index 3.
+Read the next 32-bit word, then the replacement nodes to two `0001` words. The word before the
+replacements can exceed their count. Don't use it to locate the end.
+
+Read each type's schema declaration on first use within the delta stream. The base may never have
+used that type. Each pointer in the node fields has an extra tag byte, 0 or 1 in this sample.
+Read 11 big-endian doubles per CHART or LIMIT hvec here, compared with three in the base.
+
+Start with the base nodes. Apply each change in insert, remove, replace order. On the main path
+follow successors. Where a stage names a sibling, copy the state after that stage, apply the
+sibling to the copy, then walk predecessors on the copy. The sibling points back through its
+fifth pointer. Both siblings name the same successor. The header byte was 1 on those side paths
+and 0 on the main paths. This interpretation has only two examples. Check every non-null pointer
+after each change before using the result.
 
 ### ResolvedFeatures one-face bodies
 

@@ -48,8 +48,13 @@ count × save:
   u32 k               number of date codes
   k × u32             low 24 bits: build date YYYYDDD; top byte 1 on the release that
                       created the file, 0 on one that only re-saved it
-u32 0, i32 -1, 14 zero bytes
+optional trailer    22 bytes after the last counted save
 ```
+
+Correction, 2026-12-17: the old trailer description (`u32 0, i32 -1, 14 zero bytes`) only fits
+120 files. [EXP-169](https://github.com/blussyya/sldprt-research-dump/blob/68dbc6bafe2016f5b04f8008089d3d0af7068e41/knowledge/evidence/2026-12-17_v0.5-EXP169.md) found 96 more with nonzero bytes in the last 14. The second word
+also differs in `7192bb05`. In plate4 the last save ends at the stream boundary. Read the
+counted records first and keep the remaining bytes. Their meaning is unknown.
 
 Two older layouts:
 

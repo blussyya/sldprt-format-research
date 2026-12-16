@@ -17,6 +17,14 @@ A second opinion, if you want one: every modern file in the corpus also contains
 all 45 modern files), and none of the 28 legacy and pre-2011 files contains it anywhere at all.
 Those nine bytes are `Contents/` with each byte rotated, so it's a containment test, not a signature.
 
+## Offset maps
+
+The [byte maps](../research/validation.md#byte-maps) use separate offsets for the physical file,
+the extracted stream and each expanded section. When an OLE stream crosses sector boundaries,
+follow the chain and stop at its declared size. Free sectors and the unused ends of allocated
+sectors can contain nonzero bytes. A modern file can hold other bytes between its local records.
+The map keeps those gaps separate from the bytes used by the directory.
+
 ## Modern container
 
 ### Stream headers
