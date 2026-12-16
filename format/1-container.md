@@ -211,6 +211,37 @@ minus the size word in front: same GUID, same chunks, same eight zeros at the en
 several; the 2013 head_back and head_face parts need them joined ([EXP-084][exp084]). The reference
 reader rejects any other frame and checks each chunk's inflated length.
 
+## Configuration blocks
+
+In `Config-N`, the `moPart_c` declaration takes 14 bytes. At sampled save codes from
+3400 on, two sizes follow. Each counts bytes after its own word.
+
+```
+p = 18 + u32le(14)
+require p + 4 + u32le(p) == stream size
+```
+
+At codes 1500 and 1950, `moHeader_c` starts at offset 14 instead. The second block in the
+3400 and 4400 samples differs from the layout below.
+
+From code 4700 on in the sample, start at `p+4`. Skip six zero bytes. Read a u32 upper
+bound on atom IDs and a u32 count. Walk that many `moAtom_c` objects. An ID of 101 can
+occur before the last object. [EXP-179][exp179] gives the offsets within an atom.
+
+Three u32 words follow the atoms. The first can differ from the last save code. The next
+bounds the ghost IDs. The third is hex 10000000 for no rows, otherwise hex 20000000
+plus the row count. All words are little-endian.
+
+```
+u32 ID, u32 kind, u32 unknown, i32 -1, u32 flag
+if flag == 1: i32 feature candidate
+eight zero bytes
+```
+
+The flag is 0 for kind 0 and 1 elsewhere. Check that the next class after the last row
+is `moRelMgr_c`. Match the [ghost bodies](3-parasolid-body.md#the-other-partition-streams)
+by ID in the same configuration.
+
 ## Named nodes
 
 Read `swXmlContents/KeyWords` after extraction. For `KeyWords__ZLB`, expand the
@@ -373,3 +404,4 @@ their links. Parts of Config-N, Header, CMgr and Definition also remain open.
 [exp175]: https://github.com/blussyya/sldprt-research-dump/blob/7edba59fd7e331983fecf1d2b0f89cec92adc210/knowledge/evidence/2026-12-17_v0.5-EXP175.md
 [exp176]: https://github.com/blussyya/sldprt-research-dump/blob/7edba59fd7e331983fecf1d2b0f89cec92adc210/knowledge/evidence/2026-12-17_v0.5-EXP176.md
 [exp177]: https://github.com/blussyya/sldprt-research-dump/blob/4a8d9bdba424615052306457df0711aceeaede22/knowledge/evidence/2026-12-17_v0.5-EXP177.md
+[exp179]: https://github.com/blussyya/sldprt-research-dump/blob/868088b6a9a3cc73811f0f611c146e4fdd61dc89/knowledge/evidence/2026-12-17_v0.5-EXP179.md

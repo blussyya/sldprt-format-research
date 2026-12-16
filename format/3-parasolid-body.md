@@ -226,9 +226,18 @@ partition holds wire and sheet bodies with real geometry and a `GHOST_REF_BODY_I
   planes and the third is 0.66 mm from any of them.
 - Pocket Wheel: one conical sheet 29 mm from any part cone, plus wires on part edges.
 
-So the ghost partition holds what features were built from: profile sketches, section planes,
-reference surfaces. Which feature each body belongs to, and what the lone default vertex stands
-for, are still open.
+Correction, 2026-12-17. Earlier this left the lone vertex unexplained. [EXP-088][exp088ghost]
+found that all 50 point-only ghosts in the controls refer to feature 5, Origin. The other
+four referenced loft profiles. This identifies the target of a reference. It doesn't say
+which feature first created a body.
+
+Read `GHOST_REF_BODY_ID_2001` on the type 12 owner. The first field pointer of the type 81
+instance is null. The second selects a type 82 record with one integer. Match it to the ID in
+the [configuration table](1-container.md#configuration-blocks). The order can differ.
+
+Don't assume all point references sit at zero. [EXP-179][exp179] found 35 point-only
+bodies of kind 20 away from the origin. On the four controlled profile rows, the optional
+word names the enclosing loft rather than the referenced sketch.
 
 ### Delta histories
 
@@ -611,3 +620,5 @@ references and types differ ([EXP-072][exp072]).
 [exp101]: https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/scripts/EXP101/findings.md
 [exp102]: https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-11-09_v0.5-EXP102.md
 [exp178]: https://github.com/blussyya/sldprt-research-dump/blob/4a8d9bdba424615052306457df0711aceeaede22/knowledge/evidence/2026-12-17_v0.5-EXP178.md
+[exp088ghost]: https://github.com/blussyya/sldprt-research-dump/blob/868088b6a9a3cc73811f0f611c146e4fdd61dc89/knowledge/evidence/2026-11-05_v0.5-EXP088.md
+[exp179]: https://github.com/blussyya/sldprt-research-dump/blob/868088b6a9a3cc73811f0f611c146e4fdd61dc89/knowledge/evidence/2026-12-17_v0.5-EXP179.md

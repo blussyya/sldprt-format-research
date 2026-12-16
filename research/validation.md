@@ -40,10 +40,13 @@ agree with the default planes on all 759 comparable matrices.
 [EXP-176](https://github.com/blussyya/sldprt-research-dump/blob/7edba59fd7e331983fecf1d2b0f89cec92adc210/knowledge/evidence/2026-12-17_v0.5-EXP176.md) publishes the
 [stream map](https://github.com/blussyya/sldprt-research-dump/blob/7edba59fd7e331983fecf1d2b0f89cec92adc210/knowledge/evidence/scripts/EXP176/ledger.json.gz) and
 [gap list](https://github.com/blussyya/sldprt-research-dump/blob/7edba59fd7e331983fecf1d2b0f89cec92adc210/knowledge/evidence/scripts/EXP176/gaps.json.gz).
-That first map left 50,936,161 of 178,721,829 extracted bytes outside the selected records.
-The [VisualStates check](../format/1-container.md#visualstates-keys) reduces the
-[open ranges](https://github.com/blussyya/sldprt-research-dump/blob/4a8d9bdba424615052306457df0711aceeaede22/knowledge/evidence/scripts/EXP177/remaining.json.gz) to
-49,237,145 bytes. Neither count includes unknown fields inside records.
+The [VisualStates table](../format/1-container.md#visualstates-keys) and
+[configuration records](../format/1-container.md#configuration-blocks) close part of that gap.
+The [remaining ranges](https://github.com/blussyya/sldprt-research-dump/blob/868088b6a9a3cc73811f0f611c146e4fdd61dc89/knowledge/evidence/scripts/EXP179/remaining.json.gz) cover
+49,077,923 of 178,721,829 extracted bytes. This excludes unknown fields inside records.
+
+[EXP-179](https://github.com/blussyya/sldprt-research-dump/blob/868088b6a9a3cc73811f0f611c146e4fdd61dc89/knowledge/evidence/2026-12-17_v0.5-EXP179.md) matched all 588 ghost body IDs
+to configuration rows. Of 93 tables with multiple bodies, 68 differ from XT instance order.
 
 Of 3,189 GUID strings in XT fields, 3,045 have exact matches in both VisualStates and
 ResolvedFeatures. Changing the last digit gave no match. The [owner check](https://github.com/blussyya/sldprt-research-dump/blob/4a8d9bdba424615052306457df0711aceeaede22/knowledge/evidence/2026-12-17_v0.5-EXP178.md)
