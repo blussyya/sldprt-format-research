@@ -662,6 +662,16 @@ geometry. In the two code-14000 arrays in
 use each point twice, while the stored words are 221 in one copy and 222
 in the other. The words do not give local segment incidence alone.
 
+Some planar point records extend to 142 bytes. These have no inline
+external object, and the u32 at +92 is 11. Four f64 values at +106
+give two additional XY pairs. In a type-18 point the pairs are on two
+nonparallel lines meeting at the stored point. Two distinct forms
+of type-30 points join a line and a circle, either with separate
+pairs or with the intersection repeated. The two code-12000 lists
+repeat the same local geometry, so a wider type rule remains open.
+See [EXP-424](https://github.com/blussyya/sldprt-research-dump/blob/8f14f0af89c3ca0e1f40e9caf8af246a036c3f0d/knowledge/evidence/2026-12-17_v0.5-EXP424.md)
+and [EXP-426](https://github.com/blussyya/sldprt-research-dump/blob/8f14f0af89c3ca0e1f40e9caf8af246a036c3f0d/knowledge/evidence/2026-12-17_v0.5-EXP426.md).
+
 ### Sketch-pattern relations
 
 Save codes 10000 through 19000 include sampled 126-byte type-57 records. Read a u16 list count and require both row links to point back to each row. In this form the first and second handles start at bytes 42 and 54. Three u16s at bytes 108, 110 and 112 are the previous row, next row, and current index. One list can have more than one cycle. [EXP-395](https://github.com/blussyya/sldprt-research-dump/blob/68c072abbcd518e19f130e5371e1bc1a8673f7c6/knowledge/evidence/2026-12-17_v0.5-EXP395.md) verifies these links on 453 rows, including 12 held-out rows. It checks line translations separately and leaves some handle forms and tail meanings open.
