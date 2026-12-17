@@ -585,6 +585,8 @@ diagonals. Other geometry tags use different layouts.
 
 After the three [relation lists](https://github.com/blussyya/sldprt-research-dump/blob/dfd64cef4d07ede147a182176db0f161d94c1805/knowledge/evidence/2026-12-17_v0.5-EXP503.md), ten zero bytes precede a short class tag and a u16 count. All 650 tested lists have display records at that count. Read each view count at body byte 151, then the u32 view IDs. The child tag can start ten bytes after the ordinary save-code header. Follow the handle with four Unicode CStrings; 119 code-13000 records add four bytes before these strings. The favourite-shaped tag and two words start 310 bytes after the last CString. The [final footer](https://github.com/blussyya/sldprt-research-dump/blob/aacb845c6243fc9123caa8388b01bd27b731ab51/knowledge/evidence/2026-12-17_v0.5-EXP505.md) ends before a 170-byte sketch trailer. The tested layout has u16 2 and u16 1 at trailer byte 12 and an empty Unicode CString at byte 88. The region-list tag follows at byte 170; it can be null. The checked footer contains an identity matrix at byte 70 after the favourite words and fixed-position empty CStrings.
 
+The [sketch trailer's u32 at byte 24](https://github.com/blussyya/sldprt-research-dump/blob/be0791ed2f4956392e83d36301e692335f54ae6e/knowledge/evidence/2026-12-17_v0.5-EXP507.md) is one above the largest stored line ID in the nearest earlier readable sketch for all 650 tested lists. The preceding u32 is one or two above the largest stored point ID. This ties the trailer counters to the sketch but does not identify the relation handles' targets.
+
 ### Displayed dimension settings
 
 For the tested `moDisplay*Dim_c` declarations, read the u32 annotation-view count at byte 151
