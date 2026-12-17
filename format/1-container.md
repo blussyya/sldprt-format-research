@@ -863,6 +863,21 @@ another eight bytes. [EXP-285](https://github.com/blussyya/sldprt-research-dump/
 checks this boundary in 1,087 named references and also finds a separate
 44-byte form.
 
+### Offset and fit-spline handle tables
+
+After some external edge objects, read a run of increasing u32
+ordinals from 1. The same number of 14-byte rows follow: u16 1,
+u16 class tag, u16 slot, i32 −1, u32 zero. In the checked offset
+archive these handles match the first operand of all 282 type-16
+relations in order.
+
+The checked fit-spline table starts with a u32 row count. Its
+12-byte rows repeat the class tag, slot, i32 −1 and u32 zero.
+The first handle is the common owner. The remaining handles
+match the second operand of the type-60 relations in order.
+The table joins archive handles rather than native edge IDs.
+See [EXP-560](https://github.com/blussyya/sldprt-research-dump/blob/f71e3b2f40051675aac75b4ccda24def47519821/knowledge/evidence/2026-12-17_v0.5-EXP560.md).
+
 ### Topology references
 
 A face, edge or vertex reference can follow a versioned component body, a
