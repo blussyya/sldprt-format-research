@@ -971,13 +971,15 @@ features in those other files.
 In one code-18000 feature archive, two runs of 368 `NSri`
 rows name the same feature ID and contain the same counts
 of 89 ordinal values, but only 116 ordinals agree in order.
-Three empty Unicode CStrings follow the four-byte marker.
-Read 18 bytes, the configuration CString and 16 zero bytes;
-three u32s then give the feature ID, a second-shaped word and
-an ordinal. [EXP-292](https://github.com/blussyya/sldprt-research-dump/blob/22942c12804fc09ed3ae14b782b6ef1ba0ef2c46/knowledge/evidence/2026-12-17_v0.5-EXP292.md)
-checks the ID against named feature nodes. The word does not
-match the recorded seconds, and the ordinal is not a native
-face ID.
+The four bytes that spell `NSri` are this file's external-document heading time, not a fixed marker.
+[EXP-497](https://github.com/blussyya/sldprt-research-dump/blob/d3af9022d3095274f0e83a25f785773eec394e2c/knowledge/evidence/2026-12-17_v0.5-EXP497.md) traces all 737 to the Features XML creation field.
+
+In the checked rows, three empty Unicode CStrings follow that word. Read 18 bytes,
+a configuration CString and 16 zero bytes; three u32s then give the feature ID,
+a different second-shaped word and an ordinal.
+[EXP-292](https://github.com/blussyya/sldprt-research-dump/blob/22942c12804fc09ed3ae14b782b6ef1ba0ef2c46/knowledge/evidence/2026-12-17_v0.5-EXP292.md)
+checks the ID against named feature nodes. The second word has no confirmed
+time source, and no link from the ordinal to a native face was established.
 
 ### Ellipse records
 
@@ -1079,6 +1081,10 @@ references without following the external part.
 and [copied fields](https://github.com/blussyya/sldprt-research-dump/blob/62f0acfc05814cd0c1521d080d9821b86aba3deb/knowledge/evidence/2026-12-17_v0.5-EXP331.md).
 
 When the external object declares the string class for the path and reuses it for the name, the short name tag gives the class index `k`. The later external class tag is `0x8000 | (k − 2)`, followed by path and name references `k + 1` and `k + 2`. [EXP-493](https://github.com/blussyya/sldprt-research-dump/blob/4bab28d2f339e386f2bfbb5252366ce09f24c739/knowledge/evidence/2026-12-17_v0.5-EXP493.md) checks 1,377 records; the configuration string can change while the references still select the same stored path and name.
+
+Other short-tag records use two new string handles, one string and one reference, or two references to other archive objects. [EXP-495](https://github.com/blussyya/sldprt-research-dump/blob/633b78925d9efb576631673c1fcb3839fd74a2c5/knowledge/evidence/2026-12-17_v0.5-EXP495.md) verifies the boundaries of these forms without resolving all reference targets.
+
+The u32 at heading byte 3 matches a Features XML `swFile.swCreationTime` field in 3,707 of 3,946 checked records with that XML field. All 1,653 exact path matches agree. Do not interpret a different word without locating the corresponding document. See [EXP-497](https://github.com/blussyya/sldprt-research-dump/blob/d3af9022d3095274f0e83a25f785773eec394e2c/knowledge/evidence/2026-12-17_v0.5-EXP497.md).
 
 Older external-document records can use a [nested file definition](https://github.com/blussyya/sldprt-research-dump/blob/35f1bcd5a7b6a897c2a38c7398bcefe1b4497d9a/knowledge/evidence/2026-12-17_v0.5-EXP337.md) instead of two handles. At code 1950, read the name immediately after `moObjFileDef_c`, then the path four bytes after the name. At code 3400, a `moCStringHandle_c` declaration precedes the name; the path starts six bytes after that name. The checked later records also have a CString 22 bytes after the path. Its role remains unknown.
 
