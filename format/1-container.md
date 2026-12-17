@@ -737,6 +737,12 @@ at 10000–19000. Read f64 metres for `moLengthParameter_c`, f64 radians for
 parameters of the same name with different values; neither position alone
 selects the displayed one.
 
+### Sketch regions
+
+Read the u16 list tag and region count. A `moSketchRegion_c` declaration or reused tag introduces each inner list. Its list tag repeats the outer tag. Each checked handle has a class tag, u16 slot, i32 −1 and u32 zero. Do not identify a short tag using its number in a different archive.
+
+The region slots give the same ordered P-number cycle as a following chain in 542 original and 286 SLDPRT-Net regions. Shifting the slots by one matches 140 and 73. A region need not have a chain, and these checks do not distinguish an outer boundary from a hole. See [EXP-486](https://github.com/blussyya/sldprt-research-dump/blob/4f7dcbd511abf295af7534c5f3d89fd7e24490f8/knowledge/evidence/2026-12-17_v0.5-EXP486.md).
+
 ### Ordered sketch chains
 
 A `moSketchChain_c` record starts with a little-endian u16 count and that many little-endian u32 entries. Select each segment by its first u32 (the P number) and follow the saved order. This closed 2,379 checked contours by endpoint slots; substituting the second u32 segment ID closed only 632. The checked layout has a further 60-byte tail whose full meaning is open. See [the chain record checks](https://github.com/blussyya/sldprt-research-dump/blob/02ecaa07dfab8e70306a7046774e8853a62c403a/knowledge/evidence/2026-12-17_v0.5-EXP213.md).
