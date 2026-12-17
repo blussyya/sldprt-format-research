@@ -80,6 +80,12 @@ assigned 159,257 more extracted bytes to embedded sketch arrays and
 plane placements. The original set has 35,622,148 extracted bytes
 and 1,736,960 expanded bytes outside the selected ranges.
 
+[EXP-229](https://github.com/blussyya/sldprt-research-dump/blob/4b172c709581d32ada55bcad1558a1e6ea8cc32b/knowledge/evidence/2026-12-17_v0.5-EXP229.md)
+added 100,522 extracted bytes in repeated plane records and
+component tags. The original set has 35,521,626 extracted bytes
+and 1,736,960 expanded bytes outside selected ranges. Of the
+extracted bytes, 16,906,930 are in Config-N-ResolvedFeatures.
+
 The [style check](https://github.com/blussyya/sldprt-research-dump/blob/c4622285581a539b70093457caf7f3c8b80ba5e8/knowledge/evidence/2026-12-17_v0.5-EXP180.md) counted 19,372 fonts and
 7,081 unit records. In the [sketch lists](../format/1-container.md#sketch-lists),
 all 221 records with an out-of-range endpoint or centre have bit 0 set in the
