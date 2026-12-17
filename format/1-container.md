@@ -179,6 +179,20 @@ precede a count n and its point list. These are display
 records, not native edge identifiers.
 [Widths and checks](https://github.com/blussyya/sldprt-research-dump/blob/c19d08f0d636ccaf816844c8b502878d79216cdf/knowledge/evidence/2026-12-17_v0.5-EXP313.md).
 
+### Saved display text and symbol strings
+
+A kind-10 font record stores its Unicode font name and
+an angle. The font size word is 94 plus the encoded
+CString byte count. A following kind-18 text record can
+store a counted f32 array, one value per UTF-16 code
+unit, or a zero u16 and u32 instead. Kind-19 records
+store two Unicode symbol strings after the placement
+fields. Every checked oriented form repeats the font
+angle and stores an orthonormal frame. The size words
+are not the physical record lengths.
+[Font and text checks](https://github.com/blussyya/sldprt-research-dump/blob/4546b34f2a6a44a9d12cc28ee4d96acc4b92fac2/knowledge/evidence/2026-12-17_v0.5-EXP314.md)
+and [symbol variants](https://github.com/blussyya/sldprt-research-dump/blob/31b3eb4ca6f727053b20c671865c353ebc4c9285/knowledge/evidence/2026-12-17_v0.5-EXP315.md).
+
 ### DisplayLists version
 
 The DisplayLists version is in the **name** of a stream that contains `_DL_VERSION_<n>`. Over the
