@@ -413,6 +413,25 @@ locates 565 records, with the same boundary found independently in
 473 same-configuration body copies. A file with two candidate markers
 needs the copy or another boundary check.
 
+## Configuration manager objects
+
+`CMgr` stores external-document records and copies hatch settings from
+`Config-N-LWDATA`. [EXP-580](https://github.com/blussyya/sldprt-research-dump/blob/f27ea6fce3597a1aa8cff90eaf8331e013fe65e8/knowledge/evidence/2026-12-17_v0.5-EXP580.md) bounds the document strings and the copied hatch
+prefixes. The same-document check uses the path, name and configuration;
+a path alone does not identify the configuration.
+
+### Linked atoms
+
+The table starts 8 bytes before the first `moLinkedAtomIdNode_c` declaration.
+Read a u32 row count. Each row has a u32 key, class declaration or short class
+tag, and the repeated u32 key. Two u16-counted lists of u32 feature IDs follow.
+
+Then read four u32-counted lists of 6-byte entries (u32 atom key, u16 unknown).
+In order they store incoming neighbors, outgoing neighbors, all ancestors and
+all descendants. All numbers are little-endian. [EXP-582](https://github.com/blussyya/sldprt-research-dump/blob/a32ccd34d108305e93b0f9da9c47c8d225820c76/knowledge/evidence/2026-12-17_v0.5-EXP582.md) checks reachability from
+the direct links in 779 tables. The meaning of an edge in the feature model
+is not known.
+
 ## Definition records
 
 `Definition` stores a display transform as an optional 3 × 3 rotation, three translation values and a scale. All 442 checked rotations pass the orthonormality test, and exact 104-byte copies also appear in `DisplayLists`. These transforms do not establish a placement for the native solid.
