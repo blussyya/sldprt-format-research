@@ -1114,6 +1114,24 @@ The class `sgValG3Dim` can introduce a counted list of type-43 angles. Count the
 
 One u16 follows the three type-43 handles in the eight [newly closed full sketch walks](https://github.com/blussyya/sldprt-research-dump/blob/9dd5c6f0b21257dacb78ef8e47cd9b90a4588a04/knowledge/evidence/2026-12-17_v0.5-EXP534.md). Treat the next byte after that u16 as the next dimension or count. Reading a fourth tail byte pair gives no matching end. The angle vertex remains unresolved.
 
+### Two-line angle selector
+
+For a checked type-2 angle with word 0 at type offset +6, read the
+third u16 after the two line handles. Value 1 gives the unsigned
+angle between the two endpoint directions. Value 3 gives its
+supplement. [EXP-566](https://github.com/blussyya/sldprt-research-dump/blob/d108de07be909c9fbe74137d20da5aef3453dd9c/knowledge/evidence/2026-12-17_v0.5-EXP566.md) checks the angle in radians.
+Do not use this rule for word 1 or selector 4.
+
+### Topology reference prefix
+
+A reference does not require a preceding component wrapper. After
+its short tag, the checked prefix uses two u32 words of 1 and 0,
+or two words of −1. The two f64 values at offsets 20 and 28 equal
+10¹⁰⁰, and the u16 at 36 is zero. A naming row can start at
+byte 38. Check its feature ID against the archive index. The ID
+alone does not identify the native face or edge.
+[EXP-567](https://github.com/blussyya/sldprt-research-dump/blob/d108de07be909c9fbe74137d20da5aef3453dd9c/knowledge/evidence/2026-12-17_v0.5-EXP567.md) gives the independent checks.
+
 ### Spline curves
 
 After a spline's endpoint block, skip a u16 and read the archive object tag. A
