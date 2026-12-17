@@ -1185,6 +1185,19 @@ to end at the stream boundary. Trailing zeros alone don't establish an empty tab
 [identify native faces or bodies](3-parasolid-body.md#internal-names). The u16 can
 repeat across different faces. Its meaning remains open.
 
+### Visual-state names at the start of the stream
+
+`visStateKeyData_c` starts after the save code and an unknown u32.
+The counted records have three u32s: an increasing key, a name ID and 1.
+Read the name dictionary immediately after them. Each entry has a u32
+ID, a Unicode CString and two u32s. Codes 8000 and later add a third u32.
+The first word after the name usually matches a configuration ID, but
+five original rows differ. The second word of every checked key has a
+dictionary entry. This table is separate from the GUID keys at the end.
+
+[EXP-368](https://github.com/blussyya/sldprt-research-dump/blob/b9667646f4004ca07a88aae4030ac9b916e730c2/knowledge/evidence/2026-12-17_v0.5-EXP368.md) gives version widths
+and the class after the dictionary.
+
 ## Preview images
 
 `Preview` starts with a little-endian u32 size that excludes the size word itself.
