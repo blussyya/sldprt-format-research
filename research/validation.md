@@ -161,6 +161,12 @@ handles. It also assigns 4,512 already located bytes to edge ordinals. The atlas
 31,295,847 extracted bytes outside located ranges, including 13,844,811 in
 ResolvedFeatures, and 1,658,725 outside located ranges at the expanded layer.
 
+[EXP-277](https://github.com/blussyya/sldprt-research-dump/blob/0629cd83d67f7cd5a352848f62333f44597b86be/knowledge/evidence/2026-12-17_v0.5-EXP277.md)
+adds 76,902 extracted bytes for nested third-party compound-file structures
+and bend-line trailer fields. It leaves 31,218,945 extracted and 1,658,725
+expanded bytes outside located ranges. Of the extracted bytes, 13,844,471
+are in ResolvedFeatures and 946 are the two nested application payloads.
+
 ## Display mesh
 
 | check | result |
