@@ -510,6 +510,12 @@ after it moves in the stream, and the byte diff between files built one feature 
 reshuffling, not the new face's own bytes ([EXP-028][exp028]). A change cannot be localized in
 the binary; readers parse the stream as a whole, every time.
 
+## Numbered point tables
+
+The [point table](https://github.com/blussyya/sldprt-research-dump/blob/8e395d9fa3695f9f1897f99edb7009587b2808f3/knowledge/evidence/2026-12-17_v0.5-EXP343.md) starts with a u32 count and a zero u32, followed by rows of a u32 number and three f64 coordinates in metres. The checked forms end with the words 1 and −1. From code 16000, 12 zero bytes and another u32 precede them.
+
+The [native vertex comparison](https://github.com/blussyya/sldprt-research-dump/blob/b4def5743bf24cdb48b9ad6f823dce3578392a13/knowledge/evidence/2026-12-17_v0.5-EXP344.md) found a coordinate within 1 nm for 41,927 of 54,011 nonzero original rows and 1,324 of 1,392 held-out rows. None of those matches shares a stored native node ID. Keep the number separate from the native vertex identifier.
+
 ## Body property prefixes
 
 The [checked `uoBodyPropInfo_c` layout](https://github.com/blussyya/sldprt-research-dump/blob/93f71567fc74df559e00c3d2f763e815d0593e22/knowledge/evidence/2026-12-17_v0.5-EXP236.md)
