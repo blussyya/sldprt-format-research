@@ -433,6 +433,8 @@ EXP-653 adds 384 extracted bytes for eight confirmed radius centre pairs. The or
 
 EXP-656 adds ten bytes for five short radius records that point to the fillet's earlier input edge. The extracted atlas leaves 13,568,410 bytes outside, including 6,914,412 in ResolvedFeatures. The explicit unknown count remains 12,566,824. [Input edge atlas audit](https://github.com/blussyya/sldprt-research-dump/blob/20852ac7d2cedda561cfe34ae687d6fa66fe4b07/knowledge/evidence/2026-12-17_v0.5-EXP656.md).
 
+EXP-662 adds 1,310 extracted bytes and resolves 1,546 previously unknown bytes from typed surface naming contexts. The extracted atlas leaves 13,567,100 bytes outside, including 6,913,102 in ResolvedFeatures, plus 12,565,278 explicitly unknown. [Surface context atlas audit](https://github.com/blussyya/sldprt-research-dump/blob/1449efaf1ff6bc711db4769acb76f802e218ecc2/knowledge/evidence/2026-12-17_v0.5-EXP662.md).
+
 ## Display mesh
 
 | check | result |
