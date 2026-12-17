@@ -1030,6 +1030,11 @@ and [copied fields](https://github.com/blussyya/sldprt-research-dump/blob/62f0ac
 
 Older external-document records can use a [nested file definition](https://github.com/blussyya/sldprt-research-dump/blob/35f1bcd5a7b6a897c2a38c7398bcefe1b4497d9a/knowledge/evidence/2026-12-17_v0.5-EXP337.md) instead of two handles. At code 1950, read the name immediately after `moObjFileDef_c`, then the path four bytes after the name. At code 3400, a `moCStringHandle_c` declaration precedes the name; the path starts six bytes after that name. The checked later records also have a CString 22 bytes after the path. Its role remains unknown.
 
+Later segment lists and the additional sketch arrays let the counted
+chain reader close 150 more contours across the original and two
+held-out sets. The chain still uses the first u32 of a segment, not
+the entity ID. See [EXP-430](https://github.com/blussyya/sldprt-research-dump/blob/132114bb3812032b4bb773986b2078e96bf10d29/knowledge/evidence/2026-12-17_v0.5-EXP430.md).
+
 ### Copied feature links and counted naming lists
 
 An archive may repeat a 12-byte link from one of its
