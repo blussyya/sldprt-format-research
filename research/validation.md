@@ -410,6 +410,10 @@ including 6,997,450 in ResolvedFeatures.
 [EXP-629](https://github.com/blussyya/sldprt-research-dump/blob/36c3369dd31ad8e5e2a681328f9762b7551739b0/knowledge/evidence/2026-12-17_v0.5-EXP629.md) adds 314 extracted bytes as verified short feature classes and preserves 536 bytes already mapped as plane records. The original atlas has 13,597,059 extracted bytes outside mapped spans; ResolvedFeatures accounts for 6,943,061 of them.
 The atlas through EXP-631 covers the same original 217 parts. Extracted ranges leave 13,583,559 bytes outside mapped fields and 12,559,152 bytes explicitly unknown. Expanded ranges leave 13,994 outside and 179,266 explicitly unknown. Of the extracted bytes outside mapped fields, 6,929,561 are in ResolvedFeatures. [Atlas build and byte counts](https://github.com/blussyya/sldprt-research-dump/blob/f4eca2271ad722d201c00c1c0eeed994ba929a2f/knowledge/evidence/2026-12-17_v0.5-EXP631.md) and [next checks](https://github.com/blussyya/sldprt-research-dump/blob/f4eca2271ad722d201c00c1c0eeed994ba929a2f/knowledge/RESEARCH_HANDOFF.md) are in the research dump.
 
+Through EXP-634, 13,573,764 extracted bytes are outside mapped ranges. Another 12,565,233 are marked unknown within mapped ranges. ResolvedFeatures accounts for 6,919,766 of the outside bytes. The original 217 parts and expanded counts are unchanged. [Updated atlas audit](https://github.com/blussyya/sldprt-research-dump/blob/24babfd4880538d6fd24118d8fb6b31c9179c52e/knowledge/evidence/2026-12-17_v0.5-EXP634.md).
+
+Through-cut direction was also checked on 25 bores from 21 paired controls. The blind-boss direction rule predicts the wrong side of the sketch plane for all 25. [Cut geometry checks](https://github.com/blussyya/sldprt-research-dump/blob/24babfd4880538d6fd24118d8fb6b31c9179c52e/knowledge/evidence/2026-12-17_v0.5-EXP635.md).
+
 
 ## Display mesh
 
