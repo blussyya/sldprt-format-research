@@ -380,6 +380,11 @@ which 7,343,986 are in ResolvedFeatures.
 The extracted layer has 13,900,412 bytes outside mapped ranges,
 including 7,230,806 in ResolvedFeatures.
 
+[EXP-603](https://github.com/blussyya/sldprt-research-dump/blob/13c956d2a3111f40b179b3208f69c85f614067a3/knowledge/evidence/2026-12-17_v0.5-EXP603.md) labels 331 geometry-checked circle scalars in the original atlas.
+[EXP-605](https://github.com/blussyya/sldprt-research-dump/blob/13c956d2a3111f40b179b3208f69c85f614067a3/knowledge/evidence/2026-12-17_v0.5-EXP605.md) locates 233,356 bytes between direct and copied topology names.
+The extracted layer has 13,667,056 bytes outside mapped ranges,
+including 6,997,450 in ResolvedFeatures.
+
 ## Display mesh
 
 | check | result |
