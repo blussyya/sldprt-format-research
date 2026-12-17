@@ -808,6 +808,14 @@ than the earlier counts. Read its own two counts and IDs separately.
 A new-class declaration can end immediately before a checked feature name and ID. The fields are the u16 tag 0xffff, u16 schema, u16 byte count and ASCII class name. All matched declarations in these three part sets use schema 1. KeyWords independently indexes `moICE_c` as `Extrusion` in 814 literal occurrences. A later short class tag instead needs the current archive's class table. [Cross-version checks](https://github.com/blussyya/sldprt-research-dump/blob/106c212852bccca2be68407f0671ed8e4fd96139/knowledge/evidence/2026-12-17_v0.5-EXP624.md).
 
 A short tag is checked against the class table of the archive that contains it. The reader verifies it only when the object and its node were read, and the node starts at the indexed offset with the same feature ID. This confirms 814 short class tags across the three part sets. Tags after the reader stops are not assigned. [Reader and checks](https://github.com/blussyya/sldprt-research-dump/blob/36c3369dd31ad8e5e2a681328f9762b7551739b0/knowledge/evidence/2026-12-17_v0.5-EXP628.md).
+### Counted swept-feature header words
+
+In 933 indexed, literal-class Extrusion, ICE, Cut, Revolution and Blend headers across release codes 4700–19000, the first tagged key pair and any counted pairs precede a count and that many 32-bit words. The next words are `3` and the scope count. The checked zero-scope cases lead to a literal `moPerBodyChooserData_c`; the one-scope cases lead to a literal `moCompSolidBody_c` after a 16-bit word.
+
+Eleven headers contain more than one list word. A first word of 101 or 102 does not identify boss versus cut. In the original active configurations, the last checked header count equals the saved display group count in 110 of 125 streams. Two six-word headers occur with one saved group. Neither the meaning of the words nor the final body count follows from the header.
+
+[Reader, counts and display comparison](https://github.com/blussyya/sldprt-research-dump/blob/f4eca2271ad722d201c00c1c0eeed994ba929a2f/knowledge/evidence/2026-12-17_v0.5-EXP630.md).
+
 
 ## Sketch lists
 
