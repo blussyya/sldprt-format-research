@@ -56,6 +56,8 @@ Correction, 2026-12-17: the old trailer description (`u32 0, i32 -1, 14 zero byt
 also differs in `7192bb05`. In plate4 the last save ends at the stream boundary. Read the
 counted records first and keep the remaining bytes. Their meaning is unknown.
 
+In the separate [1,000-part audit](https://github.com/blussyya/sldprt-research-dump/blob/b42c967c30a5e1cfa3dea2ec201fca856530abb6/knowledge/evidence/2026-12-17_v0.5-EXP448.md), seven of the 22-byte History trailers start with u32 3. The other 994 start with u32 0. Treat the first word as data, not as a requirement for reading the counted saves.
+
 Two older layouts:
 
 - **Strings.** From 2001 on a string is `ff fe ff`, a u8 count and that many UTF-16 units.
