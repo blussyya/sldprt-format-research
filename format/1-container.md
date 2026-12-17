@@ -273,6 +273,10 @@ give false hits. The next record can start at offset 64. In the samples from sav
 17000 on, read one more u32 there. It always says 400. [EXP-180][exp180] gives the
 remaining checks and the sizes of the unit records before a dimension font.
 
+### Equation lists
+
+A `moRelMgr_c` object starts with an archive count. For a nonempty list, the first `moRelation_c` declaration precedes a CString containing the equation text. The next equation strings use the same repeat-class tag. Later saves retain a typed equation-side list after the text; its complete expression tree is not decoded. The [checks](https://github.com/blussyya/sldprt-research-dump/blob/bf59e250757330215a92465316a719dae8100cc6/knowledge/evidence/2026-12-17_v0.5-EXP222.md) find 75 original strings and another 43 in a separate fixture. All 18 supported arithmetic comparisons agree with saved dimensions at printed precision.
+
 ## Named nodes
 
 Read `swXmlContents/KeyWords` after extraction. For `KeyWords__ZLB`, expand the
@@ -327,6 +331,8 @@ The counted `moLineStyle_c` table gives a key, localized label and signed f64 pa
 `Header2` and the active `Config-N-ModelHeader` share the counted feature-log prefix in all 246 checked pairs. Only 205 of those pairs match through the end of the stream. Use the flagged configuration row to identify the active ID rather than requiring a whole-header match.
 
 A `moLogs_c` object stores a counted list of `moStamp_c` objects, a little-endian u32 and a feature name. Each stamp stores a little-endian u16 event code (`0` created, `1` modified, `2` deleted), four bytes of unknown words, a little-endian u32 timestamp in seconds and an event string. The event word matched the string in all 63,573 compared stamps. Some logs lack a creation stamp or no longer match the keyword index. See [the header checks](https://github.com/blussyya/sldprt-research-dump/blob/6abf695d48e02e8352d72c5ff096c07fd225846f/knowledge/evidence/2026-12-17_v0.5-EXP210.md).
+
+Legacy `Config-N` streams can contain an embedded `moHeader_c`; the oldest checked example keeps it in `Definition`. The three repeat-class tags are two higher than in a standalone `Header2`. The [embedded header checks](https://github.com/blussyya/sldprt-research-dump/blob/891412b51ae976c3336277e77bbdd5adac2f11e1/knowledge/evidence/2026-12-17_v0.5-EXP221.md) found eight original cases in which the embedded logs differ from `Header2`. Keep the logs attached to their own configuration.
 
 ## Configuration unit tables
 
