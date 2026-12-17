@@ -570,6 +570,8 @@ Repeating the volume and area integration adaptively changes nine tighter verdic
 
 Three lost STEP solids trace to one-use torus seams inserted by the exporter. Their native shell edges have two uses each. Some unpaired seams share endpoints but cover opposite semicircles, so endpoint equality does not settle the problem. [EXP-454](https://github.com/blussyya/sldprt-research-dump/blob/652c81ab03741e1486f11e3423ae9e73a30b7da9/knowledge/evidence/2026-12-17_v0.5-EXP454.md) gives the arc interval checks.
 
+The whole [baseline incidence audit](https://github.com/blussyya/sldprt-research-dump/blob/9bfef401bfd7374e4fe8c291c20fc0e8f9730e0f/knowledge/evidence/2026-12-17_v0.5-EXP456.md) finds four outputs with new single-use edges and loss of solids. Every counted native edge on the 987 successfully emitted inputs has two uses before the split. The extra diagnostic does not make edge incidence a test of geometric accuracy.
+
 ## How well it reads
 
 | set | result |
