@@ -215,6 +215,8 @@ remain outside the located expanded ranges.
 
 [EXP-354](https://github.com/blussyya/sldprt-research-dump/blob/a1375d6d0d75ec2592e567a566defabd76b9c1c1/knowledge/evidence/2026-12-17_v0.5-EXP354.md) locates 12,711 more older sketch bytes and leaves 21,686,048 extracted bytes outside assigned ranges.
 
+The [atlas lookup](https://github.com/blussyya/sldprt-research-dump/blob/961b42c15795ee140c994b9f7856919498ca6f3c/knowledge/evidence/2026-12-17_v0.5-EXP357.md) selects a checked file by SHA-256 and reads a physical, extracted or expanded range. Its snapshot through EXP-356 leaves 21,685,710 extracted bytes and 263,797 expanded bytes outside assigned ranges.
+
 ## Display mesh
 
 | check | result |
