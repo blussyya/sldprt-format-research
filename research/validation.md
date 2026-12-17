@@ -294,6 +294,14 @@ reads 339 cut-list properties and checks all 67 matched editable words
 against the saved XML. [EXP-552](https://github.com/blussyya/sldprt-research-dump/blob/d368db5c2f25cd9f36fe7c82a9d4ada2f2281c79/knowledge/evidence/2026-12-17_v0.5-EXP552.md) adds 352,880 original
 extracted bytes; unassigned fields keep their own ranges.
 
+[EXP-553](https://github.com/blussyya/sldprt-research-dump/blob/e1a09de20beb3d6005e6cd098cdae2721041fce1/knowledge/evidence/2026-12-17_v0.5-EXP553.md) verifies 10,573 direct trailers against their
+saved face IDs and both feature indices. Native edge ownership agrees
+with 9,720 of 9,739 comparable face IDs. All 5,562 two-flag bounds
+frames have a unit vector; the neighbouring scalar is not the minimum
+saved normal dot product in general. [EXP-554](https://github.com/blussyya/sldprt-research-dump/blob/e1a09de20beb3d6005e6cd098cdae2721041fce1/knowledge/evidence/2026-12-17_v0.5-EXP554.md) locates
+188,742 more original extracted bytes and narrows 481,440 bytes
+previously grouped as display metadata.
+
 ## Display mesh
 
 | check | result |
