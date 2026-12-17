@@ -229,6 +229,10 @@ bytes and 259,272 expanded bytes outside located ranges.
 and appearance spans in four archive families. The original atlas leaves
 20,292,843 extracted and 253,965 expanded bytes outside located ranges.
 
+[EXP-375](https://github.com/blussyya/sldprt-research-dump/blob/eae4b1020e29a2f8dd4b48aa76da0bf8e5fe7cc9/knowledge/evidence/2026-12-17_v0.5-EXP375.md) adds the second
+plane placement form and first visual-state rows. The original atlas now
+leaves 20,270,299 extracted and 253,805 expanded bytes outside located ranges.
+
 ## Display mesh
 
 | check | result |
