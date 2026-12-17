@@ -288,6 +288,8 @@ For eight indexed fillets, the two tangent supports share one line or circle in 
 
 Typed replay also passes the graph checks in all 1,277 indexed delta sections, including depth-three forks. Of 8,575 earlier states, 5,777 have native bodies that build. The two nested controls still build shapes when the wrong fork snapshot is used, but the delta lists report unmatched changes and missing references. Check the replay as well as the resulting shape. [Full native history audit](https://github.com/blussyya/sldprt-research-dump/blob/3c65d700c7b438dfcdbb11179612f8717c157953/knowledge/evidence/2026-12-17_v0.5-EXP659.md).
 
+In a wide intersection sample, the eleven values are XYZ, U₁, U₂, V₁, V₂, the three tangent components and the chart parameter. Use the surface order from the intersection; both coordinates of a pair can be null. The tangent projection rule recovers 8,437 later chart steps from the header and sampled positions and tangents. The surface checks use the live state of each incident surface, not the finished model's surface by default. [Wide intersection checks](https://github.com/blussyya/sldprt-research-dump/blob/a5c40c7d2c2be98d62c8a2b5c3a88d345d976efb/knowledge/evidence/2026-12-17_v0.5-EXP663.md).
+
 ### ResolvedFeatures one-face bodies
 
 **Where the owner can be read, a one-face PLANE section is the support face of a face-attached
