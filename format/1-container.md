@@ -609,6 +609,8 @@ checks 3,471 items across 410 lists.
 
 Walking the archive with these release-dependent widths and the checked component widths reaches 2,355 more independently indexed nodes across the original and SLDPRT-Net sets. The number of complete archives does not change. [Archive walk checks](https://github.com/blussyya/sldprt-research-dump/blob/ad97d27ffdd8dede4d621cf86030f37ad15dc15a/knowledge/evidence/2026-12-17_v0.5-EXP642.md).
 
+In 69 checked long feature-folder endings, a short reference after a zero u32 points to an earlier note-area object. A second short reference 30 bytes later points to the closing folder itself. The reader leaves the intervening bytes and remaining ending open. One original variant points to a different class and does not have the checked self reference. [Archive reference checks](https://github.com/blussyya/sldprt-research-dump/blob/cc2cf7b5589351230cce6ef016f66b7aab4a869d/knowledge/evidence/2026-12-17_v0.5-EXP644.md).
+
 ## Extrusion end specs
 
 The [checked `moEndSpec_c` records](https://github.com/blussyya/sldprt-research-dump/blob/d5defee785057cc21187fc901550e4f461deaf32/knowledge/evidence/2026-12-17_v0.5-EXP232.md)
