@@ -316,6 +316,12 @@ measures these boundaries and checks the CMgr copy byte for byte.
 Several configurations can share the same payload, and the display-state
 payload can differ. Do not use it to select the active configuration.
 
+## Document header logs
+
+`Header2` and the active `Config-N-ModelHeader` share the counted feature-log prefix in all 246 checked pairs. Only 205 of those pairs match through the end of the stream. Use the flagged configuration row to identify the active ID rather than requiring a whole-header match.
+
+A `moLogs_c` object stores a counted list of `moStamp_c` objects, a little-endian u32 and a feature name. Each stamp stores a little-endian u16 event code (`0` created, `1` modified, `2` deleted), four bytes of unknown words, a little-endian u32 timestamp in seconds and an event string. The event word matched the string in all 63,573 compared stamps. Some logs lack a creation stamp or no longer match the keyword index. See [the header checks](https://github.com/blussyya/sldprt-research-dump/blob/6abf695d48e02e8352d72c5ff096c07fd225846f/knowledge/evidence/2026-12-17_v0.5-EXP210.md).
+
 ## Configuration unit tables
 
 The configuration record contains a counted unit table. Its nested length-unit objects have four observed sizes: 36, 44, 48 and 62 bytes. A separate property document, `swXMLContents`, supplies the display linear unit. In 413 documents with both records, the first length-unit object's code `2` appeared with `mm`, `cm` and `inch`. Do not use that word as a display unit enum.
