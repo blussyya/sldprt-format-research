@@ -25,6 +25,8 @@ follow the chain and stop at its declared size. Free sectors and the unused ends
 sectors can contain nonzero bytes. A modern file can hold other bytes between its local records.
 The map keeps those gaps separate from the bytes used by the directory.
 
+The current [original atlas totals](https://github.com/blussyya/sldprt-research-dump/blob/01ddf72c23b16ef19f0e6154d8ce56c81e905416/knowledge/evidence/2026-12-17_v0.5-EXP460.md) are 19,393,066 extracted bytes outside a located range and 9,023,599 extracted bytes with an explicitly unknown label. The 187,785 open expanded bytes use different coordinates. The tally covers the original 217 files, not the separate STEP test sample.
+
 ## Modern container
 
 ### Stream headers
