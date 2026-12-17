@@ -396,6 +396,18 @@ The check covers save codes 4700 and 15000. It does not establish
 the other end-condition values in the file, and the earlier u32 at
 byte 10 does not reliably identify the condition.
 
+### Feature bounds
+
+A `moBBoxCenterData_c` record starts with u32 1, three little-endian f64 center coordinates in
+metres and an f64 diagonal length in metres. The two u32 words at offsets 36 and 40 are unassigned.
+Read the list count as u16 at 44, the observed zero or one u32 values at 46, and a zero u32 after
+the list. Some records insert a GUID CString and six bytes before the owner tag.
+
+The older u32 count takes part of the first value. That fails on five records with nonzero values.
+[EXP-249](https://github.com/blussyya/sldprt-research-dump/blob/78fa6289fb082847b08e0f06cc028caefc957fe2/knowledge/evidence/2026-12-17_v0.5-EXP249.md)
+gives the owner checks and 18 comparisons against native bounds from the same configuration.
+The list's purpose and the two observed −1 diagonal values remain open.
+
 ## Sketch lists
 
 Number the line and arc lists separately from zero. A point's inline handle number can
