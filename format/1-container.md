@@ -425,6 +425,16 @@ The older u32 count takes part of the first value. That fails on five records wi
 gives the owner checks and 18 comparisons against native bounds from the same configuration.
 The list's purpose and the two observed −1 diagonal values remain open.
 
+### Displayed dimension settings
+
+For the tested `moDisplay*Dim_c` declarations, read the u32 annotation-view count at byte 151
+and the u32 IDs after it. The handle starts at a base that depends on the last save code, plus
+four bytes per ID. The observed bases are 370 at 4700, 392 at 7000, 396 at 8000–10000,
+400 at 11000–13000, and 552 at 14000–19000.
+[EXP-257](https://github.com/blussyya/sldprt-research-dump/blob/ccc64ee861b3c2a7de9d811fe0c20e26f109a19b/knowledge/evidence/2026-12-17_v0.5-EXP257.md)
+checks these offsets against 530 immediate handle declarations. It does not decode the remaining
+display settings.
+
 ## Sketch lists
 
 Number the line and arc lists separately from zero. A point's inline handle number can
