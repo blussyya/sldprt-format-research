@@ -481,6 +481,20 @@ decimal places and the same date as UTF-16LE strings. [EXP-206](https://github.c
 gives both headers and checks them on 124 pairs. These versions do not
 select the CAD file layout or identify the body geometry.
 
+### CAMWorks settings and indices
+
+`MWDocSettings` has 12 counted child tables. Each value uses an archive
+class tag, a Unicode CString key and a scalar or CString value. The repeated
+class tags use consistent widths within an archive. [EXP-376](https://github.com/blussyya/sldprt-research-dump/blob/d6e3854eb8782f8849d7b813e88526b1479f1e1f/knowledge/evidence/2026-12-17_v0.5-EXP376.md)
+checks the full table order in 124 parts. Its CAMWorks simulation deviation
+setting is not a verified SolidWorks display tolerance.
+
+The first `MWConfiguration` repeats the manager's configuration key.
+The schema-2 object index has counted lists of u32 object numbers preceded
+by class-name CStrings. The trailing u32 can repeat the count or be zero.
+[EXP-377](https://github.com/blussyya/sldprt-research-dump/blob/d6e3854eb8782f8849d7b813e88526b1479f1e1f/knowledge/evidence/2026-12-17_v0.5-EXP377.md) checks the index boundaries
+without treating the numbers as native topology IDs.
+
 ## Named feature-node fields
 
 The [feature-node version and time checks](https://github.com/blussyya/sldprt-research-dump/blob/41025bbe7b2111c0cf84ffd11402d0c48462e6de/knowledge/evidence/2026-12-17_v0.5-EXP203.md)
