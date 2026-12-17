@@ -597,6 +597,17 @@ in-window row with a matching ID is newer than its node. Equality
 alone would discard most naming rows, and the earlier values do not
 independently establish the feature's creation time.
 
+### Downstream reference lists
+
+In `Config-N-DownstreamIdData`, the first class declaration starts at byte
+36 in the four checked streams. Use the literal face and edge component
+declarations to size the unit body. Those units are 79 or 83 bytes before
+a zero byte and the reference tag. The 38-byte topology-reference prefix
+then follows. [EXP-280](https://github.com/blussyya/sldprt-research-dump/blob/a238e320430f91c54c03e54a425af575eb8d67d1/knowledge/evidence/2026-12-17_v0.5-EXP280.md)
+checks 641 prefixes. Three files have two counted groups with sequential
+ordinals; a fourth has more matching prefixes than its group words predict.
+The ordinals do not give native Parasolid IDs.
+
 ### Ellipse records
 
 In the later list with an attribute marker at byte 12 after the arc run,
