@@ -607,6 +607,8 @@ matches the matching feature node's timestamp, so its meaning is open.
 [EXP-252](https://github.com/blussyya/sldprt-research-dump/blob/24aacb45a293cef299be0f5bd70aa5317da37dd3/knowledge/evidence/2026-12-17_v0.5-EXP252.md)
 checks 3,471 items across 410 lists.
 
+Walking the archive with these release-dependent widths and the checked component widths reaches 2,355 more independently indexed nodes across the original and SLDPRT-Net sets. The number of complete archives does not change. [Archive walk checks](https://github.com/blussyya/sldprt-research-dump/blob/ad97d27ffdd8dede4d621cf86030f37ad15dc15a/knowledge/evidence/2026-12-17_v0.5-EXP642.md).
+
 ## Extrusion end specs
 
 The [checked `moEndSpec_c` records](https://github.com/blussyya/sldprt-research-dump/blob/d5defee785057cc21187fc901550e4f461deaf32/knowledge/evidence/2026-12-17_v0.5-EXP232.md)
@@ -834,6 +836,8 @@ The embedded sketch face confirms the plane in all 11 copied-name cases. Its pro
 
 In 466 checked scopes a counted list follows the body reference, then a u32 repeats the earlier source feature ID from the face name. The largest list has 15 words. The next eight bytes and separator remain unassigned. A short chooser tag, u16 2 and a face reference with the same short class tag follow. [Scope tail checks](https://github.com/blussyya/sldprt-research-dump/blob/be259c79ce01fcbba869b3047fec8ef9e9507313/knowledge/evidence/2026-12-17_v0.5-EXP639.md).
 
+
+In all 425 scopes with a checked earlier feature header, the last scope word occurs in that earlier header. The 466 checked scope lists are disjoint from their own enclosing header lists. Three scopes contain just one word of a two-word earlier header. The check does not identify a final body ID. [Earlier header comparison](https://github.com/blussyya/sldprt-research-dump/blob/ad97d27ffdd8dede4d621cf86030f37ad15dc15a/knowledge/evidence/2026-12-17_v0.5-EXP641.md).
 
 ## Sketch lists
 
