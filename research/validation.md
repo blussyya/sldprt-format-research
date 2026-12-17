@@ -385,6 +385,8 @@ including 7,230,806 in ResolvedFeatures.
 The extracted layer has 13,667,056 bytes outside mapped ranges,
 including 6,997,450 in ResolvedFeatures.
 
+[EXP-607](https://github.com/blussyya/sldprt-research-dump/blob/b8f7e3db5ceb6c97593eb63c86c8fa07808d25ee/knowledge/evidence/2026-12-17_v0.5-EXP607.md) adds 18,242 expanded bytes in legacy display roots. The 217-file original atlas now has 59,277 expanded bytes outside mapped spans and 156,864 explicitly unknown inside those spans. Extracted and physical ranges are unchanged.
+
 ## Display mesh
 
 | check | result |
