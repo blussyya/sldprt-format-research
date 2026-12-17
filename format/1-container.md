@@ -1026,6 +1026,10 @@ The common counted form uses 126-byte rows. Five code-18000 lists use 127 bytes:
 
 Three code-19000 lists use flagged 131-byte rows. The i32 −1 at byte 107 is additional, and the two link words and own index sit at 113, 115 and 117. All 83 indices are in range, but only four rows have two reciprocal links. Do not use the reciprocal walk from the 127-byte example for these flagged rows ([EXP-481](https://github.com/blussyya/sldprt-research-dump/blob/5e55750b18c257be819c46c8876ddaba4e356484/knowledge/evidence/2026-12-17_v0.5-EXP481.md)).
 
+### Offset dimensions and two-handle records
+
+The [extended dimension walk](https://github.com/blussyya/sldprt-research-dump/blob/c7d413e92a7595218bac3fa6a122162377bf1552/knowledge/evidence/2026-12-17_v0.5-EXP530.md) reads two u16 words in place of typed handles for types 16 and 47. The words start at type offset +14 before code 10000 and +12 from code 10000 onward. For the other checked forms, the u16 at type offset +4 can be 3 with only two serialized handles. Don't use that word as a handle count. In the [geometry check](https://github.com/blussyya/sldprt-research-dump/blob/c7d413e92a7595218bac3fa6a122162377bf1552/knowledge/evidence/2026-12-17_v0.5-EXP532.md), 191 of 201 comparable type-47 relations match a stored offset within 1 nm. The same test does not establish a distance rule for type 16.
+
 ### Literal angle rows
 
 The class `sgValG3Dim` can introduce a counted list of type-43 angles. Count the angle f64 from the end of the literal class name: offset 18 at code 9000 and 22 in the later checked saves. The type word follows 29, 31 or 32 bytes after that f64. Three 12-byte handles follow, even in the form with selector 2. All 19 rows close across eight save codes. A few angles agree with adjacent sketch coordinates, but no handle slot or raw point ID matched consistently. See [EXP-483](https://github.com/blussyya/sldprt-research-dump/blob/dc2e7e1456d5231c2949fe5396aa82aadf94a35a/knowledge/evidence/2026-12-17_v0.5-EXP483.md).
