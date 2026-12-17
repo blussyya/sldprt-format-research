@@ -61,6 +61,8 @@ splits the earlier feature-tail spans into typed fields and unknown bytes.
 It adds 375 bytes that were outside the older extracted maps. The latest
 outside totals are 40,019,601 extracted bytes and 1,736,960 expanded bytes.
 
+[EXP-209](https://github.com/blussyya/sldprt-research-dump/blob/59245a50042c37d24ac5e12df14ae82d7fb27e1a/knowledge/evidence/2026-12-17_v0.5-EXP209.md) added 489,477 bytes in configuration unit tables and CAMWorks headers to selected extracted ranges. Of those, 263,797 bytes are still unknown fields within bounded unit records. The 217-file ledger now leaves 39,530,124 extracted bytes and 1,736,960 expanded bytes outside selected ranges.
+
 The [style check](https://github.com/blussyya/sldprt-research-dump/blob/c4622285581a539b70093457caf7f3c8b80ba5e8/knowledge/evidence/2026-12-17_v0.5-EXP180.md) counted 19,372 fonts and
 7,081 unit records. In the [sketch lists](../format/1-container.md#sketch-lists),
 all 221 records with an out-of-range endpoint or centre have bit 0 set in the
