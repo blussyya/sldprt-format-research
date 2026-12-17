@@ -620,6 +620,8 @@ Long named-parameter intervals contain 321 original and 13,594 Net display tails
 
 A wider search finds 1,025 additional original and 549 additional Net display tails with independent same-archive tag witnesses. The original delta adds 157,146 display bytes. ResolvedFeatures still has 6,689,437 extracted bytes outside mapped ranges. No native source or display-object owner is implied by those tail boundaries. [Wider checks](https://github.com/blussyya/sldprt-research-dump/blob/3a3c80accdcee1f2261dceb29ab64d8542adb222/knowledge/evidence/2026-12-17_v0.5-EXP709.md) and [atlas delta](https://github.com/blussyya/sldprt-research-dump/blob/3a3c80accdcee1f2261dceb29ab64d8542adb222/knowledge/evidence/2026-12-17_v0.5-EXP710.md).
 
+All 234 later wrapped vertices land on earlier support-loop vertices at 1 nm, with none matching a final-state vertex. Their long and short naming rows select all three incident faces from the separately read source extrusion profile, including 61 uses of P8. The archive-index adjustment is diagnostic only; the missing allocations stay unresolved. [Native vertex checks](https://github.com/blussyya/sldprt-research-dump/blob/21de315f4b83be5dcc94e8c62bececd309447ce5/knowledge/evidence/2026-12-17_v0.5-EXP711.md) and [source segment checks](https://github.com/blussyya/sldprt-research-dump/blob/21de315f4b83be5dcc94e8c62bececd309447ce5/knowledge/evidence/2026-12-17_v0.5-EXP712.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
