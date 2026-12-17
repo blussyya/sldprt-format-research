@@ -652,7 +652,9 @@ The ICE node evidence also maps 260 previously unassigned bytes from 20 original
 
 The primary ICE chooser number names the child sketch's P segment in all 173 checked cases. Native history faces project to both endpoints of those segments at 1 nm; none matches in the checked pre-cut body. The 16 competing segment IDs that select different lines produce no exact projections. [EXP-729](https://github.com/blussyya/sldprt-research-dump/blob/9f4c8ce6c0210111d81b2d9ed3d168122d10ac94/knowledge/evidence/2026-12-17_v0.5-EXP729.md).
 
-In the 61 ambiguous P8 cases, the named earlier sides P2/P3 and near/far caps narrow the projection to one native face and state. Compare the four FIN neighbors against the earlier planes at 1 nm, rather than assigning the raw topology word to a native ID. The later grouped chooser references remain open. [EXP-730](https://github.com/blussyya/sldprt-research-dump/blob/4e6332357dba177a86baa0833007ebbfb4e11509/knowledge/evidence/2026-12-17_v0.5-EXP730.md).
+In the 61 ambiguous P8 cases, the named earlier sides P2/P3 and near/far caps narrow the projection to one native face and state. Compare the four FIN neighbors against the earlier planes at 1 nm, rather than assigning the raw topology word to a native ID. [EXP-730](https://github.com/blussyya/sldprt-research-dump/blob/4e6332357dba177a86baa0833007ebbfb4e11509/knowledge/evidence/2026-12-17_v0.5-EXP730.md).
+
+The hidden sketch plane carries a typed component, a face and five linked names. Across 173 checked planes those objects identify the independently matched earlier support at 1 nm. The short wrapper allocates 13 object indices; the literal form adds one class index. Reading them restores 1,660 direct references to the two earlier ICE chooser face lists. Four derived-name continuations remain open. [EXP-731](https://github.com/blussyya/sldprt-research-dump/blob/0f0e0673ffe62fe6f41ecc9b9934613b791231fe/knowledge/evidence/2026-12-17_v0.5-EXP731.md).
 
 ## Exact volume
 
