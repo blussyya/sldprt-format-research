@@ -307,8 +307,9 @@ display cache.
 
 ## Configuration appearance records
 
-In Config-N, the first schema-1 `moVisualProperties_c` object ends at
-`moUnitsTable_c`. The corresponding VisualStates object ends at
+In the checked Config-N layout, the first schema-1 `moVisualProperties_c`
+object ends at `moUnitsTable_c`. On `05187d94`, a separate plane intervenes,
+so the units declaration alone does not establish that boundary. The corresponding VisualStates object ends at
 `visStateVisualStateAttribute_c` when that follower is present.
 [EXP-198](https://github.com/blussyya/sldprt-research-dump/blob/2388eaf90a4dd2e2aabf31d9074db6ca35bf9763/knowledge/evidence/2026-12-17_v0.5-EXP198.md)
 measures these boundaries and checks the CMgr copy byte for byte.
@@ -384,6 +385,13 @@ first declaration is `sgExtEnt_c`; the second is `moSketchExtRef_w` or
 `7fff` and a u32. The high bit of the u32 marks a class index. The name at
 the end is a Unicode CString. The [span test](https://github.com/blussyya/sldprt-research-dump/blob/93ef8f9e2a2fb196597ac6e543b527bffa913f72/knowledge/evidence/2026-12-17_v0.5-EXP188.md)
 does not establish the size of the body between those fields.
+
+For a named sketch reference such as `Line5@Sketch1`, the component body
+after the fourth tag takes 43, 67, 75, 79 or 83 bytes by save code.
+[EXP-199](https://github.com/blussyya/sldprt-research-dump/blob/2109a6d23810f9539ade0d9a5f1b54cc45f2d6f0/knowledge/evidence/2026-12-17_v0.5-EXP199.md)
+gives the code ranges. After the body read u32 source feature ID, an open
+u32 field and a tagged entity handle. Its u16 selects a slot. The number
+in the textual name is the entity ID stored at that slot.
 
 ### Ellipse records
 
