@@ -577,6 +577,12 @@ Each part's Parasolid body has exactly that many VECTOR_VALUES nodes, and no oth
 so the thread is stored on the body side too ([EXP-084][exp084]). The rest of the band record
 hasn't been decoded; one of them is followed by the strings "Thread" and "Steel".
 
+## Numbered display points
+
+A u32 count and u32 zero introduce 28-byte rows: a point number and three f64 coordinates in metres. The numbers are nonzero and distinct within a table. The short trailer has words 1 and −1. From code 16000, 12 zero bytes and another u32 precede them. See [EXP-343](https://github.com/blussyya/sldprt-research-dump/blob/328350aa4f760db17304f60d134df3fa83890e87/knowledge/evidence/2026-12-17_v0.5-EXP343.md) for the checked boundaries.
+
+At f32 precision, 53,053 of 54,011 nonzero rows in the original set have a point on the preceding face; 53,463 have a native vertex at the same coordinates. No equal f64 position also carries the native vertex ID. Points in different bodies can use the same number, and one position can have several numbers. These tables do not establish triangle indices. See [EXP-485](https://github.com/blussyya/sldprt-research-dump/blob/328350aa4f760db17304f60d134df3fa83890e87/knowledge/evidence/2026-12-17_v0.5-EXP485.md) for the independent checks and exceptions.
+
 ## Parts saved without display data
 
 A part can be saved without its mesh. Then either there's no DisplayLists stream at all, or there
