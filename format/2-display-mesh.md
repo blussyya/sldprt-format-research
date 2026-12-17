@@ -516,6 +516,23 @@ The [point table](https://github.com/blussyya/sldprt-research-dump/blob/8e395d9f
 
 The [native vertex comparison](https://github.com/blussyya/sldprt-research-dump/blob/b4def5743bf24cdb48b9ad6f823dce3578392a13/knowledge/evidence/2026-12-17_v0.5-EXP344.md) found a coordinate within 1 nm for 41,927 of 54,011 nonzero original rows and 1,324 of 1,392 held-out rows. None of those matches shares a stored native node ID. Keep the number separate from the native vertex identifier.
 
+## Texture coordinates and tangent axes
+
+In the checked ZLB faces, the auxiliary arrays start at byte 132 or 140
+after the strip geometry. A trailing flag can add two f32 arrays with
+one value per strip vertex. [EXP-381](https://github.com/blussyya/sldprt-research-dump/blob/50415e660ad3eb4ebf761ec7aad4ec9da7c5d2fe/knowledge/evidence/2026-12-17_v0.5-EXP381.md)
+gives the checked offsets.
+
+At code 7000, the first three auxiliary arrays store pairs of texture
+coordinates and the corresponding U and V tangent vectors. Each tangent
+is nearly perpendicular to the vertex normal; the handedness can vary.
+[EXP-382](https://github.com/blussyya/sldprt-research-dump/blob/50415e660ad3eb4ebf761ec7aad4ec9da7c5d2fe/knowledge/evidence/2026-12-17_v0.5-EXP382.md) tests the direction of
+806 mesh steps. [EXP-384](https://github.com/blussyya/sldprt-research-dump/blob/50415e660ad3eb4ebf761ec7aad4ec9da7c5d2fe/knowledge/evidence/2026-12-17_v0.5-EXP384.md) finds
+the same frame on 37 direct-display faces at code 16000.
+
+The texture frame does not supply the native surface parameters or the
+algorithm that selected the triangles.
+
 ## Body property prefixes
 
 The [checked `uoBodyPropInfo_c` layout](https://github.com/blussyya/sldprt-research-dump/blob/93f71567fc74df559e00c3d2f763e815d0593e22/knowledge/evidence/2026-12-17_v0.5-EXP236.md)
