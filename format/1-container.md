@@ -992,6 +992,21 @@ external model file. [EXP-298](https://github.com/blussyya/sldprt-research-dump/
 checks the file links, not the identities of the child
 features in those other files.
 
+### Direct face naming frames
+
+A 22- or 30-byte frame before a saved topology-name CString repeats
+that face's u32 ID. Start after the numbered-point table's 1 and −1
+markers. Require the CString and naming-tree boundaries. At byte 10,
+the short form has u32 zero; the longer form has u32 1, i32 −1 and u32
+1 or 2 at bytes 10, 14 and 18. The last two words in either form are
+the face ID and zero. The first two u32s after the opening u16 are
+unknown.
+
+The 20-byte frame starts at the metadata end. Its f64 and u32 flag
+are unknown. The u32 at byte 12 groups faces by native body in all 17
+checked multi-body parts; the last word is zero. [EXP-548](https://github.com/blussyya/sldprt-research-dump/blob/b14985f6fc718a4e87c9a60df83f8bac5c536941/knowledge/evidence/2026-12-17_v0.5-EXP548.md)
+compares the IDs with native face ownership from saved edge IDs.
+
 ### NSri rows
 
 In one code-18000 feature archive, two runs of 368 `NSri`
