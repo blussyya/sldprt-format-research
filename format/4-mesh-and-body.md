@@ -75,6 +75,17 @@ In two code-7000 faces, a curve parameter step calibrated on one edge reproduces
 
 The stored surface parameters give a point that can be projected onto the coarse chord. That projection reproduces all 3,248 checked subdivisions within 1 µm, but only 14 round to all the original f32 values. These tests do not regenerate triangle topology or establish a no-display reconstruction. See [EXP-420](https://github.com/blussyya/sldprt-research-dump/blob/94ebca0b6a85127bdbe3aac75c396e8ef1b168e9/knowledge/evidence/2026-12-17_v0.5-EXP420.md).
 
+Predicting every grid point from the native trim ends and the calibrated
+step gives 3,193 exact points out of 3,200 on the two held-back edges.
+All seven remaining predictions are within 1 µm. Every stored position
+not identical to a predicted point is within 6.8 nm of the predicted
+chord chain. See [EXP-421](https://github.com/blussyya/sldprt-research-dump/blob/9ff5bc9311ea6adf02998401f08439e75ab20a4a/knowledge/evidence/2026-12-17_v0.5-EXP421.md).
+
+[EXP-423](https://github.com/blussyya/sldprt-research-dump/blob/9ff5bc9311ea6adf02998401f08439e75ab20a4a/knowledge/evidence/2026-12-17_v0.5-EXP423.md) found no direct float32 or float64 copy of
+either calibrated step or its reciprocal outside the second optional
+display parameter arrays in the sampled file. That does not exclude
+another encoding or a value derived during tessellation.
+
 ### Curved faces in the online sample
 
 On cylinder and cone faces, the display vertices that sit off the surface are boundary vertices.
