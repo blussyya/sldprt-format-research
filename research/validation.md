@@ -266,6 +266,8 @@ The [external-document map through EXP-498](https://github.com/blussyya/sldprt-r
 
 The [atlas through the display chart checks](https://github.com/blussyya/sldprt-research-dump/blob/f9ab0d4f71905adf18ffd60fc5190bcadf7eac16/knowledge/evidence/2026-12-17_v0.5-EXP525.md) leaves 18,168,494 extracted bytes and 187,785 expanded bytes outside mapped ranges. It marks 9,824,859 extracted bytes and 74,325 expanded bytes explicitly unknown. ResolvedFeatures accounts for 9,677,823 of the extracted bytes outside located ranges. The three offset spaces are separate representations and cannot be added.
 
+The [component-field atlas](https://github.com/blussyya/sldprt-research-dump/blob/95332867202da4833cfd074cffc948300b24afea/knowledge/evidence/2026-12-17_v0.5-EXP529.md) relabels 159,806 previously unknown extracted bytes. The [extended sketch list atlas](https://github.com/blussyya/sldprt-research-dump/blob/c7d413e92a7595218bac3fa6a122162377bf1552/knowledge/evidence/2026-12-17_v0.5-EXP531.md) then locates 175,914 extracted bytes and marks the former handle-count word unknown. The original corpus has 17,992,580 extracted bytes outside located ranges, including 9,501,909 in ResolvedFeatures, and 9,789,419 explicitly unknown. The separate expanded layer still has 187,785 bytes outside located ranges and 74,325 explicitly unknown.
+
 ## Display mesh
 
 | check | result |
