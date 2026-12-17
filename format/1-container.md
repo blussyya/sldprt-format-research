@@ -465,6 +465,13 @@ samples of [EXP-196](https://github.com/blussyya/sldprt-research-dump/blob/b469a
 it can exceed that sum even in arrays that are otherwise byte-identical.
 A mismatch alone does not invalidate the geometry.
 
+In the checked bend-line tail, read a u32 42 bytes after the empty Unicode CString
+at arc-list end plus 142 (save code 7000) or 146 (the later forms). It equals half
+the sum of saved point-use words plus one in 30 of 36 arrays. Two byte-matched
+geometries in the same archive keep the same extra 48 in this counter while
+both values change. [EXP-272](https://github.com/blussyya/sldprt-research-dump/blob/4ee632b2ba8ffe84d0fe8a6d52db6034ca711432/knowledge/evidence/2026-12-17_v0.5-EXP272.md)
+bounds this field but does not recover the individual saved point uses.
+
 ### Origin sketch
 
 The Origin feature's first sketch carries one point, ID 1, with XY zero. After the sketch tag,
