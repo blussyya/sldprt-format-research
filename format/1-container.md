@@ -292,6 +292,14 @@ standard sets. Read the matrix instead of assigning a direction
 from the view's name. The oldest checked group, save code 629,
 lives in Definition rather than Config-N.
 
+### Annotation view references
+
+In a checked [annotation view list](https://github.com/blussyya/sldprt-research-dump/blob/a53d820f81f36f28e40dd87e1fcde7a025e98b7b/knowledge/evidence/2026-12-17_v0.5-EXP237.md),
+read the u16 count before `moAnnotationView_c`. The view ID is
+the u32 at byte 85 after the flag and optional matrix. The checked
+displayed dimensions cite those IDs. A list can reuse an ID, so
+the ID alone is not a unique key for a view record.
+
 ## Named nodes
 
 Read `swXmlContents/KeyWords` after extraction. For `KeyWords__ZLB`, expand the
