@@ -351,6 +351,10 @@ layer now has 14,243,113 bytes outside mapped ranges, of which
 720,033 are in CMgr. The expanded layer still has 77,519 bytes
 outside mapped ranges.
 
+[EXP-586](https://github.com/blussyya/sldprt-research-dump/blob/9bbd1b4d4e4263faa441fb768f27cce3db2eb9a4/knowledge/evidence/2026-12-17_v0.5-EXP586.md) adds 65,642 bytes in creation and property lists.
+The extracted layer now has 14,177,471 bytes outside mapped
+ranges. CMgr accounts for 654,391 of those bytes.
+
 ## Display mesh
 
 | check | result |
