@@ -445,6 +445,8 @@ The [conversion record](https://github.com/blussyya/sldprt-research-dump/blob/62
 
 The [cross-archive naming check](https://github.com/blussyya/sldprt-research-dump/blob/62e030b72e11f475a70c076a9dcacf0f8f18bb1a/knowledge/evidence/2026-12-17_v0.5-EXP362.md) finds the same feature IDs and stored seconds in VisualStates, Config-N and CMgr that occur in ResolvedFeatures. Learn the tag and document slot in the archive being read. They are not file-wide constants.
 
+In the checked [code-16000 record](https://github.com/blussyya/sldprt-research-dump/blob/73dff184bf3858d4568d91b8784076580ea01a47/knowledge/evidence/2026-12-17_v0.5-EXP366.md), the third table follows the first table's order. Map its first-table number to the fourth-row key to find the named feature. The category equals that feature ID plus 22 in all 540 rows. This offsets rule has one file as a witness.
+
 ## Document header logs
 
 `Header2` and the active `Config-N-ModelHeader` share the counted feature-log prefix in all 246 checked pairs. Only 205 of those pairs match through the end of the stream. Use the flagged configuration row to identify the active ID rather than requiring a whole-header match.
