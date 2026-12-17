@@ -1204,6 +1204,20 @@ dictionary entry. This table is separate from the GUID keys at the end.
 [EXP-368](https://github.com/blussyya/sldprt-research-dump/blob/b9667646f4004ca07a88aae4030ac9b916e730c2/knowledge/evidence/2026-12-17_v0.5-EXP368.md) gives version widths
 and the class after the dictionary.
 
+### Root component
+
+After the first component declaration comes a literal `moUnitComponent_c`.
+Its body begins with 35 zero bytes. The first property attribute starts
+at a save-code-dependent offset after the unit declaration. It holds a u32 1
+and then `moVisualProperties_c` or a null u16 at code 4400.
+[EXP-370](https://github.com/blussyya/sldprt-research-dump/blob/d744e44f1f97998526867b51463791b443bc5465/knowledge/evidence/2026-12-17_v0.5-EXP370.md) gives the offsets
+and which roots reach the next display-state attribute.
+
+[EXP-371](https://github.com/blussyya/sldprt-research-dump/blob/d744e44f1f97998526867b51463791b443bc5465/knowledge/evidence/2026-12-17_v0.5-EXP371.md) follows the appearance
+tail after the last earlier CString. Through code 18000 the tested tails have
+fixed widths and fixed empty CString offsets. Code 19000 has a variable
+sequence of strings from byte 248. The words between strings are still open.
+
 ## Preview images
 
 `Preview` starts with a little-endian u32 size that excludes the size word itself.
