@@ -601,6 +601,10 @@ In two code-7000 files, the face number at the end of the older footer agrees wi
 
 Two optional f32 arrays reproduce 2,347 of 3,416 supported vertex positions within 1 µm in one code-6000 part when read directly as native surface parameters. Swapping the two arrays reproduces one. Most blend vertices on that part were not evaluated. This is not a general decoding of the optional arrays or proof that they contain the texture UVs described above. See [EXP-392](https://github.com/blussyya/sldprt-research-dump/blob/c0e8aa262cf3004c48c32300c71187d5655ca07a/knowledge/evidence/2026-12-17_v0.5-EXP392.md).
 
+The selected configuration's delta lists hold no face records in the two code-6000 files with footer disagreements. That does not explain the numbers. See [EXP-393](https://github.com/blussyya/sldprt-research-dump/blob/68c072abbcd518e19f130e5371e1bc1a8673f7c6/knowledge/evidence/2026-12-17_v0.5-EXP393.md).
+
+Old expanded display streams also contain appearance prefixes identical to copies in other archives in the same file. Those prefixes have two consecutive Unicode CStrings and four scalar fields. On three code-6000 and three code-7000 records the complete body and 36-byte tail match the later appearance reader. On 31 earlier cases only the copied prefix is bounded. See [EXP-394](https://github.com/blussyya/sldprt-research-dump/blob/68c072abbcd518e19f130e5371e1bc1a8673f7c6/knowledge/evidence/2026-12-17_v0.5-EXP394.md).
+
 ## SolidWorks 2011
 
 The 25 SolidWorks 2011 models use the same face record and bounding record. Their geometry was
