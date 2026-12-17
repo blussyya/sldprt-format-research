@@ -155,6 +155,12 @@ external-edge list. The original atlas now has 32,054,022 extracted bytes outsid
 records, including 14,602,986 in ResolvedFeatures, and 1,658,725 outside located records
 at the expanded layer. Some bytes inside located records still have unknown meanings.
 
+[EXP-273](https://github.com/blussyya/sldprt-research-dump/blob/85fc675c98b5d301a71774d8c9208e4b1672fce4/knowledge/evidence/2026-12-17_v0.5-EXP273.md)
+adds 758,175 extracted bytes in checked topology naming rows and displayed-dimension
+handles. It also assigns 4,512 already located bytes to edge ordinals. The atlas has
+31,295,847 extracted bytes outside located ranges, including 13,844,811 in
+ResolvedFeatures, and 1,658,725 outside located ranges at the expanded layer.
+
 ## Display mesh
 
 | check | result |
