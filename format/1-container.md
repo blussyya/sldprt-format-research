@@ -237,6 +237,8 @@ The root of the checked expanded `DisplayLists__Zip` and `DisplayLists__ZLB` sec
 
 An environment name follows the declaration. The optional rotation, translation and scale start 17 bytes after the name, after three prefix bytes and the rotation flag. Compare the transform with the same-name environment in `Definition` before reading the rest as a copy. Thirty-six original and 312 SLDPRT-Net boxes agree with the union of their decoded display-face boxes within 1 nm. Two SLDPRT-Net sections fail that comparison. This box describes display data; it is not a solid-model measurement. [Reader and comparisons](https://github.com/blussyya/sldprt-research-dump/blob/b8f7e3db5ceb6c97593eb63c86c8fa07808d25ee/knowledge/evidence/2026-12-17_v0.5-EXP606.md).
 
+In 33 original `DisplayLists__ZLB` sections and 253 SLDPRT-Net sections, an appearance near the front repeats after the `uoBodyPropInfo_c` list. Match the initial color word and four stored f64s; read only the equal portion of the body. The short variant puts the first tail CString four bytes after the f32 pair (90, 1), instead of eight. The packed RGB in the later body can differ from the prefix color. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/ce03a7077cdf302bd3c2f1317ca0b5ae3e31f51f/knowledge/evidence/2026-12-17_v0.5-EXP608.md).
+
 ## Legacy container (SolidWorks 2011)
 
 The 2011 file is a normal Microsoft Compound File (CFB). The reference reader is strict about it:
