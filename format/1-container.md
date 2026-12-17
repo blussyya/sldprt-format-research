@@ -410,6 +410,10 @@ A `moSketchChain_c` record starts with a little-endian u16 count and that many l
 
 A sketch can store two values for the same dimension name and handle pair. Read the little-endian u16 word after the handle count. Among 314 pairs with words 1 and 0, the word-0 value agrees with saved sketch geometry in 295 cases, against four for word 1. The word is useful evidence, but does not resolve every dimension. In the checked word-0 circle records, type 3 gives the radius and type 15 gives the diameter. See [the layout and counterexamples](https://github.com/blussyya/sldprt-research-dump/blob/8310dd65585db21ac519260ae5f118afd1bc7ea4/knowledge/evidence/2026-12-17_v0.5-EXP214.md).
 
+### Counted lists after dimensions
+
+The four u16-counted dimension lists precede the three relation lists. In the tested layout, the dimension record has an additional tail after the two handles: 34 bytes in the later samples, with shorter layouts in early saves. Walk the lists before reading relations. In 2,443 sketches with nonempty dimension lists, skipping those records failed every check. See [the layout, version splits and rejected cases](https://github.com/blussyya/sldprt-research-dump/blob/2d1afc9dae8223f0fb92404fbf7253b5c023bd1f/knowledge/evidence/2026-12-17_v0.5-EXP216.md).
+
 ### Point relations
 
 For the short tail in which 38 zero bytes follow the last arc, read relation
