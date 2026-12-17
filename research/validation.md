@@ -274,6 +274,8 @@ Corruption controls: a flipped CRC bit, a truncated OLE header, truncated OLE se
 shift, a directory chain that loops, a bad zlib Adler-32, truncated zlib data, and an edge table
 that disagrees with Block1. Each one is rejected or reported.
 
+The independent 11-part code-7000 set validates another display-footer layout and distinguishes interior point sampling from larger boundary differences in the tested B-spline faces. These comparisons do not verify triangle regeneration. See [EXP-403](https://github.com/blussyya/sldprt-research-dump/blob/fa619ddedfef1c7d684e476f839cb7e9ca96bcd1/knowledge/evidence/2026-12-17_v0.5-EXP403.md) and [EXP-407](https://github.com/blussyya/sldprt-research-dump/blob/fa619ddedfef1c7d684e476f839cb7e9ca96bcd1/knowledge/evidence/2026-12-17_v0.5-EXP407.md).
+
 ## STL and mesh STEP
 
 Against SolidWorks' own exports of the 13 controlled cubes C00–C12:
