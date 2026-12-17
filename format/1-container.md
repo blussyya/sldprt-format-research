@@ -708,6 +708,18 @@ matches ([EXP-294](https://github.com/blussyya/sldprt-research-dump/blob/f1861b2
 Other declaration bodies use different layouts; the ordinal
 is not a proven native topology ID.
 
+### Textual topology naming trees
+
+A `DisplayLists` CString can contain class names and signed
+decimal fields that name topology. Each comma introduces a
+field. Angle brackets enclose a child node. A comma, space
+and line feed end each root. The sheet-metal examples also
+use a line feed instead of a comma before some child nodes.
+[EXP-296](https://github.com/blussyya/sldprt-research-dump/blob/12819392be63ff161a0312f2bd6d8d73ac1a8a3e/knowledge/evidence/2026-12-17_v0.5-EXP296.md)
+reads 31,848 such strings. The first integer usually matches
+a named feature in `KeyWords`, but later fields and native
+face IDs remain open.
+
 ### NSri rows
 
 In one code-18000 feature archive, two runs of 368 `NSri`
