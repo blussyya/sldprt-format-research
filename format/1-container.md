@@ -637,6 +637,11 @@ A literal `moFromEndSpec_c` body is 32 bytes in the cases bounded by
 [EXP-591](https://github.com/blussyya/sldprt-research-dump/blob/5f4ef1ef833769dc771896a601ccce7cb57310c9/knowledge/evidence/2026-12-17_v0.5-EXP591.md). Its common body contains 28 zero bytes followed by an i32
 −1. These are not required values; the meanings of the fields are unknown.
 
+### Through-cut direction
+
+In 21 checked `moICE_c` features with one body scope and two null dimension slots, byte 10 of `moEndSpec_c` has the opposite polarity to the one-depth blind boss. Value 0 cuts against the saved sketch normal; value 1 cuts along it. All 25 bores match the sketch radius, axis and entry plane in the paired STEP within 1 nm. The check covers save codes 4700 and 15000, not other cut modes or multibody selection. [STEP checks](https://github.com/blussyya/sldprt-research-dump/blob/24babfd4880538d6fd24118d8fb6b31c9179c52e/knowledge/evidence/2026-12-17_v0.5-EXP635.md).
+
+
 ### Feature bounds
 
 A `moBBoxCenterData_c` record starts with u32 1, three little-endian f64 center coordinates in
@@ -815,6 +820,13 @@ In 933 indexed, literal-class Extrusion, ICE, Cut, Revolution and Blend headers 
 Eleven headers contain more than one list word. A first word of 101 or 102 does not identify boss versus cut. In the original active configurations, the last checked header count equals the saved display group count in 110 of 125 streams. Two six-word headers occur with one saved group. Neither the meaning of the words nor the final body count follows from the header.
 
 [Reader, counts and display comparison](https://github.com/blussyya/sldprt-research-dump/blob/f4eca2271ad722d201c00c1c0eeed994ba929a2f/knowledge/evidence/2026-12-17_v0.5-EXP630.md).
+
+
+An additional 532 headers follow the same shape after an alternate indexed node tail. In that group, three literal `moExtrusion_c` and 29 literal `moICE_c` headers start the list with 102. [Transitional cases](https://github.com/blussyya/sldprt-research-dump/blob/24babfd4880538d6fd24118d8fb6b31c9179c52e/knowledge/evidence/2026-12-17_v0.5-EXP632.md).
+
+### Named faces in one-body swept scopes
+
+The component body after a literal `moCompSolidBody_c` has the release-dependent width used by `moCompFace_c`, with no extra byte before the face-reference tag. A first naming pair identifies a different, earlier feature in 468 of 471 checked scopes. Eleven naming records also match an explicit sketch-plane reference: seven have one coplanar native candidate and four have more than one. This does not identify a trimmed face or the final body. [Scope and plane checks](https://github.com/blussyya/sldprt-research-dump/blob/24babfd4880538d6fd24118d8fb6b31c9179c52e/knowledge/evidence/2026-12-17_v0.5-EXP633.md).
 
 
 ## Sketch lists
