@@ -746,6 +746,14 @@ either candidate indicator position. In the tested line-angle records,
 the third footer word is the included-angle or supplement selector.
 The handle targets are not established for all other dimensions.
 
+### Topology reference release footers
+
+Before some short topology references, the final eight bytes are a u32
+release code and a u32 zero. The code can match an earlier save in the
+same file's History. [EXP-598](https://github.com/blussyya/sldprt-research-dump/blob/ae4a74d7b8a05c0a1ab864eaeeca88bfb5d317fb/knowledge/evidence/2026-12-17_v0.5-EXP598.md) checks the next reference and a
+preceding naming link independently. The small words between the naming
+link and release field remain unknown.
+
 ### Downstream reference keys
 
 In the checked `Config-N-DownstreamIdData` references, the word
