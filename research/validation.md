@@ -278,6 +278,8 @@ The [animation atlas](https://github.com/blussyya/sldprt-research-dump/blob/d004
 
 The [nested animation atlas](https://github.com/blussyya/sldprt-research-dump/blob/6d2b706328dea22d3db4e357ba0a2aa374b7eba9/knowledge/evidence/2026-12-17_v0.5-EXP545.md) locates the remaining 7,040 original extracted Animator bytes. The separate expanded totals do not change. The original corpus has 17,787,414 extracted bytes outside located ranges and 9,932,074 explicitly unknown.
 
+The [display-state link atlas](https://github.com/blussyya/sldprt-research-dump/blob/a87387ab22a6f02521151ff6433520e81c62cf61/knowledge/evidence/2026-12-17_v0.5-EXP547.md) locates 114,598 extracted and 13,826 expanded bytes. The original atlas leaves 17,672,816 extracted bytes and 77,519 expanded bytes outside located ranges, with 10,005,101 extracted and 146,433 expanded bytes explicitly unknown. Physical and ResolvedFeatures offsets are unchanged.
+
 ## Display mesh
 
 | check | result |
