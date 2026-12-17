@@ -486,6 +486,15 @@ after it moves in the stream, and the byte diff between files built one feature 
 reshuffling, not the new face's own bytes ([EXP-028][exp028]). A change cannot be localized in
 the binary; readers parse the stream as a whole, every time.
 
+## Body property prefixes
+
+The [checked `uoBodyPropInfo_c` layout](https://github.com/blussyya/sldprt-research-dump/blob/93f71567fc74df559e00c3d2f763e815d0593e22/knowledge/evidence/2026-12-17_v0.5-EXP236.md)
+has 22-byte rows. The u32 at byte 18 is zero in the last row;
+otherwise it points to the next one-based row position, and a u16
+class reference follows. The last row can be followed by a name
+and appearance fields. The row count does not give the number
+of saved mesh bodies; use the separate tessellation body count.
+
 ## Cosmetic threads
 
 A cosmetic thread gets a record of its own: a closed band around the hole or shaft at about the
