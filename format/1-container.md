@@ -830,6 +830,10 @@ An additional 532 headers follow the same shape after an alternate indexed node 
 
 The component body after a literal `moCompSolidBody_c` has the release-dependent width used by `moCompFace_c`, with no extra byte before the face-reference tag. A first naming pair identifies a different, earlier feature in 468 of 471 checked scopes. Eleven naming records also match an explicit sketch-plane reference: seven have one coplanar native candidate and four have more than one. This does not identify a trimmed face or the final body. [Scope and plane checks](https://github.com/blussyya/sldprt-research-dump/blob/24babfd4880538d6fd24118d8fb6b31c9179c52e/knowledge/evidence/2026-12-17_v0.5-EXP633.md).
 
+The embedded sketch face confirms the plane in all 11 copied-name cases. Its projected limits, expanded by 5% on each side, give ten saved sketch boxes within 1 nm. One differs by 2.75 mm. In the four cases with several coplanar faces, the faces all belong to one final body. Two two-solid files share one embedded face payload. No whole final loop set matches the embedded loop set. [Embedded face comparison](https://github.com/blussyya/sldprt-research-dump/blob/be259c79ce01fcbba869b3047fec8ef9e9507313/knowledge/evidence/2026-12-17_v0.5-EXP638.md).
+
+In 466 checked scopes a counted list follows the body reference, then a u32 repeats the earlier source feature ID from the face name. The largest list has 15 words. The next eight bytes and separator remain unassigned. A short chooser tag, u16 2 and a face reference with the same short class tag follow. [Scope tail checks](https://github.com/blussyya/sldprt-research-dump/blob/be259c79ce01fcbba869b3047fec8ef9e9507313/knowledge/evidence/2026-12-17_v0.5-EXP639.md).
+
 
 ## Sketch lists
 
