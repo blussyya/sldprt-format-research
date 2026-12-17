@@ -676,6 +676,22 @@ i32 −1 and u32 zero. Three u16 values of 1 follow the pair.
 [EXP-564](https://github.com/blussyya/sldprt-research-dump/blob/793054ac5434ec4caaca79ab298f65539c68d3fe/knowledge/evidence/2026-12-17_v0.5-EXP564.md) gives the boundaries and PMI comparison.
 The slots alone do not identify their targets.
 
+### Downstream reference keys
+
+In the checked `Config-N-DownstreamIdData` references, the word
+at prefix offset 8 counts short items and inline naming keys. After
+the items, eight zero bytes precede the u32 archive release, u32 1,
+and u32 pair count. The pairs join a zero-based item index to a
+local ID. [EXP-569](https://github.com/blussyya/sldprt-research-dump/blob/ed9b6971483da1a19c00d4c4c84931e3c49cc3a0/knowledge/evidence/2026-12-17_v0.5-EXP569.md) gives the three naming-key widths.
+
+The later `uniqueIdInfo_c` face and edge tables can map those IDs
+to the same configuration's Parasolid nodes. Check each table against
+all current IDs of its role. Older or different IDs can remain even
+when the row counts agree. The four faces for a directly joined edge
+come from its first fin, the other fin, then the other fins across
+the first fin's previous and next loop edges. [EXP-570](https://github.com/blussyya/sldprt-research-dump/blob/ea16050592e3acd5d71a078a99c24029836ba93a/knowledge/evidence/2026-12-17_v0.5-EXP570.md)
+gives the boundaries and controls.
+
 ## Sketch lists
 
 Number the line and arc lists separately from zero. A point's inline handle number can
