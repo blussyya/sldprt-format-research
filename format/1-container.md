@@ -696,6 +696,8 @@ See [EXP-434](https://github.com/blussyya/sldprt-research-dump/blob/731299875f53
 
 In serialized copies of the same bend-line feature, the saved point-use word can increase or decrease while the point ID, exact coordinates and both endpoint counts stay the same. The changes at the ends of an unchanged line agree in all 55 checked pairs. This does not identify what updates the word, and the copies do not establish edit order. See [EXP-488](https://github.com/blussyya/sldprt-research-dump/blob/102acdb6249c61650c91fa5600310217cd1ac2aa/knowledge/evidence/2026-12-17_v0.5-EXP488.md).
 
+A point type of 94 uses the ordinary point layout in four additional checked sketches at save codes 10000, 11000 and 13000. None of the seven type-94 points has a saved local use. Do not drop their slots: the type-94 point in the code-11000 sketch precedes the points used by four saved splines. See [EXP-492](https://github.com/blussyya/sldprt-research-dump/blob/671ad8ca3f04f52ab38b6861db5749f350f5c3ad/knowledge/evidence/2026-12-17_v0.5-EXP492.md).
+
 ### Sketch-pattern relations
 
 Save codes 10000 through 19000 include sampled 126-byte type-57 records. Read a u16 list count and require both row links to point back to each row. In this form the first and second handles start at bytes 42 and 54. Three u16s at bytes 108, 110 and 112 are the previous row, next row, and current index. One list can have more than one cycle. [EXP-395](https://github.com/blussyya/sldprt-research-dump/blob/68c072abbcd518e19f130e5371e1bc1a8673f7c6/knowledge/evidence/2026-12-17_v0.5-EXP395.md) verifies these links on 453 rows, including 12 held-out rows. It checks line translations separately and leaves some handle forms and tail meanings open.
@@ -1052,8 +1054,8 @@ A declared `cptsSplineList_c` holds the knot, control-point, parameter and weigh
 a counted spline row. In nine checked cases it starts two bytes after the row's end. The first
 and last handles repeat the row's endpoint slots. All eight nonempty curves meet those points
 within 1 nm. The earlier mismatches came from using an earlier ordinary sketch instead of the
-recovered owner. The same join resolves four of five checked `modifSplineList_c` declarations.
-See [EXP-491](https://github.com/blussyya/sldprt-research-dump/blob/fb135e2283227768ab20993dd51cf9a295ab78b2/knowledge/evidence/2026-12-17_v0.5-EXP491.md).
+recovered owner. The join also resolves the five checked `modifSplineList_c` declarations. The last requires
+reading a type-94 point. See [EXP-491](https://github.com/blussyya/sldprt-research-dump/blob/fb135e2283227768ab20993dd51cf9a295ab78b2/knowledge/evidence/2026-12-17_v0.5-EXP491.md) and [EXP-492](https://github.com/blussyya/sldprt-research-dump/blob/671ad8ca3f04f52ab38b6861db5749f350f5c3ad/knowledge/evidence/2026-12-17_v0.5-EXP492.md).
 
 All four CherryMX and NIST declared lists match native basis curves
 in control points and expanded knots.
