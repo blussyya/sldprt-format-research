@@ -244,6 +244,8 @@ expanded bytes. [EXP-385](https://github.com/blussyya/sldprt-research-dump/blob/
 a meaning to already located direct-display pairs. The atlas leaves
 19,828,725 extracted and 242,709 expanded bytes outside located ranges.
 
+The coverage updates through [EXP-391](https://github.com/blussyya/sldprt-research-dump/blob/c0e8aa262cf3004c48c32300c71187d5655ca07a/knowledge/evidence/2026-12-17_v0.5-EXP391.md) leave 19,635,445 extracted bytes and 194,475 expanded bytes outside located ranges. These are gaps in the original atlas, not a count of undecoded meanings. Located ranges can still contain unknown fields.
+
 ## Display mesh
 
 | check | result |
