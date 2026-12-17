@@ -286,6 +286,8 @@ Keep the typed values and declared array lengths for inserted and replaced nodes
 
 For eight indexed fillets, the two tangent supports share one line or circle in the earlier native state and no edge in the final state. The same geometry test gives 21 held-out earlier edges. The archive input edge is confirmed only in the original eight. Its saved tag does not equal the native edge number. [Earlier fillet edge checks](https://github.com/blussyya/sldprt-research-dump/blob/3d2ae58c7fe0e7975f21680d1e9e29f3c8aeccdd/knowledge/evidence/2026-12-17_v0.5-EXP658.md).
 
+Typed replay also passes the graph checks in all 1,277 indexed delta sections, including depth-three forks. Of 8,575 earlier states, 5,777 have native bodies that build. The two nested controls still build shapes when the wrong fork snapshot is used, but the delta lists report unmatched changes and missing references. Check the replay as well as the resulting shape. [Full native history audit](https://github.com/blussyya/sldprt-research-dump/blob/3c65d700c7b438dfcdbb11179612f8717c157953/knowledge/evidence/2026-12-17_v0.5-EXP659.md).
+
 ### ResolvedFeatures one-face bodies
 
 **Where the owner can be read, a one-face PLANE section is the support face of a face-attached
