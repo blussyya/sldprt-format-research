@@ -560,6 +560,12 @@ feature nodes. See [EXP-265](https://github.com/blussyya/sldprt-research-dump/bl
 The count agrees with the offset handles, but no one-to-one mapping to
 those handles or to native edges has been established.
 
+Immediately after that prefix, a 16-byte naming form stores two short class tags,
+two u16 words and a u32 ID and whole Unix second. The ID and second agree with a
+named feature node in 5,603 rows across the original, held-out and sheet-metal sets.
+Rows can start 20 bytes apart. Neither the final four bytes nor every unmatched
+case are assigned by [EXP-268](https://github.com/blussyya/sldprt-research-dump/blob/6e0e9194655d36de8f5c9e5832542ee8671f965e/knowledge/evidence/2026-12-17_v0.5-EXP268.md).
+
 ### Ellipse records
 
 In the later list with an attribute marker at byte 12 after the arc run,
