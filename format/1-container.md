@@ -339,6 +339,16 @@ inline handles or centre count from this record.
 [EXP-192](https://github.com/blussyya/sldprt-research-dump/blob/a5a72f1b1484db2ea51e1172700cfb412425bf15/knowledge/evidence/2026-12-17_v0.5-EXP192.md)
 gives the geometry checks and the rejected candidate paths.
 
+### Scalar parameters
+
+Read the value after the short `moNodeName_c` form whose ID is −1. In
+[EXP-195](https://github.com/blussyya/sldprt-research-dump/blob/db323763e7248bad774170778132fc016438bd3d/knowledge/evidence/2026-12-17_v0.5-EXP195.md),
+its value starts 14 bytes after the name at save codes 4700–9000, and 22 bytes
+at 10000–19000. Read f64 metres for `moLengthParameter_c`, f64 radians for
+`moAngleParameter_c` and u32 for `moIntegerParameter_c`. A sketch can hold two
+parameters of the same name with different values; neither position alone
+selects the displayed one.
+
 ### Point relations
 
 For the short tail in which 38 zero bytes follow the last arc, read relation
