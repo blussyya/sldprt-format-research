@@ -656,6 +656,12 @@ bounds this field but does not recover the individual saved point uses.
 
 The [parent configuration check](https://github.com/blussyya/sldprt-research-dump/blob/1f52dee694b3c47247a13a4c49812d9b5a69e226/knowledge/evidence/2026-12-17_v0.5-EXP350.md) reads the same counted point and segment lists in eight Config-N streams, including two code-4400 streams. The saved use and centre counts agree for all 151 points when bit-0 segments are excluded. Do not require the lists to be in ResolvedFeatures. The code-1950 and 3400 variants do not fit this reader.
 
+The point-use word can change without any change in the saved local
+geometry. In the two code-14000 arrays in
+[EXP-379](https://github.com/blussyya/sldprt-research-dump/blob/50415e660ad3eb4ebf761ec7aad4ec9da7c5d2fe/knowledge/evidence/2026-12-17_v0.5-EXP379.md), the local segments
+use each point twice, while the stored words are 221 in one copy and 222
+in the other. The words do not give local segment incidence alone.
+
 ### Origin sketch
 
 The Origin feature's first sketch carries one point, ID 1, with XY zero. After the sketch tag,
