@@ -225,6 +225,10 @@ The [atlas lookup](https://github.com/blussyya/sldprt-research-dump/blob/961b42c
 key tables and dimension caption. That atlas leaves 20,768,313 extracted
 bytes and 259,272 expanded bytes outside located ranges.
 
+[EXP-372](https://github.com/blussyya/sldprt-research-dump/blob/d744e44f1f97998526867b51463791b443bc5465/knowledge/evidence/2026-12-17_v0.5-EXP372.md) locates root-component
+and appearance spans in four archive families. The original atlas leaves
+20,292,843 extracted and 253,965 expanded bytes outside located ranges.
+
 ## Display mesh
 
 | check | result |
