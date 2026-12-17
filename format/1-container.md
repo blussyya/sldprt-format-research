@@ -587,6 +587,8 @@ After the three [relation lists](https://github.com/blussyya/sldprt-research-dum
 
 The [sketch trailer's u32 at byte 24](https://github.com/blussyya/sldprt-research-dump/blob/be0791ed2f4956392e83d36301e692335f54ae6e/knowledge/evidence/2026-12-17_v0.5-EXP507.md) is one above the largest stored line ID in the nearest earlier readable sketch for all 650 tested lists. The preceding u32 is one or two above the largest stored point ID. This ties the trailer counters to the sketch but does not identify the relation handles' targets.
 
+The same layout follows [ordinary counted relations](https://github.com/blussyya/sldprt-research-dump/blob/222130788a7b3014a75e88bb0e598e6b057dc354/knowledge/evidence/2026-12-17_v0.5-EXP508.md) at save codes 7000 through 18000. The check reads 3,400 more lists and finds the same identity matrix and empty footer strings in every displayed item. The sketch trailer can start with u16 1 instead of 2 at byte 12; the following word is still u16 1. The list reader leaves other archive objects that fail its checks unassigned.
+
 ### Displayed dimension settings
 
 For the tested `moDisplay*Dim_c` declarations, read the u32 annotation-view count at byte 151
