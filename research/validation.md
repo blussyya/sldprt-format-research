@@ -642,6 +642,8 @@ The other five sketches reach the contour box after two adjacent `sgAnglDim` rec
 
 The later sketch placement repeats the hidden plane's rotation and translation numerically in all 173 checked parts. The differing components are signed zeros. The counted chooser copies 285 boxes and refers back to the open profile object that matches the separate feature index. Within the checked forms, selector 100000 preserves the inline box order and 100001 reverses the pair. The following profile fields remain open. [EXP-724](https://github.com/blussyya/sldprt-research-dump/blob/0ec5765f2d8ead23cb35968368d2cd718a906177/knowledge/evidence/2026-12-17_v0.5-EXP724.md).
 
+The profile's 285 left-trim keys match the selected contour keys in chooser order across all 173 checked profiles. Each selected contour repeats its one left key on all three edges. The right keys do not give a complete copy of either saved segment-number column. The counted name lists end at a literal `moICE_c` object. [EXP-725](https://github.com/blussyya/sldprt-research-dump/blob/5c5a8d0f89716b8ac940f2d0125b3973c2e3dde3/knowledge/evidence/2026-12-17_v0.5-EXP725.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
