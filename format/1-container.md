@@ -58,8 +58,8 @@ positions. Three things differ from ZIP:
 - **Offsets are counted from byte 8**, the end of the file header.
 - **Filler.** Blocks that imitate headers, central records and end records sit before the first
   stream (255–900 bytes), between some streams (85–100 bytes, one size per file), after the
-  directory and around the end record. They reuse real stream names with made-up sizes, and they
-  contain the 6-byte pattern, which is where most fake scan hits come from.
+  directory and around the end record. The [imitations](#filler-blocks) of local and central
+  headers contain the same 6-byte pattern as the real ones.
 
 A central record:
 
@@ -95,8 +95,8 @@ stream from chance.
 
 So read the directory, and scan only when a file has none (a truncated file). If you do scan:
 
-- Fake hits decode to names you can't print, or reuse a real name with sizes that don't inflate.
-  Accept a header only if its data inflates to exactly the size at +22 and the CRC matches.
+- Accept a header only if its data inflates to exactly the size at +22 and the CRC matches.
+  A familiar name doesn't tell you whether the header is real.
 - Don't throw hits out by the size of the CRC field. An earlier reference reader skipped
   anything below 65536, which would also skip a real stream whose CRC-32 happens to be small.
 
@@ -106,6 +106,26 @@ of the 163 keys seen are four successive `rand() & 0xff` outputs of the Microsof
 the signatures follow from the key isn't known. They aren't an XOR, rotate or linear map of it.
 
 Other public projects cover this layer too (see [prior art](../research/history.md#prior-art)).
+
+### Filler blocks
+
+Correction, 2026-12-17. Earlier this said the imitations reuse real stream names. That was
+wrong for 198 headers: their names aren't in the file's directory. The writer chooses
+from a fixed table in this sample.
+
+The gaps split into blocks of one width per kind per file. Central blocks take 101 to 116
+bytes, end blocks 42 to 57. Each header starts 1 to 10 bytes into its block. Call its
+offset plus four `n`. In the local and central imitations the size field equals `n` times
+the block width. The CRC field is twice that size. The compressed size is half, rounded
+down. The central copies all point to the last real local header.
+
+A reader can skip these blocks. To check a physical file, [EXP-181][exp181] gives the
+cuts and the recurrence for the literal bytes. After the true end record the sequence
+omits any byte present in that record's four-byte signature.
+
+The latest `modified` time in `docProps/core.xml` often predicts the sequence. Use Unix
+seconds in UTC as the initial state and try draw 2 for the first offset. [EXP-182][exp182]
+lists the exceptions. Don't reject a file because the time doesn't match.
 
 ### What the streams are
 
@@ -241,6 +261,17 @@ eight zero bytes
 The flag is 0 for kind 0 and 1 elsewhere. Check that the next class after the last row
 is `moRelMgr_c`. Match the [ghost bodies](3-parasolid-body.md#the-other-partition-streams)
 by ID in the same configuration.
+
+### Fonts and dimension styles
+
+Between `moRelMgr_c` and `moEnvFolder_c`, look for a short MFC Unicode string with a
+nonempty font name. Count offsets from the end of the string. Read the first f64 as the
+height field in metres. The value −1 also occurs. Its meaning is unknown.
+
+At offset 32 require the four little-endian doubles 1, 0, 0, 1. A match on these alone can
+give false hits. The next record can start at offset 64. In the samples from save code
+17000 on, read one more u32 there. It always says 400. [EXP-180][exp180] gives the
+remaining checks and the sizes of the unit records before a dimension font.
 
 ## Named nodes
 
@@ -405,3 +436,6 @@ their links. Parts of Config-N, Header, CMgr and Definition also remain open.
 [exp176]: https://github.com/blussyya/sldprt-research-dump/blob/7edba59fd7e331983fecf1d2b0f89cec92adc210/knowledge/evidence/2026-12-17_v0.5-EXP176.md
 [exp177]: https://github.com/blussyya/sldprt-research-dump/blob/4a8d9bdba424615052306457df0711aceeaede22/knowledge/evidence/2026-12-17_v0.5-EXP177.md
 [exp179]: https://github.com/blussyya/sldprt-research-dump/blob/868088b6a9a3cc73811f0f611c146e4fdd61dc89/knowledge/evidence/2026-12-17_v0.5-EXP179.md
+[exp180]: https://github.com/blussyya/sldprt-research-dump/blob/71499bd0389e54b77f939a288d19ff865bdf5fc0/knowledge/evidence/2026-12-17_v0.5-EXP180.md
+[exp181]: https://github.com/blussyya/sldprt-research-dump/blob/e903ff9e17319846181d5aee0f56fccca802a430/knowledge/evidence/2026-12-17_v0.5-EXP181.md
+[exp182]: https://github.com/blussyya/sldprt-research-dump/blob/76ad185d79ff2514bfd1a131b4923e23be3f1317/knowledge/evidence/2026-12-17_v0.5-EXP182.md

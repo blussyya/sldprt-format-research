@@ -40,10 +40,17 @@ agree with the default planes on all 759 comparable matrices.
 [EXP-176](https://github.com/blussyya/sldprt-research-dump/blob/7edba59fd7e331983fecf1d2b0f89cec92adc210/knowledge/evidence/2026-12-17_v0.5-EXP176.md) publishes the
 [stream map](https://github.com/blussyya/sldprt-research-dump/blob/7edba59fd7e331983fecf1d2b0f89cec92adc210/knowledge/evidence/scripts/EXP176/ledger.json.gz) and
 [gap list](https://github.com/blussyya/sldprt-research-dump/blob/7edba59fd7e331983fecf1d2b0f89cec92adc210/knowledge/evidence/scripts/EXP176/gaps.json.gz).
-The [VisualStates table](../format/1-container.md#visualstates-keys) and
-[configuration records](../format/1-container.md#configuration-blocks) close part of that gap.
-The [remaining ranges](https://github.com/blussyya/sldprt-research-dump/blob/868088b6a9a3cc73811f0f611c146e4fdd61dc89/knowledge/evidence/scripts/EXP179/remaining.json.gz) cover
-49,077,923 of 178,721,829 extracted bytes. This excludes unknown fields inside records.
+The [merged ledger](https://github.com/blussyya/sldprt-research-dump/blob/71499bd0389e54b77f939a288d19ff865bdf5fc0/knowledge/evidence/scripts/EXP180/ledger.json.xz) adds
+the [VisualStates table](../format/1-container.md#visualstates-keys) and
+[configuration records](../format/1-container.md#configuration-blocks). The
+[style check](https://github.com/blussyya/sldprt-research-dump/blob/71499bd0389e54b77f939a288d19ff865bdf5fc0/knowledge/evidence/2026-12-17_v0.5-EXP180.md) counted 19,372 fonts and
+7,081 units. The [totals](https://github.com/blussyya/sldprt-research-dump/blob/71499bd0389e54b77f939a288d19ff865bdf5fc0/knowledge/evidence/scripts/EXP180/totals.json) leave
+46,656,355 of 178,721,829 extracted bytes outside the selected records. All 20 save
+codes have gaps. Unknown fields inside records don't count towards that total.
+
+The [physical replay](https://github.com/blussyya/sldprt-research-dump/blob/e903ff9e17319846181d5aee0f56fccca802a430/knowledge/evidence/2026-12-17_v0.5-EXP181.md) matched all 483,909 bytes in the modern
+[filler blocks](../format/1-container.md#filler-blocks). Those bytes lie outside the
+streams.
 
 [EXP-179](https://github.com/blussyya/sldprt-research-dump/blob/868088b6a9a3cc73811f0f611c146e4fdd61dc89/knowledge/evidence/2026-12-17_v0.5-EXP179.md) matched all 588 ghost body IDs
 to configuration rows. Of 93 tables with multiple bodies, 68 differ from XT instance order.
