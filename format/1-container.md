@@ -974,6 +974,10 @@ u16s select the centre, two axes and the opposite axis points in the same
 order. The [boundary and geometry checks](https://github.com/blussyya/sldprt-research-dump/blob/7d18430f0e8c9b5f12099c5cc2b6afed27d45e9a/knowledge/evidence/2026-12-17_v0.5-EXP197.md)
 include eight objects with non-null external references.
 
+### Pattern relations
+
+The common counted form uses 126-byte rows. Five code-18000 lists use 127 bytes: type 57 is at byte 29, the line or arc handles at 43 and 55, and the three link words at 109, 111 and 113. All 164 rows link back through their predecessor and successor. Read the count and the positions to choose a form. Do not assume every patterned line is an equal-length translation. [EXP-467](https://github.com/blussyya/sldprt-research-dump/blob/cc4089c117923230962e3cc6238190c0b4c36fe3/knowledge/evidence/2026-12-17_v0.5-EXP467.md) gives the geometry checks and controls.
+
 ### Spline curves
 
 After a spline's endpoint block, skip a u16 and read the archive object tag. A
