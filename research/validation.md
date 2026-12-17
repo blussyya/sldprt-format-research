@@ -650,7 +650,9 @@ The ICE scope selects one earlier side in 169 of 173 checked parts by matching t
 
 The ICE node evidence also maps 260 previously unassigned bytes from 20 original class declarations. The original atlas now has 13,343,175 extracted bytes outside mapped ranges, of which 6,689,177 are in ResolvedFeatures. This changes class coverage, not geometry or archive closure. [EXP-728](https://github.com/blussyya/sldprt-research-dump/blob/a5f97bedfc1a44ee2847f405411a119e7dcb700c/knowledge/evidence/2026-12-17_v0.5-EXP728.md).
 
-The primary ICE chooser number names the child sketch's P segment in all 173 checked cases. Native history faces project to both endpoints of those segments at 1 nm; none matches in the checked pre-cut body. The 16 competing segment IDs that select different lines produce no exact projections. Sixty-one cases still have two matching native pointers across history. [EXP-729](https://github.com/blussyya/sldprt-research-dump/blob/9f4c8ce6c0210111d81b2d9ed3d168122d10ac94/knowledge/evidence/2026-12-17_v0.5-EXP729.md).
+The primary ICE chooser number names the child sketch's P segment in all 173 checked cases. Native history faces project to both endpoints of those segments at 1 nm; none matches in the checked pre-cut body. The 16 competing segment IDs that select different lines produce no exact projections. [EXP-729](https://github.com/blussyya/sldprt-research-dump/blob/9f4c8ce6c0210111d81b2d9ed3d168122d10ac94/knowledge/evidence/2026-12-17_v0.5-EXP729.md).
+
+In the 61 ambiguous P8 cases, the named earlier sides P2/P3 and near/far caps narrow the projection to one native face and state. Compare the four FIN neighbors against the earlier planes at 1 nm, rather than assigning the raw topology word to a native ID. The later grouped chooser references remain open. [EXP-730](https://github.com/blussyya/sldprt-research-dump/blob/4e6332357dba177a86baa0833007ebbfb4e11509/knowledge/evidence/2026-12-17_v0.5-EXP730.md).
 
 ## Exact volume
 
