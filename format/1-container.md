@@ -666,6 +666,17 @@ f64 values and a u32 1. The third f64 is zero in the checked records.
 [EXP-367](https://github.com/blussyya/sldprt-research-dump/blob/b9667646f4004ca07a88aae4030ac9b916e730c2/knowledge/evidence/2026-12-17_v0.5-EXP367.md) checks the offset but
 does not establish an on-screen anchor.
 
+### Long style records
+
+Between two checked font records, the long form can start with two
+17-byte fields, each a 1 followed by 16 zero bytes. Pairs of f64s
+have the same bits except the sign, including signed zero in the
+later block. [EXP-573](https://github.com/blussyya/sldprt-research-dump/blob/8bf2b63e1f609072588ced46bf47a31ffa23f8dc/knowledge/evidence/2026-12-17_v0.5-EXP573.md) and [EXP-575](https://github.com/blussyya/sldprt-research-dump/blob/372cb212feda40413b3e786c20454dcbe72b6356/knowledge/evidence/2026-12-17_v0.5-EXP575.md) give the offsets.
+The checked 992- to 1,004-byte forms end at the next font. Four f64
+constants start 84 bytes before that font. The older code-5000 forms
+can be longer and need a separate tail rule. The fields' effects on
+display are unassigned.
+
 ### Named parameter handles
 
 In the two-handle form, read the little-endian f64 after the checked
