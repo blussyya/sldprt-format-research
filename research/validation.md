@@ -248,6 +248,8 @@ The coverage updates through [EXP-391](https://github.com/blussyya/sldprt-resear
 
 [EXP-396](https://github.com/blussyya/sldprt-research-dump/blob/68c072abbcd518e19f130e5371e1bc1a8673f7c6/knowledge/evidence/2026-12-17_v0.5-EXP396.md) adds 55,598 extracted bytes in counted sketch-pattern relations and 6,690 expanded bytes in old display appearances. The original atlas still has 19,579,847 extracted bytes and 187,785 expanded bytes outside located ranges.
 
+[EXP-398](https://github.com/blussyya/sldprt-research-dump/blob/a040e9f73d48b2541f07092e6c7cd8c72db32498/knowledge/evidence/2026-12-17_v0.5-EXP398.md) adds 14,014 extracted bytes in further pattern variants. The atlas has 19,565,833 extracted bytes and 187,785 expanded bytes outside located ranges.
+
 ## Display mesh
 
 | check | result |
