@@ -221,6 +221,10 @@ The [atlas lookup](https://github.com/blussyya/sldprt-research-dump/blob/961b42c
 
 [EXP-363](https://github.com/blussyya/sldprt-research-dump/blob/62e030b72e11f475a70c076a9dcacf0f8f18bb1a/knowledge/evidence/2026-12-17_v0.5-EXP363.md) locates 622,176 more bytes from naming links and their checked topology prefixes. [EXP-365](https://github.com/blussyya/sldprt-research-dump/blob/73dff184bf3858d4568d91b8784076580ea01a47/knowledge/evidence/2026-12-17_v0.5-EXP365.md) adds 139,602 bytes from CMgr conversion tables. The extracted ledger leaves 20,860,844 bytes outside assigned ranges.
 
+[EXP-369](https://github.com/blussyya/sldprt-research-dump/blob/b9667646f4004ca07a88aae4030ac9b916e730c2/knowledge/evidence/2026-12-17_v0.5-EXP369.md) locates the visual-state
+key tables and dimension caption. That atlas leaves 20,768,313 extracted
+bytes and 259,272 expanded bytes outside located ranges.
+
 ## Display mesh
 
 | check | result |
