@@ -630,7 +630,7 @@ Independently checked short placements put 512 earlier multisource receiving poi
 
 Literal ring order or coordinate bits narrow three of 30 scopes with several geometrically matching earlier states. In `c7f9f188`, state 2105 copies the coordinate bits; state 2150 differs in one component by 3.47 × 10⁻¹⁸ m. Neither embedded vertex IDs nor the plane chart distinguish those candidates. The other 27 scopes remain tied. [Order and bit comparisons](https://github.com/blussyya/sldprt-research-dump/blob/3ce43b7fa6c827e1456d0e9c6e3b901152b8f931/knowledge/evidence/2026-12-17_v0.5-EXP718.md).
 
-Reading the dimension handle's literal class at a 67-byte prefix for save code `9000`, or 91 bytes for `11000`, restores the omitted class and object allocations. All 173 saved D1 depths match the independently read native far-cap height by bits. All 234 later wrapped vertices replay without shifting an index. The reader still stops farther into the archive. [EXP-719](https://github.com/blussyya/sldprt-research-dump/tree/22d3e7a57ee7d880e0841a7adcac2d3b3089409c/experiments/EXP719).
+Reading the dimension handle's literal class at a 67-byte prefix for save code `9000`, or 91 bytes for `11000`, restores the omitted class and object allocations. All 173 saved D1 depths match the independently read native far-cap height by bits. All 234 later wrapped vertices replay without shifting an index. The reader still stops farther into the archive. [EXP-719](https://github.com/blussyya/sldprt-research-dump/blob/22d3e7a57ee7d880e0841a7adcac2d3b3089409c/knowledge/evidence/2026-12-17_v0.5-EXP719.md).
 
 ## Exact volume
 
