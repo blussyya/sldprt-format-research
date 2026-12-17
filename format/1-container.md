@@ -1637,6 +1637,10 @@ The [animation layout](https://github.com/blussyya/sldprt-research-dump/blob/d00
 
 In [the nested viewpoint records](https://github.com/blussyya/sldprt-research-dump/blob/6d2b706328dea22d3db4e357ba0a2aa374b7eba9/knowledge/evidence/2026-12-17_v0.5-EXP544.md), nine little-endian f64s at attribute payload +20 form a proper rotation. One original animation contains a base pose and 13 repeated keys with f64 times twelve bytes before each reused class tag. The three f64 values at payload +100 follow the translation of an independently checked fixed-pivot rotation in that sample. These are view transforms, not part geometry. Other animation settings remain unassigned.
 
+### Face-reference wrappers
+
+Checked `moCompFace_c` and `moCompSolidBody_c` records in `VisualStates` contain a unit component of release-specific width, then a literal `moFaceRef_c` prefix. The face wrapper adds one zero byte before that prefix; the solid-body wrapper omits it. In these streams the unit class is usually the short tag 0x8005, after an earlier literal `moUnitComponent_c`. One code-4400 solid-body wrapper declares the class inline. This identifies the wrapper and reference prefix, not the nested topology names. [Cross-version checks](https://github.com/blussyya/sldprt-research-dump/blob/a98ce278d31117ed692827cd08af9b68c86b9cd7/knowledge/evidence/2026-12-17_v0.5-EXP614.md).
+
 ## Preview images
 
 `Preview` starts with a little-endian u32 size that excludes the size word itself.
