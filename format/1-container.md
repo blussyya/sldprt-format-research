@@ -575,6 +575,13 @@ in the textual name is the entity ID stored at that slot.
 
 Some external-reference tails contain the receiving sketch geometry. Relative to the final CString prefix, the checked point layout stores one f64 XYZ triple at −30 bytes, the line layout stores two at −64 and −38, and the arc layout stores start, end and centre at −102, −76 and −38. Select the layout using the observed version-word distance and the receiving entity kind. All 679 checks matched the receiver; 12 named lines or arcs did not match the source. See [the offsets and controls](https://github.com/blussyya/sldprt-research-dump/blob/4d207622fd503bb43e91cd19fecef8b26b6ed9b3/knowledge/evidence/2026-12-17_v0.5-EXP219.md).
 
+For the form with a 52-byte suffix after the source handle's ten-byte trailer,
+read two i32 −12345 values at suffix byte 18 and the saved reference release
+word at byte 30. The Unicode CString begins exactly at byte 52. Do not skip
+another eight bytes. [EXP-285](https://github.com/blussyya/sldprt-research-dump/blob/cbef2fc64e837f25d86d6aa6ba0c75cc24d501a0/knowledge/evidence/2026-12-17_v0.5-EXP285.md)
+checks this boundary in 1,087 named references and also finds a separate
+44-byte form.
+
 ### Topology references
 
 A face, edge or vertex reference can follow a versioned component body, a
