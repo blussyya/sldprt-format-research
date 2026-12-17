@@ -488,6 +488,8 @@ endpoints exactly. [EXP-202](https://github.com/blussyya/sldprt-research-dump/bl
 gives the frame's length checks. Other curves need no such frame.
 
 
+The spline's scalar array can be followed by another copy of its fit points. In the three checked layouts, the u32 array gives local ordinals and the adjacent f64 XY pairs exactly match the points selected by the original fit handles. The ordinal list does not replace the handle list. Other checked tails contain an optional Parasolid frame with a repeated length at its start and six bytes before the next record. See [the fit-point and frame offsets](https://github.com/blussyya/sldprt-research-dump/blob/9de46428be916491e719f4c2c40bb37ea4e645e2/knowledge/evidence/2026-12-17_v0.5-EXP218.md).
+
 ## Default planes
 
 The default planes occur together, with normals along positive Z, Y and X in that order.
