@@ -945,6 +945,15 @@ curves establish geometry, not ownership of the corresponding
 archive objects.
 [Checks and offsets](https://github.com/blussyya/sldprt-research-dump/blob/4dd0c1abc7b93a0abbd2953becc306e573b8f96e/knowledge/evidence/2026-12-17_v0.5-EXP309.md).
 
+In a broader [curve comparison](https://github.com/blussyya/sldprt-research-dump/blob/39bb0841b5b8469fbde78c000d492301da10f5a6/knowledge/evidence/2026-12-17_v0.5-EXP322.md),
+433 of 439 nonempty spline lists match native curve geometry.
+The checks take either the stored controls directly or a
+rigid frame fitted on three controls and verified on at
+least one other distinct control. The test covers four
+save codes. It does not identify a unique native copy,
+recover the saved placement for each sketch, or
+reproduce the original tessellation.
+
 ## Default planes
 
 The default planes occur together, with normals along positive Z, Y and X in that order.
