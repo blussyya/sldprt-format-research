@@ -364,6 +364,11 @@ and corrects the earlier handle-count label. The extracted layer has
 14,115,812 bytes outside mapped ranges, of which 7,446,206 are in
 ResolvedFeatures.
 
+[EXP-592](https://github.com/blussyya/sldprt-research-dump/blob/5f4ef1ef833769dc771896a601ccce7cb57310c9/knowledge/evidence/2026-12-17_v0.5-EXP592.md) locates 6,572 bytes in literal from-end records.
+[EXP-595](https://github.com/blussyya/sldprt-research-dump/blob/126d4661db61f5944dc1368e998dd5163982fdfc/knowledge/evidence/2026-12-17_v0.5-EXP595.md) locates 3,280 bytes in literal end headers. The extracted
+layer has 14,105,960 bytes outside mapped ranges. Of those,
+7,436,354 are in ResolvedFeatures.
+
 ## Display mesh
 
 | check | result |
