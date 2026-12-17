@@ -383,6 +383,19 @@ have a configuration CString and a second string whose role
 is not established. The first list can name only a subset
 of configurations. See [EXP-284](https://github.com/blussyya/sldprt-research-dump/blob/aeed894b278789d4b4f2fb0314e329d5db6c1725/knowledge/evidence/2026-12-17_v0.5-EXP284.md).
 
+### Configuration IDs and later lists
+
+The third content-manager list has a u32 count, then a
+configuration-name CString and a u32 ID per row. All 539
+pairs matched `CMgrHdr2` in [EXP-286](https://github.com/blussyya/sldprt-research-dump/blob/cbdee1b5cd1de5ede13805f1cb4e08974dfc69cd/knowledge/evidence/2026-12-17_v0.5-EXP286.md).
+
+Read one configuration CString after the list, then the
+schema-0 `su_CStringArray` declaration, a u16 count and its
+CStrings. One open u32 precedes a counted pair list. Both
+lists and the array read in all 435 checked streams. Later
+fixed-width list rows close 403 streams. The later numeric
+fields and the other 32 tails remain open.
+
 ## Document header logs
 
 `Header2` and the active `Config-N-ModelHeader` share the counted feature-log prefix in all 246 checked pairs. Only 205 of those pairs match through the end of the stream. Use the flagged configuration row to identify the active ID rather than requiring a whole-header match.
