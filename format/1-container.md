@@ -612,11 +612,14 @@ byte 10 does not reliably identify the condition.
 
 ### Mid-plane and from-end records
 
-The tested `moEndSpec_c` mode 0 starts at the sketch plane. Mode 6 puts
-the midpoint on it. Both modes store the full depth.
-[EXP-593](https://github.com/blussyya/sldprt-research-dump/blob/126d4661db61f5944dc1368e998dd5163982fdfc/knowledge/evidence/2026-12-17_v0.5-EXP593.md) tests this against 84 existing SolidWorks STEP files,
-within 1 nm. The check does not establish the direction of mode 0 or the
-layout of surface-driven ends.
+The checked one-depth `moEndSpec_c` mode 0 starts at the sketch plane.
+Mode 6 puts the midpoint on it. Both store the full depth.
+[EXP-593](https://github.com/blussyya/sldprt-research-dump/blob/126d4661db61f5944dc1368e998dd5163982fdfc/knowledge/evidence/2026-12-17_v0.5-EXP593.md) tests this against 84 existing SolidWorks STEP files at 1 nm.
+
+For one-depth mode 0, byte 10 is 0 for the direction along the saved sketch
+plane normal and 1 for the direction against it. [EXP-596](https://github.com/blussyya/sldprt-research-dump/blob/f780be372a6a64f95908dd6b24e0de7a685aedb2/knowledge/evidence/2026-12-17_v0.5-EXP596.md) checks
+106 paired exports, including three reversed extrusions. The result does
+not apply to two-depth or surface-driven end specs.
 
 A literal `moFromEndSpec_c` body is 32 bytes in the cases bounded by
 [EXP-591](https://github.com/blussyya/sldprt-research-dump/blob/5f4ef1ef833769dc771896a601ccce7cb57310c9/knowledge/evidence/2026-12-17_v0.5-EXP591.md). Its common body contains 28 zero bytes followed by an i32
