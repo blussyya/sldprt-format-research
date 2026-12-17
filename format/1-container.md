@@ -318,6 +318,23 @@ give false hits. The next record can start at offset 64. In the samples from sav
 17000 on, read one more u32 there. It always says 400. [EXP-180][exp180] gives the
 remaining checks and the sizes of the unit records before a dimension font.
 
+The settings before each inline unit set end in two MFC Unicode
+strings and a 62-byte tail. At tail byte 48 read i16 −1 and at
+byte 60 read u16 zero. The 44 bytes before the first string store
+two rows (two f64s and one u32 each), then one more u32. The rows
+can differ even within one style. [EXP-550](https://github.com/blussyya/sldprt-research-dump/blob/d368db5c2f25cd9f36fe7c82a9d4ada2f2281c79/knowledge/evidence/2026-12-17_v0.5-EXP550.md) checks
+their placement; the field meanings and units remain open.
+
+### Cut-list property tables
+
+Some ResolvedFeatures archives store a u32 row count and the
+properties. Each row has MFC Unicode strings for name, type and
+expression, two u32 words, then an MFC Unicode saved value. The
+first word is 0 for read-only or 1 for editable. The checked
+separators between rows take 12 bytes. The second word and separator
+fields are unknown. The expression's feature name and the XML owner
+can differ. See the checks in [EXP-551](https://github.com/blussyya/sldprt-research-dump/blob/d368db5c2f25cd9f36fe7c82a9d4ada2f2281c79/knowledge/evidence/2026-12-17_v0.5-EXP551.md).
+
 ### Equation lists
 
 A `moRelMgr_c` object starts with an archive count. For a nonempty list, the first `moRelation_c` declaration precedes a CString containing the equation text. The next equation strings use the same repeat-class tag. Later saves retain a typed equation-side list after the text; its complete expression tree is not decoded. The [checks](https://github.com/blussyya/sldprt-research-dump/blob/bf59e250757330215a92465316a719dae8100cc6/knowledge/evidence/2026-12-17_v0.5-EXP222.md) find 75 original strings and another 43 in a separate fixture. All 18 supported arithmetic comparisons agree with saved dimensions at printed precision.
