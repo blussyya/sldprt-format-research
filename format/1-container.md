@@ -316,6 +316,15 @@ measures these boundaries and checks the CMgr copy byte for byte.
 Several configurations can share the same payload, and the display-state
 payload can differ. Do not use it to select the active configuration.
 
+## Named feature-node fields
+
+The [feature-node version and time checks](https://github.com/blussyya/sldprt-research-dump/blob/41025bbe7b2111c0cf84ffd11402d0c48462e6de/knowledge/evidence/2026-12-17_v0.5-EXP203.md)
+compare both release/date pairs with History. At 46 bytes after the second
+CString, read the FILETIME as two little-endian u32 words, high first.
+The [child-list variants](https://github.com/blussyya/sldprt-research-dump/blob/41025bbe7b2111c0cf84ffd11402d0c48462e6de/knowledge/evidence/2026-12-17_v0.5-EXP204.md)
+give the transition and short-node count positions. For an escaped reference,
+read u16 `7fff` and a u32 below `80000000`. An inline object is a separate case.
+
 ## Sketch lists
 
 Number the line and arc lists separately from zero. A point's inline handle number can
