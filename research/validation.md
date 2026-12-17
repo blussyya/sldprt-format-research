@@ -105,6 +105,12 @@ and matching configuration copies. The original set leaves
 34,737,490 extracted bytes and 1,736,960 expanded bytes outside
 selected ranges. The lights do not add any mesh faces.
 
+[EXP-244](https://github.com/blussyya/sldprt-research-dump/blob/fac0ff60f463fd8d5f1758d7265fa355af5e0744/knowledge/evidence/2026-12-17_v0.5-EXP244.md)
+added 382,544 extracted bytes of display line-font tables and
+78,235 expanded bytes of legacy settings. The original set
+leaves 34,354,946 extracted bytes and 1,658,725 expanded bytes
+outside selected ranges.
+
 The [style check](https://github.com/blussyya/sldprt-research-dump/blob/c4622285581a539b70093457caf7f3c8b80ba5e8/knowledge/evidence/2026-12-17_v0.5-EXP180.md) counted 19,372 fonts and
 7,081 unit records. In the [sketch lists](../format/1-container.md#sketch-lists),
 all 221 records with an out-of-range endpoint or centre have bit 0 set in the
