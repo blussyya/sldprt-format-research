@@ -185,8 +185,12 @@ adds 82,711 bytes of component property starts and face wrappers.
 adds 468,926 bytes of dimension prefixes and favourite-handle regions.
 [EXP-310](https://github.com/blussyya/sldprt-research-dump/blob/74a93f6fe27261d45ee30e5c9739bb9c3fcd68fe/knowledge/evidence/2026-12-17_v0.5-EXP310.md)
 adds 35,002 bytes of spline prefixes and splits the earlier located prefixes.
-The latest totals outside located records are 27,718,690 extracted, including
-13,281,543 in ResolvedFeatures, and 1,658,725 expanded.
+[EXP-316](https://github.com/blussyya/sldprt-research-dump/blob/31b3eb4ca6f727053b20c671865c353ebc4c9285/knowledge/evidence/2026-12-17_v0.5-EXP316.md)
+adds 14,612 bytes of display curves, fonts and text and divides
+6,888 previously grouped vertex bytes into fields.
+The latest totals outside located records are 27,704,078 extracted,
+including 13,281,543 in ResolvedFeatures and 4,862,626 in
+DisplayLists, and 1,658,725 expanded.
 
 ## Display mesh
 
