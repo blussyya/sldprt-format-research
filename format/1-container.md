@@ -790,6 +790,16 @@ rows it differs. The appearance reader does not assign
 the property to a particular native face.
 [Offsets and exceptions](https://github.com/blussyya/sldprt-research-dump/blob/b8a1cf684a4f9f6133ebd466469e707acd8ebd46/knowledge/evidence/2026-12-17_v0.5-EXP317.md).
 
+The same checked appearance fields recur in `Config-N`,
+`CMgr`, `DisplayLists`, and uncompressed `VisualStates`.
+A byte-identical copy does not tell which context supplies
+the effective appearance. In 478 checked configurations,
+the versioned tail after the appearance fields lands on
+the `moUnitsTable_c` declaration. The lengths change with
+the save code and, at code 19000, with the saved strings.
+[Cross-archive comparisons](https://github.com/blussyya/sldprt-research-dump/blob/3dcad9a47062a3206b94a2f86031cabf47480b84/knowledge/evidence/2026-12-17_v0.5-EXP327.md)
+and [configuration tail layout](https://github.com/blussyya/sldprt-research-dump/blob/56badad819064fedee3f61cdbd06e3d3b380592f/knowledge/evidence/2026-12-17_v0.5-EXP329.md).
+
 ### Compact face choosers and component vertex references
 
 A compact two-face chooser reads 154 bytes per entry at
