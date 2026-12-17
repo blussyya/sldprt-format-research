@@ -369,6 +369,9 @@ ResolvedFeatures.
 layer has 14,105,960 bytes outside mapped ranges. Of those,
 7,436,354 are in ResolvedFeatures.
 
+[EXP-597](https://github.com/blussyya/sldprt-research-dump/blob/f780be372a6a64f95908dd6b24e0de7a685aedb2/knowledge/evidence/2026-12-17_v0.5-EXP597.md) labels 25 original direction bytes that were previously unknown.
+No outside-range counts change.
+
 ## Display mesh
 
 | check | result |
