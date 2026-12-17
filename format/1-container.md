@@ -672,6 +672,12 @@ repeat the same local geometry, so a wider type rule remains open.
 See [EXP-424](https://github.com/blussyya/sldprt-research-dump/blob/8f14f0af89c3ca0e1f40e9caf8af246a036c3f0d/knowledge/evidence/2026-12-17_v0.5-EXP424.md)
 and [EXP-426](https://github.com/blussyya/sldprt-research-dump/blob/8f14f0af89c3ca0e1f40e9caf8af246a036c3f0d/knowledge/evidence/2026-12-17_v0.5-EXP426.md).
 
+The remaining 104 original point-use exceptions occur in generated
+flat-pattern bend-line sketches, not ordinary line-only sketches.
+A separate sheet-metal holdout has 130 more in the same context.
+The excess values are not a count of local segment endpoints.
+See [EXP-434](https://github.com/blussyya/sldprt-research-dump/blob/731299875f532858ef23a73304a20748cd250c08/knowledge/evidence/2026-12-17_v0.5-EXP434.md).
+
 ### Sketch-pattern relations
 
 Save codes 10000 through 19000 include sampled 126-byte type-57 records. Read a u16 list count and require both row links to point back to each row. In this form the first and second handles start at bytes 42 and 54. Three u16s at bytes 108, 110 and 112 are the previous row, next row, and current index. One list can have more than one cycle. [EXP-395](https://github.com/blussyya/sldprt-research-dump/blob/68c072abbcd518e19f130e5371e1bc1a8673f7c6/knowledge/evidence/2026-12-17_v0.5-EXP395.md) verifies these links on 453 rows, including 12 held-out rows. It checks line translations separately and leaves some handle forms and tail meanings open.
