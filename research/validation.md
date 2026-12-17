@@ -391,6 +391,8 @@ including 6,997,450 in ResolvedFeatures.
 
 [EXP-611](https://github.com/blussyya/sldprt-research-dump/blob/4061f3d7ba1a2a4649ca1572d2343785e80de01a/knowledge/evidence/2026-12-17_v0.5-EXP611.md) adds 11,483 expanded bytes between legacy fonts and lights. The original atlas has 24,327 expanded bytes outside mapped spans and 177,083 explicitly unknown inside them.
 
+[EXP-613](https://github.com/blussyya/sldprt-research-dump/blob/198583375fbf95fcb474cd436a1070c4f28435c6/knowledge/evidence/2026-12-17_v0.5-EXP613.md) adds 9,138 expanded bytes in code-1950 display strip tables. The original atlas has 15,189 expanded bytes outside mapped spans and 178,973 explicitly unknown inside them.
+
 ## Display mesh
 
 | check | result |
