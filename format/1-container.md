@@ -597,6 +597,12 @@ The [angular display check](https://github.com/blussyya/sldprt-research-dump/blo
 
 The [reference dimension handle](https://github.com/blussyya/sldprt-research-dump/blob/0e8ed3a409b2bbb72bfc16a8975983ffb6c7571d/knowledge/evidence/2026-12-17_v0.5-EXP347.md) reaches `moRefDim1E_c` or `moRefDim2E_c` at the same offset. Its selector 1 leads to an RD parameter name; selector 2 begins with two unassigned u32 values.
 
+Literal `moDimText_c` starts with a Unicode caption. After 28 bytes
+come a font tag and a second Unicode CString. The gap contains three
+f64 values and a u32 1. The third f64 is zero in the checked records.
+[EXP-367](https://github.com/blussyya/sldprt-research-dump/blob/b9667646f4004ca07a88aae4030ac9b916e730c2/knowledge/evidence/2026-12-17_v0.5-EXP367.md) checks the offset but
+does not establish an on-screen anchor.
+
 ## Sketch lists
 
 Number the line and arc lists separately from zero. A point's inline handle number can
