@@ -135,6 +135,11 @@ There are 34,243,392 extracted and 1,658,725 expanded bytes outside selected rec
 The ResolvedFeatures gaps account for 16,792,356 of the extracted bytes. These counts leave out
 fields whose boundaries are known but whose values are not understood.
 
+[EXP-255](https://github.com/blussyya/sldprt-research-dump/blob/b92591d22a13c55459d808105dc5dd6f4f2dc154/knowledge/evidence/2026-12-17_v0.5-EXP255.md)
+adds History items and declared spline lists, with 205,250 more extracted bytes assigned.
+There are 34,038,142 extracted bytes outside selected records, of which 16,587,106 are in
+ResolvedFeatures. The expanded count is unchanged.
+
 ## Display mesh
 
 | check | result |
