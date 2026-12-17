@@ -161,6 +161,9 @@ Decoding the fields has started, and it's in progress in the dump:
   cover the indexed names. Which binary nodes does the index omit?
 - Sketches decode on every SolidWorks 2022 controlled model, and a sequential reader gets through
   all 24 of those models to the end of the stream ([EXP-079][exp079]).
+  The [point and segment lists](../format/1-container.md#sketch-lists) also occur in
+  other versions. What sets bit 0 after an external object? Which records explain
+  the extra uses on 390 points?
 - Per-feature times: a FILETIME on every feature node and a unix-second stamp in each History item
   ([page 6](../format/6-version-history.md#per-feature-times)). Open: whether the History stamp is
   the creation time, and the sketch case against the SolidWorks 2011 log ([EXP-111][exp111]).

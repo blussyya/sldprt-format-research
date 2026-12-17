@@ -291,6 +291,30 @@ The next u32 gives the candidate ID. Check the name and ID together against the 
 [EXP-170][exp170] found candidates that don't occur there. A match doesn't give the length
 of the rest of the object.
 
+## Sketch lists
+
+Number the line and arc lists separately from zero. A point's inline handle number can
+refer to a slot in one of those lists. Matching on segment ID loses valid references.
+If two lists match, the number alone can't tell them apart. A sketch can also have
+[later lists][exp184].
+
+In `Config-N-ResolvedFeatures`, the `sgSketch` declaration or class reference precedes
+a u16 point count and a zero u16 in the sampled arrays. [EXP-183][exp183] gives the
+field offsets and the sizes of the two handle fields. Count offsets below from the
+attribute start, 10 bytes into a point or 8 bytes into a segment.
+
+Read the external object tag at byte 35. The attribute tail starts just after that
+object, at byte 37 for a null tag. Its first u32 has a [flag][exp185] in bit 0. For
+the point incidence check, skip segments with that bit set. Keep their slots. On
+`0739c559` at array offset 178303, point 0 has handles 6 and 8. Those are the original
+line slots, even though the first three lines carry the flag.
+
+The tail takes 19 bytes at sampled codes 4700 through 10000 and 27 from 11000 on.
+Read endpoint slots as two u16 values just after the tail. For arcs read a centre
+slot 20 bytes after the endpoints start. To check the point list, count references
+to each centre slot. Compare with the u16 before the i32 −2 after the two handle
+fields on the point. In `4803f393` the count includes ellipse candidates.
+
 ## Default planes
 
 The default planes occur together, with normals along positive Z, Y and X in that order.
@@ -439,3 +463,6 @@ their links. Parts of Config-N, Header, CMgr and Definition also remain open.
 [exp180]: https://github.com/blussyya/sldprt-research-dump/blob/71499bd0389e54b77f939a288d19ff865bdf5fc0/knowledge/evidence/2026-12-17_v0.5-EXP180.md
 [exp181]: https://github.com/blussyya/sldprt-research-dump/blob/e903ff9e17319846181d5aee0f56fccca802a430/knowledge/evidence/2026-12-17_v0.5-EXP181.md
 [exp182]: https://github.com/blussyya/sldprt-research-dump/blob/76ad185d79ff2514bfd1a131b4923e23be3f1317/knowledge/evidence/2026-12-17_v0.5-EXP182.md
+[exp183]: https://github.com/blussyya/sldprt-research-dump/blob/c4622285581a539b70093457caf7f3c8b80ba5e8/knowledge/evidence/2026-12-17_v0.5-EXP183.md
+[exp184]: https://github.com/blussyya/sldprt-research-dump/blob/c4622285581a539b70093457caf7f3c8b80ba5e8/knowledge/evidence/2026-12-17_v0.5-EXP184.md
+[exp185]: https://github.com/blussyya/sldprt-research-dump/blob/c4622285581a539b70093457caf7f3c8b80ba5e8/knowledge/evidence/2026-12-17_v0.5-EXP185.md

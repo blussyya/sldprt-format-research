@@ -51,7 +51,7 @@ A file can have no solid at all.
 | Exact STEP | written from the body: exact where STEP can hold it, fitted to 1e-5 mm where it can't. 64 of 64 match SolidWorks' own export | [exact STEP](export/exact-step.md) |
 | Exact volume | straight from the surfaces, no mesh involved | [exact volume](export/exact-volume.md) |
 | Default planes and lightweight reference geometry | normal, transform and rectangle limits checked across the sample | [plane records](format/1-container.md#default-planes) |
-| Feature tree, sketches, configurations | in progress: sketches decode on the 2022 controlled models | [open questions](research/open-questions.md#feature-tree) |
+| Feature tree, sketches, configurations | point handles and centre counts checked on 1,233 sketch arrays. Feature history remains incomplete | [sketch lists](format/1-container.md#sketch-lists) |
 | Assemblies, drawings | not looked at yet | |
 
 ## How do we know it's right

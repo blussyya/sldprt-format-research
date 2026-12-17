@@ -37,16 +37,19 @@ located the [default planes](../format/1-container.md#default-planes) in 260 arc
 The [lightweight records](../format/1-container.md#lightweight-plane-and-axis-records)
 agree with the default planes on all 759 comparable matrices.
 
-[EXP-176](https://github.com/blussyya/sldprt-research-dump/blob/7edba59fd7e331983fecf1d2b0f89cec92adc210/knowledge/evidence/2026-12-17_v0.5-EXP176.md) publishes the
-[stream map](https://github.com/blussyya/sldprt-research-dump/blob/7edba59fd7e331983fecf1d2b0f89cec92adc210/knowledge/evidence/scripts/EXP176/ledger.json.gz) and
-[gap list](https://github.com/blussyya/sldprt-research-dump/blob/7edba59fd7e331983fecf1d2b0f89cec92adc210/knowledge/evidence/scripts/EXP176/gaps.json.gz).
-The [merged ledger](https://github.com/blussyya/sldprt-research-dump/blob/71499bd0389e54b77f939a288d19ff865bdf5fc0/knowledge/evidence/scripts/EXP180/ledger.json.xz) adds
-the [VisualStates table](../format/1-container.md#visualstates-keys) and
-[configuration records](../format/1-container.md#configuration-blocks). The
-[style check](https://github.com/blussyya/sldprt-research-dump/blob/71499bd0389e54b77f939a288d19ff865bdf5fc0/knowledge/evidence/2026-12-17_v0.5-EXP180.md) counted 19,372 fonts and
-7,081 units. The [totals](https://github.com/blussyya/sldprt-research-dump/blob/71499bd0389e54b77f939a288d19ff865bdf5fc0/knowledge/evidence/scripts/EXP180/totals.json) leave
-46,656,355 of 178,721,829 extracted bytes outside the selected records. All 20 save
-codes have gaps. Unknown fields inside records don't count towards that total.
+The [file atlas](https://github.com/blussyya/sldprt-research-dump/blob/c4622285581a539b70093457caf7f3c8b80ba5e8/knowledge/evidence/scripts/EXP186/atlas.json.xz) gives the offsets in
+each part and in its expanded sections. The [ledger](https://github.com/blussyya/sldprt-research-dump/blob/c4622285581a539b70093457caf7f3c8b80ba5e8/knowledge/evidence/scripts/EXP186/ledger.json.xz)
+lists ranges in the extracted streams. [EXP-186](https://github.com/blussyya/sldprt-research-dump/blob/c4622285581a539b70093457caf7f3c8b80ba5e8/knowledge/evidence/2026-12-17_v0.5-EXP186.md)
+shows how to look up one file by SHA-256. The [totals](https://github.com/blussyya/sldprt-research-dump/blob/c4622285581a539b70093457caf7f3c8b80ba5e8/knowledge/evidence/scripts/EXP186/counts.json)
+leave 43,349,500 of 178,721,829 extracted bytes outside the selected records. Every
+sampled save code has gaps. Even a labelled record can have unknown fields.
+
+The [style check](https://github.com/blussyya/sldprt-research-dump/blob/c4622285581a539b70093457caf7f3c8b80ba5e8/knowledge/evidence/2026-12-17_v0.5-EXP180.md) counted 19,372 fonts and
+7,081 unit records. In the [sketch lists](../format/1-container.md#sketch-lists),
+all 221 records with an out-of-range endpoint or centre have bit 0 set in the
+attribute tail. Skip all flagged segments and preserve their slots. Then all 11,310
+inline point handles have an incident match and the centre counts agree at all
+12,536 points. A match needn't be unique.
 
 The [physical replay](https://github.com/blussyya/sldprt-research-dump/blob/e903ff9e17319846181d5aee0f56fccca802a430/knowledge/evidence/2026-12-17_v0.5-EXP181.md) matched all 483,909 bytes in the modern
 [filler blocks](../format/1-container.md#filler-blocks). Those bytes lie outside the
