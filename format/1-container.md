@@ -976,7 +976,7 @@ include eight objects with non-null external references.
 
 ### Null line slots
 
-A flagged line can carry a null second endpoint (`ffff`). In four checked code-13000 arrays its two slots are followed by i32 −2, u32 zero and f64 −1. The i32 moves the sentinel four bytes later than in the ordinary line. Keep the row but do not dereference the null index. In one array, the type-11 points store the two exact fillet contacts; each saved corner matches the intersection of the two adjacent lines. [EXP-471](https://github.com/blussyya/sldprt-research-dump/blob/e8187f6f05bc1431354353a680aa33034437b5c9/knowledge/evidence/2026-12-17_v0.5-EXP471.md) gives the offsets and the held-out check.
+A flagged line can carry a null second endpoint (`ffff`). The two slots are followed by i32 −2, u32 zero and f64 −1. The layout closes 25 independent arrays across codes 11000, 13000 and 16000 when the reader accepts a counted arc list with zero records. The six zero bridge bytes still precede the arc count ([EXP-473](https://github.com/blussyya/sldprt-research-dump/blob/25be0a632d3ab75dc844c7ad3e76802e5a6231ff/knowledge/evidence/2026-12-17_v0.5-EXP473.md)). The i32 moves the sentinel four bytes later than in the ordinary line. Keep the row but do not dereference the null index. In one array, the type-11 points store the two exact fillet contacts; each saved corner matches the intersection of the two adjacent lines. [EXP-471](https://github.com/blussyya/sldprt-research-dump/blob/e8187f6f05bc1431354353a680aa33034437b5c9/knowledge/evidence/2026-12-17_v0.5-EXP471.md) gives the offsets and the held-out check.
 
 ### Pattern relations
 
