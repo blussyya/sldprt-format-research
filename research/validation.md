@@ -287,6 +287,13 @@ native bodies in all 17 checked multi-body parts. [EXP-549](https://github.com/b
 locates 633,770 more original extracted bytes. Flags and other fields
 remain explicitly unknown.
 
+[EXP-550](https://github.com/blussyya/sldprt-research-dump/blob/d368db5c2f25cd9f36fe7c82a9d4ada2f2281c79/knowledge/evidence/2026-12-17_v0.5-EXP550.md) reads 14,218 dimension style tails across
+three sets. A field in either column can differ from its counterpart;
+the two rows are not a single repeated constant. [EXP-551](https://github.com/blussyya/sldprt-research-dump/blob/d368db5c2f25cd9f36fe7c82a9d4ada2f2281c79/knowledge/evidence/2026-12-17_v0.5-EXP551.md)
+reads 339 cut-list properties and checks all 67 matched editable words
+against the saved XML. [EXP-552](https://github.com/blussyya/sldprt-research-dump/blob/d368db5c2f25cd9f36fe7c82a9d4ada2f2281c79/knowledge/evidence/2026-12-17_v0.5-EXP552.md) adds 352,880 original
+extracted bytes; unassigned fields keep their own ranges.
+
 ## Display mesh
 
 | check | result |
