@@ -359,6 +359,11 @@ ranges. CMgr accounts for 654,391 of those bytes.
 The extracted layer has 14,139,381 bytes outside mapped ranges.
 The expanded layer still has 77,519 outside.
 
+[EXP-590](https://github.com/blussyya/sldprt-research-dump/blob/80e80d59e46a83aa71a508d58ccc6b0062452a01/knowledge/evidence/2026-12-17_v0.5-EXP590.md) adds 23,569 located bytes from alternate dimension bodies
+and corrects the earlier handle-count label. The extracted layer has
+14,115,812 bytes outside mapped ranges, of which 7,446,206 are in
+ResolvedFeatures.
+
 ## Display mesh
 
 | check | result |
