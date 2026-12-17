@@ -303,6 +303,10 @@ by ID in the same configuration.
 
 The single `CMgrHdr2` row at code 3800 ends after its fourth CString. There is no row tail or stream trailer in the ten checked files. Use the code-3400 layout for these records. [EXP-450](https://github.com/blussyya/sldprt-research-dump/blob/652c81ab03741e1486f11e3423ae9e73a30b7da9/knowledge/evidence/2026-12-17_v0.5-EXP450.md) also confirms the saved active ID against the first CMgr row on all 1,000 parts in the independent test set.
 
+### Equation sides
+
+A relationship manager counts equations whose saved text starts with a quoted left name. At the side tag, the first u16 count is usually one. In eight code-16000 rows it is zero; these rows instead save the quoted left name and the right text, including its equals sign, as separate Unicode strings. The 14-byte block before the second string and the trailing index are laid out in [EXP-464](https://github.com/blussyya/sldprt-research-dump/blob/15d8006397751513c1759ec1388bd9f4cd489b39/knowledge/evidence/2026-12-17_v0.5-EXP464.md). The count does not tell us whether an expression was active or how it was evaluated.
+
 ### Fonts and dimension styles
 
 Between `moRelMgr_c` and `moEnvFolder_c`, look for a short MFC Unicode string with a
