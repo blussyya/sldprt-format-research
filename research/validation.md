@@ -196,9 +196,13 @@ adds 10,894 bytes of naming-list counts, contexts and ordinals.
 [EXP-328](https://github.com/blussyya/sldprt-research-dump/blob/3dcad9a47062a3206b94a2f86031cabf47480b84/knowledge/evidence/2026-12-17_v0.5-EXP328.md)
 adds 1,115,300 bytes of copied appearances across four archive
 families and refines 315,426 previously grouped bytes.
-There are 25,200,091 extracted bytes outside located ranges,
-including 12,383,813 in ResolvedFeatures, 4,111,907 in
-DisplayLists and 3,286,784 in Config-N. Another 1,658,725 bytes
+[EXP-332](https://github.com/blussyya/sldprt-research-dump/blob/62f0acfc05814cd0c1521d080d9821b86aba3deb/knowledge/evidence/2026-12-17_v0.5-EXP332.md)
+adds 93,747 bytes of external document fields.
+[EXP-334](https://github.com/blussyya/sldprt-research-dump/blob/633936c4b86031f207cb6b6ea88a19f3d7670cef/knowledge/evidence/2026-12-17_v0.5-EXP334.md)
+adds another 612,714 bytes of display-dimension prefixes.
+There are 24,493,630 extracted bytes outside located ranges,
+including 11,727,443 in ResolvedFeatures, 4,111,907 in
+DisplayLists and 3,236,693 in Config-N. Another 1,658,725 bytes
 remain outside the located expanded ranges.
 
 ## Display mesh
