@@ -562,6 +562,15 @@ and B-surface match the obvious reading. Two don't ([EXP-085][exp085]):
 Read the other way, the pcurves on one online part landed up to 499 m (spun) and 35 mm (a 79°
 cone) from their own vertices. Read this way, every end is within 1e-6 mm.
 
+### Intersection edges with one shared vertex
+
+Two FINs can point to the same vertex while their intersection
+curve has a nonzero path. The four checked original examples
+carry H limits. A held-out edge on two cylinders carries T
+limits, both at the vertex, and a saved chart with 20 points.
+The chart endpoints need not reach the vertex. The paired STEP
+splits the native path across several edges. See [EXP-555](https://github.com/blussyya/sldprt-research-dump/blob/76b3a5d702135a86e0a26de116079652c7535fb1/knowledge/evidence/2026-12-17_v0.5-EXP555.md).
+
 ## Native-only STEP holdout
 
 On 1,000 paired SLDPRT and STEP samples, the pinned reader outputs a readable STEP for 987 without using the display streams. In 827 pairs, both shapes are valid with the same nonzero solid count, all box limits agree within 10 nm, and the relative area and volume errors are at most 10⁻⁸ under default OCP integration. The same checks at 1 µm and 10⁻⁴ pass on 965 parts. [EXP-447](https://github.com/blussyya/sldprt-research-dump/blob/b42c967c30a5e1cfa3dea2ec201fca856530abb6/knowledge/evidence/2026-12-17_v0.5-EXP447.md) records the failures and [EXP-449](https://github.com/blussyya/sldprt-research-dump/blob/b42c967c30a5e1cfa3dea2ec201fca856530abb6/knowledge/evidence/2026-12-17_v0.5-EXP449.md) tests the active configuration on the seven ambiguous inputs. The checks do not compare display triangles.
