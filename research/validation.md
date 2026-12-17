@@ -560,6 +560,8 @@ The checked delta histories include 24 earlier states in eight original files an
 
 The expanded history check replays all indexed delta sections in 214 original and 1,000 SLDPRT-Net parts. All 8,575 earlier states pass the pointer and graph checks. This validates the tested transitions, not the geometry of every state against an independent export. [Full history audit](https://github.com/blussyya/sldprt-research-dump/blob/3c65d700c7b438dfcdbb11179612f8717c157953/knowledge/evidence/2026-12-17_v0.5-EXP659.md).
 
+A broader STEP comparison finds 33 earlier states from original files with matches to another part's export. All match the same six-face geometry. Four Net earlier states match their own STEP without a detected change from the current solid; the test finds no separate Net export of an earlier shape. Check the midpoint as well as both endpoints on partial circular trims. Replacing the arc with its complement loses both partial-arc history matches. [Analytic history comparisons](https://github.com/blussyya/sldprt-research-dump/blob/c19cb86cfd0853c98e992c9090f3d4ddc22ba933/knowledge/evidence/2026-12-17_v0.5-EXP660.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
