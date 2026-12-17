@@ -183,6 +183,10 @@ The full-grid check [EXP-443](https://github.com/blussyya/sldprt-research-dump/b
 
 A 6 mm-radius sphere saved at code 9000 also uses the rising diagonal. [EXP-452](https://github.com/blussyya/sldprt-research-dump/blob/652c81ab03741e1486f11e3423ae9e73a30b7da9/knowledge/evidence/2026-12-17_v0.5-EXP452.md) matches all 4,488 of its triangles by chart index and winding. The sample still does not date the switch to the falling rule.
 
+### A spindle torus pole
+
+A single-vertex native trim can collapse at `R + r cos(V) = 0`. In [EXP-457](https://github.com/blussyya/sldprt-research-dump/blob/4997ada39c6787ce753e3619165a4d8bd48ad992/knowledge/evidence/2026-12-17_v0.5-EXP457.md), evaluating that latitude rounds to the displayed pole; rounding the topological vertex does not. The mesh uses 72 copies of the pole with limiting normals taken from the lower local azimuth of each pole triangle. The rim combines 74 positions on the native circle with perpendicular projections from a 72-direction chart onto the 74-direction chords. With the grid sizes measured from display data, the checker matches all 720 triangle triples by chart index and 416 of 433 positions by f32 bits, ignoring signed zero.
+
 [exp074]: https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-09-29_v0.4.9-EXP074.md
 [exp078]: https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-10-04_v0.5-EXP078.md
 [exp105]: https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-11-09_v0.5-EXP105.md
