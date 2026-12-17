@@ -441,6 +441,8 @@ gives the code ranges. After the body read u32 source feature ID, an open
 u32 field and a tagged entity handle. Its u16 selects a slot. The number
 in the textual name is the entity ID stored at that slot.
 
+Some external-reference tails contain the receiving sketch geometry. Relative to the final CString prefix, the checked point layout stores one f64 XYZ triple at −30 bytes, the line layout stores two at −64 and −38, and the arc layout stores start, end and centre at −102, −76 and −38. Select the layout using the observed version-word distance and the receiving entity kind. All 679 checks matched the receiver; 12 named lines or arcs did not match the source. See [the offsets and controls](https://github.com/blussyya/sldprt-research-dump/blob/4d207622fd503bb43e91cd19fecef8b26b6ed9b3/knowledge/evidence/2026-12-17_v0.5-EXP219.md).
+
 ### Ellipse records
 
 In the later list with an attribute marker at byte 12 after the arc run,
@@ -488,7 +490,7 @@ endpoints exactly. [EXP-202](https://github.com/blussyya/sldprt-research-dump/bl
 gives the frame's length checks. Other curves need no such frame.
 
 
-The spline's scalar array can be followed by another copy of its fit points. In the three checked layouts, the u32 array gives local ordinals and the adjacent f64 XY pairs exactly match the points selected by the original fit handles. The ordinal list does not replace the handle list. Other checked tails contain an optional Parasolid frame with a repeated length at its start and six bytes before the next record. See [the fit-point and frame offsets](https://github.com/blussyya/sldprt-research-dump/blob/9de46428be916491e719f4c2c40bb37ea4e645e2/knowledge/evidence/2026-12-17_v0.5-EXP218.md).
+The spline's scalar array can be followed by another copy of its fit points. In the three checked layouts, the u32 array gives local ordinals and the following f64 XY pairs exactly match the points selected by the original fit handles. The ordinal list does not replace the handle list. Other checked tails contain an optional Parasolid frame with a repeated length at its start and six bytes before the next record. See [the fit-point and frame offsets](https://github.com/blussyya/sldprt-research-dump/blob/9de46428be916491e719f4c2c40bb37ea4e645e2/knowledge/evidence/2026-12-17_v0.5-EXP218.md).
 
 ## Default planes
 
