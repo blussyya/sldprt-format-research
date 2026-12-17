@@ -628,6 +628,8 @@ Three original vertex-name packets link three or four earlier indexed features t
 
 Independently checked short placements put 512 earlier multisource receiving points on actual earlier support loops at 1 nm. In the original comparison, the point matches a final vertex but only projects onto the matched earlier support body. Two held-out points have different vertex IDs in two earlier states with the same trim, and combining the sketch's points does not choose one. [Support-loop checks](https://github.com/blussyya/sldprt-research-dump/blob/848462e5aad3995e818dc0b10e858d192785550a/knowledge/evidence/2026-12-17_v0.5-EXP716.md) and [state ambiguity](https://github.com/blussyya/sldprt-research-dump/blob/848462e5aad3995e818dc0b10e858d192785550a/knowledge/evidence/2026-12-17_v0.5-EXP717.md).
 
+Literal ring order or coordinate bits narrow three of 30 scopes with several geometrically matching earlier states. In `c7f9f188`, state 2105 copies the coordinate bits; state 2150 differs in one component by 3.47 × 10⁻¹⁸ m. Neither embedded vertex IDs nor the plane chart distinguish those candidates. The other 27 scopes remain tied. [Order and bit comparisons](https://github.com/blussyya/sldprt-research-dump/blob/3ce43b7fa6c827e1456d0e9c6e3b901152b8f931/knowledge/evidence/2026-12-17_v0.5-EXP718.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
