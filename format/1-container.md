@@ -597,6 +597,8 @@ An [inline character format](https://github.com/blussyya/sldprt-research-dump/bl
 
 The checked [annotation point and attachment declarations](https://github.com/blussyya/sldprt-research-dump/blob/9b52154a79f733f7d544a368a132f94b5eaeb9ff/knowledge/evidence/2026-12-17_v0.5-EXP519.md) lead to three f64 coordinates. The next triplet repeats the first in all checked attachments. In the sampled absolute points it either repeats it or is zero. Neither observation fixes the end of the object.
 
+Outside the counted lists, [display frames](https://github.com/blussyya/sldprt-research-dump/blob/f622e61f3ec5cbbbe627575febc32ffced4ba141/knowledge/evidence/2026-12-17_v0.5-EXP522.md) can be recognized by eight zero bytes at body byte 0 and `ff ff 00 00` at byte 16. Check the views, child handle, CStrings and favourite. Of 4,413 comparable view IDs, 4,293 match their configuration's annotation view table. The signature does not assign the enclosing object's boundary or the display owner.
+
 ### Displayed dimension settings
 
 For the tested `moDisplay*Dim_c` declarations, read the u32 annotation-view count at byte 151
