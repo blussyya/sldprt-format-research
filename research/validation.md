@@ -648,6 +648,8 @@ All 1,004 checked `moICE_c` declarations across 16 save codes open at the indexe
 
 The ICE scope selects one earlier side in 169 of 173 checked parts by matching the side and its four native FIN neighbors. The selected side is opposite the sketch support face. Four saved name sets remain unmatched; their nearest candidate has P2 where the scope stores P4. The following per-body chooser still needs a reader. [EXP-727](https://github.com/blussyya/sldprt-research-dump/blob/1807d861831dc33b9f2f296431a04eaa4806ab8f/knowledge/evidence/2026-12-17_v0.5-EXP727.md).
 
+The ICE node evidence also maps 260 previously unassigned bytes from 20 original class declarations. The original atlas now has 13,343,175 extracted bytes outside mapped ranges, of which 6,689,177 are in ResolvedFeatures. This changes class coverage, not geometry or archive closure. [EXP-728](https://github.com/blussyya/sldprt-research-dump/blob/a5f97bedfc1a44ee2847f405411a119e7dcb700c/knowledge/evidence/2026-12-17_v0.5-EXP728.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
