@@ -595,6 +595,12 @@ rotations (`moView_c`), light directions, colours and feature data ([EXP-085][ex
 five view-only streams were carried over from an older save. For these parts, a mesh has to come
 from triangulating the Parasolid body.
 
+## Older face footers
+
+In two code-7000 files, the face number at the end of the older footer agrees with all 118 native face numbers, matched independently by full boundary edge sets. After the optional arrays, the short footer has the face number at byte 26. In the long case read the u32 following `1, ffffffff, 2` at the end; one such footer contains an appearance block. The analogous code-6000 candidate matches only 466 of 499 unique native owners. Do not use it as a general face number. See [EXP-390](https://github.com/blussyya/sldprt-research-dump/blob/c0e8aa262cf3004c48c32300c71187d5655ca07a/knowledge/evidence/2026-12-17_v0.5-EXP390.md).
+
+Two optional f32 arrays reproduce 2,347 of 3,416 supported vertex positions within 1 µm in one code-6000 part when read directly as native surface parameters. Swapping the two arrays reproduces one. Most blend vertices on that part were not evaluated. This is not a general decoding of the optional arrays or proof that they contain the texture UVs described above. See [EXP-392](https://github.com/blussyya/sldprt-research-dump/blob/c0e8aa262cf3004c48c32300c71187d5655ca07a/knowledge/evidence/2026-12-17_v0.5-EXP392.md).
+
 ## SolidWorks 2011
 
 The 25 SolidWorks 2011 models use the same face record and bounding record. Their geometry was
