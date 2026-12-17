@@ -1202,6 +1202,10 @@ The same version-dependent component widths as
 native topology owner remain open.
 [Offsets and exceptions](https://github.com/blussyya/sldprt-research-dump/blob/2fd1b9e228410dd97db569ebbe4703e3d702e7ec/knowledge/evidence/2026-12-17_v0.5-EXP312.md).
 
+When a wrapped `moVertexRef_c` supplies a point to a sketch on a face, replay the native history for that configuration and compare the full saved support-face trim before assigning the point. Of 109 points on checked face planes, 94 match a native vertex within 1 nm somewhere in that configuration. Seventy-nine give one exact vertex on an earlier, trim-matched support body; the native FACE, LOOP and FIN pointers place 78 on the actual face loops. In the other case the vertex is on the same body and plane but belongs to different faces. A projection-only result does not identify the vertex. [Receiver and incidence checks](https://github.com/blussyya/sldprt-research-dump/blob/ea2517c22395119197a9d3fbb1ed642556f7d413/knowledge/evidence/2026-12-17_v0.5-EXP685.md).
+
+An earlier named feature with a matching archive ID occurs for 75 of those 79 references. All 19 links with a wrapped support face copy the same relative feature ID and saved second as that wrapper, but the independently read feature clock agrees in only four. Twelve share a body and state with a matched earlier feature box. Neither test identifies an archive topology number as a native vertex ID. [Naming joins](https://github.com/blussyya/sldprt-research-dump/blob/ea2517c22395119197a9d3fbb1ed642556f7d413/knowledge/evidence/2026-12-17_v0.5-EXP686.md).
+
 The other two declared wrappers contain a
 `moContextChainComponent_c`, rather than the short
 component tag. Reading its reference chain and external
