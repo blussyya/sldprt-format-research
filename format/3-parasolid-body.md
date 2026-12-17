@@ -143,6 +143,10 @@ The same goes for bodies inside one partition: node_ids are unique within a body
 stream. One online part's solid and its four reference sheets each have an EDGE with node_id 7, and
 keying edges by node_id gave the solid a sheet's line ([EXP-085][exp085]).
 
+Do not use the first partition packet as an exact geometry fingerprint. In the five repeated-packet groups in the original corpus, the packet had no faces and the assembled bodies differed. Ten files with saved display faces agreed with the assembled native face counts and ID multisets. See [EXP-388](https://github.com/blussyya/sldprt-research-dump/blob/8e430a49d9294060cca1dfad538bd50459ee8a6b/knowledge/evidence/2026-12-17_v0.5-EXP388.md).
+
+An exact comparison needs the active edge and vertex data, including trim controls. One code-9000 pair had identical built face and body descriptors, but 99 vertex coordinates and 132 trim control coordinates differed. Its different saved triangles do not establish different tessellation of an identical native body. See [EXP-389](https://github.com/blussyya/sldprt-research-dump/blob/8e430a49d9294060cca1dfad538bd50459ee8a6b/knowledge/evidence/2026-12-17_v0.5-EXP389.md).
+
 ### LocalBodies entries
 
 A `LocalBodies` stream is a `u32le` entry count, then that many entries. All 41 streams (in 40
