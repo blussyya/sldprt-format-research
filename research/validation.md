@@ -183,8 +183,10 @@ adds 28,672 bytes in saved display line records.
 adds 82,711 bytes of component property starts and face wrappers.
 [EXP-306](https://github.com/blussyya/sldprt-research-dump/blob/4929a5faa7c3b956f360dc83292d47da1dd0507a/knowledge/evidence/2026-12-17_v0.5-EXP306.md)
 adds 468,926 bytes of dimension prefixes and favourite-handle regions.
-The latest totals outside located records are 27,753,692 extracted, including
-13,316,545 in ResolvedFeatures, and 1,658,725 expanded.
+[EXP-310](https://github.com/blussyya/sldprt-research-dump/blob/74a93f6fe27261d45ee30e5c9739bb9c3fcd68fe/knowledge/evidence/2026-12-17_v0.5-EXP310.md)
+adds 35,002 bytes of spline prefixes and splits the earlier located prefixes.
+The latest totals outside located records are 27,718,690 extracted, including
+13,281,543 in ResolvedFeatures, and 1,658,725 expanded.
 
 ## Display mesh
 
