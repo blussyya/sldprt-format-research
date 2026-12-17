@@ -568,6 +568,8 @@ A broader STEP comparison finds 33 earlier states from original files with match
 
 The wide history comparisons evaluate 20,431 UV pairs on live native surfaces, with a largest position error of 6.22×10⁻¹² m. All 8,437 later parameter steps agree within 10⁻¹² chart units. Fifty-seven populated blend pairs remain untested. [Wide intersection validation](https://github.com/blussyya/sldprt-research-dump/blob/a5c40c7d2c2be98d62c8a2b5c3a88d345d976efb/knowledge/evidence/2026-12-17_v0.5-EXP663.md).
 
+Of 536 saved sketch-plane frames, 531 match complete analytic trim loops in the same configuration at 1 nm. For 519 frames the match occurs only in history; 12 match a final face. Counting endpoints without the partial-circle midpoint would not distinguish complementary arcs. Choosing the complement loses all 50 matches added by the corrected reader. Five frames and nonanalytic trims remain unverified. [Partial-arc and history checks](https://github.com/blussyya/sldprt-research-dump/blob/5f2ae46c73483259c2dac1c55b23601fc1306543/knowledge/evidence/2026-12-17_v0.5-EXP673.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
