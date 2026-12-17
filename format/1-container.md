@@ -845,6 +845,8 @@ witnesses are byte-identical chain bodies saved at codes
 18000 and 19000.
 [Context-chain checks](https://github.com/blussyya/sldprt-research-dump/blob/8a84b614b3d34d92f65b6091b2280db3cde7ae8a/knowledge/evidence/2026-12-17_v0.5-EXP335.md).
 
+The [silhouette wrapper check](https://github.com/blussyya/sldprt-research-dump/blob/961b42c15795ee140c994b9f7856919498ca6f3c/knowledge/evidence/2026-12-17_v0.5-EXP355.md) reaches the same 38-byte prefix in eight original edge wrappers, three original vertex wrappers and one held-out edge wrapper. Use the versioned component width for the ordinary form. The code-3400 edge and the code-13000 vertex use context chains instead. The shared sentinels do not identify the native silhouette.
+
 ### Textual topology naming trees
 
 A `DisplayLists` CString can contain class names and signed
