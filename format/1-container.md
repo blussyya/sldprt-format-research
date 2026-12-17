@@ -392,9 +392,25 @@ pairs matched `CMgrHdr2` in [EXP-286](https://github.com/blussyya/sldprt-researc
 Read one configuration CString after the list, then the
 schema-0 `su_CStringArray` declaration, a u16 count and its
 CStrings. One open u32 precedes a counted pair list. Both
-lists and the array read in all 435 checked streams. Later
-fixed-width list rows close 403 streams. The later numeric
-fields and the other 32 tails remain open.
+lists and the array read in all 435 checked streams.
+
+### Parallel content lists
+
+After the pairs, read three open u32s, then a u32 count of
+configuration groups. A group has a configuration-name
+CString and a u32 item count. A nonzero count appears twice
+and precedes that many u32 ID and CString rows. A zero count
+has no second word. The next list uses the same group layout
+but stores a u32 value instead of each CString. The ordered
+IDs agree across both lists; none of the 677 name and ID
+pairs identifies the same pair in `KeyWords`.
+
+An open u32 follows. Four counted lists remain, with a
+configuration-name CString and a 4-, 8-, 4- or 4-byte field
+block per row. That walk reaches the exact end of all 435
+checked streams ([EXP-289](https://github.com/blussyya/sldprt-research-dump/blob/e6ca449416b5c9d8ecdc26225071e2fdb9c48743/knowledge/evidence/2026-12-17_v0.5-EXP289.md)).
+The row values and remaining numeric fields have no assigned
+application meaning.
 
 ## Document header logs
 
