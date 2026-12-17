@@ -179,8 +179,10 @@ locates 58,960 bytes in the NSri rows of one feature archive.
 adds 2,542,036 bytes of annotation bitmaps and textual naming trees to DisplayLists.
 [EXP-300](https://github.com/blussyya/sldprt-research-dump/blob/aa2133dd47b2c948147cd475563f6e6ef13b2081/knowledge/evidence/2026-12-17_v0.5-EXP300.md)
 adds 28,672 bytes in saved display line records.
-The latest totals outside located records are 28,305,329 extracted, including
-13,785,511 in ResolvedFeatures, and 1,658,725 expanded.
+[EXP-303](https://github.com/blussyya/sldprt-research-dump/blob/26eb260d5a1e75e6d12605abf0e75abcd2e713d2/knowledge/evidence/2026-12-17_v0.5-EXP303.md)
+adds 82,711 bytes of component property starts and face wrappers.
+The latest totals outside located records are 28,222,618 extracted, including
+13,785,471 in ResolvedFeatures, and 1,658,725 expanded.
 
 ## Display mesh
 
