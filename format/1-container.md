@@ -678,6 +678,8 @@ A second attribute marker allows `04 00 ff ff` where the other segment has four 
 
 Two more reference frames lack the earlier late marker. Offsets from the favourite tag still recover the same placement layout, including both positions on each of those frames. See [EXP-402](https://github.com/blussyya/sldprt-research-dump/blob/fa619ddedfef1c7d684e476f839cb7e9ca96bcd1/knowledge/evidence/2026-12-17_v0.5-EXP402.md).
 
+One code-14000 list has 30 two-entity relations, including two coincident records with a helper array. The two words before `suObArray` are zero here, unlike the equal-tangent form. The array holds a two-f64 helper and one null tag. The larger surrounding point-use words are still unexplained. See [EXP-416](https://github.com/blussyya/sldprt-research-dump/blob/94ebca0b6a85127bdbe3aac75c396e8ef1b168e9/knowledge/evidence/2026-12-17_v0.5-EXP416.md).
+
 ### Origin sketch
 
 The Origin feature's first sketch carries one point, ID 1, with XY zero. After the sketch tag,
