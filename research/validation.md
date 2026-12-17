@@ -276,6 +276,8 @@ The [compressed bounds atlas](https://github.com/blussyya/sldprt-research-dump/b
 
 The [animation atlas](https://github.com/blussyya/sldprt-research-dump/blob/d004a9858d098337ffcb8da15b6610efbd4e1c3a/knowledge/evidence/2026-12-17_v0.5-EXP543.md) locates 52,980 extracted and 4,036 expanded bytes. It covers all original expanded Animator offsets. All families together still have 17,794,454 extracted bytes and 91,345 expanded bytes outside located ranges, with 9,926,882 extracted bytes and 137,668 expanded bytes explicitly unknown.
 
+The [nested animation atlas](https://github.com/blussyya/sldprt-research-dump/blob/6d2b706328dea22d3db4e357ba0a2aa374b7eba9/knowledge/evidence/2026-12-17_v0.5-EXP545.md) locates the remaining 7,040 original extracted Animator bytes. The separate expanded totals do not change. The original corpus has 17,787,414 extracted bytes outside located ranges and 9,932,074 explicitly unknown.
+
 ## Display mesh
 
 | check | result |
