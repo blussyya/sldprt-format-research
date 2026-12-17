@@ -1067,6 +1067,8 @@ and [the branching witness](https://github.com/blussyya/sldprt-research-dump/blo
 
 One code-18000 `moDimText_c` record stores 14 closed contours after its font. At 36 bytes past the font tail, read the u32 contour count, the u32 piece counts per contour, then a u32 kind and a u32 point count per piece in separate arrays. The points are f64 triples with a zero third coordinate in this example. A placement table follows with a triple, contour count and unit direction per placement, stored in separate arrays. The 11 placement counts sum to 14. The [checked layout](https://github.com/blussyya/sldprt-research-dump/blob/1a6ae0b1627a29134143230108d88f87a87904ae/knowledge/evidence/2026-12-17_v0.5-EXP444.md) gives the boundaries and the negative tests on other versions.
 
+Two independent files at codes 10000 and 14000 use the same text outline arrays. All 259 pieces join exactly in their counted contours. [EXP-451](https://github.com/blussyya/sldprt-research-dump/blob/652c81ab03741e1486f11e3423ae9e73a30b7da9/knowledge/evidence/2026-12-17_v0.5-EXP451.md) records three and 19 points as additional sizes for kind 2.
+
 ### Sketch spline placement against native curves
 
 All 27 checked declared sketch splines in two held-out parts
