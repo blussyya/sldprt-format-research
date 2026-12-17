@@ -408,6 +408,8 @@ including 6,997,450 in ResolvedFeatures.
 [EXP-627](https://github.com/blussyya/sldprt-research-dump/blob/444a0e15d8927c67a937a639183fc05c7f73fb4e/knowledge/evidence/2026-12-17_v0.5-EXP627.md) adds 174 extracted bytes in axis plane references. ResolvedFeatures has 6,943,375 bytes outside mapped spans. The original atlas has 13,597,373 extracted bytes outside mapped spans and 12,554,544 explicitly unknown. Expanded counts are unchanged.
 
 [EXP-629](https://github.com/blussyya/sldprt-research-dump/blob/36c3369dd31ad8e5e2a681328f9762b7551739b0/knowledge/evidence/2026-12-17_v0.5-EXP629.md) adds 314 extracted bytes as verified short feature classes and preserves 536 bytes already mapped as plane records. The original atlas has 13,597,059 extracted bytes outside mapped spans; ResolvedFeatures accounts for 6,943,061 of them.
+The atlas through EXP-631 covers the same original 217 parts. Extracted ranges leave 13,583,559 bytes outside mapped fields and 12,559,152 bytes explicitly unknown. Expanded ranges leave 13,994 outside and 179,266 explicitly unknown. Of the extracted bytes outside mapped fields, 6,929,561 are in ResolvedFeatures. [Atlas build and byte counts](https://github.com/blussyya/sldprt-research-dump/blob/f4eca2271ad722d201c00c1c0eeed994ba929a2f/knowledge/evidence/2026-12-17_v0.5-EXP631.md) and [next checks](https://github.com/blussyya/sldprt-research-dump/blob/f4eca2271ad722d201c00c1c0eeed994ba929a2f/knowledge/RESEARCH_HANDOFF.md) are in the research dump.
+
 
 ## Display mesh
 
