@@ -646,6 +646,8 @@ The profile's 285 left-trim keys match the selected contour keys in chooser orde
 
 All 1,004 checked `moICE_c` declarations across 16 save codes open at the indexed extrusion node. The ResolvedFeatures tag identifies the exact node in 950 cases; the independently stored configuration tag identifies the other 54. In the 173 sequential replays the extrusion's sole child points to the preceding typed profile. This checks the node and child, not the extrusion's body scope or end conditions. [EXP-726](https://github.com/blussyya/sldprt-research-dump/blob/48741b33d4c260f4b5bc926cd149d945b2ee1e57/knowledge/evidence/2026-12-17_v0.5-EXP726.md).
 
+The ICE scope selects one earlier side in 169 of 173 checked parts by matching the side and its four native FIN neighbors. The selected side is opposite the sketch support face. Four saved name sets remain unmatched; their nearest candidate has P2 where the scope stores P4. The following per-body chooser still needs a reader. [EXP-727](https://github.com/blussyya/sldprt-research-dump/blob/1807d861831dc33b9f2f296431a04eaa4806ab8f/knowledge/evidence/2026-12-17_v0.5-EXP727.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
