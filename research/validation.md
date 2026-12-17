@@ -389,6 +389,8 @@ including 6,997,450 in ResolvedFeatures.
 
 [EXP-609](https://github.com/blussyya/sldprt-research-dump/blob/ce03a7077cdf302bd3c2f1317ca0b5ae3e31f51f/knowledge/evidence/2026-12-17_v0.5-EXP609.md) locates another 23,467 expanded bytes in repeated legacy display appearances. The original atlas has 35,810 expanded bytes outside mapped spans and 170,348 explicitly unknown inside them.
 
+[EXP-611](https://github.com/blussyya/sldprt-research-dump/blob/4061f3d7ba1a2a4649ca1572d2343785e80de01a/knowledge/evidence/2026-12-17_v0.5-EXP611.md) adds 11,483 expanded bytes between legacy fonts and lights. The original atlas has 24,327 expanded bytes outside mapped spans and 177,083 explicitly unknown inside them.
+
 ## Display mesh
 
 | check | result |
