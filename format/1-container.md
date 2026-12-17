@@ -482,6 +482,14 @@ four bytes per ID. The observed bases are 370 at 4700, 392 at 7000, 396 at 8000â
 checks these offsets against 530 immediate handle declarations. It does not decode the remaining
 display settings.
 
+A displayed sketch-dimension handle stores its parent
+`sgSketch` pointer 12 bytes before its first Unicode
+CString. [EXP-288](https://github.com/blussyya/sldprt-research-dump/blob/f0de946142f1800bfd91b518a1e7031bc537bbee/knowledge/evidence/2026-12-17_v0.5-EXP288.md)
+reports the save codes, handle classes and byte offsets.
+The pointer is a u16 CArchive back-reference in all
+218 checked handles. It does not frame the later sketch
+chain records.
+
 ## Sketch lists
 
 Number the line and arc lists separately from zero. A point's inline handle number can
