@@ -1122,6 +1122,12 @@ plus 5% per side in those 13 cases; the [wider comparison](https://github.com/bl
 found mismatches. Use the stored limits instead of assuming the
 5% rule regenerates them.
 
+A `Default` CString with heading u16 2, u16 4 and u32 1 marks a second
+placement form at code 11000. Its face-plane fields start 167 bytes before
+the CString, or 239 bytes before it when the rotation is stored.
+[EXP-373](https://github.com/blussyya/sldprt-research-dump/blob/eae4b1020e29a2f8dd4b48aa76da0bf8e5fe7cc9/knowledge/evidence/2026-12-17_v0.5-EXP373.md) checks 60 placements
+and does not assign the owning feature.
+
 ## Lightweight plane and axis records
 
 Read `Config-N-LWDATA` as a little-endian stream. A u32 and eleven f64 values precede a
