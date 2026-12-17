@@ -1353,6 +1353,10 @@ When a checked `moSingleFaceRef_w` owns a nearby native frame, the little-endian
 
 All 64 frames in this comparison contain one plane face. Compare the complete trimmed face against native history before assigning its owner. Of the 63 analytic comparisons, 53 match only in earlier states, one only in the final state, one in both and eight in neither. The plane alone, a preceding feature ID and the copied saved second do not substitute for the trim comparison. [Native history and source joins](https://github.com/blussyya/sldprt-research-dump/blob/be560d856ec1a754db6a1312543fa1406c5e38d9/knowledge/evidence/2026-12-17_v0.5-EXP692.md).
 
+### Bounded line-reference wires
+
+The checked `moLineRef_w` references contain a one-edge native wire with the same size convention as the external face frames. Relative to the start of the frame, the f64 length is at −63, the anchor XYZ at −55 and the unit direction XYZ at −31. The point at anchor plus length times direction has the same terminal X as the wire in all 45 checked records. One wire retains a start 0.10 mm behind the saved anchor. The archive line and the sketch-local wire should not be treated as the same coordinate frame. [Wire checks](https://github.com/blussyya/sldprt-research-dump/blob/a3607255b86c670cea61ec0d8629c777eea938df/knowledge/evidence/2026-12-17_v0.5-EXP694.md).
+
 ### Topology reference prefix
 
 A reference does not require a preceding component wrapper. After
