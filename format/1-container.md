@@ -166,6 +166,19 @@ The ones that matter for geometry:
 In a modern file the stream really is called `Contents/DisplayLists`. No modern file has a `__ZLB`
 or `__Zip` suffix on it. Those belong to the older containers.
 
+### Saved display arcs and point arrays
+
+After the style string, words 128 and 2 precede four
+triples of f64s: start, end, axis origin, and unit axis.
+The 235 checked arcs have equal endpoint radii and
+their endpoints lie in the same plane perpendicular to
+the axis. The axis origin can be outside that plane.
+Words 120 and 6 precede a flag, count 3, and three
+non-collinear point triples. Words 48 + 24 × n and 5
+precede a count n and its point list. These are display
+records, not native edge identifiers.
+[Widths and checks](https://github.com/blussyya/sldprt-research-dump/blob/c19d08f0d636ccaf816844c8b502878d79216cdf/knowledge/evidence/2026-12-17_v0.5-EXP313.md).
+
 ### DisplayLists version
 
 The DisplayLists version is in the **name** of a stream that contains `_DL_VERSION_<n>`. Over the
