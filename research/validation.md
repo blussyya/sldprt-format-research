@@ -624,6 +624,8 @@ All 234 later wrapped vertices land on earlier support-loop vertices at 1 nm, wi
 
 A standalone short-vertex layout check finds 679 counted point boundaries without an archive-index adjustment. It reproduces all 234 earlier diagnostic witnesses and checks 68 additional native vertices, including 25 at save code 10000. The preloaded context pointer and other naming counts remain unresolved. [Standalone vertex check](https://github.com/blussyya/sldprt-research-dump/blob/de3dcafe0beff44c5b3dabade642aef707be57d0/knowledge/evidence/2026-12-17_v0.5-EXP713.md).
 
+Three original vertex-name packets link three or four earlier indexed features through 16-, 20- and 24-byte rows. The same layout checks 512 mixed-source packets in the earlier sample. Their IDs do not identify native faces, and their stored seconds generally do not match the source-node clock. The atlas refines 317 generic sketch bytes without changing the outside count. [Naming checks](https://github.com/blussyya/sldprt-research-dump/blob/a905d25e205321ff1e9de820c94650deb47e06f5/knowledge/evidence/2026-12-17_v0.5-EXP714.md) and [atlas refinement](https://github.com/blussyya/sldprt-research-dump/blob/a905d25e205321ff1e9de820c94650deb47e06f5/knowledge/evidence/2026-12-17_v0.5-EXP715.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
