@@ -331,6 +331,11 @@ four ordered faces with the native fin graph. Two further edges have
 unique candidates but no direct lookup. The other four streams do not
 have a complete native ID match.
 
+[EXP-572](https://github.com/blussyya/sldprt-research-dump/blob/254920559ced4d34027951cb2ff25965c9784b67/knowledge/evidence/2026-12-17_v0.5-EXP572.md) recovers all 18 older lookup IDs in one part by
+matching the full incidence graph, without trusting saved node numbers.
+A second part admits 96 complete assignments; only two IDs agree in all
+of them. Do not choose an arbitrary match for the rest.
+
 ## Display mesh
 
 | check | result |
