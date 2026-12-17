@@ -317,6 +317,13 @@ parameter bodies from three corpora. The stored f64 matches PMI bits for
 798 of 2,648 candidate names; reading two bytes early or late matches
 none. This checks the scalar location, not the meaning of each handle.
 
+[EXP-566](https://github.com/blussyya/sldprt-research-dump/blob/d108de07be909c9fbe74137d20da5aef3453dd9c/knowledge/evidence/2026-12-17_v0.5-EXP566.md) predicts all 334 checked word-0 line angles
+from the footer selector and the two sketch lines, within 2.34×10⁻¹⁴
+rad. No shifted slot matches when the shift changes the compared angle.
+[EXP-567](https://github.com/blussyya/sldprt-research-dump/blob/d108de07be909c9fbe74137d20da5aef3453dd9c/knowledge/evidence/2026-12-17_v0.5-EXP567.md) locates 69,957 topology prefixes without
+component wrappers whose first naming row carries an indexed feature ID.
+Of those, 3,753 also match the stored creation second independently.
+
 ## Display mesh
 
 | check | result |
