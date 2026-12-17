@@ -668,6 +668,12 @@ Save codes 10000 through 19000 include sampled 126-byte type-57 records. Read a 
 
 [EXP-397](https://github.com/blussyya/sldprt-research-dump/blob/a040e9f73d48b2541f07092e6c7cd8c72db32498/knowledge/evidence/2026-12-17_v0.5-EXP397.md) adds six lists with a flag or an inline handle class. The u16 at byte 32 selects a form, not the number of stored handles. Form 3 still has two handles in the checked rows. The u16 at byte 34 can be 1; flagged rows need not have reciprocal links. A literal slot-handle declaration lengthens its row without changing subsequent indices.
 
+### Older spatial point lists
+
+In one code-7000 part, a short class tag and a u32 count precede points with three f64 coordinates. The point type is u16 14. Two handle slots extend each row by ten bytes per populated slot. An all-one point number does not by itself make the coordinates zero, and the word before the slots does not count the two stored slots in every row. See [EXP-399](https://github.com/blussyya/sldprt-research-dump/blob/e3765e66fb09fe7e9f86694e984b7382edb40505/knowledge/evidence/2026-12-17_v0.5-EXP399.md).
+
+The code-7000 selector-2 reference dimension placement reads a 3×3 matrix at byte 15 and a three-component shift at byte 87 from the end of the two selector fields. Its local positions store components in the order w, u, v. Apply the matrix to (u, v, w) after subtracting the stored shift. This recovers all 36 first positions on numbered points in two configuration copies of one part. The second position is not always on a unique point. See [EXP-400](https://github.com/blussyya/sldprt-research-dump/blob/e3765e66fb09fe7e9f86694e984b7382edb40505/knowledge/evidence/2026-12-17_v0.5-EXP400.md).
+
 ### Origin sketch
 
 The Origin feature's first sketch carries one point, ID 1, with XY zero. After the sketch tag,
