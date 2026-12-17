@@ -730,6 +730,13 @@ reads 31,848 such strings. The first integer usually matches
 a named feature in `KeyWords`, but later fields and native
 face IDs remain open.
 
+Check root and child IDs separately. All 33,586 root IDs
+matched local `KeyWords`. The 1,862 child IDs with no local
+match sit under derived roots linked by `Features` to an
+external model file. [EXP-298](https://github.com/blussyya/sldprt-research-dump/blob/461ddf5183d95f1e556c9278d6a84a9732070bdb/knowledge/evidence/2026-12-17_v0.5-EXP298.md)
+checks the file links, not the identities of the child
+features in those other files.
+
 ### NSri rows
 
 In one code-18000 feature archive, two runs of 368 `NSri`
