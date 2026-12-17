@@ -626,6 +626,8 @@ A standalone short-vertex layout check finds 679 counted point boundaries withou
 
 Three original vertex-name packets link three or four earlier indexed features through 16-, 20- and 24-byte rows. The same layout checks 512 mixed-source packets in the earlier sample. Their IDs do not identify native faces, and their stored seconds generally do not match the source-node clock. The atlas refines 317 generic sketch bytes without changing the outside count. [Naming checks](https://github.com/blussyya/sldprt-research-dump/blob/a905d25e205321ff1e9de820c94650deb47e06f5/knowledge/evidence/2026-12-17_v0.5-EXP714.md) and [atlas refinement](https://github.com/blussyya/sldprt-research-dump/blob/a905d25e205321ff1e9de820c94650deb47e06f5/knowledge/evidence/2026-12-17_v0.5-EXP715.md).
 
+Independently checked short placements put 512 earlier multisource receiving points on actual earlier support loops at 1 nm. In the original comparison, the point matches a final vertex but only projects onto the matched earlier support body. Two held-out points have different vertex IDs in two earlier states with the same trim, and combining the sketch's points does not choose one. [Support-loop checks](https://github.com/blussyya/sldprt-research-dump/blob/848462e5aad3995e818dc0b10e858d192785550a/knowledge/evidence/2026-12-17_v0.5-EXP716.md) and [state ambiguity](https://github.com/blussyya/sldprt-research-dump/blob/848462e5aad3995e818dc0b10e858d192785550a/knowledge/evidence/2026-12-17_v0.5-EXP717.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
