@@ -1209,6 +1209,15 @@ Neither form supplies native topology numbers.
 [Fixed-width lists](https://github.com/blussyya/sldprt-research-dump/blob/fcb2cbb550aba3a1310d64c4f5ef66cf94c2092f/knowledge/evidence/2026-12-17_v0.5-EXP319.md)
 and [the branching witness](https://github.com/blussyya/sldprt-research-dump/blob/b282bd850f8698a4a6c2e6d0530147c507e05a34/knowledge/evidence/2026-12-17_v0.5-EXP321.md).
 
+Short frames between copied naming links end with a u16 class
+tag and u16 context. In a checked recursive list, read a u32 count
+and its u16 repeat after the last item. A branch has one child
+and a trailing u32; the outer ordinals advance from 1 through the
+count. A leaf takes one u32, or that word followed by i32 −1 and
+u32 zero. Use the enclosing list and the archive-local tag to
+check the width; it cannot be read from the context alone.
+[EXP-562](https://github.com/blussyya/sldprt-research-dump/blob/d3a8cfade0e9904700b7b3a8dbead55cd3113977/knowledge/evidence/2026-12-17_v0.5-EXP562.md) gives the original and held-out checks.
+
 ### Saved text outlines
 
 One code-18000 `moDimText_c` record stores 14 closed contours after its font. At 36 bytes past the font tail, read the u32 contour count, the u32 piece counts per contour, then a u32 kind and a u32 point count per piece in separate arrays. The points are f64 triples with a zero third coordinate in this example. A placement table follows with a triple, contour count and unit direction per placement, stored in separate arrays. The 11 placement counts sum to 14. The [checked layout](https://github.com/blussyya/sldprt-research-dump/blob/1a6ae0b1627a29134143230108d88f87a87904ae/knowledge/evidence/2026-12-17_v0.5-EXP444.md) gives the boundaries and the negative tests on other versions.
