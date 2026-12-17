@@ -147,6 +147,14 @@ adds the counted sketch relation lists. These changes assign 676,712 more extrac
 ResolvedFeatures. There are 33,361,430 extracted bytes outside selected records: 15,910,394
 in ResolvedFeatures. The expanded count that remains outside records is 1,658,725.
 
+[EXP-263](https://github.com/blussyya/sldprt-research-dump/blob/b138c69c8dd8ca6dfd618b0c3917d791ea3223d2/knowledge/evidence/2026-12-17_v0.5-EXP263.md)
+adds 107,671 extracted bytes in single-entity relation lists and three complete variant lists.
+[EXP-267](https://github.com/blussyya/sldprt-research-dump/blob/c49a562fc0fcac65de6f5731c125f5673e873380/knowledge/evidence/2026-12-17_v0.5-EXP267.md)
+adds 1,199,737 more in component and topology-reference prefixes and one counted
+external-edge list. The original atlas now has 32,054,022 extracted bytes outside located
+records, including 14,602,986 in ResolvedFeatures, and 1,658,725 outside located records
+at the expanded layer. Some bytes inside located records still have unknown meanings.
+
 ## Display mesh
 
 | check | result |
