@@ -86,6 +86,14 @@ component tags. The original set has 35,521,626 extracted bytes
 and 1,736,960 expanded bytes outside selected ranges. Of the
 extracted bytes, 16,906,930 are in Config-N-ResolvedFeatures.
 
+[EXP-233](https://github.com/blussyya/sldprt-research-dump/blob/af1c9a55ad500958736dbf2b3bc9e35f4f815a3a/knowledge/evidence/2026-12-17_v0.5-EXP233.md)
+added 3,020 extracted bytes from checked extrusion end specs.
+[EXP-235](https://github.com/blussyya/sldprt-research-dump/blob/264def602d58eff5a488cc41d18a57a49e9889d9/knowledge/evidence/2026-12-17_v0.5-EXP235.md)
+added 499,270 bytes of standard model views. The original set
+leaves 35,019,336 extracted bytes and 1,736,960 expanded bytes
+outside selected ranges. Config-N accounts for 4,151,375 of
+the extracted bytes.
+
 The [style check](https://github.com/blussyya/sldprt-research-dump/blob/c4622285581a539b70093457caf7f3c8b80ba5e8/knowledge/evidence/2026-12-17_v0.5-EXP180.md) counted 19,372 fonts and
 7,081 unit records. In the [sketch lists](../format/1-container.md#sketch-lists),
 all 221 records with an out-of-range endpoint or centre have bit 0 set in the
