@@ -313,8 +313,8 @@ It starts 132 bytes after Block3, right after the bounding record. Read it forwa
 |---|---|
 | 1 | typed array `[8, 100, 2, K]`. Empty except on eight distributor faces (K = 50, 54), kept raw |
 | 2 | `u32`, `1` everywhere in the corpus |
-| 3 | typed array `[12, 100, 2, A]`, empty everywhere in the corpus |
-| 4 | typed array `[12, 100, 2, B]`, empty everywhere in the corpus |
+| 3 | typed array `[12, 100, 2, A]`, empty or first tangent vector per vertex |
+| 4 | typed array `[12, 100, 2, B]`, empty or second tangent vector per vertex |
 | 5 | `u32 scalarFlag`: `0`, or `1` followed by two `[4, 100, 2, V]` float32 arrays with one value per vertex |
 | 6 | `u32 × 3`, zero in 13,533 of 13,533 records that have steps 7–11. [Nonzero ones](#records-with-no-id-or-tag-block) have none of them |
 | 7 | `u32` **face ID**, which is the Parasolid FACE `node_id` |
@@ -325,6 +325,12 @@ It starts 132 bytes after Block3, right after the bounding record. Read it forwa
 
 Don't read the tag at a fixed offset. The arrays in steps 1, 3, 4 and 5 can be empty or not, and
 that moves it.
+
+**Tangent vectors.** When the arrays in steps 3 and 4 are nonempty, each has one float32 triplet
+per vertex. Both triplets lie in the plane perpendicular to the saved normal and are perpendicular
+to each other. Don't assume unit lengths or a fixed sign for their cross product.
+[EXP-245](https://github.com/blussyya/sldprt-research-dump/blob/cc15e1f048cb3b59886d951cc1d45e585489a84d/knowledge/evidence/2026-12-17_v0.5-EXP245.md)
+checks 1,852 triplet pairs on planar and cylindrical faces.
 
 **The edge table.** Its set of IDs equals the face's nonzero Block1 IDs, and also equals the set of
 Parasolid edges around the face. The reference reader refuses a filled-in table that disagrees with
@@ -368,6 +374,12 @@ The cone's second array is the signed axial distance. On the B-surfaces the save
 are approximate, so the error is the gap between a display point and the exact surface point at its
 stored parameters. Both cone and sphere residuals are at float32 rounding.
 
+The larger [EXP-246 check](https://github.com/blussyya/sldprt-research-dump/blob/351c40d2a502e031bfac37a49c14ad14ef8307e5/knowledge/evidence/2026-12-17_v0.5-EXP246.md)
+requires unique face IDs and matching types. All 122 cone faces pass at 1 µm when converting axial
+`v` to the evaluator's slant coordinate. The same array order also passes on some sphere, B-spline,
+swept and offset faces, but none of the 93 joined sheet-metal faces pass at that threshold.
+Swapping, shifting or negating the saved arrays did not pass on any whole face in that test.
+
 Limits:
 
 - Swapping the two arrays gives metres of error only on the cone. On the sphere and the loft the
@@ -375,8 +387,8 @@ Limits:
   there.
 - One closed periodic B-spline (`leva1`) stores u up to 2 on a knot range of [0, 1]. Wrapping by the
   period brings it to 2.4e-8 m.
-- Planes, cylinders, tori, blends and tags 4008 and 4010 were not evaluated. The same arrays occur
-  on tags 4007 to 4010 and on four records with an undecoded tag, but those were counted only.
+- No plane, cylinder, torus, blend or spun face passed the join and evaluator selection. Four
+  earlier records lacked decoded tags. Do not use these arrays as a substitute for the native body.
 - Boundary vertices sit off the surface: 9,250 of 39,529 are over 1e-7 m, up to 6.9e-4 m on a
   swept face (Dekor), against 180 of 42,630 interior vertices. The boundary ones are shared
   vertices that lie on chords ([EXP-105][exp105], [page 4](4-mesh-and-body.md#curved-faces-in-the-online-sample)).
