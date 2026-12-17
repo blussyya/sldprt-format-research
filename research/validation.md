@@ -256,6 +256,14 @@ The coverage updates through [EXP-391](https://github.com/blussyya/sldprt-resear
 
 [EXP-418](https://github.com/blussyya/sldprt-research-dump/blob/94ebca0b6a85127bdbe3aac75c396e8ef1b168e9/knowledge/evidence/2026-12-17_v0.5-EXP418.md) adds 3,270 extracted bytes in coincident relation helpers. The original atlas has 19,484,352 extracted bytes and 187,785 expanded bytes outside located ranges.
 
+The latest original-corpus byte counter covers 217 files and
+20 save codes. Of 178,721,829 extracted bytes, 19,427,078 remain
+outside located ranges and another 9,032,611 have an explicit
+unknown or opaque label. The expanded layer has 187,785 bytes
+outside and 1,084,637 explicitly unknown. These offset scales
+overlap; do not add them together. See [EXP-439](https://github.com/blussyya/sldprt-research-dump/blob/e880a366aaee7fb710647a8ca97acc72f4be6f3b/knowledge/evidence/2026-12-17_v0.5-EXP439.md)
+for counts by save code and the updated offset lookup.
+
 ## Display mesh
 
 | check | result |
