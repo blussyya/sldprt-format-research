@@ -506,6 +506,16 @@ The pointer is a u16 CArchive back-reference in all
 218 checked handles. It does not frame the later sketch
 chain records.
 
+In adjacent `moDisplayDistanceDim_c` rows, the next class tag
+follows 42 bytes at save code 9000 and 50 at code 11000,
+measured from the end of the 374-byte block after the
+favourite object. [EXP-291](https://github.com/blussyya/sldprt-research-dump/blob/460a674feab395ead5a88316999c7a0e0ff80b83/knowledge/evidence/2026-12-17_v0.5-EXP291.md)
+also checks the older profile ending: no bytes after the
+second list, or four zero bytes after the contour chooser,
+before a new extrusion or revolution declaration. This gets
+180 held-out feature streams past the sketch and into the
+following extrusion, where the reader stops again.
+
 ## Sketch lists
 
 Number the line and arc lists separately from zero. A point's inline handle number can
