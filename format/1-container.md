@@ -432,6 +432,19 @@ all descendants. All numbers are little-endian. [EXP-582](https://github.com/blu
 the direct links in 779 tables. The meaning of an edge in the feature model
 is not known.
 
+### Creation lists and custom properties
+
+In the zero-header CMgr `suObList` variant, a u16 zero precedes a u32 count.
+Each 12-byte row stores a u32 feature ID and a Windows FILETIME, high u32
+word first. All words are little-endian. [EXP-584](https://github.com/blussyya/sldprt-research-dump/blob/9bbd1b4d4e4263faa441fb768f27cce3db2eb9a4/knowledge/evidence/2026-12-17_v0.5-EXP584.md) checks the time bytes
+against ResolvedFeatures. Nonzero-header objects use another layout.
+
+In `moCustomPropertyList`, a u32 counts the rows after the class. Each row has
+three Unicode CStrings, two u32 words and a fourth CString. The first three
+strings give the name, type and first value; the fourth is a second value.
+The 12 bytes between rows are unknown. [EXP-585](https://github.com/blussyya/sldprt-research-dump/blob/9bbd1b4d4e4263faa441fb768f27cce3db2eb9a4/knowledge/evidence/2026-12-17_v0.5-EXP585.md) checks the width and
+compares the value strings with the independent OLE property stream.
+
 ## Definition records
 
 `Definition` stores a display transform as an optional 3 × 3 rotation, three translation values and a scale. All 442 checked rotations pass the orthonormality test, and exact 104-byte copies also appear in `DisplayLists`. These transforms do not establish a placement for the native solid.
