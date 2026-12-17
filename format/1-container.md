@@ -585,6 +585,10 @@ and i32 −1 after the tag. [EXP-305](https://github.com/blussyya/sldprt-researc
 checks 1,532 boundaries and describes how to reuse a short tag
 locally. The placement fields before it remain open.
 
+The [angular display check](https://github.com/blussyya/sldprt-research-dump/blob/0e8ed3a409b2bbb72bfc16a8975983ffb6c7571d/knowledge/evidence/2026-12-17_v0.5-EXP346.md) finds a nested `AngleDim_c` at the radial handle width minus 12 bytes after the outer handle tag. A u32 1 leads to `moAngleParameter_c`. For checked save code 9000, read the radian f64 18 bytes after the parameter name. The other checked offsets are 14 at code 4700 and 22 from 10000. A copy of that f64 appears 298 bytes after the four display CStrings in 227 cases.
+
+The [reference dimension handle](https://github.com/blussyya/sldprt-research-dump/blob/0e8ed3a409b2bbb72bfc16a8975983ffb6c7571d/knowledge/evidence/2026-12-17_v0.5-EXP347.md) reaches `moRefDim1E_c` or `moRefDim2E_c` at the same offset. Its selector 1 leads to an RD parameter name; selector 2 begins with two unassigned u32 values.
+
 ## Sketch lists
 
 Number the line and arc lists separately from zero. A point's inline handle number can
