@@ -674,6 +674,10 @@ In one code-7000 part, a short class tag and a u32 count precede points with thr
 
 The code-7000 selector-2 reference dimension placement reads a 3×3 matrix at byte 15 and a three-component shift at byte 87 from the end of the two selector fields. Its local positions store components in the order w, u, v. Apply the matrix to (u, v, w) after subtracting the stored shift. This recovers all 36 first positions on numbered points in two configuration copies of one part. The second position is not always on a unique point. See [EXP-400](https://github.com/blussyya/sldprt-research-dump/blob/e3765e66fb09fe7e9f86694e984b7382edb40505/knowledge/evidence/2026-12-17_v0.5-EXP400.md).
 
+A second attribute marker allows `04 00 ff ff` where the other segment has four all-one bytes before f32 −1. It recovers six further counted arrays in the original set, two in the earlier held-out set, and one in the separate code-7000 teaching set. Keep the original and virtual-point readers for their other forms. See [EXP-406](https://github.com/blussyya/sldprt-research-dump/blob/fa619ddedfef1c7d684e476f839cb7e9ca96bcd1/knowledge/evidence/2026-12-17_v0.5-EXP406.md).
+
+Two more reference frames lack the earlier late marker. Offsets from the favourite tag still recover the same placement layout, including both positions on each of those frames. See [EXP-402](https://github.com/blussyya/sldprt-research-dump/blob/fa619ddedfef1c7d684e476f839cb7e9ca96bcd1/knowledge/evidence/2026-12-17_v0.5-EXP402.md).
+
 ### Origin sketch
 
 The Origin feature's first sketch carries one point, ID 1, with XY zero. After the sketch tag,
