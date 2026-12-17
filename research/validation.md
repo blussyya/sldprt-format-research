@@ -435,6 +435,8 @@ EXP-656 adds ten bytes for five short radius records that point to the fillet's 
 
 EXP-662 adds 1,310 extracted bytes and resolves 1,546 previously unknown bytes from typed surface naming contexts. The extracted atlas leaves 13,567,100 bytes outside, including 6,913,102 in ResolvedFeatures, plus 12,565,278 explicitly unknown. [Surface context atlas audit](https://github.com/blussyya/sldprt-research-dump/blob/1449efaf1ff6bc711db4769acb76f802e218ecc2/knowledge/evidence/2026-12-17_v0.5-EXP662.md).
 
+EXP-669 adds four extracted bytes to an unknown markup-folder field; the tested History widths were already bounded. The extracted atlas leaves 13,567,096 bytes outside, including 6,913,098 in ResolvedFeatures, and 12,565,282 explicitly unknown. The expanded counts are unchanged. [Folder boundary atlas audit](https://github.com/blussyya/sldprt-research-dump/blob/a88a7303ce0e5779542a9e38d6859dc2c68ee4bd/knowledge/evidence/2026-12-17_v0.5-EXP669.md).
+
 ## Display mesh
 
 | check | result |
