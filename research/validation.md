@@ -423,6 +423,8 @@ EXP-643 assigns 348 previously unknown bytes to scope words confirmed against ea
 
 EXP-645 adds 504 extracted bytes from checked closing-folder prefixes. Extracted bytes outside mapped ranges total 13,570,436; another 12,566,824 are marked unknown. ResolvedFeatures accounts for 6,916,438 outside bytes. [Closing-folder audit](https://github.com/blussyya/sldprt-research-dump/blob/cc2cf7b5589351230cce6ef016f66b7aab4a869d/knowledge/evidence/2026-12-17_v0.5-EXP645.md).
 
+EXP-648 adds 1,248 bytes for the measured distance-dimension point triples. Extracted ranges leave 13,569,188 outside, of which 6,915,190 are in ResolvedFeatures. The explicit unknown count stays at 12,566,824. [Dimension point audit](https://github.com/blussyya/sldprt-research-dump/blob/913798647042f964c082b05a84de7584cb31a324/knowledge/evidence/2026-12-17_v0.5-EXP648.md).
+
 ## Display mesh
 
 | check | result |
