@@ -584,6 +584,8 @@ Of 109 wrapped vertex points with a checked face-plane placement, 79 identify on
 
 An earlier held-out file family at codes 9000 through 14000 has 240 checked sketch support faces that match only in native history. All 239 receivers with a checked support land on one vertex within 1 nm on the exact earlier face loops. None match a final vertex. In the 173 with a sequential archive read, the point's first local f64 follows the external-reference CString by 21 bytes at code 9000 or 29 at code 11000. This gives an independent endpoint check for the archive reader. [Held-out checks](https://github.com/blussyya/sldprt-research-dump/blob/a77db39254b1b34c3a4f044b07a03bd12c2d518f/knowledge/evidence/2026-12-17_v0.5-EXP688.md).
 
+The three vertex name rows reproduce all three incident faces in 233 earlier held-out files. The best recipe using the word alone reaches 158. The archive reader independently identifies the source profile for 173 of the points and verifies 173 cap vertex sets and 346 side segments at 1 nm. No face passes when the projected vertices are shifted by 1 µm. [Role fit and controls](https://github.com/blussyya/sldprt-research-dump/blob/0432e197838cd79de6e0804fc17df6619d83d80b/knowledge/evidence/2026-12-17_v0.5-EXP689.md) and [source geometry](https://github.com/blussyya/sldprt-research-dump/blob/0432e197838cd79de6e0804fc17df6619d83d80b/knowledge/evidence/2026-12-17_v0.5-EXP690.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
