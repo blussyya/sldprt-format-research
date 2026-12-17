@@ -565,6 +565,12 @@ gives the frame's length checks. Other curves need no such frame.
 
 The spline's scalar array can be followed by another copy of its fit points. In the three checked layouts, the u32 array gives local ordinals and the following f64 XY pairs exactly match the points selected by the original fit handles. The ordinal list does not replace the handle list. Other checked tails contain an optional Parasolid frame with a repeated length at its start and six bytes before the next record. See [the fit-point and frame offsets](https://github.com/blussyya/sldprt-research-dump/blob/9de46428be916491e719f4c2c40bb37ea4e645e2/knowledge/evidence/2026-12-17_v0.5-EXP218.md).
 
+A declared `cptsSplineList_c` can carry the knot, control-point, parameter and weight arrays
+outside the sketch record that uses the curve. The 2,299-point copy in `15567d51` agrees with two
+later copies to within 7.16 × 10⁻¹⁸ m. Three held-out declarations did not match the endpoints of
+the nearest earlier readable sketch, so use the archive links rather than proximity to find the
+owner ([EXP-254](https://github.com/blussyya/sldprt-research-dump/blob/1da71669358ca7c74ca389a6414a621f7d82e52a/knowledge/evidence/2026-12-17_v0.5-EXP254.md)).
+
 ## Default planes
 
 The default planes occur together, with normals along positive Z, Y and X in that order.
