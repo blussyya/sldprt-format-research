@@ -234,6 +234,8 @@ leading patterns. Those came from arithmetic matches that weren't face records. 
 to records whose following metadata parses, the head is `0, 0, 1` on 13,589 of 13,589
 ([EXP-092][exp092], [EXP-097][exp097]). They are constants in this sample, not face counts.
 
+The [compressed display check](https://github.com/blussyya/sldprt-research-dump/blob/d42250e7328cb3cffcac52eae66adc11df0b5369/knowledge/evidence/2026-12-17_v0.5-EXP340.md) finds these ten f64s on all 1,887 tested faces at save codes 1950 through 7000. In the code-1950 Implode stream, check for two counted arrays between the strip data and the bounds. Most boxes contain the stored vertices within 1 µm, but fewer than half match the exact triangle extrema within that tolerance. Read the saved box instead of reconstructing it from the f32 mesh. Two optional scalar arrays follow some bounding records; each has one f32 value per vertex. Their meaning has not been verified.
+
 ### The tail of the bounding record
 
 In the 132-byte layout, the 40 bytes at +92 to +131 are ([EXP-110][exp110], blind-checked):
