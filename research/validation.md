@@ -302,6 +302,11 @@ saved normal dot product in general. [EXP-554](https://github.com/blussyya/sldpr
 188,742 more original extracted bytes and narrows 481,440 bytes
 previously grouped as display metadata.
 
+[EXP-560](https://github.com/blussyya/sldprt-research-dump/blob/f71e3b2f40051675aac75b4ccda24def47519821/knowledge/evidence/2026-12-17_v0.5-EXP560.md) reads 29 bounded offset-index forms and verifies
+two ordered 282-handle joins in the original code-11000 archive. Shifting
+one row or sorting the fit-spline list fails the order check. [EXP-561](https://github.com/blussyya/sldprt-research-dump/blob/f71e3b2f40051675aac75b4ccda24def47519821/knowledge/evidence/2026-12-17_v0.5-EXP561.md)
+locates 13,020 more original ResolvedFeatures bytes.
+
 ## Display mesh
 
 | check | result |
