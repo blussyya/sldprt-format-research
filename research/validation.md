@@ -65,6 +65,8 @@ outside totals are 40,019,601 extracted bytes and 1,736,960 expanded bytes.
 
 [EXP-212](https://github.com/blussyya/sldprt-research-dump/blob/84d8132b5508d46b67d79c340f493df6578c122f/knowledge/evidence/2026-12-17_v0.5-EXP212.md) assigned 2,353,767 additional extracted bytes to header logs, Definition fields and exact transform copies. The original ledger leaves 37,176,357 extracted bytes and 1,736,960 expanded bytes outside selected ranges. Those numbers exclude unknown fields already inside bounded intervals.
 
+[EXP-213](https://github.com/blussyya/sldprt-research-dump/blob/02ecaa07dfab8e70306a7046774e8853a62c403a/knowledge/evidence/2026-12-17_v0.5-EXP213.md) checked 2,379 ordered sketch chains against saved endpoint slots. The members use each segment's first u32 (the P number), not its second u32 ID. Closure alone does not certify that the contour is suitable for a feature.
+
 The [style check](https://github.com/blussyya/sldprt-research-dump/blob/c4622285581a539b70093457caf7f3c8b80ba5e8/knowledge/evidence/2026-12-17_v0.5-EXP180.md) counted 19,372 fonts and
 7,081 unit records. In the [sketch lists](../format/1-container.md#sketch-lists),
 all 221 records with an out-of-range endpoint or centre have bit 0 set in the
