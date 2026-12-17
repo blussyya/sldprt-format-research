@@ -240,6 +240,8 @@ The [compressed display check](https://github.com/blussyya/sldprt-research-dump/
 
 The [native curve comparison](https://github.com/blussyya/sldprt-research-dump/blob/e735f9b4f4f57d412a55ff8c59066685940e3ee1/knowledge/evidence/2026-12-17_v0.5-EXP526.md) matches 127 of 265 comparable endpoints within 1e-6 chart units on uniquely edge-owned faces. Swapping the arrays gives 14 matches; shifting both arrays one row gives eight. Six code-6000 faces with independently resolved owners reproduce all saved positions within 1 µm under the tested native surface conventions. This does not establish a single chart for every surface.
 
+The [compressed bounds envelope](https://github.com/blussyya/sldprt-research-dump/blob/c5f67a51fb8fce4d934fabfbdbca02f34e374cd3/knowledge/evidence/2026-12-17_v0.5-EXP540.md) has three u32 words before the ten f64s: 0, a flag observed as 0 or 1, then 1. In the legacy long form one more f64 follows the sphere radius. It equals twice the radius on 217 faces and is −1 on 13 code-4400 faces. Before the first typed auxiliary array, a separate 40-byte frame carries u32 value 1 at +4 and +36. The other frame words do not yet identify a native face or plane.
+
 ### The tail of the bounding record
 
 In the 132-byte layout, the 40 bytes at +92 to +131 are ([EXP-110][exp110], blind-checked):
