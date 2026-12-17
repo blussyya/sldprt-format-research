@@ -663,6 +663,8 @@ reusing short class indices across archives. The checked
 boundaries do not assign every short tag a class name.
 [Reverse framing checks](https://github.com/blussyya/sldprt-research-dump/blob/633936c4b86031f207cb6b6ea88a19f3d7670cef/knowledge/evidence/2026-12-17_v0.5-EXP333.md).
 
+After a checked favourite payload, the [post-favourite settings](https://github.com/blussyya/sldprt-research-dump/blob/35f1bcd5a7b6a897c2a38c7398bcefe1b4497d9a/knowledge/evidence/2026-12-17_v0.5-EXP336.md) have nine identity f64 values at offset 70 and fixed-position empty CStrings. Using the next checked display dimension gives ordinary tail widths of 368 to 428 bytes in 2,059 records. Other records have longer or unbounded tails; neither the fixed fields nor the next boundary identifies every object between them.
+
 ### Duplicate dimension values
 
 A sketch can store two values for the same dimension name and handle pair. Read the little-endian u16 word after the handle count. Among 314 pairs with words 1 and 0, the word-0 value agrees with saved sketch geometry in 295 cases, against four for word 1. The word is useful evidence, but does not resolve every dimension. In the checked word-0 circle records, type 3 gives the radius and type 15 gives the diameter. See [the layout and counterexamples](https://github.com/blussyya/sldprt-research-dump/blob/8310dd65585db21ac519260ae5f118afd1bc7ea4/knowledge/evidence/2026-12-17_v0.5-EXP214.md).
