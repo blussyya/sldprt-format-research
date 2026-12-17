@@ -181,6 +181,8 @@ The controlled full sphere and torus saved in SolidWorks 2011 and 2022 give iden
 
 The full-grid check [EXP-443](https://github.com/blussyya/sldprt-research-dump/blob/3e49e17f2114c6ebeca362318db9d1d106c858a4/knowledge/evidence/2026-12-17_v0.5-EXP443.md) recovers all 20,816 triples and their winding when the grid sizes are given: the 2011 diagonal rises in the native chart, and the 2022 diagonal falls. [EXP-446](https://github.com/blussyya/sldprt-research-dump/blob/1a6ae0b1627a29134143230108d88f87a87904ae/knowledge/evidence/2026-12-17_v0.5-EXP446.md) follows both torus strip walks in serialized order. The grid sizes and strip starting rows still come from the saved meshes. Exact grid-index sequences do not imply exact position or normal bits.
 
+A 6 mm-radius sphere saved at code 9000 also uses the rising diagonal. [EXP-452](https://github.com/blussyya/sldprt-research-dump/blob/652c81ab03741e1486f11e3423ae9e73a30b7da9/knowledge/evidence/2026-12-17_v0.5-EXP452.md) matches all 4,488 of its triangles by chart index and winding. The sample still does not date the switch to the falling rule.
+
 [exp074]: https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-09-29_v0.4.9-EXP074.md
 [exp078]: https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-10-04_v0.5-EXP078.md
 [exp105]: https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-11-09_v0.5-EXP105.md
