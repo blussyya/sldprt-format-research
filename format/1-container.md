@@ -497,6 +497,16 @@ an `IdsToShow=` CString starts immediately after those pixels.
 checks that exact boundary at save codes 11000 and 15000.
 The channel order and row orientation remain open.
 
+### Saved display lines
+
+A checked line-style record has a 26-byte prefix and a
+Unicode CString. When the next u32s are 80 and 4, read two
+f64 coordinate triples and one zero byte. The triples give
+the endpoints. A following style header starts exactly there
+in 4,082 checks. [EXP-299](https://github.com/blussyya/sldprt-research-dump/blob/75dae48/knowledge/evidence/2026-12-17_v0.5-EXP299.md)
+checks 4,517 lines, including 15 original rectangles with two
+diagonals. Other geometry tags use different layouts.
+
 ### Displayed dimension settings
 
 For the tested `moDisplay*Dim_c` declarations, read the u32 annotation-view count at byte 151
