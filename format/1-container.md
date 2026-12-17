@@ -488,6 +488,15 @@ The older u32 count takes part of the first value. That fails on five records wi
 gives the owner checks and 18 comparisons against native bounds from the same configuration.
 The list's purpose and the two observed −1 diagonal values remain open.
 
+After an annotation view's `templatewidth=` CString, a
+bitmap can start with three u32s for width, height and row
+stride, then u16 plane and bit counts. The 32 checked headers
+store 80, 60, 320, 1 and 32. Read height times stride bytes;
+an `IdsToShow=` CString starts immediately after those pixels.
+[EXP-295](https://github.com/blussyya/sldprt-research-dump/blob/2228b9290462af004436e7f2cce87e94b95cc261/knowledge/evidence/2026-12-17_v0.5-EXP295.md)
+checks that exact boundary at save codes 11000 and 15000.
+The channel order and row orientation remain open.
+
 ### Displayed dimension settings
 
 For the tested `moDisplay*Dim_c` declarations, read the u32 annotation-view count at byte 151
