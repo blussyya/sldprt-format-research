@@ -982,6 +982,8 @@ A flagged line can carry a null second endpoint (`ffff`). The two slots are foll
 
 The common counted form uses 126-byte rows. Five code-18000 lists use 127 bytes: type 57 is at byte 29, the line or arc handles at 43 and 55, and the three link words at 109, 111 and 113. All 164 rows link back through their predecessor and successor. Read the count and the positions to choose a form. Do not assume every patterned line is an equal-length translation. [EXP-467](https://github.com/blussyya/sldprt-research-dump/blob/cc4089c117923230962e3cc6238190c0b4c36fe3/knowledge/evidence/2026-12-17_v0.5-EXP467.md) gives the geometry checks and controls.
 
+Three code-19000 lists use flagged 131-byte rows. The i32 −1 at byte 107 is additional, and the two link words and own index sit at 113, 115 and 117. All 83 indices are in range, but only four rows have two reciprocal links. Do not use the reciprocal walk from the 127-byte example for these flagged rows ([EXP-481](https://github.com/blussyya/sldprt-research-dump/blob/5e55750b18c257be819c46c8876ddaba4e356484/knowledge/evidence/2026-12-17_v0.5-EXP481.md)).
+
 ### Spline curves
 
 After a spline's endpoint block, skip a u16 and read the archive object tag. A
