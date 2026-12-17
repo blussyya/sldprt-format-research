@@ -171,7 +171,9 @@ are in ResolvedFeatures and 946 are the two nested application payloads.
 adds 148,218 extracted bytes in downstream references and configuration appearances.
 [EXP-287](https://github.com/blussyya/sldprt-research-dump/blob/1068848c33a2c791d49b1d0a86a29059e225c5e2/knowledge/evidence/2026-12-17_v0.5-EXP287.md)
 adds 78,972 in the document content manager and splits previously located external tails.
-The latest totals outside located records are 30,991,755 extracted, including
+[EXP-290](https://github.com/blussyya/sldprt-research-dump/blob/9a43e890e80e1c11cc9afbb5e5134b207558cf77/knowledge/evidence/2026-12-17_v0.5-EXP290.md)
+locates the last 56,758 bytes in the original document content manager streams.
+The latest totals outside located records are 30,934,997 extracted, including
 13,844,471 in ResolvedFeatures, and 1,658,725 expanded.
 
 ## Display mesh
