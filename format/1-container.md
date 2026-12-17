@@ -777,6 +777,19 @@ checks 156 literal face tags and 252 short-tag prefixes.
 One wrapper has a different body. The byte-width check does
 not independently recover all preloaded class names.
 
+### Component appearance fields
+
+A component property can carry its own appearance name,
+packed RGB and texture string. After its four prefix
+doubles, the compact form puts the first CString at
+byte 40. The extended form puts an auxiliary CString at
+byte 124 and stores a duplicated f64 before it. In
+the checked compact rows the appearance RGB always
+equals the original row RGB. In 29 of 162 extended
+rows it differs. The appearance reader does not assign
+the property to a particular native face.
+[Offsets and exceptions](https://github.com/blussyya/sldprt-research-dump/blob/b8a1cf684a4f9f6133ebd466469e707acd8ebd46/knowledge/evidence/2026-12-17_v0.5-EXP317.md).
+
 ### Compact face choosers and component vertex references
 
 A compact two-face chooser reads 154 bytes per entry at
