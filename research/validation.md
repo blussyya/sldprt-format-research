@@ -345,6 +345,12 @@ in the four original DownstreamIdData streams. Of those bytes, 120,391
 remain explicitly unknown. This is stream-boundary coverage, not a
 complete semantic decode of the downstream data.
 
+[EXP-581](https://github.com/blussyya/sldprt-research-dump/blob/f27ea6fce3597a1aa8cff90eaf8331e013fe65e8/knowledge/evidence/2026-12-17_v0.5-EXP581.md) locates 40,472 bytes of copied document and hatch fields.
+[EXP-583](https://github.com/blussyya/sldprt-research-dump/blob/a32ccd34d108305e93b0f9da9c47c8d225820c76/knowledge/evidence/2026-12-17_v0.5-EXP583.md) adds 74,606 bytes in counted atom graphs. The extracted
+layer now has 14,243,113 bytes outside mapped ranges, of which
+720,033 are in CMgr. The expanded layer still has 77,519 bytes
+outside mapped ranges.
+
 ## Display mesh
 
 | check | result |
