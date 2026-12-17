@@ -613,6 +613,10 @@ In 69 checked long feature-folder endings, a short reference after a zero u32 po
 
 The checked older annotation cabinet starts with u16 0 and two f64 values of 1. The guarded short reader verifies another 627 indexed nodes without adding a complete archive. The values' display role is still open. [Cabinet comparison](https://github.com/blussyya/sldprt-research-dump/blob/913798647042f964c082b05a84de7584cb31a324/knowledge/evidence/2026-12-17_v0.5-EXP646.md).
 
+In the checked code-8000 and -9000 History lists, the 18-byte item prefix can be followed directly by a typed `moCompFeature_c`, without a CString. The adjacent feature ID appears in the independent KeyWords index in 1,232 of 1,245 items; the other 13 are original. [Short History item checks](https://github.com/blussyya/sldprt-research-dump/blob/a88a7303ce0e5779542a9e38d6859dc2c68ee4bd/knowledge/evidence/2026-12-17_v0.5-EXP667.md).
+
+Where `moInkMarkupFolder_c` ends with a short word followed immediately by a literal solid-body or equation folder, keep the word separate from that following object. The independent index confirms 94 of 95 checked boundaries. In another guarded code-11000 variant, a short `moDetailCabinet_c` holds six zeros and one nonzero u16 before a literal solid-body folder; 104 of 105 following nodes agree with the index. Neither word resolves as a live object in these reads. Together with the older History form, these variants reach 2,919 more indexed nodes without adding any complete archive. [Markup footer checks](https://github.com/blussyya/sldprt-research-dump/blob/a88a7303ce0e5779542a9e38d6859dc2c68ee4bd/knowledge/evidence/2026-12-17_v0.5-EXP666.md) and [Cabinet footer checks](https://github.com/blussyya/sldprt-research-dump/blob/a88a7303ce0e5779542a9e38d6859dc2c68ee4bd/knowledge/evidence/2026-12-17_v0.5-EXP668.md).
+
 ## Extrusion end specs
 
 The [checked `moEndSpec_c` records](https://github.com/blussyya/sldprt-research-dump/blob/d5defee785057cc21187fc901550e4f461deaf32/knowledge/evidence/2026-12-17_v0.5-EXP232.md)
