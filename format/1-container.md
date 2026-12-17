@@ -390,6 +390,14 @@ folder reads its u16 item count next through 10000, or after four more bytes fro
 gives the folder and default-plane widths tested against the next class declaration. The shared
 ending's words and some folder variants remain unassigned.
 
+The counted History items each carry a reference to a feature. From code 10000 the fixed 18-byte
+item prefix is followed by a CString; the tested strings are empty. Read the feature and preloaded
+component tags, then the component body: 43 bytes through code 10000, 67 at 11000, 75 at 12000,
+79 at 13000–16000 or 83 at 17000–19000. The next u32 is the feature ID. The following u32 rarely
+matches the matching feature node's timestamp, so its meaning is open.
+[EXP-252](https://github.com/blussyya/sldprt-research-dump/blob/24aacb45a293cef299be0f5bd70aa5317da37dd3/knowledge/evidence/2026-12-17_v0.5-EXP252.md)
+checks 3,471 items across 410 lists.
+
 ## Extrusion end specs
 
 The [checked `moEndSpec_c` records](https://github.com/blussyya/sldprt-research-dump/blob/d5defee785057cc21187fc901550e4f461deaf32/knowledge/evidence/2026-12-17_v0.5-EXP232.md)
