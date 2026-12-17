@@ -387,6 +387,8 @@ including 6,997,450 in ResolvedFeatures.
 
 [EXP-607](https://github.com/blussyya/sldprt-research-dump/blob/b8f7e3db5ceb6c97593eb63c86c8fa07808d25ee/knowledge/evidence/2026-12-17_v0.5-EXP607.md) adds 18,242 expanded bytes in legacy display roots. The 217-file original atlas now has 59,277 expanded bytes outside mapped spans and 156,864 explicitly unknown inside those spans. Extracted and physical ranges are unchanged.
 
+[EXP-609](https://github.com/blussyya/sldprt-research-dump/blob/ce03a7077cdf302bd3c2f1317ca0b5ae3e31f51f/knowledge/evidence/2026-12-17_v0.5-EXP609.md) locates another 23,467 expanded bytes in repeated legacy display appearances. The original atlas has 35,810 expanded bytes outside mapped spans and 170,348 explicitly unknown inside them.
+
 ## Display mesh
 
 | check | result |
