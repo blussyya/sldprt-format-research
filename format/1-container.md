@@ -956,12 +956,23 @@ reproduce the original tessellation.
 
 For two code-15000 files, applying the candidate saved
 placement `R(s − offset)` matches the native controls
-in 74 of 82 arrays without fitting. The reversed sign
-and transposed matrix do not match. The remaining eight
+in 74 of 82 arrays without fitting. Adding the offset after rotation or transposing
+the matrix does not match. The remaining eight
 still match the native shape after fitting a placement.
 Copies of the successful placements prevent an
 ownership conclusion from this test alone.
 [Saved placement checks](https://github.com/blussyya/sldprt-research-dump/blob/41e7792b4cb03b684f5abb36ecdf36206929701e/knowledge/evidence/2026-12-17_v0.5-EXP324.md).
+
+The six remaining arrays have two different representations.
+Three closed curves repeat two extra controls, weights and
+knots beyond the active interval. The other three use
+only the zero-to-one interval inside a longer Bézier
+polynomial, as shown by their stored endpoint slots.
+Those two checks give a native geometry match for all
+439 nonempty spline arrays in this sample. They do not
+give a tail rule or active interval for arbitrary splines.
+[Closed curve tails](https://github.com/blussyya/sldprt-research-dump/blob/bca90d6f0d3ae617f32bba4fcef966133cd6fa5a/knowledge/evidence/2026-12-17_v0.5-EXP325.md)
+and [active interval checks](https://github.com/blussyya/sldprt-research-dump/blob/bca90d6f0d3ae617f32bba4fcef966133cd6fa5a/knowledge/evidence/2026-12-17_v0.5-EXP326.md).
 
 ## Default planes
 
