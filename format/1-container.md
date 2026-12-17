@@ -789,6 +789,8 @@ context word. [EXP-604](https://github.com/blussyya/sldprt-research-dump/blob/13
 984 additional naming rows between the two links. Their identities are
 verified against other saved links or feature creation times, not native faces.
 
+In 25 typed records the context slot is a short reference to the enclosing feature's already registered archive object. That feature has not finished reading when the inner naming record uses it. The following `moFR_c` independently names the same feature by ID. Another 1,466 checked slots are null even though a feature reference follows. Do not infer a native face from the context tag. [Typed context checks](https://github.com/blussyya/sldprt-research-dump/blob/1449efaf1ff6bc711db4769acb76f802e218ecc2/knowledge/evidence/2026-12-17_v0.5-EXP661.md).
+
 ### Topology reference release footers
 
 Before some short topology references, the final eight bytes are a u32
