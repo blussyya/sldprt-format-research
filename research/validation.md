@@ -612,6 +612,8 @@ A temporary-axis sketch point lies on a native cylinder axis in 229 of 245 check
 
 The temporary-axis tail release equals the containing feature's last-change release in 162 of 166 checks. Two Net words instead match creation; two are zero. A proposed length formula reaches the terminal CString in only one of 182 marker runs. Do not use it to skip this tail. [Tail checks](https://github.com/blussyya/sldprt-research-dump/blob/20daf1cbe64d95c4eca57078aec82fec6280eecb/knowledge/evidence/2026-12-17_v0.5-EXP703.md).
 
+Twelve checked temporary-axis receivers and their indexed source boxes agree on an earlier native body and state. In three Net parts that restriction leaves one coaxial face where the geometry alone matched several. The source boxes were located by feature interval, not a verified archive-owner link. [Body-state checks](https://github.com/blussyya/sldprt-research-dump/blob/a72983e6fb246de7a4d79f12adaa7ad7d980073d/knowledge/evidence/2026-12-17_v0.5-EXP704.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
