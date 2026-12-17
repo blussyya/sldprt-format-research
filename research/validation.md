@@ -414,6 +414,8 @@ Through EXP-634, 13,573,764 extracted bytes are outside mapped ranges. Another 1
 
 Through-cut direction was also checked on 25 bores from 21 paired controls. The blind-boss direction rule predicts the wrong side of the sketch plane for all 25. [Cut geometry checks](https://github.com/blussyya/sldprt-research-dump/blob/24babfd4880538d6fd24118d8fb6b31c9179c52e/knowledge/evidence/2026-12-17_v0.5-EXP635.md).
 
+EXP-637 assigns 21 formerly unknown bytes to through-cut direction without adding ranges. Extracted bytes marked unknown now total 12,565,212. [Direction byte audit](https://github.com/blussyya/sldprt-research-dump/blob/fd2e18925b61d042e5454d74422326f23fb2d06b/knowledge/evidence/2026-12-17_v0.5-EXP637.md).
+
 
 ## Display mesh
 
