@@ -616,6 +616,8 @@ Twelve checked temporary-axis receivers and their indexed source boxes agree on 
 
 The empty second handle in the circle record leaves one local arc slot. At 1 nm, all 126 original and 222 Net word-0 values match the indexed radius (type 3) or diameter (type 15). Word 1 does not reliably match. The original atlas adds 4,844 extracted bytes with 6,888,383 remaining outside ResolvedFeatures ranges. [Geometry checks](https://github.com/blussyya/sldprt-research-dump/blob/9a0520669c6782b0c146b8f8c4a8070a4d74e636/knowledge/evidence/2026-12-17_v0.5-EXP705.md) and [atlas delta](https://github.com/blussyya/sldprt-research-dump/blob/9a0520669c6782b0c146b8f8c4a8070a4d74e636/knowledge/evidence/2026-12-17_v0.5-EXP706.md).
 
+Long named-parameter intervals contain 321 original and 13,594 Net display tails. The copied nonzero value matches only 2,310 of 5,371 immediately preceding Net parameter scalars, and none of 218 same-name PMI values. Do not read the copy as model geometry. The 275 original tails with independent tag witnesses add 41,800 bytes to the atlas; the owner is unassigned. [Display checks](https://github.com/blussyya/sldprt-research-dump/blob/7ec143f4ad837419834a55716fd92e49191b5352/knowledge/evidence/2026-12-17_v0.5-EXP707.md) and [atlas delta](https://github.com/blussyya/sldprt-research-dump/blob/7ec143f4ad837419834a55716fd92e49191b5352/knowledge/evidence/2026-12-17_v0.5-EXP708.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
