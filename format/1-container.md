@@ -954,6 +954,15 @@ save codes. It does not identify a unique native copy,
 recover the saved placement for each sketch, or
 reproduce the original tessellation.
 
+For two code-15000 files, applying the candidate saved
+placement `R(s − offset)` matches the native controls
+in 74 of 82 arrays without fitting. The reversed sign
+and transposed matrix do not match. The remaining eight
+still match the native shape after fitting a placement.
+Copies of the successful placements prevent an
+ownership conclusion from this test alone.
+[Saved placement checks](https://github.com/blussyya/sldprt-research-dump/blob/41e7792b4cb03b684f5abb36ecdf36206929701e/knowledge/evidence/2026-12-17_v0.5-EXP324.md).
+
 ## Default planes
 
 The default planes occur together, with normals along positive Z, Y and X in that order.
