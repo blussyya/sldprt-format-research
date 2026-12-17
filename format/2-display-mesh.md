@@ -495,6 +495,16 @@ class reference follows. The last row can be followed by a name
 and appearance fields. The row count does not give the number
 of saved mesh bodies; use the separate tessellation body count.
 
+## Saved light lists
+
+The [checked lists](https://github.com/blussyya/sldprt-research-dump/blob/3f773116f41ae3a49f3d111615d3152f6d62adeb/knowledge/evidence/2026-12-17_v0.5-EXP240.md)
+start with a u16 count before `moAmbientLight_c` and end before
+`moVisualProperties_c`. Each light has three f64 light values,
+a color word, four u32 fields and two CStrings after its class
+tag. The directional tails have two lengths in the sample.
+The first 44 bytes and first string have a configuration copy,
+including when a part has no saved display faces.
+
 ## Cosmetic threads
 
 A cosmetic thread gets a record of its own: a closed band around the hole or shaft at about the
