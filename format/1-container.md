@@ -315,6 +315,24 @@ slot 20 bytes after the endpoints start. To check the point list, count referenc
 to each centre slot. Compare with the u16 before the i32 −2 after the two handle
 fields on the point. In `4803f393` the count includes ellipse candidates.
 
+### Spline curves
+
+After a spline's endpoint block, skip a u16 and read the archive object tag. A
+non-null list starts with u16 count and count 12-byte handles. The point slot is
+the second u16 of each handle. Count interior slots as additional point uses;
+the first and last repeat the endpoints. In the ellipse records, count the four
+axis slots following the centre.
+
+At byte 86 after the last handle, read u32 knot count and that many f64 knots.
+Then read u32 control point count and three f64 coordinates per point. Use
+`degree = knotCount − controlPointCount − 1`. Two records have no knots. Leave
+open the bytes between the handles and the knot count.
+
+[EXP-187](https://github.com/blussyya/sldprt-research-dump/blob/c0608e575f9313ea8dc127269d4ffad7fc3657ea/knowledge/evidence/2026-12-17_v0.5-EXP187.md)
+gives the downstream interval fields and lists the six cases where the raw
+curve does not meet its saved point. Do not treat every curve as a confirmed
+match to the sketch points.
+
 ## Default planes
 
 The default planes occur together, with normals along positive Z, Y and X in that order.
