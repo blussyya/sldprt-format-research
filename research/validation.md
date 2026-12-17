@@ -590,9 +590,15 @@ The three vertex name rows reproduce all three incident faces in 233 earlier hel
 
 The one-face check compares 63 analytic trims in their own configuration; 55 match exactly, including 53 whose only matches are in earlier native states. One further snapshot has an untested spline trim. A 1 µm shifted plane matches no complete trim. Fifty-seven references name an independently indexed earlier feature, but six saved seconds agree with the feature clock. [Trim and archive checks](https://github.com/blussyya/sldprt-research-dump/blob/be560d856ec1a754db6a1312543fa1406c5e38d9/knowledge/evidence/2026-12-17_v0.5-EXP692.md).
 
-The added literal declarations and frame words account for 812 original extracted bytes. The atlas now has 13,548,246 extracted bytes outside mapped ranges, including 6,894,248 in ResolvedFeatures, and 12,575,735 extracted bytes with unknown meanings inside mapped ranges. The expanded counts remain 13,994 outside and 179,266 unknown. The layers are nested. [Atlas audit](https://github.com/blussyya/sldprt-research-dump/blob/be560d856ec1a754db6a1312543fa1406c5e38d9/knowledge/evidence/2026-12-17_v0.5-EXP693.md).
+The added literal declarations and frame words account for 812 original extracted bytes. At EXP-693 the atlas has 13,548,246 extracted bytes outside mapped ranges, including 6,894,248 in ResolvedFeatures, and 12,575,735 extracted bytes with unknown meanings inside mapped ranges. The expanded counts remain 13,994 outside and 179,266 unknown. The layers are nested. [Atlas audit](https://github.com/blussyya/sldprt-research-dump/blob/be560d856ec1a754db6a1312543fa1406c5e38d9/knowledge/evidence/2026-12-17_v0.5-EXP693.md).
 
 Of 20 line references with an independently checked receiving-sketch placement, 18 transform both saved endpoints onto the native wire at 1 nm. Two differ in sketch Y. The native wire coordinates match no body edge in the sampled states; the separately saved part-space line matches one earlier native edge exactly. Final edges on the same infinite line have different endpoints. [Projection and edge checks](https://github.com/blussyya/sldprt-research-dump/blob/a3607255b86c670cea61ec0d8629c777eea938df/knowledge/evidence/2026-12-17_v0.5-EXP694.md).
+
+## Cylinder axes and configuration scope
+
+Of 150 original cylinder references from one part, 72 match a native cylinder with the same boundary levels in their own configuration. All 78 without a same-configuration coaxial face match those levels in four or eleven other configurations. Two held-out axes have several coaxial radii, and only one gives a verified analytic axial span. No tested little-endian word at a fixed reference offset identified an exact original native face. [Configuration and ID controls](https://github.com/blussyya/sldprt-research-dump/blob/c50cf941e9da93d00c9330d141a253caf1af77c6/knowledge/evidence/2026-12-17_v0.5-EXP696.md).
+
+The cylinder class map adds 207 extracted bytes. The current original atlas has 13,548,039 extracted bytes outside mapped ranges, 6,894,041 in ResolvedFeatures. Explicitly unknown extracted bytes remain at 12,575,735, and the expanded counts remain unchanged. [Atlas audit](https://github.com/blussyya/sldprt-research-dump/blob/c50cf941e9da93d00c9330d141a253caf1af77c6/knowledge/evidence/2026-12-17_v0.5-EXP697.md).
 
 ## Exact volume
 
