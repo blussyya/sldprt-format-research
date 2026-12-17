@@ -505,6 +505,12 @@ by class-name CStrings. The trailing u32 can repeat the count or be zero.
 [EXP-377](https://github.com/blussyya/sldprt-research-dump/blob/d6e3854eb8782f8849d7b813e88526b1479f1e1f/knowledge/evidence/2026-12-17_v0.5-EXP377.md) checks the index boundaries
 without treating the numbers as native topology IDs.
 
+### CAMWorks object metadata
+
+Two base-class tags, `0x8004` and `0x8005`, and a zero word precede four UTF-16 CStrings. The third and fourth are empty or date-shaped. A u32 selector, u32 zero and u16 precede the fifth string. The sixth follows the words 0, −1 and a u16 zero. The fifth string often repeats the second, and the sixth sometimes repeats the declaring class name. Neither the selector nor the u16 establishes the kind of object.
+
+[EXP-489](https://github.com/blussyya/sldprt-research-dump/blob/b7b0600e417e59ab70843ba20a3997fa832ab0a5/knowledge/evidence/2026-12-17_v0.5-EXP489.md) records the prefixes across three sets. For records without a checked declaration, it requires the copied string but leaves the class unresolved.
+
 ## Named feature-node fields
 
 The [feature-node version and time checks](https://github.com/blussyya/sldprt-research-dump/blob/41025bbe7b2111c0cf84ffd11402d0c48462e6de/knowledge/evidence/2026-12-17_v0.5-EXP203.md)
