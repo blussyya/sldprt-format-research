@@ -181,8 +181,10 @@ adds 2,542,036 bytes of annotation bitmaps and textual naming trees to DisplayLi
 adds 28,672 bytes in saved display line records.
 [EXP-303](https://github.com/blussyya/sldprt-research-dump/blob/26eb260d5a1e75e6d12605abf0e75abcd2e713d2/knowledge/evidence/2026-12-17_v0.5-EXP303.md)
 adds 82,711 bytes of component property starts and face wrappers.
-The latest totals outside located records are 28,222,618 extracted, including
-13,785,471 in ResolvedFeatures, and 1,658,725 expanded.
+[EXP-306](https://github.com/blussyya/sldprt-research-dump/blob/4929a5faa7c3b956f360dc83292d47da1dd0507a/knowledge/evidence/2026-12-17_v0.5-EXP306.md)
+adds 468,926 bytes of dimension prefixes and favourite-handle regions.
+The latest totals outside located records are 27,753,692 extracted, including
+13,316,545 in ResolvedFeatures, and 1,658,725 expanded.
 
 ## Display mesh
 
