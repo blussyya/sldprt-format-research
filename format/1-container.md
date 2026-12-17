@@ -542,6 +542,24 @@ in the textual name is the entity ID stored at that slot.
 
 Some external-reference tails contain the receiving sketch geometry. Relative to the final CString prefix, the checked point layout stores one f64 XYZ triple at −30 bytes, the line layout stores two at −64 and −38, and the arc layout stores start, end and centre at −102, −76 and −38. Select the layout using the observed version-word distance and the receiving entity kind. All 679 checks matched the receiver; 12 named lines or arcs did not match the source. See [the offsets and controls](https://github.com/blussyya/sldprt-research-dump/blob/4d207622fd503bb43e91cd19fecef8b26b6ed9b3/knowledge/evidence/2026-12-17_v0.5-EXP219.md).
 
+### Topology references
+
+A face, edge or vertex reference can follow a versioned component body, a
+one-byte field and its class tag. In the checked 38-byte prefix, two f64
+10¹⁰⁰ values start at byte 20, followed by a zero u16. The u32 at byte 16
+did not match any candidate native topology ID when it was nonzero in 352
+comparisons. [EXP-264](https://github.com/blussyya/sldprt-research-dump/blob/0ab14b90d6f3bcf7ff8c9c9a201217abd3b9efca/knowledge/evidence/2026-12-17_v0.5-EXP264.md)
+checks declarations. [EXP-266](https://github.com/blussyya/sldprt-research-dump/blob/29b6689ef17488959acfe732a69025dff5290edf/knowledge/evidence/2026-12-17_v0.5-EXP266.md)
+found 32,575 short-tag cases with the same component boundary. Same-stream
+declared wrappers identify the target role in 6,259 cases.
+
+One code-11000 offset sketch has a u16 count of 282 external-edge objects.
+The boundary check walks all of them. Each edge prefix is followed by four
+20-byte naming rows whose feature IDs and whole seconds match two named
+feature nodes. See [EXP-265](https://github.com/blussyya/sldprt-research-dump/blob/3ea7f52331300a5fb4648149eedb15d2548fce9d/knowledge/evidence/2026-12-17_v0.5-EXP265.md).
+The count agrees with the offset handles, but no one-to-one mapping to
+those handles or to native edges has been established.
+
 ### Ellipse records
 
 In the later list with an attribute marker at byte 12 after the arc run,
