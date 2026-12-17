@@ -564,6 +564,8 @@ The expanded history check replays all indexed delta sections in 214 original an
 
 A broader STEP comparison finds 33 earlier states from original files with matches to another part's export. All match the same six-face geometry. Four Net earlier states match their own STEP without a detected change from the current solid; the test finds no separate Net export of an earlier shape. Check the midpoint as well as both endpoints on partial circular trims. Replacing the arc with its complement loses both partial-arc history matches. [Analytic history comparisons](https://github.com/blussyya/sldprt-research-dump/blob/c19cb86cfd0853c98e992c9090f3d4ddc22ba933/knowledge/evidence/2026-12-17_v0.5-EXP660.md).
 
+The wide history comparisons evaluate 20,431 UV pairs on live native surfaces, with a largest position error of 6.22×10⁻¹² m. All 8,437 later parameter steps agree within 10⁻¹² chart units. Fifty-seven populated blend pairs remain untested. [Wide intersection validation](https://github.com/blussyya/sldprt-research-dump/blob/a5c40c7d2c2be98d62c8a2b5c3a88d345d976efb/knowledge/evidence/2026-12-17_v0.5-EXP663.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
