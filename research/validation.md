@@ -75,6 +75,11 @@ outside totals are 40,019,601 extracted bytes and 1,736,960 expanded bytes.
 
 [EXP-223](https://github.com/blussyya/sldprt-research-dump/blob/66ecf33eb3ca4ef68c92a4589bca7fa0defd22e3/knowledge/evidence/2026-12-17_v0.5-EXP223.md) assigned 300,536 previously open extracted bytes to embedded headers and equation strings. The original set leaves 35,781,405 extracted bytes and 1,736,960 expanded bytes outside selected ranges, including 4,708,726 extracted bytes in `Config-N`.
 
+[EXP-227](https://github.com/blussyya/sldprt-research-dump/blob/caadaebb1771e1f3ad02f1053898261acfc93012/knowledge/evidence/2026-12-17_v0.5-EXP227.md)
+assigned 159,257 more extracted bytes to embedded sketch arrays and
+plane placements. The original set has 35,622,148 extracted bytes
+and 1,736,960 expanded bytes outside the selected ranges.
+
 The [style check](https://github.com/blussyya/sldprt-research-dump/blob/c4622285581a539b70093457caf7f3c8b80ba5e8/knowledge/evidence/2026-12-17_v0.5-EXP180.md) counted 19,372 fonts and
 7,081 unit records. In the [sketch lists](../format/1-container.md#sketch-lists),
 all 221 records with an out-of-range endpoint or centre have bit 0 set in the
