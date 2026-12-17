@@ -688,6 +688,17 @@ checks 641 prefixes. Three files have two counted groups with sequential
 ordinals; a fourth has more matching prefixes than its group words predict.
 The ordinals do not give native Parasolid IDs.
 
+In the checked short form of `moPerBodyChooserData_c`, two
+face entries follow a u16 count. After each face tag and
+38-byte topology prefix, read a 24-byte row and four 20-byte
+rows. The shorter form omits the first row's last four zero
+bytes. The next field follows 10 zero bytes at code 9000 and
+14 at code 11000. The two entries name the same feature and
+share four later ordinals in different order in all 209
+matches ([EXP-294](https://github.com/blussyya/sldprt-research-dump/blob/f1861b2667a032e0cf7d9cf4cd3f2e3b894a5ade/knowledge/evidence/2026-12-17_v0.5-EXP294.md)).
+Other declaration bodies use different layouts; the ordinal
+is not a proven native topology ID.
+
 ### NSri rows
 
 In one code-18000 feature archive, two runs of 368 `NSri`
