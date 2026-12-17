@@ -546,6 +546,18 @@ before a new extrusion or revolution declaration. This gets
 180 held-out feature streams past the sketch and into the
 following extrusion, where the reader stops again.
 
+A short display-and-handle tag pair can recur with different
+leading settings bytes in the same archive. Require both tags,
+the checked widths and four Unicode CStrings. [EXP-304](https://github.com/blussyya/sldprt-research-dump/blob/675e4ec87c825438a4b8557664a736754e650900/knowledge/evidence/2026-12-17_v0.5-EXP304.md)
+uses that check to locate 160 additional prefixes.
+
+The favourite tag usually starts 310 bytes after the fourth
+CString. A second checked shape uses 282 bytes. The literal
+`moFavoriteHandle_c` and the short-tag form both store u32 0
+and i32 −1 after the tag. [EXP-305](https://github.com/blussyya/sldprt-research-dump/blob/39fcaba2bea59d21638832ca2d3f9da90549bbf3/knowledge/evidence/2026-12-17_v0.5-EXP305.md)
+checks 1,532 boundaries and describes how to reuse a short tag
+locally. The placement fields before it remain open.
+
 ## Sketch lists
 
 Number the line and arc lists separately from zero. A point's inline handle number can
