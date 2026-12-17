@@ -913,6 +913,24 @@ the full saved interval; one cuts it short by about 52 nm.
 A basis-curve match alone does not give the trimmed edge or
 a unique archive owner.
 
+### Copied feature links and counted naming lists
+
+An archive may repeat a 12-byte link from one of its
+topology prefixes: short tag, document slot, feature ID
+and stored second. Of 252,675 checked copies, 7,761
+have the current feature node's exact second. A copied
+second need not equal the current node's second.
+[Copy checks](https://github.com/blussyya/sldprt-research-dump/blob/beadb54a792a03ad6c83756483011e461f9ca334/knowledge/evidence/2026-12-17_v0.5-EXP318.md).
+
+One counted list starts with a 16-byte head and uses
+20-byte repeat items with consecutive u32 ordinals.
+A branching form instead reads child objects, producing
+40-, 48-, and 60-byte rows in the checked 159-item
+witness. The class tag numbers are archive-local.
+Neither form supplies native topology numbers.
+[Fixed-width lists](https://github.com/blussyya/sldprt-research-dump/blob/fcb2cbb550aba3a1310d64c4f5ef66cf94c2092f/knowledge/evidence/2026-12-17_v0.5-EXP319.md)
+and [the branching witness](https://github.com/blussyya/sldprt-research-dump/blob/b282bd850f8698a4a6c2e6d0530147c507e05a34/knowledge/evidence/2026-12-17_v0.5-EXP321.md).
+
 ### Sketch spline placement against native curves
 
 All 27 checked declared sketch splines in two held-out parts
