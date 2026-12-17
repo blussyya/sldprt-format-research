@@ -219,6 +219,8 @@ The [atlas lookup](https://github.com/blussyya/sldprt-research-dump/blob/961b42c
 
 [EXP-360](https://github.com/blussyya/sldprt-research-dump/blob/fe82edf05820a59ad1ca5b93ca3cb0897a0314ad/knowledge/evidence/2026-12-17_v0.5-EXP360.md) locates 63,088 more extracted reference-display bytes. It leaves 21,622,622 extracted bytes and 263,797 expanded bytes outside assigned ranges.
 
+[EXP-363](https://github.com/blussyya/sldprt-research-dump/blob/62e030b72e11f475a70c076a9dcacf0f8f18bb1a/knowledge/evidence/2026-12-17_v0.5-EXP363.md) locates 622,176 more bytes from naming links and their checked topology prefixes. [EXP-365](https://github.com/blussyya/sldprt-research-dump/blob/73dff184bf3858d4568d91b8784076580ea01a47/knowledge/evidence/2026-12-17_v0.5-EXP365.md) adds 139,602 bytes from CMgr conversion tables. The extracted ledger leaves 20,860,844 bytes outside assigned ranges.
+
 ## Display mesh
 
 | check | result |
