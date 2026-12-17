@@ -1357,6 +1357,12 @@ All 64 frames in this comparison contain one plane face. Compare the complete tr
 
 The checked `moLineRef_w` references contain a one-edge native wire with the same size convention as the external face frames. Relative to the start of the frame, the f64 length is at −63, the anchor XYZ at −55 and the unit direction XYZ at −31. The point at anchor plus length times direction has the same terminal X as the wire in all 45 checked records. One wire retains a start 0.10 mm behind the saved anchor. The archive line and the sketch-local wire should not be treated as the same coordinate frame. [Wire checks](https://github.com/blussyya/sldprt-research-dump/blob/a3607255b86c670cea61ec0d8629c777eea938df/knowledge/evidence/2026-12-17_v0.5-EXP694.md).
 
+### Cylinder reference component tags
+
+The 445 checked literal `moCylinderRef_w` objects contain a face component, then an ordinary versioned component body. A nested literal `moCompFace_c` declaration replaces the short tag in five Net samples. It adds 16 bytes without changing the component body width. A zero byte and a short topology tag precede the 38-byte prefix. Three Net prefixes pass this layout but have no supported first naming row. [Release and tag checks](https://github.com/blussyya/sldprt-research-dump/blob/c50cf941e9da93d00c9330d141a253caf1af77c6/knowledge/evidence/2026-12-17_v0.5-EXP695.md).
+
+A cylinder reference can retain a valid geometric axis when no coaxial support exists in the active configuration. In the original multi-configuration part, 72 references give one radius and the same axial boundary levels in their own configuration. The remaining 78 match several other configurations. A coincident axis or saved feature ID does not authorize substituting one of those bodies. [Configuration comparison](https://github.com/blussyya/sldprt-research-dump/blob/c50cf941e9da93d00c9330d141a253caf1af77c6/knowledge/evidence/2026-12-17_v0.5-EXP696.md).
+
 ### Topology reference prefix
 
 A reference does not require a preceding component wrapper. After
