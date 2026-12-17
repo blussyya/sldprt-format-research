@@ -205,6 +205,8 @@ including 11,727,443 in ResolvedFeatures, 4,111,907 in
 DisplayLists and 3,236,693 in Config-N. Another 1,658,725 bytes
 remain outside the located expanded ranges.
 
+[EXP-338](https://github.com/blussyya/sldprt-research-dump/blob/35f1bcd5a7b6a897c2a38c7398bcefe1b4497d9a/knowledge/evidence/2026-12-17_v0.5-EXP338.md) adds the dimension tails and nested reference spans. Apply the deltas listed in the [save-code audit](https://github.com/blussyya/sldprt-research-dump/blob/9e76e9a6fc406ce88312796e0f9e7bf3a696c96e/knowledge/evidence/2026-12-17_v0.5-EXP339.md) in order, then apply [EXP-341](https://github.com/blussyya/sldprt-research-dump/blob/d42250e7328cb3cffcac52eae66adc11df0b5369/knowledge/evidence/2026-12-17_v0.5-EXP341.md) for the compressed display ranges. The maps leave 23,998,532 extracted bytes and 263,797 expanded bytes outside assigned ranges. The audit also counts at least 7,952,560 extracted bytes inside ranges already labelled as unknown. All 20 sampled codes still have extracted gaps.
+
 ## Display mesh
 
 | check | result |
