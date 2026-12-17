@@ -108,6 +108,14 @@ double-precision native anchors this gives all 5,713 positions, 5,698
 bit-exact and the other 15 within 5.7 × 10^−14 m. The coarse step is
 still calibrated from saved anchors. See [EXP-435](https://github.com/blussyya/sldprt-research-dump/blob/731299875f532858ef23a73304a20748cd250c08/knowledge/evidence/2026-12-17_v0.5-EXP435.md).
 
+A single post-hoc step in each coarse calibration interval reproduces
+the three regular position sets together. Evaluating the trim endpoints
+on the native B-spline surface gives all 6,400 long anchors exactly,
+as well as 5,713 subdivisions and 3,197 interior positions. The
+transverse end rows are not included. This is a coherence check on
+the two faces, not evidence that the exact step can be read from a
+meshless part. See [EXP-437](https://github.com/blussyya/sldprt-research-dump/blob/4c3453552e71d6bc191e51c6a92d896029e45ded/knowledge/evidence/2026-12-17_v0.5-EXP437.md).
+
 Two successive grid indices usually bound a cell between one side rail
 and the interior row. The saved triangles match exactly one local
 pattern in all 6,380 complete cells checked, accounting for 18,464 of
