@@ -365,6 +365,16 @@ needs the copy or another boundary check.
 
 The counted `moLineStyle_c` table gives a key, localized label and signed f64 pattern values per row. The following `uiLineFontMgr_c` table assigns a style to each use key. Each document with both tables had one `DUMMYTHREAD` style absent from the local patterns. See [the transform and line-table layout](https://github.com/blussyya/sldprt-research-dump/blob/2fca21b06f83301ee5b5429f1d6c6792ba072268/knowledge/evidence/2026-12-17_v0.5-EXP211.md).
 
+## Document content manager strings
+
+A checked `SwDocContentMgrInfo` layout starts with `moBCModeInfo_c`,
+two empty Unicode CStrings and a u32 between them. The
+[15-string walk](https://github.com/blussyya/sldprt-research-dump/blob/52c0d8bce3f0ba8dab146ea82e7a97bc71bd389e/knowledge/evidence/2026-12-17_v0.5-EXP283.md)
+reaches the end in 394 streams. Eleven fields repeat the same
+configuration name; the named feature fields can be checked
+against KeyWords. Forty-one streams have other layouts, so an
+ordinary single-configuration end does not describe every file.
+
 ## Document header logs
 
 `Header2` and the active `Config-N-ModelHeader` share the counted feature-log prefix in all 246 checked pairs. Only 205 of those pairs match through the end of the stream. Use the flagged configuration row to identify the active ID rather than requiring a whole-header match.
