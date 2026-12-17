@@ -211,6 +211,8 @@ remain outside the located expanded ranges.
 
 [EXP-348](https://github.com/blussyya/sldprt-research-dump/blob/0e8ed3a409b2bbb72bfc16a8975983ffb6c7571d/knowledge/evidence/2026-12-17_v0.5-EXP348.md) locates 15,653 further extracted bytes in angular and reference dimension records. It leaves 21,844,073 extracted bytes outside assigned ranges.
 
+[EXP-351](https://github.com/blussyya/sldprt-research-dump/blob/1f52dee694b3c47247a13a4c49812d9b5a69e226/knowledge/evidence/2026-12-17_v0.5-EXP351.md) leaves 21,698,759 extracted bytes outside assigned ranges. Its [reverse angular check](https://github.com/blussyya/sldprt-research-dump/blob/1f52dee694b3c47247a13a4c49812d9b5a69e226/knowledge/evidence/2026-12-17_v0.5-EXP349.md) locates 249 further original and 1,755 held-out frames from the copied value. It does not resolve the short class indices.
+
 ## Display mesh
 
 | check | result |
