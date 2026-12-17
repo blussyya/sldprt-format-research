@@ -270,6 +270,8 @@ The [component-field atlas](https://github.com/blussyya/sldprt-research-dump/blo
 
 The [reopened sketch atlas](https://github.com/blussyya/sldprt-research-dump/blob/9dd5c6f0b21257dacb78ef8e47cd9b90a4588a04/knowledge/evidence/2026-12-17_v0.5-EXP536.md) adds 84,469 extracted bytes in counted display frames and type-43 angle lists. It leaves 17,908,111 extracted bytes outside located ranges, including 9,417,440 in ResolvedFeatures, and 9,869,028 explicitly unknown. Expanded offsets are unchanged.
 
+The [inline tolerance atlas](https://github.com/blussyya/sldprt-research-dump/blob/d57c46d2b7f3c3dd98e7862e1e0f4a8cccab3866/knowledge/evidence/2026-12-17_v0.5-EXP539.md) adds 60,677 extracted bytes. The original corpus has 17,847,434 extracted bytes outside located ranges, including 9,356,763 in ResolvedFeatures, and 9,908,001 explicitly unknown. The expanded totals do not change.
+
 ## Display mesh
 
 | check | result |
