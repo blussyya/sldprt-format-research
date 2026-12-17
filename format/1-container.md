@@ -381,6 +381,15 @@ The [child-list variants](https://github.com/blussyya/sldprt-research-dump/blob/
 give the transition and short-node count positions. For an escaped reference,
 read u16 `7fff` and a u32 below `80000000`. An inline object is a separate case.
 
+### Feature folder endings
+
+After the named node's terminal u16 `2`, the shared ending occupies 4 bytes through sampled save
+code 9000, 8 at 10000, and 12 from 11000. Read the class-specific fields after that. The History
+folder reads its u16 item count next through 10000, or after four more bytes from 11000.
+[EXP-250](https://github.com/blussyya/sldprt-research-dump/blob/950559db0b69925e7a546a3dac1e4dff3a12c32a/knowledge/evidence/2026-12-17_v0.5-EXP250.md)
+gives the folder and default-plane widths tested against the next class declaration. The shared
+ending's words and some folder variants remain unassigned.
+
 ## Extrusion end specs
 
 The [checked `moEndSpec_c` records](https://github.com/blussyya/sldprt-research-dump/blob/d5defee785057cc21187fc901550e4f461deaf32/knowledge/evidence/2026-12-17_v0.5-EXP232.md)
