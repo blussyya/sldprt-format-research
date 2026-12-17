@@ -500,6 +500,10 @@ more than 50 µm off, lie within 1 µm of it (most under 1 nm), past edges in u 
 polynomial on misses by up to 0.3 mm. Corners, and rational surfaces past their edge, haven't
 been seen.
 
+### Signed torus charts
+
+A native TORUS can have a negative major radius. To invert a point, take its nonnegative radial distance ρ, axial distance h and azimuth a in the saved frame. Test both `(a, atan2(h, ρ − R))` and `(a + π, atan2(h, −ρ − R))` against the forward surface. On the axis, the point does not choose U. [EXP-455](https://github.com/blussyya/sldprt-research-dump/blob/9bfef401bfd7374e4fe8c291c20fc0e8f9730e0f/knowledge/evidence/2026-12-17_v0.5-EXP455.md) verifies both branches on samples from the saved surface definitions, but does not use this rule to repair a STEP output.
+
 ### Faces and loops with no edges
 
 Two kinds of face have boundaries that are easy to trip over:
