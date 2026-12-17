@@ -611,6 +611,12 @@ Four f64 values at byte 9 after the last vector give two pairs of limits. Earlie
 called the three f64 values at byte 56 the rectangle centre. In `678a73af` the limits are
 asymmetric, so the centre differs. Call this vector C and use the correction below.
 
+[EXP-253](https://github.com/blussyya/sldprt-research-dump/blob/06378156a6432d71990877198643e19daa402d5b/knowledge/evidence/2026-12-17_v0.5-EXP253.md)
+checks these default plane lengths and geometry against a separate held-out set. It finds 66 more
+asymmetric rectangles where C alone misses the center. The formula in the lightweight records
+section below matches those centers. The matrix comparison to LWDATA uses the stored order,
+unlike the transpose required by the embedded database.
+
 ### Sketch placements on planes
 
 A sketch can carry a separate placement inside Config-N-ResolvedFeatures.
