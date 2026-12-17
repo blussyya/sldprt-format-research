@@ -971,6 +971,8 @@ The [silhouette wrapper check](https://github.com/blussyya/sldprt-research-dump/
 
 The [component body check](https://github.com/blussyya/sldprt-research-dump/blob/95332867202da4833cfd074cffc948300b24afea/knowledge/evidence/2026-12-17_v0.5-EXP527.md) found a u16 value 2 at the body start, sixteen FF bytes at +43 in long bodies, and a little-endian u32 release code at +79 in the 83-byte form. Don't require the final code to equal the file version: five records in one code-18000 stream store 19000. A positive u32 at +15 can refer to a ghost body. The [native attribute check](https://github.com/blussyya/sldprt-research-dump/blob/95332867202da4833cfd074cffc948300b24afea/knowledge/evidence/2026-12-17_v0.5-EXP528.md) matches 109 of 138 comparable values to `GHOST_REF_BODY_ID_2001` in the same configuration. A missing match is inconclusive; the field's zero form and other reference scopes are not established.
 
+The [cross-stream check](https://github.com/blussyya/sldprt-research-dump/blob/9dd5c6f0b21257dacb78ef8e47cd9b90a4588a04/knowledge/evidence/2026-12-17_v0.5-EXP535.md) finds the five outlying component codes in the paired Config-N ghost header too. Most 83-byte components still agree with the file code, not the paired header. Read the component word in place.
+
 ### Textual topology naming trees
 
 A `DisplayLists` CString can contain class names and signed
@@ -1030,9 +1032,13 @@ Three code-19000 lists use flagged 131-byte rows. The i32 −1 at byte 107 is ad
 
 The [extended dimension walk](https://github.com/blussyya/sldprt-research-dump/blob/c7d413e92a7595218bac3fa6a122162377bf1552/knowledge/evidence/2026-12-17_v0.5-EXP530.md) reads two u16 words in place of typed handles for types 16 and 47. The words start at type offset +14 before code 10000 and +12 from code 10000 onward. For the other checked forms, the u16 at type offset +4 can be 3 with only two serialized handles. Don't use that word as a handle count. In the [geometry check](https://github.com/blussyya/sldprt-research-dump/blob/c7d413e92a7595218bac3fa6a122162377bf1552/knowledge/evidence/2026-12-17_v0.5-EXP532.md), 191 of 201 comparable type-47 relations match a stored offset within 1 nm. The same test does not establish a distance rule for type 16.
 
+After the newly closed relation groups, the [display reader](https://github.com/blussyya/sldprt-research-dump/blob/9dd5c6f0b21257dacb78ef8e47cd9b90a4588a04/knowledge/evidence/2026-12-17_v0.5-EXP533.md) reaches all 412 nonempty counted lists. Where a longer search finds two candidate frames in code 4700 or 5000, use the immediate class tag at the checked short footer width: 302 or 341 bytes for code 4700; 304 or 343 for code 5000.
+
 ### Literal angle rows
 
 The class `sgValG3Dim` can introduce a counted list of type-43 angles. Count the angle f64 from the end of the literal class name: offset 18 at code 9000 and 22 in the later checked saves. The type word follows 29, 31 or 32 bytes after that f64. Three 12-byte handles follow, even in the form with selector 2. All 19 rows close across eight save codes. A few angles agree with adjacent sketch coordinates, but no handle slot or raw point ID matched consistently. See [EXP-483](https://github.com/blussyya/sldprt-research-dump/blob/dc2e7e1456d5231c2949fe5396aa82aadf94a35a/knowledge/evidence/2026-12-17_v0.5-EXP483.md).
+
+One u16 follows the three type-43 handles in the eight [newly closed full sketch walks](https://github.com/blussyya/sldprt-research-dump/blob/9dd5c6f0b21257dacb78ef8e47cd9b90a4588a04/knowledge/evidence/2026-12-17_v0.5-EXP534.md). Treat the next byte after that u16 as the next dimension or count. Reading a fourth tail byte pair gives no matching end. The angle vertex remains unresolved.
 
 ### Spline curves
 
