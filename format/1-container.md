@@ -339,6 +339,17 @@ inline handles or centre count from this record.
 [EXP-192](https://github.com/blussyya/sldprt-research-dump/blob/a5a72f1b1484db2ea51e1172700cfb412425bf15/knowledge/evidence/2026-12-17_v0.5-EXP192.md)
 gives the geometry checks and the rejected candidate paths.
 
+### Point relations
+
+For the short tail in which 38 zero bytes follow the last arc, read relation
+lists after those zeros. The two counts are u16, before the one- and two-handle
+lists. The relation type starts at byte 26, 28 or 29 of each record in
+[EXP-193](https://github.com/blussyya/sldprt-research-dump/blob/1886f0d2124de0ffb81a04ba39099be92255e45e/knowledge/evidence/2026-12-17_v0.5-EXP193.md).
+Read a u16 value 2 after the type, then the handles. Types 3/5 set horizontal
+and vertical point-pair relations. They matched all 517 checked pairs within
+the stated tolerance and none after swapping axes. This check does not cover
+the tail with nonempty dimension lists.
+
 ### External object tags
 
 The non-null object starts with four archive tags in the checked records. The
