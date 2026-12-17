@@ -129,6 +129,12 @@ Of 3,189 GUID strings in XT fields, 3,045 have exact matches in both VisualState
 ResolvedFeatures. Changing the last digit gave no match. The [owner check](https://github.com/blussyya/sldprt-research-dump/blob/4a8d9bdba424615052306457df0711aceeaede22/knowledge/evidence/2026-12-17_v0.5-EXP178.md)
 uses only the native sections and the two archives. It doesn't test a tessellation.
 
+[EXP-251](https://github.com/blussyya/sldprt-research-dump/blob/6c0512980fce1e1d27aced1f53b6fe20d8861ab4/knowledge/evidence/2026-12-17_v0.5-EXP251.md)
+adds 111,554 extracted bytes in ResolvedFeatures and splits existing display metadata by array.
+There are 34,243,392 extracted and 1,658,725 expanded bytes outside selected records.
+The ResolvedFeatures gaps account for 16,792,356 of the extracted bytes. These counts leave out
+fields whose boundaries are known but whose values are not understood.
+
 ## Display mesh
 
 | check | result |
