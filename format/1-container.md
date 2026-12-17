@@ -1395,6 +1395,8 @@ The first matches a name in most streams, but seven original roots disagree.
 [EXP-374](https://github.com/blussyya/sldprt-research-dump/blob/eae4b1020e29a2f8dd4b48aa76da0bf8e5fe7cc9/knowledge/evidence/2026-12-17_v0.5-EXP374.md) does not assign a
 general name-ID meaning to that word.
 
+The [display-state component checks](https://github.com/blussyya/sldprt-research-dump/blob/a87387ab22a6f02521151ff6433520e81c62cf61/knowledge/evidence/2026-12-17_v0.5-EXP546.md) find a versioned component body after five u32 words of 1, 1, 6, 1, 0 and a `moCompFeature_c` tag. Later records can reuse a short tag with the same inner body shape. Two u32 words follow the body before 1, 1, 2. The first matches a known file-wide feature ID on 9,680 of 10,629 checked reused rows. The second is not a universal creation time. These links do not resolve a unique configuration or the remaining appearance data.
+
 ## Animation archives
 
 The [animation layout](https://github.com/blussyya/sldprt-research-dump/blob/d004a9858d098337ffcb8da15b6610efbd4e1c3a/knowledge/evidence/2026-12-17_v0.5-EXP542.md) starts with its own release code, a `moAnimationManager_c` declaration and a `moAnimKeyData_c` record. Read the first Unicode study name and the optional GUID-shaped and empty CStrings. Common type-6 streams end with a copy of that name. Type 2 has shorter forms. The release word can differ from the file save code; it does not select a universal payload width. The checked 1,376 complete bounds leave some flags and nested objects uninterpreted.
