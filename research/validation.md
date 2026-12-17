@@ -44,6 +44,12 @@ shows how to look up one file by SHA-256. The [totals](https://github.com/blussy
 leave 43,349,500 of 178,721,829 extracted bytes outside the selected records. Every
 sampled save code has gaps. Even a labelled record can have unknown fields.
 
+[EXP-194](https://github.com/blussyya/sldprt-research-dump/blob/0c2b763b86991903e8b0c8af78673cd659cbecbf/knowledge/evidence/2026-12-17_v0.5-EXP194.md)
+adds the tested display prefixes, manager rows and sketch ranges without changing the
+physical map. Apply its offset delta after EXP-186. It leaves 40,822,323 extracted bytes
+and 1,753,967 expanded bytes outside the selected records. Those layers count different
+representations of the data; do not add their totals.
+
 The [style check](https://github.com/blussyya/sldprt-research-dump/blob/c4622285581a539b70093457caf7f3c8b80ba5e8/knowledge/evidence/2026-12-17_v0.5-EXP180.md) counted 19,372 fonts and
 7,081 unit records. In the [sketch lists](../format/1-container.md#sketch-lists),
 all 221 records with an out-of-range endpoint or centre have bit 0 set in the
