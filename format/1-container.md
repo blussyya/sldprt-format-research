@@ -1395,6 +1395,10 @@ The first matches a name in most streams, but seven original roots disagree.
 [EXP-374](https://github.com/blussyya/sldprt-research-dump/blob/eae4b1020e29a2f8dd4b48aa76da0bf8e5fe7cc9/knowledge/evidence/2026-12-17_v0.5-EXP374.md) does not assign a
 general name-ID meaning to that word.
 
+## Animation archives
+
+The [animation layout](https://github.com/blussyya/sldprt-research-dump/blob/d004a9858d098337ffcb8da15b6610efbd4e1c3a/knowledge/evidence/2026-12-17_v0.5-EXP542.md) starts with its own release code, a `moAnimationManager_c` declaration and a `moAnimKeyData_c` record. Read the first Unicode study name and the optional GUID-shaped and empty CStrings. Common type-6 streams end with a copy of that name. Type 2 has shorter forms. The release word can differ from the file save code; it does not select a universal payload width. The checked 1,376 complete bounds leave some flags and nested objects uninterpreted.
+
 ## Preview images
 
 `Preview` starts with a little-endian u32 size that excludes the size word itself.
