@@ -746,6 +746,14 @@ either candidate indicator position. In the tested line-angle records,
 the third footer word is the included-angle or supplement selector.
 The handle targets are not established for all other dimensions.
 
+### Transitions to copied naming links
+
+A direct topology name can be followed by a separately verified naming
+copy. The last four bytes before that copy are a u16 class tag and u16
+context word. [EXP-604](https://github.com/blussyya/sldprt-research-dump/blob/13c956d2a3111f40b179b3208f69c85f614067a3/knowledge/evidence/2026-12-17_v0.5-EXP604.md) checks 107,858 transitions and finds
+984 additional naming rows between the two links. Their identities are
+verified against other saved links or feature creation times, not native faces.
+
 ### Topology reference release footers
 
 Before some short topology references, the final eight bytes are a u32
