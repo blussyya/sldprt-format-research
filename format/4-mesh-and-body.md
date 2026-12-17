@@ -116,6 +116,12 @@ transverse end rows are not included. This is a coherence check on
 the two faces, not evidence that the exact step can be read from a
 meshless part. See [EXP-437](https://github.com/blussyya/sldprt-research-dump/blob/4c3453552e71d6bc191e51c6a92d896029e45ded/knowledge/evidence/2026-12-17_v0.5-EXP437.md).
 
+At the two far planar trims, 14 of 15 native chart vertices are
+stored exactly. All 20 grid subdivisions are within 0.37 nm of a
+chord between neighbouring non-grid positions. Their full
+generation rule is separate from the cylindrical side rule.
+See [EXP-438](https://github.com/blussyya/sldprt-research-dump/blob/e880a366aaee7fb710647a8ca97acc72f4be6f3b/knowledge/evidence/2026-12-17_v0.5-EXP438.md).
+
 Two successive grid indices usually bound a cell between one side rail
 and the interior row. The saved triangles match exactly one local
 pattern in all 6,380 complete cells checked, accounting for 18,464 of
