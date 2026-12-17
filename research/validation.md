@@ -256,7 +256,7 @@ The coverage updates through [EXP-391](https://github.com/blussyya/sldprt-resear
 
 [EXP-418](https://github.com/blussyya/sldprt-research-dump/blob/94ebca0b6a85127bdbe3aac75c396e8ef1b168e9/knowledge/evidence/2026-12-17_v0.5-EXP418.md) adds 3,270 extracted bytes in coincident relation helpers. The original atlas has 19,484,352 extracted bytes and 187,785 expanded bytes outside located ranges.
 
-The [original byte atlas](https://github.com/blussyya/sldprt-research-dump/blob/6fbb64fb7cc69d702ad53df5ff37008ad3698db4/knowledge/evidence/2026-12-17_v0.5-EXP470.md) covers 217 files and 20 save codes. Of 178,721,829 extracted bytes, 19,327,702 are outside located ranges and 9,056,987 have an explicit unknown label. In the expanded layer, 187,785 bytes are outside located ranges and 1,084,637 explicitly unknown. Do not add bytes across layers. These counts exclude the 1,000-part independent sample.
+The [original byte atlas](https://github.com/blussyya/sldprt-research-dump/blob/50f2ac069f8c2c447b5fea098716cd9adbf47dbb/knowledge/evidence/2026-12-17_v0.5-EXP477.md) covers 217 files and 20 save codes. Of 178,721,829 extracted bytes, 19,302,625 are outside located ranges and 9,076,433 have an explicit unknown label. In the expanded layer, 187,785 bytes are outside located ranges and 1,084,637 explicitly unknown. Do not add bytes across layers. These counts exclude the 1,000-part independent sample.
 
 ## Display mesh
 
