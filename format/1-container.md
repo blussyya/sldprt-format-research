@@ -652,6 +652,8 @@ In a separate SLDPRT-Net check, 43 bores from 28 features agree across ten save 
 
 Two distance placement triples project onto the two STEP cap planes in 105 paired parts. Relative to the end of the saved length parameter, they start at bytes 21 and 45 through save code 9000, or 23 and 47 from 10000 in the checked cases. The triples are little-endian f64 values in metres. A held-out follow-up accounts for the five failures. A literal tolerance tag and its 107-byte body move the modern points to 152 and 176. In three verified reversed blind cases, the pair runs from the sketch plane to the negative cap. [Tolerance and direction checks](https://github.com/blussyya/sldprt-research-dump/blob/f3e0e1bc375b890eccbc0ca27791d0a7da3eb6bd/knowledge/evidence/2026-12-17_v0.5-EXP649.md). The projection does not identify positions on the trimmed face. [Cap point comparisons](https://github.com/blussyya/sldprt-research-dump/blob/913798647042f964c082b05a84de7584cb31a324/knowledge/evidence/2026-12-17_v0.5-EXP647.md).
 
+A later point pair starts 262 bytes after the first cap point in four original and twenty held-out parts. The two points are translated by the same nonzero vector perpendicular to the extrusion axis. They project onto the same two independent STEP cap planes within 1 nm. The next 48 bytes store those points in reverse order, bit for bit. This does not identify the dimension glyph anchor or a trimmed rim point. [Translated point pairs](https://github.com/blussyya/sldprt-research-dump/blob/8fdecf17dc1fdc0e154e77d86dc8b68a639f9ff9/knowledge/evidence/2026-12-17_v0.5-EXP650.md).
+
 ### Feature bounds
 
 A `moBBoxCenterData_c` record starts with u32 1, three little-endian f64 center coordinates in
