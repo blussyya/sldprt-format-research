@@ -351,6 +351,14 @@ measures these boundaries and checks the CMgr copy byte for byte.
 Several configurations can share the same payload, and the display-state
 payload can differ. Do not use it to select the active configuration.
 
+A later configuration's short property tag is 8 bytes after its node ID
+through save code 9000, or 12 bytes from code 10000. The `CMgr` body
+ends before a marker whose first three u32s are 0 or 1, zero, and 101.
+[EXP-281](https://github.com/blussyya/sldprt-research-dump/blob/a830a739318948ea27d6e3c8d8d339bed10efb55/knowledge/evidence/2026-12-17_v0.5-EXP281.md)
+locates 565 records, with the same boundary found independently in
+473 same-configuration body copies. A file with two candidate markers
+needs the copy or another boundary check.
+
 ## Definition records
 
 `Definition` stores a display transform as an optional 3 × 3 rotation, three translation values and a scale. All 442 checked rotations pass the orthonormality test, and exact 104-byte copies also appear in `DisplayLists`. These transforms do not establish a placement for the native solid.
