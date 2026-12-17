@@ -231,6 +231,14 @@ minus the size word in front: same GUID, same chunks, same eight zeros at the en
 several; the 2013 head_back and head_face parts need them joined ([EXP-084][exp084]). The reference
 reader rejects any other frame and checks each chunk's inflated length.
 
+## Embedded third-party compound files
+
+In the 61 checked `ThirdPtySTGStore` streams, the first little-endian
+u32 gives the length of an OLE file beginning at byte four. Read the
+directory and allocation chains within that file. Of the 61 wrappers,
+five contain any application streams. The [nested sector check](https://github.com/blussyya/sldprt-research-dump/blob/647af780cdb1265d2795416c7d07af3a9848550b/knowledge/evidence/2026-12-17_v0.5-EXP276.md)
+maps the wrapper and sectors, not the application fields.
+
 ## Configuration blocks
 
 In `Config-N`, the `moPart_c` declaration takes 14 bytes. At sampled save codes from
