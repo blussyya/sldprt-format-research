@@ -807,6 +807,8 @@ than the earlier counts. Read its own two counts and IDs separately.
 
 A new-class declaration can end immediately before a checked feature name and ID. The fields are the u16 tag 0xffff, u16 schema, u16 byte count and ASCII class name. All matched declarations in these three part sets use schema 1. KeyWords independently indexes `moICE_c` as `Extrusion` in 814 literal occurrences. A later short class tag instead needs the current archive's class table. [Cross-version checks](https://github.com/blussyya/sldprt-research-dump/blob/106c212852bccca2be68407f0671ed8e4fd96139/knowledge/evidence/2026-12-17_v0.5-EXP624.md).
 
+A short tag is checked against the class table of the archive that contains it. The reader verifies it only when the object and its node were read, and the node starts at the indexed offset with the same feature ID. This confirms 814 short class tags across the three part sets. Tags after the reader stops are not assigned. [Reader and checks](https://github.com/blussyya/sldprt-research-dump/blob/36c3369dd31ad8e5e2a681328f9762b7551739b0/knowledge/evidence/2026-12-17_v0.5-EXP628.md).
+
 ## Sketch lists
 
 Number the line and arc lists separately from zero. A point's inline handle number can
