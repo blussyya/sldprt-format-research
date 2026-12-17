@@ -837,6 +837,15 @@ later copies to within 7.16 × 10⁻¹⁸ m. Three held-out declarations did not
 the nearest earlier readable sketch, so use the archive links rather than proximity to find the
 owner ([EXP-254](https://github.com/blussyya/sldprt-research-dump/blob/1da71669358ca7c74ca389a6414a621f7d82e52a/knowledge/evidence/2026-12-17_v0.5-EXP254.md)).
 
+All four held-out declared lists match native basis curves
+in control points and expanded knots, even though three do
+not have a matching sketch-point ownership check.
+[EXP-307](https://github.com/blussyya/sldprt-research-dump/blob/a01adf71b6704a3304e40b6817ad485924336385/knowledge/evidence/2026-12-17_v0.5-EXP307.md)
+finds ten native records for those curves. Nine trims cover
+the full saved interval; one cuts it short by about 52 nm.
+A basis-curve match alone does not give the trimmed edge or
+a unique archive owner.
+
 ## Default planes
 
 The default planes occur together, with normals along positive Z, Y and X in that order.
