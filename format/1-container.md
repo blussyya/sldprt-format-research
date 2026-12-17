@@ -375,6 +375,17 @@ first declaration is `sgExtEnt_c`; the second is `moSketchExtRef_w` or
 the end is a Unicode CString. The [span test](https://github.com/blussyya/sldprt-research-dump/blob/93ef8f9e2a2fb196597ac6e543b527bffa913f72/knowledge/evidence/2026-12-17_v0.5-EXP188.md)
 does not establish the size of the body between those fields.
 
+### Ellipse records
+
+In the later list with an attribute marker at byte 12 after the arc run,
+read the count at byte −2. The first record starts at byte 4. Its external
+reference tag lies 35 bytes into the marker fields. Read the variable object
+before the fixed tail; do not advance by a fixed 104-byte stride. The 12-byte
+ellipse block immediately follows the shared segment fields. Its first five
+u16s select the centre, two axes and the opposite axis points in the same
+order. The [boundary and geometry checks](https://github.com/blussyya/sldprt-research-dump/blob/7d18430f0e8c9b5f12099c5cc2b6afed27d45e9a/knowledge/evidence/2026-12-17_v0.5-EXP197.md)
+include eight objects with non-null external references.
+
 ### Spline curves
 
 After a spline's endpoint block, skip a u16 and read the archive object tag. A
