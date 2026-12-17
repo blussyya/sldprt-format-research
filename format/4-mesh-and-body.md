@@ -93,6 +93,22 @@ parameter pairs on the row match bit for bit; 3,191 coordinate triples
 are exact and the other six differ by at most 0.24 nm. This is not a
 general sampling rule or a triangle result. See [EXP-427](https://github.com/blussyya/sldprt-research-dump/blob/0443573266c39bedbc36a78a09374a74ff56d209/knowledge/evidence/2026-12-17_v0.5-EXP427.md).
 
+The saved positions are shared exactly across the joined boundary labels.
+Where the adjacent face is a cylinder, the subdivisions also lie
+19.48 to 34.15 µm off that cylinder. A phase-zero grid of 24 directions
+in the native cylinder frame, projected onto the coarse chords in the
+radial plane, predicts all 5,713 inserted positions within 7.7 nm;
+153 are exact in float32. This count of directions is established for
+the two cylinders in the checked part, not for other parts. See
+[EXP-428](https://github.com/blussyya/sldprt-research-dump/blob/49c52715420910cd4bfa43ca8c38828cc87d0bc3/knowledge/evidence/2026-12-17_v0.5-EXP428.md) and [EXP-433](https://github.com/blussyya/sldprt-research-dump/blob/132114bb3812032b4bb773986b2078e96bf10d29/knowledge/evidence/2026-12-17_v0.5-EXP433.md).
+
+Two successive grid indices usually bound a cell between one side rail
+and the interior row. The saved triangles match exactly one local
+pattern in all 6,380 complete cells checked, accounting for 18,464 of
+18,558 triangles. That test classifies the saved connectivity rather
+than predicting the switch in each cell or its strip order.
+See [EXP-429](https://github.com/blussyya/sldprt-research-dump/blob/49c52715420910cd4bfa43ca8c38828cc87d0bc3/knowledge/evidence/2026-12-17_v0.5-EXP429.md).
+
 ### Curved faces in the online sample
 
 On cylinder and cone faces, the display vertices that sit off the surface are boundary vertices.
