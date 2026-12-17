@@ -1,9 +1,9 @@
 # 2. The display mesh (DisplayLists)
 
-`Contents/DisplayLists` (modern) and `DisplayLists__ZLB` (SolidWorks 2011) hold the triangle mesh
-SolidWorks drew the part with. There's one record per B-rep face, followed by a record describing
-that face's surface. Both containers and every DisplayLists version seen so far (3800–19000,
-[page 1](1-container.md#displaylists-version)) use the same per-face grammar.
+`Contents/DisplayLists` and the expanded legacy `DisplayLists__ZLB` and
+`DisplayLists__Zip` streams hold SolidWorks' saved tessellation. A face record
+can have a surface record after its triangle strips. The saved face list need
+not match the active native body.
 
 All integers are little-endian `u32`. Coordinates are `float32` in **metres**, and surface
 parameters are `float64`. The reference reader is [`display.js`][display.js].
@@ -34,6 +34,21 @@ Every array in the record starts with a 16-byte header `[stride, kind, 2, count]
 
 The third word is always `2`. "Kind" and "stride" are just names for what was measured. They
 aren't a claim about SolidWorks' own type system.
+
+## Archive counts
+
+The two u32 values just before the strip-length array are the triangle count
+and strip count. Start 8 bytes before the array in the short layout and 40
+bytes before it in the long layout. Three last-save codes contain the long
+layout, and two of those codes also contain the short layout.
+
+The first face has a `uoTempFaceTessData_c` declaration just before those
+counts. Later faces use the corresponding u16 class tag. The body count is the
+u16 before the first `uoTempBodyTessData_c` declaration, and the first body's
+face count follows the declaration. At later body starts, read the body tag
+and u16 face count in the four bytes before that body's first face tag.
+[EXP-190](https://github.com/blussyya/sldprt-research-dump/blob/87b810775b97e95babb5796849782eff4975f9f8/knowledge/evidence/2026-12-17_v0.5-EXP190.md)
+gives the offset checks on the original and held-out samples.
 
 ## Face record
 
