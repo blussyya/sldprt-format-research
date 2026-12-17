@@ -611,6 +611,8 @@ On six code-7000 B-spline faces, every one of 10,173 strip vertex entries not at
 
 The larger boundary deviations in those six faces are explained by subdivisions of coarser straight chords. Every one of 3,248 distinct positions, counted within each face, lies within 1 µm of the chord between the nearest same-edge anchors that lie on the surface. Both ends of the 3,224 checked chords also project onto their native edge within 1 µm. To recover the mesh without saved display data, the initial chord ends and insertion fractions still have to be determined. Equal spacing of the inserted positions did not reproduce the stored f32 values. See [EXP-409](https://github.com/blussyya/sldprt-research-dump/blob/3c77251d2cc9aa4f50fcfa9aa3464c98a0ed809f/knowledge/evidence/2026-12-17_v0.5-EXP409.md), [EXP-411](https://github.com/blussyya/sldprt-research-dump/blob/3c77251d2cc9aa4f50fcfa9aa3464c98a0ed809f/knowledge/evidence/2026-12-17_v0.5-EXP411.md) and [EXP-412](https://github.com/blussyya/sldprt-research-dump/blob/3c77251d2cc9aa4f50fcfa9aa3464c98a0ed809f/knowledge/evidence/2026-12-17_v0.5-EXP412.md).
 
+On two B-spline faces of one code-7000 part, a constant step on the native curve parameter transfers from coarse anchors on one edge to a second edge. The fitted steps differ between the two faces. The check still uses saved mesh positions to calibrate each step, only 308 later predictions reproduce all f32 components, and it does not find the subdivisions along the chords. See [EXP-414](https://github.com/blussyya/sldprt-research-dump/blob/3ac5ba76c19dbb6ae30168bbc8aa77cfcaa3ea4c/knowledge/evidence/2026-12-17_v0.5-EXP414.md).
+
 ## SolidWorks 2011
 
 The 25 SolidWorks 2011 models use the same face record and bounding record. Their geometry was
