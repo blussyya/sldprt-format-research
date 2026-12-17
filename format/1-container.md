@@ -316,6 +316,15 @@ measures these boundaries and checks the CMgr copy byte for byte.
 Several configurations can share the same payload, and the display-state
 payload can differ. Do not use it to select the active configuration.
 
+## CAMWorks streams
+
+A part can have both `GSSLMachineWorks` and `GSSLCAMWorksPDM`.
+The first stores the CAM version as f32 at byte 8 and a counted date
+string after it. The 284-byte PDM form gives the same version to two
+decimal places and the same date as UTF-16LE strings. [EXP-206](https://github.com/blussyya/sldprt-research-dump/blob/f174893119b134f88bd3df577acb9340d18eabab/knowledge/evidence/2026-12-17_v0.5-EXP206.md)
+gives both headers and checks them on 124 pairs. These versions do not
+select the CAD file layout or identify the body geometry.
+
 ## Named feature-node fields
 
 The [feature-node version and time checks](https://github.com/blussyya/sldprt-research-dump/blob/41025bbe7b2111c0cf84ffd11402d0c48462e6de/knowledge/evidence/2026-12-17_v0.5-EXP203.md)
