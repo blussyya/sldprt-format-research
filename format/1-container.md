@@ -688,6 +688,19 @@ checks 641 prefixes. Three files have two counted groups with sequential
 ordinals; a fourth has more matching prefixes than its group words predict.
 The ordinals do not give native Parasolid IDs.
 
+### NSri rows
+
+In one code-18000 feature archive, two runs of 368 `NSri`
+rows name the same feature ID and contain the same counts
+of 89 ordinal values, but only 116 ordinals agree in order.
+Three empty Unicode CStrings follow the four-byte marker.
+Read 18 bytes, the configuration CString and 16 zero bytes;
+three u32s then give the feature ID, a second-shaped word and
+an ordinal. [EXP-292](https://github.com/blussyya/sldprt-research-dump/blob/22942c12804fc09ed3ae14b782b6ef1ba0ef2c46/knowledge/evidence/2026-12-17_v0.5-EXP292.md)
+checks the ID against named feature nodes. The word does not
+match the recorded seconds, and the ordinal is not a native
+face ID.
+
 ### Ellipse records
 
 In the later list with an attribute marker at byte 12 after the arc run,
