@@ -1347,6 +1347,12 @@ Do not use this rule for word 1 or selector 4.
 
 In 12 checked code-15000 `sgAnglDim` objects, the zero u32 precedes a typed angle parameter and two line handles at independently checked sketch slots. This continuous read reaches three more indexed feature nodes. It does not read inline tolerance variants or resolve the word-1 geometry. [Angular archive checks](https://github.com/blussyya/sldprt-research-dump/blob/7b5d533607c812906fd9fa8e7d6a2925d95ff99f/knowledge/evidence/2026-12-17_v0.5-EXP670.md).
 
+### External single-face snapshots
+
+When a checked `moSingleFaceRef_w` owns a nearby native frame, the little-endian u32 five bytes before the frame equals its byte length plus one. The remaining byte is zero in all 64 cases; its role is unknown. The ordinary component width plus one byte locates a nested short face tag in 55 cases. Five checked forms take 12 bytes after that width position and one takes nine. Three other forms have a verified frame but no confirmed component or naming boundary. Many declarations have no frame in the checked window. [Frame and prefix checks](https://github.com/blussyya/sldprt-research-dump/blob/be560d856ec1a754db6a1312543fa1406c5e38d9/knowledge/evidence/2026-12-17_v0.5-EXP691.md).
+
+All 64 frames in this comparison contain one plane face. Compare the complete trimmed face against native history before assigning its owner. Of the 63 analytic comparisons, 53 match only in earlier states, one only in the final state, one in both and eight in neither. The plane alone, a preceding feature ID and the copied saved second do not substitute for the trim comparison. [Native history and source joins](https://github.com/blussyya/sldprt-research-dump/blob/be560d856ec1a754db6a1312543fa1406c5e38d9/knowledge/evidence/2026-12-17_v0.5-EXP692.md).
+
 ### Topology reference prefix
 
 A reference does not require a preceding component wrapper. After
