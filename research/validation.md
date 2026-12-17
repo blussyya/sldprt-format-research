@@ -618,6 +618,8 @@ The empty second handle in the circle record leaves one local arc slot. At 1 nm,
 
 Long named-parameter intervals contain 321 original and 13,594 Net display tails. The copied nonzero value matches only 2,310 of 5,371 immediately preceding Net parameter scalars, and none of 218 same-name PMI values. Do not read the copy as model geometry. The 275 original tails with independent tag witnesses add 41,800 bytes to the atlas; the owner is unassigned. [Display checks](https://github.com/blussyya/sldprt-research-dump/blob/7ec143f4ad837419834a55716fd92e49191b5352/knowledge/evidence/2026-12-17_v0.5-EXP707.md) and [atlas delta](https://github.com/blussyya/sldprt-research-dump/blob/7ec143f4ad837419834a55716fd92e49191b5352/knowledge/evidence/2026-12-17_v0.5-EXP708.md).
 
+A wider search finds 1,025 additional original and 549 additional Net display tails with independent same-archive tag witnesses. The original delta adds 157,146 display bytes. ResolvedFeatures still has 6,689,437 extracted bytes outside mapped ranges. No native source or display-object owner is implied by those tail boundaries. [Wider checks](https://github.com/blussyya/sldprt-research-dump/blob/3a3c80accdcee1f2261dceb29ab64d8542adb222/knowledge/evidence/2026-12-17_v0.5-EXP709.md) and [atlas delta](https://github.com/blussyya/sldprt-research-dump/blob/3a3c80accdcee1f2261dceb29ab64d8542adb222/knowledge/evidence/2026-12-17_v0.5-EXP710.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
