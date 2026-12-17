@@ -278,6 +278,8 @@ directory and allocation chains within that file. Of the 61 wrappers,
 five contain any application streams. The [nested sector check](https://github.com/blussyya/sldprt-research-dump/blob/647af780cdb1265d2795416c7d07af3a9848550b/knowledge/evidence/2026-12-17_v0.5-EXP276.md)
 maps the wrapper and sectors, not the application fields.
 
+The code-1950 Implode fixture stores a second strip count and an array of u32 vertex starts after each face's bounds and sphere diameter. All 867 starts equal the cumulative preceding strip lengths across 189 faces. The four checked code-6000 Implode faces have no such array. [Reader and checks](https://github.com/blussyya/sldprt-research-dump/blob/198583375fbf95fcb474cd436a1070c4f28435c6/knowledge/evidence/2026-12-17_v0.5-EXP612.md).
+
 ## Configuration blocks
 
 In `Config-N`, the `moPart_c` declaration takes 14 bytes. At sampled save codes from
