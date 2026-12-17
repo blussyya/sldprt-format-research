@@ -858,6 +858,8 @@ The embedded sketch face confirms the plane in all 11 copied-name cases. Its pro
 
 The saved support face matches all trim loops in one earlier state of the same configuration for each of the 11 scopes. Nine final coplanar faces retain the earlier face ID but have different trims. Replay the native history before assigning the saved support. The archive's source-feature ID is not a native snapshot or face ID. [Historical support-face checks](https://github.com/blussyya/sldprt-research-dump/blob/5f2ae46c73483259c2dac1c55b23601fc1306543/knowledge/evidence/2026-12-17_v0.5-EXP671.md).
 
+In 109 wrapped planes whose geometry matches earlier faces, no fixed u16 or u32 offset repeats two distinct native stage, face or body numbers above 3. The common body number 2 matches one prefix word by itself and is insufficient evidence. This does not test indirect archive lookups. [Native ID comparison](https://github.com/blussyya/sldprt-research-dump/blob/7a05a4bc456adb07210d1679748d8b414cf1bc81/knowledge/evidence/2026-12-17_v0.5-EXP674.md).
+
 In 466 checked scopes a counted list follows the body reference, then a u32 repeats the earlier source feature ID from the face name. The largest list has 15 words. The next eight bytes and separator remain unassigned. A short chooser tag, u16 2 and a face reference with the same short class tag follow. [Scope tail checks](https://github.com/blussyya/sldprt-research-dump/blob/be259c79ce01fcbba869b3047fec8ef9e9507313/knowledge/evidence/2026-12-17_v0.5-EXP639.md).
 
 
