@@ -1399,6 +1399,8 @@ general name-ID meaning to that word.
 
 The [animation layout](https://github.com/blussyya/sldprt-research-dump/blob/d004a9858d098337ffcb8da15b6610efbd4e1c3a/knowledge/evidence/2026-12-17_v0.5-EXP542.md) starts with its own release code, a `moAnimationManager_c` declaration and a `moAnimKeyData_c` record. Read the first Unicode study name and the optional GUID-shaped and empty CStrings. Common type-6 streams end with a copy of that name. Type 2 has shorter forms. The release word can differ from the file save code; it does not select a universal payload width. The checked 1,376 complete bounds leave some flags and nested objects uninterpreted.
 
+In [the nested viewpoint records](https://github.com/blussyya/sldprt-research-dump/blob/6d2b706328dea22d3db4e357ba0a2aa374b7eba9/knowledge/evidence/2026-12-17_v0.5-EXP544.md), nine little-endian f64s at attribute payload +20 form a proper rotation. One original animation contains a base pose and 13 repeated keys with f64 times twelve bytes before each reused class tag. The three f64 values at payload +100 follow the translation of an independently checked fixed-pivot rotation in that sample. These are view transforms, not part geometry. Other animation settings remain unassigned.
+
 ## Preview images
 
 `Preview` starts with a little-endian u32 size that excludes the size word itself.
