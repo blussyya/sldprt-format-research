@@ -179,6 +179,8 @@ two exactly.
 
 The controlled full sphere and torus saved in SolidWorks 2011 and 2022 give identical sets of display positions after ignoring the sign of zero. The parsed native geometry and topology match after ID renumbering. Yet the sphere changes 2,176 quad diagonals and the torus changes 2,960. The torus shares none of its 5,920 triangle triples between the two versions. Exact positions alone cannot recover the saved connectivity. [EXP-442](https://github.com/blussyya/sldprt-research-dump/blob/bb77fa567f412691db4eda8ce7ca26decb480dfe/knowledge/evidence/2026-12-17_v0.5-EXP442.md) gives the comparison with all winding and triangle order removed from the match.
 
+The full-grid check [EXP-443](https://github.com/blussyya/sldprt-research-dump/blob/3e49e17f2114c6ebeca362318db9d1d106c858a4/knowledge/evidence/2026-12-17_v0.5-EXP443.md) recovers all 20,816 triples and their winding when the grid sizes are given: the 2011 diagonal rises in the native chart, and the 2022 diagonal falls. [EXP-446](https://github.com/blussyya/sldprt-research-dump/blob/1a6ae0b1627a29134143230108d88f87a87904ae/knowledge/evidence/2026-12-17_v0.5-EXP446.md) follows both torus strip walks in serialized order. The grid sizes and strip starting rows still come from the saved meshes. Exact grid-index sequences do not imply exact position or normal bits.
+
 [exp074]: https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-09-29_v0.4.9-EXP074.md
 [exp078]: https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-10-04_v0.5-EXP078.md
 [exp105]: https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-11-09_v0.5-EXP105.md
