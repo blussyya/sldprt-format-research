@@ -50,6 +50,12 @@ physical map. Apply its offset delta after EXP-186. It leaves 40,822,323 extract
 and 1,753,967 expanded bytes outside the selected records. Those layers count different
 representations of the data; do not add their totals.
 
+Apply [EXP-200](https://github.com/blussyya/sldprt-research-dump/blob/3926cf20afcb6e08d07f21c35728523187be4bf3/knowledge/evidence/2026-12-17_v0.5-EXP200.md)
+after EXP-194. It adds the named parameter, ellipse and appearance ranges and splits
+the external-object body fields. The newer totals are 40,019,976 bytes outside the
+selected extracted spans and 1,736,960 bytes outside the selected expanded spans.
+An appearance boundary crossed a separate plane in one file; the script drops it.
+
 The [style check](https://github.com/blussyya/sldprt-research-dump/blob/c4622285581a539b70093457caf7f3c8b80ba5e8/knowledge/evidence/2026-12-17_v0.5-EXP180.md) counted 19,372 fonts and
 7,081 unit records. In the [sketch lists](../format/1-container.md#sketch-lists),
 all 221 records with an out-of-range endpoint or centre have bit 0 set in the
