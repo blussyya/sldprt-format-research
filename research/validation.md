@@ -272,6 +272,8 @@ The [reopened sketch atlas](https://github.com/blussyya/sldprt-research-dump/blo
 
 The [inline tolerance atlas](https://github.com/blussyya/sldprt-research-dump/blob/d57c46d2b7f3c3dd98e7862e1e0f4a8cccab3866/knowledge/evidence/2026-12-17_v0.5-EXP539.md) adds 60,677 extracted bytes. The original corpus has 17,847,434 extracted bytes outside located ranges, including 9,356,763 in ResolvedFeatures, and 9,908,001 explicitly unknown. The expanded totals do not change.
 
+The [compressed bounds atlas](https://github.com/blussyya/sldprt-research-dump/blob/c5f67a51fb8fce4d934fabfbdbca02f34e374cd3/knowledge/evidence/2026-12-17_v0.5-EXP541.md) locates 92,404 expanded bytes without changing the extracted map. Of 75,183,326 expanded bytes, 95,381 are outside located ranges and 136,209 explicitly unknown. The increase in explicit unknowns comes from newly located fields whose roles are still open.
+
 ## Display mesh
 
 | check | result |
