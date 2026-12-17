@@ -421,6 +421,8 @@ EXP-640 adds 2,824 scope-tail bytes and assigns eight previously unknown sketch 
 
 EXP-643 assigns 348 previously unknown bytes to scope words confirmed against earlier feature headers. Extracted bytes marked unknown now total 12,566,376. No new ranges are added. [Scope key atlas audit](https://github.com/blussyya/sldprt-research-dump/blob/ad97d27ffdd8dede4d621cf86030f37ad15dc15a/knowledge/evidence/2026-12-17_v0.5-EXP643.md).
 
+EXP-645 adds 504 extracted bytes from checked closing-folder prefixes. Extracted bytes outside mapped ranges total 13,570,436; another 12,566,824 are marked unknown. ResolvedFeatures accounts for 6,916,438 outside bytes. [Closing-folder audit](https://github.com/blussyya/sldprt-research-dump/blob/cc2cf7b5589351230cce6ef016f66b7aab4a869d/knowledge/evidence/2026-12-17_v0.5-EXP645.md).
+
 ## Display mesh
 
 | check | result |
