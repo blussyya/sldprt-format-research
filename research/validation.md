@@ -576,6 +576,8 @@ The wide history comparisons evaluate 20,431 UV pairs on live native surfaces, w
 
 Of 536 saved sketch-plane frames, 531 match complete analytic trim loops in the same configuration at 1 nm. For 519 frames the match occurs only in history; 12 match a final face. Counting endpoints without the partial-circle midpoint would not distinguish complementary arcs. Choosing the complement loses all 50 matches added by the corrected reader. Five frames and nonanalytic trims remain unverified. [Partial-arc and history checks](https://github.com/blussyya/sldprt-research-dump/blob/5f2ae46c73483259c2dac1c55b23601fc1306543/knowledge/evidence/2026-12-17_v0.5-EXP673.md).
 
+Fifty-five archive box records match an earlier analytic solid and no fully compared final solid at 1 nm. Forty-two uniquely match one earlier state and body among those compared. The independently indexed source shape and complete support-face loops agree on the same saved body and state in 44 cases. A held-out counterexample reuses the body number at two different matching states. [Earlier bounds](https://github.com/blussyya/sldprt-research-dump/blob/24a6d60731e24e53f3ce34d80b8fe8d184cabe98/knowledge/evidence/2026-12-17_v0.5-EXP683.md) and [support-face joins](https://github.com/blussyya/sldprt-research-dump/blob/24a6d60731e24e53f3ce34d80b8fe8d184cabe98/knowledge/evidence/2026-12-17_v0.5-EXP684.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
