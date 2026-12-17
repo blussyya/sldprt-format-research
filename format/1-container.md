@@ -329,6 +329,16 @@ slot 20 bytes after the endpoints start. To check the point list, count referenc
 to each centre slot. Compare with the u16 before the i32 −2 after the two handle
 fields on the point. In `4803f393` the count includes ellipse candidates.
 
+### Virtual sharps
+
+When the point payload has u16 11 at byte 18 and eight zero bytes following
+it, two f64 coordinate pairs start at byte 32. In the tested layout the
+point ends after byte 67. The two stored pairs lie on the supporting
+lines extended to the point at bytes 2–17. Do not read the two ordinary
+inline handles or centre count from this record.
+[EXP-192](https://github.com/blussyya/sldprt-research-dump/blob/a5a72f1b1484db2ea51e1172700cfb412425bf15/knowledge/evidence/2026-12-17_v0.5-EXP192.md)
+gives the geometry checks and the rejected candidate paths.
+
 ### External object tags
 
 The non-null object starts with four archive tags in the checked records. The
