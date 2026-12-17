@@ -140,6 +140,13 @@ adds History items and declared spline lists, with 205,250 more extracted bytes 
 There are 34,038,142 extracted bytes outside selected records, of which 16,587,106 are in
 ResolvedFeatures. The expanded count is unchanged.
 
+[EXP-258](https://github.com/blussyya/sldprt-research-dump/blob/52bff726893d7700b5d93b34b53a4ada7b86faab/knowledge/evidence/2026-12-17_v0.5-EXP258.md)
+adds Origin and displayed-dimension fields, and
+[EXP-260](https://github.com/blussyya/sldprt-research-dump/blob/bbb907d038404f207afcb0557133fe87bf60168a/knowledge/evidence/2026-12-17_v0.5-EXP260.md)
+adds the counted sketch relation lists. These changes assign 676,712 more extracted bytes in
+ResolvedFeatures. There are 33,361,430 extracted bytes outside selected records: 15,910,394
+in ResolvedFeatures. The expanded count that remains outside records is 1,658,725.
+
 ## Display mesh
 
 | check | result |
