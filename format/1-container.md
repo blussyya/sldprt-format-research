@@ -544,6 +544,22 @@ Four f64 values at byte 9 after the last vector give two pairs of limits. Earlie
 called the three f64 values at byte 56 the rectangle centre. In `678a73af` the limits are
 asymmetric, so the centre differs. Call this vector C and use the correction below.
 
+### Sketch placements on planes
+
+A sketch can carry a separate placement inside Config-N-ResolvedFeatures.
+The [reference-plane form](https://github.com/blussyya/sldprt-research-dump/blob/5bbcf78135dcd5867c25778cd2fb97a2033716a7/knowledge/evidence/2026-12-17_v0.5-EXP225.md)
+uses a saved plane feature ID. The rotation agrees with the lightweight
+record under that ID. The checked default-plane translations are zero.
+
+The declared [face-plane form](https://github.com/blussyya/sldprt-research-dump/blob/cdc4e2c7c282cdbc009fb9aea3776a2ed5785bad/knowledge/evidence/2026-12-17_v0.5-EXP226.md)
+follows `moFaceRefPlnData_c`. Read a 3D origin and unit normal as f64
+triplets, then a u8 rotation flag. A flag of 1 adds nine f64 coefficients
+in row order. A flag of 0 uses the identity. Read the following f64
+triplet as the translation. The third column of the matrix gives the
+normal. For the checked records, `sketchPoint = Rᵀ partPoint − Rᵀ origin`,
+and the saved translation equals `−Rᵀ origin`. The stored origin need
+not lie on any plane of the final body. Do not use it alone as a face ID.
+
 ## Lightweight plane and axis records
 
 Read `Config-N-LWDATA` as a little-endian stream. A u32 and eleven f64 values precede a
