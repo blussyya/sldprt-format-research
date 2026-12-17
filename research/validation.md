@@ -598,7 +598,13 @@ Of 20 line references with an independently checked receiving-sketch placement, 
 
 Of 150 original cylinder references from one part, 72 match a native cylinder with the same boundary levels in their own configuration. All 78 without a same-configuration coaxial face match those levels in four or eleven other configurations. Two held-out axes have several coaxial radii, and only one gives a verified analytic axial span. No tested little-endian word at a fixed reference offset identified an exact original native face. [Configuration and ID controls](https://github.com/blussyya/sldprt-research-dump/blob/c50cf941e9da93d00c9330d141a253caf1af77c6/knowledge/evidence/2026-12-17_v0.5-EXP696.md).
 
-The cylinder class map adds 207 extracted bytes. The current original atlas has 13,548,039 extracted bytes outside mapped ranges, 6,894,041 in ResolvedFeatures. Explicitly unknown extracted bytes remain at 12,575,735, and the expanded counts remain unchanged. [Atlas audit](https://github.com/blussyya/sldprt-research-dump/blob/c50cf941e9da93d00c9330d141a253caf1af77c6/knowledge/evidence/2026-12-17_v0.5-EXP697.md).
+The cylinder class map adds 207 extracted bytes. At EXP-697 the original atlas has 13,548,039 extracted bytes outside mapped ranges, 6,894,041 in ResolvedFeatures. Explicitly unknown extracted bytes remain at 12,575,735, and the expanded counts remain unchanged. [Atlas audit](https://github.com/blussyya/sldprt-research-dump/blob/c50cf941e9da93d00c9330d141a253caf1af77c6/knowledge/evidence/2026-12-17_v0.5-EXP697.md).
+
+## Plane-intersection axes
+
+Both named planes and both cached poses agree with the independently indexed lightweight geometry in two original and 651 Net axes. The saved endpoints are on both planes at 1 nm, and the ordered normalized cross product agrees with the signed axis at 1e-11. Reversing plane order, duplicating the first plane or misplacing the second tag gives no match. The final pose reaches a checked next class tag in 652 cases. [Axis construction checks](https://github.com/blussyya/sldprt-research-dump/blob/8f266adf2d7ffc6817107db7d8a51f2ff024cea3/knowledge/evidence/2026-12-17_v0.5-EXP698.md).
+
+The two original records add 742 extracted bytes, including 282 marked unknown. The current original atlas has 13,547,297 extracted bytes outside mapped ranges, including 6,893,299 in ResolvedFeatures, and 12,576,017 extracted bytes mapped to unknown fields. The expanded totals remain unchanged. [Atlas audit](https://github.com/blussyya/sldprt-research-dump/blob/8f266adf2d7ffc6817107db7d8a51f2ff024cea3/knowledge/evidence/2026-12-17_v0.5-EXP699.md).
 
 ## Exact volume
 
