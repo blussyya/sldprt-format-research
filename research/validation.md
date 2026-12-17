@@ -237,6 +237,13 @@ leaves 20,270,299 extracted and 253,805 expanded bytes outside located ranges.
 settings and index spans. The original atlas leaves 19,828,725 extracted
 and 253,805 expanded bytes outside located ranges.
 
+The [revision-aware lookup](https://github.com/blussyya/sldprt-research-dump/blob/50415e660ad3eb4ebf761ec7aad4ec9da7c5d2fe/knowledge/evidence/2026-12-17_v0.5-EXP380.md) shows
+the evidence behind a range, even when its current label is unknown.
+[EXP-383](https://github.com/blussyya/sldprt-research-dump/blob/50415e660ad3eb4ebf761ec7aad4ec9da7c5d2fe/knowledge/evidence/2026-12-17_v0.5-EXP383.md) locates 11,096 more
+expanded bytes. [EXP-385](https://github.com/blussyya/sldprt-research-dump/blob/50415e660ad3eb4ebf761ec7aad4ec9da7c5d2fe/knowledge/evidence/2026-12-17_v0.5-EXP385.md) assigns
+a meaning to already located direct-display pairs. The atlas leaves
+19,828,725 extracted and 242,709 expanded bytes outside located ranges.
+
 ## Display mesh
 
 | check | result |
