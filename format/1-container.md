@@ -1206,6 +1206,8 @@ When a wrapped `moVertexRef_c` supplies a point to a sketch on a face, replay th
 
 An earlier named feature with a matching archive ID occurs for 75 of those 79 references. All 19 links with a wrapped support face copy the same relative feature ID and saved second as that wrapper, but the independently read feature clock agrees in only four. Twelve share a body and state with a matched earlier feature box. Neither test identifies an archive topology number as a native vertex ID. [Naming joins](https://github.com/blussyya/sldprt-research-dump/blob/ea2517c22395119197a9d3fbb1ed642556f7d413/knowledge/evidence/2026-12-17_v0.5-EXP686.md).
 
+At codes 9000 and 11000, 173 earlier held-out references use three short naming rows after the prefix. Read the existing archive classes rather than starting a second object index. Two rows take 20 bytes; one row takes 24 bytes with an extra zero u32. It can come first or last. The group of 64 bytes is followed by 16 zero bytes at code 9000 or 20 at code 11000. The enclosing external-reference header then takes 52 bytes before the `Vertex` CString. Its save word at offset 30 is 9000 in both containing releases. The saved naming word orders are 0,1,2; 0,2,3; and 3,2,1. The individual native meanings are unassigned. [Sequential replay](https://github.com/blussyya/sldprt-research-dump/blob/a77db39254b1b34c3a4f044b07a03bd12c2d518f/knowledge/evidence/2026-12-17_v0.5-EXP687.md).
+
 The other two declared wrappers contain a
 `moContextChainComponent_c`, rather than the short
 component tag. Reading its reference chain and external
