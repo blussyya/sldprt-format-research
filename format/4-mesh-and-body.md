@@ -157,6 +157,10 @@ coarse chord ends reaches that tolerance at only 56 of 3,248 distinct
 off-surface positions after normalization. The face orientation and
 exact rounding are separate questions. See [EXP-422](https://github.com/blussyya/sldprt-research-dump/blob/9ff5bc9311ea6adf02998401f08439e75ab20a4a/knowledge/evidence/2026-12-17_v0.5-EXP422.md).
 
+**A shared torus rim.** On a spindle torus and its neighboring ring torus, the faces each save 144 distinct positions along the same native edge. There are 142 exact pairs after ignoring signed zero. The other two pairs differ by less than `4.5e-16 m`. This identifies the source of the inserted rim points, but not their meshless sample count ([EXP-463](https://github.com/blussyya/sldprt-research-dump/blob/532564140d1ca2dc2ffc3461e774c7017cf4f8be/knowledge/evidence/2026-12-17_v0.5-EXP463.md)).
+
+**Ring counts.** A clean native circle may have 12 to 84 uniform directions in the independent parts. A single document-wide threshold for the minimum count, with a floor of 24, fails on 80 of 541 applicable files. Even within one file, circles of the same radius can have different counts. Do not infer a saved sample count from the document diagonal and radius alone ([EXP-462](https://github.com/blussyya/sldprt-research-dump/blob/532564140d1ca2dc2ffc3461e774c7017cf4f8be/knowledge/evidence/2026-12-17_v0.5-EXP462.md)).
+
 **Cone apexes.** A cone face meshed to its apex stores the apex once per triangle, each copy with the
 normal of its own generator. On a 118 degree drill point those normals differ by up to 62 degrees,
 180 − 2 × 59. A normal check has to skip apex vertices ([EXP-114][exp114]).
