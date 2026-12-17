@@ -611,6 +611,8 @@ Walking the archive with these release-dependent widths and the checked componen
 
 In 69 checked long feature-folder endings, a short reference after a zero u32 points to an earlier note-area object. A second short reference 30 bytes later points to the closing folder itself. The reader leaves the intervening bytes and remaining ending open. One original variant points to a different class and does not have the checked self reference. [Archive reference checks](https://github.com/blussyya/sldprt-research-dump/blob/cc2cf7b5589351230cce6ef016f66b7aab4a869d/knowledge/evidence/2026-12-17_v0.5-EXP644.md).
 
+The checked older annotation cabinet starts with u16 0 and two f64 values of 1. The guarded short reader verifies another 627 indexed nodes without adding a complete archive. The values' display role is still open. [Cabinet comparison](https://github.com/blussyya/sldprt-research-dump/blob/913798647042f964c082b05a84de7584cb31a324/knowledge/evidence/2026-12-17_v0.5-EXP646.md).
+
 ## Extrusion end specs
 
 The [checked `moEndSpec_c` records](https://github.com/blussyya/sldprt-research-dump/blob/d5defee785057cc21187fc901550e4f461deaf32/knowledge/evidence/2026-12-17_v0.5-EXP232.md)
@@ -647,6 +649,8 @@ In 21 checked `moICE_c` features with one body scope and two null dimension slot
 
 In a separate SLDPRT-Net check, 43 bores from 28 features agree across ten save codes. These all use value 0. Another 18 circles fail the geometric checks and stay unassigned. [Held-out STEP comparisons](https://github.com/blussyya/sldprt-research-dump/blob/fd2e18925b61d042e5454d74422326f23fb2d06b/knowledge/evidence/2026-12-17_v0.5-EXP636.md).
 
+
+Two distance placement triples project onto the two STEP cap planes in 105 paired parts. Relative to the end of the saved length parameter, they start at bytes 21 and 45 through save code 9000, or 23 and 47 from 10000 in the checked cases. The triples are little-endian f64 values in metres. Five held-out candidates remain unassigned. The projection does not identify positions on the trimmed face. [Cap point comparisons](https://github.com/blussyya/sldprt-research-dump/blob/913798647042f964c082b05a84de7584cb31a324/knowledge/evidence/2026-12-17_v0.5-EXP647.md).
 
 ### Feature bounds
 
