@@ -260,6 +260,8 @@ The [original byte atlas](https://github.com/blussyya/sldprt-research-dump/blob/
 
 [EXP-487](https://github.com/blussyya/sldprt-research-dump/blob/4f7dcbd511abf295af7534c5f3d89fd7e24490f8/knowledge/evidence/2026-12-17_v0.5-EXP487.md) adds counted sketch regions and their handle fields. The original atlas now leaves 19,223,639 extracted bytes outside located ranges and 9,088,702 explicitly unknown. ResolvedFeatures accounts for 10,546,830 of the extracted bytes outside located ranges. The expanded counts are unchanged.
 
+[EXP-490](https://github.com/blussyya/sldprt-research-dump/blob/b7b0600e417e59ab70843ba20a3997fa832ab0a5/knowledge/evidence/2026-12-17_v0.5-EXP490.md) adds CAMWorks object metadata. The original total outside located extracted ranges is now 19,042,298 bytes. Another 9,096,730 extracted bytes have an explicit unknown label. There is no change to physical or expanded offsets.
+
 ## Display mesh
 
 | check | result |
