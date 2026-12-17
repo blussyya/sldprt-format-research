@@ -254,6 +254,8 @@ The coverage updates through [EXP-391](https://github.com/blussyya/sldprt-resear
 
 [EXP-410](https://github.com/blussyya/sldprt-research-dump/blob/3c77251d2cc9aa4f50fcfa9aa3464c98a0ed809f/knowledge/evidence/2026-12-17_v0.5-EXP410.md) adds 55,279 extracted bytes of sketch lists and external-reference boundaries. The original atlas still has 19,487,622 extracted bytes and 187,785 expanded bytes outside located ranges.
 
+[EXP-418](https://github.com/blussyya/sldprt-research-dump/blob/94ebca0b6a85127bdbe3aac75c396e8ef1b168e9/knowledge/evidence/2026-12-17_v0.5-EXP418.md) adds 3,270 extracted bytes in coincident relation helpers. The original atlas has 19,484,352 extracted bytes and 187,785 expanded bytes outside located ranges.
+
 ## Display mesh
 
 | check | result |
