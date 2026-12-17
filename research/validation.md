@@ -656,7 +656,9 @@ In the 61 ambiguous P8 cases, the named earlier sides P2/P3 and near/far caps na
 
 The hidden sketch plane carries a typed component, a face and five linked names. Across 173 checked planes those objects identify the independently matched earlier support at 1 nm. The short wrapper allocates 13 object indices; the literal form adds one class index. Reading them restores 1,660 direct references to the two earlier ICE chooser face lists. [EXP-731](https://github.com/blussyya/sldprt-research-dump/blob/0f0e0673ffe62fe6f41ecc9b9934613b791231fe/knowledge/evidence/2026-12-17_v0.5-EXP731.md).
 
-The four derived chooser cases add 40 direct references when child names are visited after their parent. In save code 9000 a four-byte field precedes the typed ICE from-end object; save code 11000 uses eight bytes. The two widths lead to the exact next indexed sketch in 169 parts. The four derived cases still stop after the chooser groups. [EXP-732](https://github.com/blussyya/sldprt-research-dump/blob/e928a1c80d6f53eb91a073bfc4b8fcc44cddfe03/knowledge/evidence/2026-12-17_v0.5-EXP732.md).
+The four derived chooser cases add 40 direct references when child names are visited after their parent. In save code 9000 a four-byte field precedes the typed ICE from-end object; save code 11000 uses eight bytes. The two widths lead to the exact next indexed sketch in 169 parts. [EXP-732](https://github.com/blussyya/sldprt-research-dump/blob/e928a1c80d6f53eb91a073bfc4b8fcc44cddfe03/knowledge/evidence/2026-12-17_v0.5-EXP732.md).
+
+The four derived cases use a two-byte shorter zero field on the last chooser face. The following box repeats its centre and diagonal in a second record, bit for bit. This reaches the next indexed sketch in all 173 tested ICE records. It does not close the containing archive or match the boxes to a specific native solid. [EXP-733](https://github.com/blussyya/sldprt-research-dump/blob/1f1ccabcffaed690436a497854abd42b9e32ecad/knowledge/evidence/2026-12-17_v0.5-EXP733.md).
 
 ## Exact volume
 
