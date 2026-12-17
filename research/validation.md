@@ -439,6 +439,8 @@ EXP-669 adds four extracted bytes to an unknown markup-folder field; the tested 
 
 EXP-676 assigns 17,736 extracted bytes to the original sketch relation ranges. The resulting atlas leaves 13,549,360 extracted bytes outside, including 6,895,362 in ResolvedFeatures, and 12,576,654 within ranges with unknown meanings. The expanded counts are unchanged. [Sketch relation byte audit](https://github.com/blussyya/sldprt-research-dump/blob/4e855715062bda9c1d13a9c444f3f2fd08ac5cd1/knowledge/evidence/2026-12-17_v0.5-EXP676.md).
 
+The linear and circular pattern checks add 162 original extracted bytes and give meanings to 216 previously unknown bytes. The atlas leaves 13,549,198 extracted bytes outside mapped ranges, including 6,895,200 in ResolvedFeatures, and 12,576,438 explicitly unknown within ranges. The expanded counts are unchanged. [Linear step audit](https://github.com/blussyya/sldprt-research-dump/blob/f647d93d15d4601de930bbf5ce49adff1282addd/knowledge/evidence/2026-12-17_v0.5-EXP678.md) and [circular centre and step audit](https://github.com/blussyya/sldprt-research-dump/blob/29ff368a62814c6b0c1522fdb6d6c6e4e10d711d/knowledge/evidence/2026-12-17_v0.5-EXP680.md).
+
 ## Display mesh
 
 | check | result |
