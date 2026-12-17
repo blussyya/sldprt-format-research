@@ -102,6 +102,12 @@ radial plane, predicts all 5,713 inserted positions within 7.7 nm;
 the two cylinders in the checked part, not for other parts. See
 [EXP-428](https://github.com/blussyya/sldprt-research-dump/blob/49c52715420910cd4bfa43ca8c38828cc87d0bc3/knowledge/evidence/2026-12-17_v0.5-EXP428.md) and [EXP-433](https://github.com/blussyya/sldprt-research-dump/blob/132114bb3812032b4bb773986b2078e96bf10d29/knowledge/evidence/2026-12-17_v0.5-EXP433.md).
 
+The cylinder subdivision also interpolates height linearly in
+unwrapped angle before the three-dimensional chord projection. With
+double-precision native anchors this gives all 5,713 positions, 5,698
+bit-exact and the other 15 within 5.7 × 10^−14 m. The coarse step is
+still calibrated from saved anchors. See [EXP-435](https://github.com/blussyya/sldprt-research-dump/blob/731299875f532858ef23a73304a20748cd250c08/knowledge/evidence/2026-12-17_v0.5-EXP435.md).
+
 Two successive grid indices usually bound a cell between one side rail
 and the interior row. The saved triangles match exactly one local
 pattern in all 6,380 complete cells checked, accounting for 18,464 of
