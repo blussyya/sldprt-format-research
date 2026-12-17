@@ -558,6 +558,10 @@ and B-surface match the obvious reading. Two don't ([EXP-085][exp085]):
 Read the other way, the pcurves on one online part landed up to 499 m (spun) and 35 mm (a 79°
 cone) from their own vertices. Read this way, every end is within 1e-6 mm.
 
+## Native-only STEP holdout
+
+On 1,000 paired SLDPRT and STEP samples, the pinned reader outputs a readable STEP for 987 without using the display streams. In 827 pairs, both shapes are valid with the same nonzero solid count, all box limits agree within 10 nm, and the relative area and volume errors are at most 10⁻⁸ under default OCP integration. The same checks at 1 µm and 10⁻⁴ pass on 965 parts. [EXP-447](https://github.com/blussyya/sldprt-research-dump/blob/b42c967c30a5e1cfa3dea2ec201fca856530abb6/knowledge/evidence/2026-12-17_v0.5-EXP447.md) records the failures and [EXP-449](https://github.com/blussyya/sldprt-research-dump/blob/b42c967c30a5e1cfa3dea2ec201fca856530abb6/knowledge/evidence/2026-12-17_v0.5-EXP449.md) tests the active configuration on the seven ambiguous inputs. The checks do not compare display triangles.
+
 ## How well it reads
 
 | set | result |
