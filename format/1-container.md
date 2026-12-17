@@ -703,6 +703,13 @@ come from its first fin, the other fin, then the other fins across
 the first fin's previous and next loop edges. [EXP-570](https://github.com/blussyya/sldprt-research-dump/blob/ea16050592e3acd5d71a078a99c24029836ba93a/knowledge/evidence/2026-12-17_v0.5-EXP570.md)
 gives the boundaries and controls.
 
+The first downstream surface archive starts at offset 36, after
+a u32 representation count. Its class and object index starts at 1.
+[EXP-577](https://github.com/blussyya/sldprt-research-dump/blob/8b4d7d0409efb55221be6ac7980fbe62faa4288b/knowledge/evidence/2026-12-17_v0.5-EXP577.md) gives the boundary check for the surface
+archive. A later appended group can carry more face and edge records
+than the earlier counts. Read its own two counts and IDs separately.
+[EXP-578](https://github.com/blussyya/sldprt-research-dump/blob/8b4d7d0409efb55221be6ac7980fbe62faa4288b/knowledge/evidence/2026-12-17_v0.5-EXP578.md) gives the checked example.
+
 ## Sketch lists
 
 Number the line and arc lists separately from zero. A point's inline handle number can
