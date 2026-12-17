@@ -307,6 +307,11 @@ two ordered 282-handle joins in the original code-11000 archive. Shifting
 one row or sorting the fit-spline list fails the order check. [EXP-561](https://github.com/blussyya/sldprt-research-dump/blob/f71e3b2f40051675aac75b4ccda24def47519821/knowledge/evidence/2026-12-17_v0.5-EXP561.md)
 locates 13,020 more original ResolvedFeatures bytes.
 
+[EXP-562](https://github.com/blussyya/sldprt-research-dump/blob/d3a8cfade0e9904700b7b3a8dbead55cd3113977/knowledge/evidence/2026-12-17_v0.5-EXP562.md) checks 271,136 intervals between copied feature
+links and three complete naming trees. [EXP-563](https://github.com/blussyya/sldprt-research-dump/blob/d3a8cfade0e9904700b7b3a8dbead55cd3113977/knowledge/evidence/2026-12-17_v0.5-EXP563.md) adds
+620,266 original ResolvedFeatures bytes. The read class and context
+fields bound the records but do not identify their native faces.
+
 ## Display mesh
 
 | check | result |
