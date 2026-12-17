@@ -641,6 +641,8 @@ A literal `moFromEndSpec_c` body is 32 bytes in the cases bounded by
 
 In 21 checked `moICE_c` features with one body scope and two null dimension slots, byte 10 of `moEndSpec_c` has the opposite polarity to the one-depth blind boss. Value 0 cuts against the saved sketch normal; value 1 cuts along it. All 25 bores match the sketch radius, axis and entry plane in the paired STEP within 1 nm. The check covers save codes 4700 and 15000, not other cut modes or multibody selection. [STEP checks](https://github.com/blussyya/sldprt-research-dump/blob/24babfd4880538d6fd24118d8fb6b31c9179c52e/knowledge/evidence/2026-12-17_v0.5-EXP635.md).
 
+In a separate SLDPRT-Net check, 43 bores from 28 features agree across ten save codes. These all use value 0. Another 18 circles fail the geometric checks and stay unassigned. [Held-out STEP comparisons](https://github.com/blussyya/sldprt-research-dump/blob/fd2e18925b61d042e5454d74422326f23fb2d06b/knowledge/evidence/2026-12-17_v0.5-EXP636.md).
+
 
 ### Feature bounds
 
