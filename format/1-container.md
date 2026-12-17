@@ -969,6 +969,8 @@ witnesses are byte-identical chain bodies saved at codes
 
 The [silhouette wrapper check](https://github.com/blussyya/sldprt-research-dump/blob/961b42c15795ee140c994b9f7856919498ca6f3c/knowledge/evidence/2026-12-17_v0.5-EXP355.md) reaches the same 38-byte prefix in eight original edge wrappers, three original vertex wrappers and one held-out edge wrapper. Use the versioned component width for the ordinary form. The code-3400 edge and the code-13000 vertex use context chains instead. The shared sentinels do not identify the native silhouette.
 
+The [component body check](https://github.com/blussyya/sldprt-research-dump/blob/95332867202da4833cfd074cffc948300b24afea/knowledge/evidence/2026-12-17_v0.5-EXP527.md) found a u16 value 2 at the body start, sixteen FF bytes at +43 in long bodies, and a little-endian u32 release code at +79 in the 83-byte form. Don't require the final code to equal the file version: five records in one code-18000 stream store 19000. A positive u32 at +15 can refer to a ghost body. The [native attribute check](https://github.com/blussyya/sldprt-research-dump/blob/95332867202da4833cfd074cffc948300b24afea/knowledge/evidence/2026-12-17_v0.5-EXP528.md) matches 109 of 138 comparable values to `GHOST_REF_BODY_ID_2001` in the same configuration. A missing match is inconclusive; the field's zero form and other reference scopes are not established.
+
 ### Textual topology naming trees
 
 A `DisplayLists` CString can contain class names and signed
