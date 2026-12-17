@@ -315,6 +315,15 @@ slot 20 bytes after the endpoints start. To check the point list, count referenc
 to each centre slot. Compare with the u16 before the i32 −2 after the two handle
 fields on the point. In `4803f393` the count includes ellipse candidates.
 
+### External object tags
+
+The non-null object starts with four archive tags in the checked records. The
+first declaration is `sgExtEnt_c`; the second is `moSketchExtRef_w` or
+`moTempAxisRef_w`. Target and component tags follow. An escaped tag has u16
+`7fff` and a u32. The high bit of the u32 marks a class index. The name at
+the end is a Unicode CString. The [span test](https://github.com/blussyya/sldprt-research-dump/blob/93ef8f9e2a2fb196597ac6e543b527bffa913f72/knowledge/evidence/2026-12-17_v0.5-EXP188.md)
+does not establish the size of the body between those fields.
+
 ### Spline curves
 
 After a spline's endpoint block, skip a u16 and read the archive object tag. A
@@ -327,6 +336,13 @@ At byte 86 after the last handle, read u32 knot count and that many f64 knots.
 Then read u32 control point count and three f64 coordinates per point. Use
 `degree = knotCount − controlPointCount − 1`. Two records have no knots. Leave
 open the bytes between the handles and the knot count.
+
+For a positive count after the control vertices other than `ffffffff`, read
+the f64 parameter list after the two interval values. Keep one copy of each
+end parameter. The other values can lie between knots. In
+[EXP-189](https://github.com/blussyya/sldprt-research-dump/blob/9fbc49d7b36590ed3cfa9ad1241d3611bfe6188e/knowledge/evidence/2026-12-17_v0.5-EXP189.md),
+evaluating at the stored parameters matched all 36 points on four curves
+where the earlier knot rule failed.
 
 [EXP-187](https://github.com/blussyya/sldprt-research-dump/blob/c0608e575f9313ea8dc127269d4ffad7fc3657ea/knowledge/evidence/2026-12-17_v0.5-EXP187.md)
 gives the downstream interval fields and lists the six cases where the raw
