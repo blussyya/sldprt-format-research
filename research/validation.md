@@ -592,6 +592,8 @@ The one-face check compares 63 analytic trims in their own configuration; 55 mat
 
 The added literal declarations and frame words account for 812 original extracted bytes. The atlas now has 13,548,246 extracted bytes outside mapped ranges, including 6,894,248 in ResolvedFeatures, and 12,575,735 extracted bytes with unknown meanings inside mapped ranges. The expanded counts remain 13,994 outside and 179,266 unknown. The layers are nested. [Atlas audit](https://github.com/blussyya/sldprt-research-dump/blob/be560d856ec1a754db6a1312543fa1406c5e38d9/knowledge/evidence/2026-12-17_v0.5-EXP693.md).
 
+Of 20 line references with an independently checked receiving-sketch placement, 18 transform both saved endpoints onto the native wire at 1 nm. Two differ in sketch Y. The native wire coordinates match no body edge in the sampled states; the separately saved part-space line matches one earlier native edge exactly. Final edges on the same infinite line have different endpoints. [Projection and edge checks](https://github.com/blussyya/sldprt-research-dump/blob/a3607255b86c670cea61ec0d8629c777eea938df/knowledge/evidence/2026-12-17_v0.5-EXP694.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
