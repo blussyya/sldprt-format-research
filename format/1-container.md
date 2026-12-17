@@ -827,6 +827,14 @@ The same version-dependent component widths as
 native topology owner remain open.
 [Offsets and exceptions](https://github.com/blussyya/sldprt-research-dump/blob/2fd1b9e228410dd97db569ebbe4703e3d702e7ec/knowledge/evidence/2026-12-17_v0.5-EXP312.md).
 
+The other two declared wrappers contain a
+`moContextChainComponent_c`, rather than the short
+component tag. Reading its reference chain and external
+feature list reaches the same vertex prefix. The two
+witnesses are byte-identical chain bodies saved at codes
+18000 and 19000.
+[Context-chain checks](https://github.com/blussyya/sldprt-research-dump/blob/8a84b614b3d34d92f65b6091b2280db3cde7ae8a/knowledge/evidence/2026-12-17_v0.5-EXP335.md).
+
 ### Textual topology naming trees
 
 A `DisplayLists` CString can contain class names and signed
