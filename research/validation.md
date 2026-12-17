@@ -268,6 +268,8 @@ The [atlas through the display chart checks](https://github.com/blussyya/sldprt-
 
 The [component-field atlas](https://github.com/blussyya/sldprt-research-dump/blob/95332867202da4833cfd074cffc948300b24afea/knowledge/evidence/2026-12-17_v0.5-EXP529.md) relabels 159,806 previously unknown extracted bytes. The [extended sketch list atlas](https://github.com/blussyya/sldprt-research-dump/blob/c7d413e92a7595218bac3fa6a122162377bf1552/knowledge/evidence/2026-12-17_v0.5-EXP531.md) then locates 175,914 extracted bytes and marks the former handle-count word unknown. The original corpus has 17,992,580 extracted bytes outside located ranges, including 9,501,909 in ResolvedFeatures, and 9,789,419 explicitly unknown. The separate expanded layer still has 187,785 bytes outside located ranges and 74,325 explicitly unknown.
 
+The [reopened sketch atlas](https://github.com/blussyya/sldprt-research-dump/blob/9dd5c6f0b21257dacb78ef8e47cd9b90a4588a04/knowledge/evidence/2026-12-17_v0.5-EXP536.md) adds 84,469 extracted bytes in counted display frames and type-43 angle lists. It leaves 17,908,111 extracted bytes outside located ranges, including 9,417,440 in ResolvedFeatures, and 9,869,028 explicitly unknown. Expanded offsets are unchanged.
+
 ## Display mesh
 
 | check | result |
