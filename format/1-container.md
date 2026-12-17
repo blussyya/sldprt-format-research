@@ -291,6 +291,20 @@ The next u32 gives the candidate ID. Check the name and ID together against the 
 [EXP-170][exp170] found candidates that don't occur there. A match doesn't give the length
 of the rest of the object.
 
+## Saved configuration
+
+In `CMgrHdr2`, read the rows in `dmConfigMgrHeader_c`. The first u32 in a
+row is 1 on the saved active configuration. Its CString name is followed
+by u32 configuration ID and u32 change stamp. Read the rest of each row
+with the [save-code-specific sizes](https://github.com/blussyya/sldprt-research-dump/blob/5863f2eaaa7b1ef8418c74564345041d96662f70/knowledge/evidence/2026-12-17_v0.5-EXP191.md).
+
+The active ID also appears first in the `CMgr` configuration list. Check
+the ID against the named configuration and partition streams. The u32 at
+`ModelStamps` +4 agrees with the active row's change stamp in the samples,
+but two rows in `03afebf4` share it. Use the active flag to disambiguate.
+The flag identifies a configuration, not the age or contents of the saved
+display cache.
+
 ## Sketch lists
 
 Number the line and arc lists separately from zero. A point's inline handle number can
