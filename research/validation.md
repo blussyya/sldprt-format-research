@@ -280,6 +280,13 @@ The [nested animation atlas](https://github.com/blussyya/sldprt-research-dump/bl
 
 The [display-state link atlas](https://github.com/blussyya/sldprt-research-dump/blob/a87387ab22a6f02521151ff6433520e81c62cf61/knowledge/evidence/2026-12-17_v0.5-EXP547.md) locates 114,598 extracted and 13,826 expanded bytes. The original atlas leaves 17,672,816 extracted bytes and 77,519 expanded bytes outside located ranges, with 10,005,101 extracted and 146,433 expanded bytes explicitly unknown. Physical and ResolvedFeatures offsets are unchanged.
 
+[EXP-548](https://github.com/blussyya/sldprt-research-dump/blob/b14985f6fc718a4e87c9a60df83f8bac5c536941/knowledge/evidence/2026-12-17_v0.5-EXP548.md) checked 16,001 copies of the saved face ID in
+22- and 30-byte direct naming frames; 15,251 of 15,256 also matched
+independent native ownership. The 20-byte form's label separates the
+native bodies in all 17 checked multi-body parts. [EXP-549](https://github.com/blussyya/sldprt-research-dump/blob/b14985f6fc718a4e87c9a60df83f8bac5c536941/knowledge/evidence/2026-12-17_v0.5-EXP549.md)
+locates 633,770 more original extracted bytes. Flags and other fields
+remain explicitly unknown.
+
 ## Display mesh
 
 | check | result |
