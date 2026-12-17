@@ -280,6 +280,8 @@ fifth pointer. Both siblings name the same successor. The header byte was 1 on t
 and 0 on the main paths. This interpretation has only two examples. Check every non-null pointer
 after each change before using the result.
 
+Later deltas may contain nested branches. A branch from the main graph starts after its owner changes the graph. A branch from another branch starts before that owner changes the graph. [EXP-448](https://github.com/blussyya/sldprt-research-dump/blob/b42c967c30a5e1cfa3dea2ec201fca856530abb6/knowledge/evidence/2026-12-17_v0.5-EXP448.md) checks this on depth-two and depth-three forks and visits all 1,277 delta sections across two samples. Inside each fork, take a separate copy of the graph so its changes do not alter the parent's remaining path.
+
 ### ResolvedFeatures one-face bodies
 
 **Where the owner can be read, a one-face PLANE section is the support face of a face-attached
