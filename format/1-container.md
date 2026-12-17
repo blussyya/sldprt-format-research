@@ -375,6 +375,14 @@ configuration name; the named feature fields can be checked
 against KeyWords. Forty-one streams have other layouts, so an
 ordinary single-configuration end does not describe every file.
 
+The two counted lists at the start also read in all 435 checked
+streams. The first count is six bytes after the second empty
+CString. Each entry has a configuration CString and feature
+CString. The second count immediately follows; those entries
+have a configuration CString and a second string whose role
+is not established. The first list can name only a subset
+of configurations. See [EXP-284](https://github.com/blussyya/sldprt-research-dump/blob/aeed894b278789d4b4f2fb0314e329d5db6c1725/knowledge/evidence/2026-12-17_v0.5-EXP284.md).
+
 ## Document header logs
 
 `Header2` and the active `Config-N-ModelHeader` share the counted feature-log prefix in all 246 checked pairs. Only 205 of those pairs match through the end of the stream. Use the flagged configuration row to identify the active ID rather than requiring a whole-header match.
