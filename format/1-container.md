@@ -231,6 +231,12 @@ and one saved as 2025 got 18000 ([EXP-085][exp085]). The "no faces" parts were a
 display data: either no DisplayLists stream at all, or one that holds only view settings
 ([page 2](2-display-mesh.md#parts-saved-without-display-data)).
 
+### Bounds and environment in a legacy display root
+
+The root of the checked expanded `DisplayLists__Zip` and `DisplayLists__ZLB` sections stores a display bounding box before `uiUserModelEnv_c`. From byte 8, little-endian f64 values store the center (XYZ), upper corner (XYZ), lower corner (XYZ), then the half-diagonal, in metres. The declaration starts at byte 88 or 96. The two u32 words at the start and the optional f64 at byte 88 have unknown meanings.
+
+An environment name follows the declaration. The optional rotation, translation and scale start 17 bytes after the name, after three prefix bytes and the rotation flag. Compare the transform with the same-name environment in `Definition` before reading the rest as a copy. Thirty-six original and 312 SLDPRT-Net boxes agree with the union of their decoded display-face boxes within 1 nm. Two SLDPRT-Net sections fail that comparison. This box describes display data; it is not a solid-model measurement. [Reader and comparisons](https://github.com/blussyya/sldprt-research-dump/blob/b8f7e3db5ceb6c97593eb63c86c8fa07808d25ee/knowledge/evidence/2026-12-17_v0.5-EXP606.md).
+
 ## Legacy container (SolidWorks 2011)
 
 The 2011 file is a normal Microsoft Compound File (CFB). The reference reader is strict about it:
