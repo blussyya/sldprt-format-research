@@ -337,6 +337,14 @@ solids in OpenCascade ([EXP-078][exp078]). SW2000-s01 has no solid to export.
 Four models built by hand cover what the corpus doesn't have (a void, two bodies, an offset face, a
 spun face). All four load as valid solids with the right volume to 1e-9.
 
+A separate SolidWorks 2025 benchmark adds 12 code-18000 parts
+with paired STEP exports. The original display-related streams
+were excluded before selecting and assembling the native geometry.
+All 12 output solids are valid. OpenCascade matched 1,114 faces
+and 2,180 vertices; the bounding boxes are equal and the maximum
+relative volume error is 1.89 × 10^−16. This tests native STEP,
+not exact regenerated triangles. See [EXP-440](https://github.com/blussyya/sldprt-research-dump/blob/0379bfaaed8c56a77bf4e8d3d1dc98ef96c026b4/knowledge/evidence/2026-12-17_v0.5-EXP440.md).
+
 ## Parasolid body
 
 | check | result |
