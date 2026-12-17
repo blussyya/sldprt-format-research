@@ -167,6 +167,13 @@ and bend-line trailer fields. It leaves 31,218,945 extracted and 1,658,725
 expanded bytes outside located ranges. Of the extracted bytes, 13,844,471
 are in ResolvedFeatures and 946 are the two nested application payloads.
 
+[EXP-282](https://github.com/blussyya/sldprt-research-dump/blob/555c1d333b1c95c7693d28fcb6ce444f85de7cd0/knowledge/evidence/2026-12-17_v0.5-EXP282.md)
+adds 148,218 extracted bytes in downstream references and configuration appearances.
+[EXP-287](https://github.com/blussyya/sldprt-research-dump/blob/1068848c33a2c791d49b1d0a86a29059e225c5e2/knowledge/evidence/2026-12-17_v0.5-EXP287.md)
+adds 78,972 in the document content manager and splits previously located external tails.
+The latest totals outside located records are 30,991,755 extracted, including
+13,844,471 in ResolvedFeatures, and 1,658,725 expanded.
+
 ## Display mesh
 
 | check | result |
