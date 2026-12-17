@@ -654,6 +654,8 @@ Two distance placement triples project onto the two STEP cap planes in 105 paire
 
 A later point pair starts 262 bytes after the first cap point in four original and twenty held-out parts. The two points are translated by the same nonzero vector perpendicular to the extrusion axis. They project onto the same two independent STEP cap planes within 1 nm. The next 48 bytes store those points in reverse order, bit for bit. This does not identify the dimension glyph anchor or a trimmed rim point. [Translated point pairs](https://github.com/blussyya/sldprt-research-dump/blob/8fdecf17dc1fdc0e154e77d86dc8b68a639f9ff9/knowledge/evidence/2026-12-17_v0.5-EXP650.md).
 
+In a separate radius record, `ThreeDRadiusDim_c` stores two bitwise copies of an XYZ point. Read the triples at bytes 29 and 53 from the start of the f64 radius through save code 9000, or 31 and 55 from code 10000 in the tested files. One code-9000 tolerance object moves them to 118 and 142. The points match the centre of an equal-radius STEP circle in 146 parts and lie on an equal-radius cylinder axis in 20 others. Seven paired STEP parts give neither match. Centre and radius do not always identify a unique edge. [Radius placement checks](https://github.com/blussyya/sldprt-research-dump/blob/95a35fbf682d7f1bfb2844696d0607168409409e/knowledge/evidence/2026-12-17_v0.5-EXP652.md).
+
 ### Feature bounds
 
 A `moBBoxCenterData_c` record starts with u32 1, three little-endian f64 center coordinates in
