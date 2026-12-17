@@ -935,6 +935,14 @@ The [older reference-display run](https://github.com/blussyya/sldprt-research-du
 
 The same name node and parameter prefix also appear under renamed dimensions. [EXP-458](https://github.com/blussyya/sldprt-research-dump/blob/4997ada39c6787ce753e3619165a4d8bd48ad992/knowledge/evidence/2026-12-17_v0.5-EXP458.md) checks exact nonzero f64 values against PMI in 83 original and 82 independent candidate nodes. A printable CString alone does not establish the parameter width; require the prefix, section and value checks before marking the scalar.
 
+### Circle dimension values
+
+For the checked circle forms with header word 0, type 3 stores the radius
+and type 15 stores the diameter, in metres. Use the magnitude of the f64.
+[EXP-602](https://github.com/blussyya/sldprt-research-dump/blob/13c956d2a3111f40b179b3208f69c85f614067a3/knowledge/evidence/2026-12-17_v0.5-EXP602.md) checks the indexed arc centre and ring points in 1,461 rows.
+Word-1 values often differ from the sketch and the active PMI. Do not use
+them as the current circle geometry.
+
 ### Duplicate dimension values
 
 A sketch can store two values for the same dimension name and handle pair. Read the little-endian u16 word after the handle count. Among 314 pairs with words 1 and 0, the word-0 value agrees with saved sketch geometry in 295 cases, against four for word 1. The word is useful evidence, but does not resolve every dimension. In the checked word-0 circle records, type 3 gives the radius and type 15 gives the diameter. See [the layout and counterexamples](https://github.com/blussyya/sldprt-research-dump/blob/8310dd65585db21ac519260ae5f118afd1bc7ea4/knowledge/evidence/2026-12-17_v0.5-EXP214.md).
