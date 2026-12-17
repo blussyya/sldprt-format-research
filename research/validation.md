@@ -177,7 +177,9 @@ locates the last 56,758 bytes in the original document content manager streams.
 locates 58,960 bytes in the NSri rows of one feature archive.
 [EXP-297](https://github.com/blussyya/sldprt-research-dump/blob/7a5fd0545c40aecf29895256f537e0477f3cc9ce/knowledge/evidence/2026-12-17_v0.5-EXP297.md)
 adds 2,542,036 bytes of annotation bitmaps and textual naming trees to DisplayLists.
-The latest totals outside located records are 28,334,001 extracted, including
+[EXP-300](https://github.com/blussyya/sldprt-research-dump/blob/aa2133dd47b2c948147cd475563f6e6ef13b2081/knowledge/evidence/2026-12-17_v0.5-EXP300.md)
+adds 28,672 bytes in saved display line records.
+The latest totals outside located records are 28,305,329 extracted, including
 13,785,511 in ResolvedFeatures, and 1,658,725 expanded.
 
 ## Display mesh
