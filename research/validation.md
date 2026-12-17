@@ -405,6 +405,8 @@ including 6,997,450 in ResolvedFeatures.
 
 [EXP-625](https://github.com/blussyya/sldprt-research-dump/blob/106c212852bccca2be68407f0671ed8e4fd96139/knowledge/evidence/2026-12-17_v0.5-EXP625.md) adds 31,489 extracted bytes in literal feature-class declarations. ResolvedFeatures has 6,943,549 bytes outside mapped spans. The original atlas has 13,597,547 extracted bytes outside mapped spans; explicit unknown and expanded totals are unchanged.
 
+[EXP-627](https://github.com/blussyya/sldprt-research-dump/blob/444a0e15d8927c67a937a639183fc05c7f73fb4e/knowledge/evidence/2026-12-17_v0.5-EXP627.md) adds 174 extracted bytes in axis plane references. ResolvedFeatures has 6,943,375 bytes outside mapped spans. The original atlas has 13,597,373 extracted bytes outside mapped spans and 12,554,544 explicitly unknown. Expanded counts are unchanged.
+
 ## Display mesh
 
 | check | result |
