@@ -750,6 +750,25 @@ checks 156 literal face tags and 252 short-tag prefixes.
 One wrapper has a different body. The byte-width check does
 not independently recover all preloaded class names.
 
+### Compact face choosers and component vertex references
+
+A compact two-face chooser reads 154 bytes per entry at
+save code 9000 and 158 at code 11000. At code 9000 two
+fewer u16s precede the checked `moFromEndSpec_c`
+declaration. These boundaries let the reader finish the first
+extrusion in 173 held-out feature streams. This does not
+verify the extruded geometry.
+[Replay and comparisons](https://github.com/blussyya/sldprt-research-dump/blob/66e3c175d6547a698ae8446c66712da89f148b3b/knowledge/evidence/2026-12-17_v0.5-EXP311.md).
+
+The same version-dependent component widths as
+`moCompFace_c` locate a literal `moVertexRef_c` in 306 of
+308 declared `moCompVertex_c` wrappers. The confirmed
+38-byte vertex prefix begins with two u32s of
+`ffffffff` and has two f64 values of 10^100 at bytes
+20 and 28. The rest of the vertex reference and its
+native topology owner remain open.
+[Offsets and exceptions](https://github.com/blussyya/sldprt-research-dump/blob/2fd1b9e228410dd97db569ebbe4703e3d702e7ec/knowledge/evidence/2026-12-17_v0.5-EXP312.md).
+
 ### Textual topology naming trees
 
 A `DisplayLists` CString can contain class names and signed
