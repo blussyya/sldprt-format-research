@@ -250,6 +250,8 @@ The coverage updates through [EXP-391](https://github.com/blussyya/sldprt-resear
 
 [EXP-398](https://github.com/blussyya/sldprt-research-dump/blob/a040e9f73d48b2541f07092e6c7cd8c72db32498/knowledge/evidence/2026-12-17_v0.5-EXP398.md) adds 14,014 extracted bytes in further pattern variants. The atlas has 19,565,833 extracted bytes and 187,785 expanded bytes outside located ranges.
 
+[EXP-401](https://github.com/blussyya/sldprt-research-dump/blob/e3765e66fb09fe7e9f86694e984b7382edb40505/knowledge/evidence/2026-12-17_v0.5-EXP401.md) adds 22,932 extracted bytes and distinguishes the placement coordinates from a previously unknown interval. The atlas has 19,542,901 extracted bytes and 187,785 expanded bytes outside located ranges.
+
 ## Display mesh
 
 | check | result |
