@@ -854,6 +854,20 @@ the full saved interval; one cuts it short by about 52 nm.
 A basis-curve match alone does not give the trimmed edge or
 a unique archive owner.
 
+### Sketch spline placement against native curves
+
+All 27 checked declared sketch splines in two held-out parts
+match native control points and knots without saved display
+meshes. The 23 splines in one part match in their stored frame.
+The four in the other match after the saved axis permutation
+and one translation fitted from a single control point. A
+further 35 controls verify that fitted translation. The stored
+setup origin alone misses by 0.5 mm; the archive field that
+supplies this difference is not identified. The matching
+curves establish geometry, not ownership of the corresponding
+archive objects.
+[Checks and offsets](https://github.com/blussyya/sldprt-research-dump/blob/4dd0c1abc7b93a0abbd2953becc306e573b8f96e/knowledge/evidence/2026-12-17_v0.5-EXP309.md).
+
 ## Default planes
 
 The default planes occur together, with normals along positive Z, Y and X in that order.
