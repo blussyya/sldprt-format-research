@@ -1551,6 +1551,10 @@ unit direction from first to second, then the centre, maximum, minimum and half-
 The axis record ends at 188 bytes. The [same experiment][exp175] gives the trailer and
 the rarer point and coordinate system layouts.
 
+### Axis geometry in the feature archive
+
+A checked reference-axis feature stores 112 bytes of little-endian f64 values: start XYZ, end XYZ, start-to-origin distance, origin-to-end distance, direction XYZ and origin XYZ. The distances are signed along the unit direction. Endpoints and direction agree exactly with the same-configuration lightweight axis across 820 records, and projection of the feature origin gives both distances within 1 nm. The feature origin and the lightweight point differ in 36 original records. [Checks and reader](https://github.com/blussyya/sldprt-research-dump/blob/14159521e81225f63ba402284e31f495e7f4ffa1/knowledge/evidence/2026-12-17_v0.5-EXP620.md).
+
 ## Curve profile and wire contacts
 
 Ten literal curve profile references name a feature ID in KeyWords. Their adjacent time-shaped words are older than the corresponding saved node times; do not require equality. In five wire-contact declarations, selector 1 leads to the child at byte 40 and selector 2 at byte 62, measured after the declaration. [EXP-474](https://github.com/blussyya/sldprt-research-dump/blob/1289e0d4307d0c22830dc5d388738e404520d93f/knowledge/evidence/2026-12-17_v0.5-EXP474.md) lists the checked layouts. They do not assign the full sweep or loft record.
