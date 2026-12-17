@@ -324,6 +324,13 @@ rad. No shifted slot matches when the shift changes the compared angle.
 component wrappers whose first naming row carries an indexed feature ID.
 Of those, 3,753 also match the stored creation second independently.
 
+[EXP-569](https://github.com/blussyya/sldprt-research-dump/blob/ed9b6971483da1a19c00d4c4c84931e3c49cc3a0/knowledge/evidence/2026-12-17_v0.5-EXP569.md) reads 1,354 downstream item tables across
+seven streams. [EXP-570](https://github.com/blussyya/sldprt-research-dump/blob/ea16050592e3acd5d71a078a99c24029836ba93a/knowledge/evidence/2026-12-17_v0.5-EXP570.md) finds a complete same-configuration
+native ID match in three. There, all 534 directly joined edges agree on
+four ordered faces with the native fin graph. Two further edges have
+unique candidates but no direct lookup. The other four streams do not
+have a complete native ID match.
+
 ## Display mesh
 
 | check | result |
