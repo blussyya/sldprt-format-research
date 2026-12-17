@@ -1243,6 +1243,10 @@ After the newly closed relation groups, the [display reader](https://github.com/
 
 An [inline tolerance](https://github.com/blussyya/sldprt-research-dump/blob/d57c46d2b7f3c3dd98e7862e1e0f4a8cccab3866/knowledge/evidence/2026-12-17_v0.5-EXP537.md) can follow the saved value before the ordinary type word. Read its class tag one byte after the f64 and the checked 87- or 107-byte body. In 15 comparable [PMI rows](https://github.com/blussyya/sldprt-research-dump/blob/d57c46d2b7f3c3dd98e7862e1e0f4a8cccab3866/knowledge/evidence/2026-12-17_v0.5-EXP538.md), the u32 at body +0 matches the tolerance type and the f64s at +8 and +16 match maximum and minimum variation. Only one checked pair is nonzero. Its values support the observed order; the zero pairs do not test it.
 
+### Stored radius annotations
+
+A literal `ThreeDRadiusDim_c` is followed by a u32, a short class tag and a named parameter node. The checked f64 radius is in metres at the normal payload start or after four zero bytes. All 34 comparable active-configuration radial PMI values agree exactly. A label without a unique matching stored value does not establish the scalar. [Comparisons](https://github.com/blussyya/sldprt-research-dump/blob/26415e805f78023e0e1105de993ce898cd8aef88/knowledge/evidence/2026-12-17_v0.5-EXP616.md).
+
 ### Literal angle rows
 
 The class `sgValG3Dim` can introduce a counted list of type-43 angles. Count the angle f64 from the end of the literal class name: offset 18 at code 9000 and 22 in the later checked saves. The type word follows 29, 31 or 32 bytes after that f64. Three 12-byte handles follow, even in the form with selector 2. All 19 rows close across eight save codes. A few angles agree with adjacent sketch coordinates, but no handle slot or raw point ID matched consistently. See [EXP-483](https://github.com/blussyya/sldprt-research-dump/blob/dc2e7e1456d5231c2949fe5396aa82aadf94a35a/knowledge/evidence/2026-12-17_v0.5-EXP483.md).
@@ -1631,15 +1635,15 @@ general name-ID meaning to that word.
 
 The [display-state component checks](https://github.com/blussyya/sldprt-research-dump/blob/a87387ab22a6f02521151ff6433520e81c62cf61/knowledge/evidence/2026-12-17_v0.5-EXP546.md) find a versioned component body after five u32 words of 1, 1, 6, 1, 0 and a `moCompFeature_c` tag. Later records can reuse a short tag with the same inner body shape. Two u32 words follow the body before 1, 1, 2. The first matches a known file-wide feature ID on 9,680 of 10,629 checked reused rows. The second is not a universal creation time. These links do not resolve a unique configuration or the remaining appearance data.
 
+### Face-reference wrappers
+
+Checked `moCompFace_c` and `moCompSolidBody_c` records in `VisualStates` contain a unit component of release-specific width, then a literal `moFaceRef_c` prefix. The face wrapper adds one zero byte before that prefix; the solid-body wrapper omits it. In these streams the unit class is usually the short tag 0x8005, after an earlier literal `moUnitComponent_c`. One code-4400 solid-body wrapper declares the class inline. This identifies the wrapper and reference prefix, not the nested topology names. [Cross-version checks](https://github.com/blussyya/sldprt-research-dump/blob/a98ce278d31117ed692827cd08af9b68c86b9cd7/knowledge/evidence/2026-12-17_v0.5-EXP614.md).
+
 ## Animation archives
 
 The [animation layout](https://github.com/blussyya/sldprt-research-dump/blob/d004a9858d098337ffcb8da15b6610efbd4e1c3a/knowledge/evidence/2026-12-17_v0.5-EXP542.md) starts with its own release code, a `moAnimationManager_c` declaration and a `moAnimKeyData_c` record. Read the first Unicode study name and the optional GUID-shaped and empty CStrings. Common type-6 streams end with a copy of that name. Type 2 has shorter forms. The release word can differ from the file save code; it does not select a universal payload width. The checked 1,376 complete bounds leave some flags and nested objects uninterpreted.
 
 In [the nested viewpoint records](https://github.com/blussyya/sldprt-research-dump/blob/6d2b706328dea22d3db4e357ba0a2aa374b7eba9/knowledge/evidence/2026-12-17_v0.5-EXP544.md), nine little-endian f64s at attribute payload +20 form a proper rotation. One original animation contains a base pose and 13 repeated keys with f64 times twelve bytes before each reused class tag. The three f64 values at payload +100 follow the translation of an independently checked fixed-pivot rotation in that sample. These are view transforms, not part geometry. Other animation settings remain unassigned.
-
-### Face-reference wrappers
-
-Checked `moCompFace_c` and `moCompSolidBody_c` records in `VisualStates` contain a unit component of release-specific width, then a literal `moFaceRef_c` prefix. The face wrapper adds one zero byte before that prefix; the solid-body wrapper omits it. In these streams the unit class is usually the short tag 0x8005, after an earlier literal `moUnitComponent_c`. One code-4400 solid-body wrapper declares the class inline. This identifies the wrapper and reference prefix, not the nested topology names. [Cross-version checks](https://github.com/blussyya/sldprt-research-dump/blob/a98ce278d31117ed692827cd08af9b68c86b9cd7/knowledge/evidence/2026-12-17_v0.5-EXP614.md).
 
 ## Preview images
 
