@@ -274,6 +274,8 @@ The [inline tolerance atlas](https://github.com/blussyya/sldprt-research-dump/bl
 
 The [compressed bounds atlas](https://github.com/blussyya/sldprt-research-dump/blob/c5f67a51fb8fce4d934fabfbdbca02f34e374cd3/knowledge/evidence/2026-12-17_v0.5-EXP541.md) locates 92,404 expanded bytes without changing the extracted map. Of 75,183,326 expanded bytes, 95,381 are outside located ranges and 136,209 explicitly unknown. The increase in explicit unknowns comes from newly located fields whose roles are still open.
 
+The [animation atlas](https://github.com/blussyya/sldprt-research-dump/blob/d004a9858d098337ffcb8da15b6610efbd4e1c3a/knowledge/evidence/2026-12-17_v0.5-EXP543.md) locates 52,980 extracted and 4,036 expanded bytes. It covers all original expanded Animator offsets. All families together still have 17,794,454 extracted bytes and 91,345 expanded bytes outside located ranges, with 9,926,882 extracted bytes and 137,668 expanded bytes explicitly unknown.
+
 ## Display mesh
 
 | check | result |
