@@ -425,6 +425,8 @@ EXP-645 adds 504 extracted bytes from checked closing-folder prefixes. Extracted
 
 EXP-648 adds 1,248 bytes for the measured distance-dimension point triples. Extracted ranges leave 13,569,188 outside, of which 6,915,190 are in ResolvedFeatures. The explicit unknown count stays at 12,566,824. [Dimension point audit](https://github.com/blussyya/sldprt-research-dump/blob/913798647042f964c082b05a84de7584cb31a324/knowledge/evidence/2026-12-17_v0.5-EXP648.md).
 
+The tolerance-aware placement reader predicts the cap-point offsets in 99 distinct held-out parts. Five use an inline tolerance object and three check reversed blind direction. This extends the paired geometry evidence without changing the original atlas. [Tolerance and direction checks](https://github.com/blussyya/sldprt-research-dump/blob/f3e0e1bc375b890eccbc0ca27791d0a7da3eb6bd/knowledge/evidence/2026-12-17_v0.5-EXP649.md).
+
 ## Display mesh
 
 | check | result |
