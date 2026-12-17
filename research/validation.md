@@ -556,6 +556,8 @@ Reader controls: a corrupted fin pointer gets caught by the graph checks. Trunca
 byte, a malformed number and the node limit each stop the reader. The long pointer encoding is
 tested on made-up data.
 
+The checked delta histories include 24 earlier states in eight original files and 1,430 in 158 SLDPRT-Net files. Face, loop, fin and spline-array graph checks pass with typed values and array lengths retained. Only the six equivalent pre-fillet blocks were checked against complete STEP trims. [History validation and scope](https://github.com/blussyya/sldprt-research-dump/blob/393b175ac57119271a2bd64bd10acaea04b8cf25/knowledge/evidence/2026-12-17_v0.5-EXP657.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
