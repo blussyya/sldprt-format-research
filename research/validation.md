@@ -437,6 +437,8 @@ EXP-662 adds 1,310 extracted bytes and resolves 1,546 previously unknown bytes f
 
 EXP-669 adds four extracted bytes to an unknown markup-folder field; the tested History widths were already bounded. The extracted atlas leaves 13,567,096 bytes outside, including 6,913,098 in ResolvedFeatures, and 12,565,282 explicitly unknown. The expanded counts are unchanged. [Folder boundary atlas audit](https://github.com/blussyya/sldprt-research-dump/blob/a88a7303ce0e5779542a9e38d6859dc2c68ee4bd/knowledge/evidence/2026-12-17_v0.5-EXP669.md).
 
+EXP-676 assigns 17,736 extracted bytes to the original sketch relation ranges. The resulting atlas leaves 13,549,360 extracted bytes outside, including 6,895,362 in ResolvedFeatures, and 12,576,654 within ranges with unknown meanings. The expanded counts are unchanged. [Sketch relation byte audit](https://github.com/blussyya/sldprt-research-dump/blob/4e855715062bda9c1d13a9c444f3f2fd08ac5cd1/knowledge/evidence/2026-12-17_v0.5-EXP676.md).
+
 ## Display mesh
 
 | check | result |
