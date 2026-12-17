@@ -419,6 +419,8 @@ EXP-637 assigns 21 formerly unknown bytes to through-cut direction without addin
 EXP-640 adds 2,824 scope-tail bytes and assigns eight previously unknown sketch boxes. The original atlas leaves 13,570,940 extracted bytes outside mapped ranges and 12,566,724 marked unknown. ResolvedFeatures accounts for 6,916,942 outside bytes. [Scope atlas audit](https://github.com/blussyya/sldprt-research-dump/blob/be259c79ce01fcbba869b3047fec8ef9e9507313/knowledge/evidence/2026-12-17_v0.5-EXP640.md).
 
 
+EXP-643 assigns 348 previously unknown bytes to scope words confirmed against earlier feature headers. Extracted bytes marked unknown now total 12,566,376. No new ranges are added. [Scope key atlas audit](https://github.com/blussyya/sldprt-research-dump/blob/ad97d27ffdd8dede4d621cf86030f37ad15dc15a/knowledge/evidence/2026-12-17_v0.5-EXP643.md).
+
 ## Display mesh
 
 | check | result |
