@@ -582,6 +582,13 @@ named feature node in 5,603 rows across the original, held-out and sheet-metal s
 Rows can start 20 bytes apart. Neither the final four bytes nor every unmatched
 case are assigned by [EXP-268](https://github.com/blussyya/sldprt-research-dump/blob/6e0e9194655d36de8f5c9e5832542ee8671f965e/knowledge/evidence/2026-12-17_v0.5-EXP268.md).
 
+A naming second can be earlier than the current feature-node second.
+[EXP-275](https://github.com/blussyya/sldprt-research-dump/blob/6475a944fabab54e1ae186a8affa2751bbd88d8e/knowledge/evidence/2026-12-17_v0.5-EXP275.md)
+found 107,095 such cases; a further 5,603 match exactly. No checked
+in-window row with a matching ID is newer than its node. Equality
+alone would discard most naming rows, and the earlier values do not
+independently establish the feature's creation time.
+
 ### Ellipse records
 
 In the later list with an attribute marker at byte 12 after the arc run,
