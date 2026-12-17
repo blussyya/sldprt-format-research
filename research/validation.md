@@ -376,6 +376,10 @@ No outside-range counts change.
 The extracted layer has 14,013,592 bytes outside mapped ranges, of
 which 7,343,986 are in ResolvedFeatures.
 
+[EXP-601](https://github.com/blussyya/sldprt-research-dump/blob/03acf5401999eb279d948534fab59955fe3330a7/knowledge/evidence/2026-12-17_v0.5-EXP601.md) locates 113,180 bytes in topology component preludes.
+The extracted layer has 13,900,412 bytes outside mapped ranges,
+including 7,230,806 in ResolvedFeatures.
+
 ## Display mesh
 
 | check | result |
