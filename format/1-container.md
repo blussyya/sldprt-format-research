@@ -753,6 +753,8 @@ Read the u16 list tag and region count. A `moSketchRegion_c` declaration or reus
 
 The region slots give the same ordered P-number cycle as a following chain in 542 original and 286 SLDPRT-Net regions. Shifting the slots by one matches 140 and 73. A region need not have a chain, and these checks do not distinguish an outer boundary from a hole. See [EXP-486](https://github.com/blussyya/sldprt-research-dump/blob/4f7dcbd511abf295af7534c5f3d89fd7e24490f8/knowledge/evidence/2026-12-17_v0.5-EXP486.md).
 
+If a literal region list reaches a literal chain class through the checked count prefix, derive the region class index from the chain index. Count each region instance, inner list and non-null handle instance. Count a separate index for each literal handle class. Subtract that total plus one from the chain class index. It matches the short region tag in all 38 direct checks. [EXP-499](https://github.com/blussyya/sldprt-research-dump/blob/0574177b763b79075690635b105e3f222f6d4306/knowledge/evidence/2026-12-17_v0.5-EXP499.md) uses this to locate 507 further lists.
+
 ### Ordered sketch chains
 
 A `moSketchChain_c` record starts with a little-endian u16 count and that many little-endian u32 entries. Select each segment by its first u32 (the P number) and follow the saved order. This closed 2,379 checked contours by endpoint slots; substituting the second u32 segment ID closed only 632. The checked layout has a further 60-byte tail whose full meaning is open. See [the chain record checks](https://github.com/blussyya/sldprt-research-dump/blob/02ecaa07dfab8e70306a7046774e8853a62c403a/knowledge/evidence/2026-12-17_v0.5-EXP213.md).
