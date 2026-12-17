@@ -69,6 +69,12 @@ That leaves **231 interior vertices and 11 boundary vertices unexplained**: Deko
 chainwheel 57, Helical Bevel Gear 47, USB TOP 38, Pocket Wheel 27, distributor 3. One Pocket Wheel
 blend vertex is 1.5e-5 m off the exact rolling-ball surface.
 
+### Reproducing coarse anchors
+
+In two code-7000 faces, a curve parameter step calibrated on one edge reproduces all 1,761 checked float32 positions on the other edge, including one native endpoint that is not on the grid. This is bit-exact for those coarse anchors only. The calibration reads saved mesh positions, not an identified native setting. See [EXP-419](https://github.com/blussyya/sldprt-research-dump/blob/94ebca0b6a85127bdbe3aac75c396e8ef1b168e9/knowledge/evidence/2026-12-17_v0.5-EXP419.md).
+
+The stored surface parameters give a point that can be projected onto the coarse chord. That projection reproduces all 3,248 checked subdivisions within 1 µm, but only 14 round to all the original f32 values. These tests do not regenerate triangle topology or establish a no-display reconstruction. See [EXP-420](https://github.com/blussyya/sldprt-research-dump/blob/94ebca0b6a85127bdbe3aac75c396e8ef1b168e9/knowledge/evidence/2026-12-17_v0.5-EXP420.md).
+
 ### Curved faces in the online sample
 
 On cylinder and cone faces, the display vertices that sit off the surface are boundary vertices.
