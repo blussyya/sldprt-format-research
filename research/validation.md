@@ -209,6 +209,8 @@ remain outside the located expanded ranges.
 
 [EXP-345](https://github.com/blussyya/sldprt-research-dump/blob/8e395d9fa3695f9f1897f99edb7009587b2808f3/knowledge/evidence/2026-12-17_v0.5-EXP345.md) leaves 21,859,726 extracted bytes outside assigned ranges after adding longer dimension tails and numbered display points. It does not change the expanded totals.
 
+[EXP-348](https://github.com/blussyya/sldprt-research-dump/blob/0e8ed3a409b2bbb72bfc16a8975983ffb6c7571d/knowledge/evidence/2026-12-17_v0.5-EXP348.md) locates 15,653 further extracted bytes in angular and reference dimension records. It leaves 21,844,073 extracted bytes outside assigned ranges.
+
 ## Display mesh
 
 | check | result |
