@@ -1224,6 +1224,12 @@ tail after the last earlier CString. Through code 18000 the tested tails have
 fixed widths and fixed empty CString offsets. Code 19000 has a variable
 sequence of strings from byte 248. The words between strings are still open.
 
+After `visStateVisualStateAttribute_c`, the checked roots have one counted
+row with three u32s and a u32 zero. The last two row values are 6 and 1.
+The first matches a name in most streams, but seven original roots disagree.
+[EXP-374](https://github.com/blussyya/sldprt-research-dump/blob/eae4b1020e29a2f8dd4b48aa76da0bf8e5fe7cc9/knowledge/evidence/2026-12-17_v0.5-EXP374.md) does not assign a
+general name-ID meaning to that word.
+
 ## Preview images
 
 `Preview` starts with a little-endian u32 size that excludes the size word itself.
