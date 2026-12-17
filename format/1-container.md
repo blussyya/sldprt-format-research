@@ -954,6 +954,8 @@ references without following the external part.
 [Declared records](https://github.com/blussyya/sldprt-research-dump/blob/62f0acfc05814cd0c1521d080d9821b86aba3deb/knowledge/evidence/2026-12-17_v0.5-EXP330.md)
 and [copied fields](https://github.com/blussyya/sldprt-research-dump/blob/62f0acfc05814cd0c1521d080d9821b86aba3deb/knowledge/evidence/2026-12-17_v0.5-EXP331.md).
 
+Older external-document records can use a [nested file definition](https://github.com/blussyya/sldprt-research-dump/blob/35f1bcd5a7b6a897c2a38c7398bcefe1b4497d9a/knowledge/evidence/2026-12-17_v0.5-EXP337.md) instead of two handles. At code 1950, read the name immediately after `moObjFileDef_c`, then the path four bytes after the name. At code 3400, a `moCStringHandle_c` declaration precedes the name; the path starts six bytes after that name. The checked later records also have a CString 22 bytes after the path. Its role remains unknown.
+
 ### Copied feature links and counted naming lists
 
 An archive may repeat a 12-byte link from one of its
