@@ -239,6 +239,8 @@ An environment name follows the declaration. The optional rotation, translation 
 
 In 33 original `DisplayLists__ZLB` sections and 253 SLDPRT-Net sections, an appearance near the front repeats after the `uoBodyPropInfo_c` list. Match the initial color word and four stored f64s; read only the equal portion of the body. The short variant puts the first tail CString four bytes after the f32 pair (90, 1), instead of eight. The packed RGB in the later body can differ from the prefix color. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/ce03a7077cdf302bd3c2f1317ca0b5ae3e31f51f/knowledge/evidence/2026-12-17_v0.5-EXP608.md).
 
+After the font table, 37 original and 312 SLDPRT-Net sections repeat the root environment transform and the following 35 bytes before the light list. In checked codes 3400 through 7000, the copy is preceded by another transform: a flag byte, optional 72-byte rotation, 24-byte translation and 8-byte scale. All three rotations stored in this position are orthonormal and differ from their root environment rotations. The two earlier codes omit this first transform. [Reader and comparisons](https://github.com/blussyya/sldprt-research-dump/blob/4061f3d7ba1a2a4649ca1572d2343785e80de01a/knowledge/evidence/2026-12-17_v0.5-EXP610.md).
+
 ## Legacy container (SolidWorks 2011)
 
 The 2011 file is a normal Microsoft Compound File (CFB). The reference reader is strict about it:
