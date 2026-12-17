@@ -783,6 +783,8 @@ A sketch can store two values for the same dimension name and handle pair. Read 
 
 The four u16-counted dimension lists precede the three relation lists. In the tested layout, the dimension record has an additional tail after the two handles: 34 bytes in the later samples, with shorter layouts in early saves. Walk the lists before reading relations. In 2,443 sketches with nonempty dimension lists, skipping those records failed every check. See [the layout, version splits and rejected cases](https://github.com/blussyya/sldprt-research-dump/blob/2d1afc9dae8223f0fb92404fbf7253b5c023bd1f/knowledge/evidence/2026-12-17_v0.5-EXP216.md).
 
+A type-7 parallel relation can use form 3 and still contain two short-tag handles. The type is at byte 28 or 29, followed by form 3, flag 1 and six zero bytes. The checked rows are 106 or 107 bytes. [EXP-501](https://github.com/blussyya/sldprt-research-dump/blob/93102a096f2133c4ece9c6d403f28e6d3064d67a/knowledge/evidence/2026-12-17_v0.5-EXP501.md) closes 650 groups with this form. Do not treat the form as the handle count or infer the owner from the nearest sketch.
+
 ### Point relations
 
 For the short tail in which 38 zero bytes follow the last arc, read relation
