@@ -312,6 +312,11 @@ links and three complete naming trees. [EXP-563](https://github.com/blussyya/sld
 620,266 original ResolvedFeatures bytes. The read class and context
 fields bound the records but do not identify their native faces.
 
+[EXP-564](https://github.com/blussyya/sldprt-research-dump/blob/793054ac5434ec4caaca79ab298f65539c68d3fe/knowledge/evidence/2026-12-17_v0.5-EXP564.md) finds two counted handles in 137,548 named
+parameter bodies from three corpora. The stored f64 matches PMI bits for
+798 of 2,648 candidate names; reading two bytes early or late matches
+none. This checks the scalar location, not the meaning of each handle.
+
 ## Display mesh
 
 | check | result |
