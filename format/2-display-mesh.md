@@ -605,6 +605,10 @@ The selected configuration's delta lists hold no face records in the two code-60
 
 Old expanded display streams also contain appearance prefixes identical to copies in other archives in the same file. Those prefixes have two consecutive Unicode CStrings and four scalar fields. On three code-6000 and three code-7000 records the complete body and 36-byte tail match the later appearance reader. On 31 earlier cases only the copied prefix is bounded. See [EXP-394](https://github.com/blussyya/sldprt-research-dump/blob/68c072abbcd518e19f130e5371e1bc1a8673f7c6/knowledge/evidence/2026-12-17_v0.5-EXP394.md).
 
+In eleven independent code-7000 files the footer instead starts with u32 values 0, 2 and 1 and u16 values 0 and 2. Read the little-endian face number at byte 32. It agrees with all 243 complete native boundaries. Six other faces could not be joined uniquely. Use the leading words, not the save code alone, to choose these two layouts. See [EXP-403](https://github.com/blussyya/sldprt-research-dump/blob/fa619ddedfef1c7d684e476f839cb7e9ca96bcd1/knowledge/evidence/2026-12-17_v0.5-EXP403.md).
+
+On six code-7000 B-spline faces, every one of 10,173 strip vertex entries not at a labelled boundary position evaluates within 1 µm using its two saved scalar arrays. The 4,711 larger disagreements all occur at labelled boundaries. The tested local projection and native edge distances do not remove these disagreements. This does not establish how those boundary points were generated. See [EXP-404](https://github.com/blussyya/sldprt-research-dump/blob/fa619ddedfef1c7d684e476f839cb7e9ca96bcd1/knowledge/evidence/2026-12-17_v0.5-EXP404.md), [EXP-407](https://github.com/blussyya/sldprt-research-dump/blob/fa619ddedfef1c7d684e476f839cb7e9ca96bcd1/knowledge/evidence/2026-12-17_v0.5-EXP407.md) and [EXP-408](https://github.com/blussyya/sldprt-research-dump/blob/fa619ddedfef1c7d684e476f839cb7e9ca96bcd1/knowledge/evidence/2026-12-17_v0.5-EXP408.md).
+
 ## SolidWorks 2011
 
 The 25 SolidWorks 2011 models use the same face record and bounding record. Their geometry was
