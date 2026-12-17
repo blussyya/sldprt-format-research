@@ -358,6 +358,21 @@ The [child-list variants](https://github.com/blussyya/sldprt-research-dump/blob/
 give the transition and short-node count positions. For an escaped reference,
 read u16 `7fff` and a u32 below `80000000`. An inline object is a separate case.
 
+## Extrusion end specs
+
+The [checked `moEndSpec_c` records](https://github.com/blussyya/sldprt-research-dump/blob/d5defee785057cc21187fc901550e4f461deaf32/knowledge/evidence/2026-12-17_v0.5-EXP232.md)
+start with 24 bytes after the class tag, then two dimension object
+slots. The little-endian u32 at byte 16 is 0 in the checked
+blind-depth records and 1 in the checked through-all cuts. A through-all
+cut has two null slots in this sample. A depth slot leads through a
+dimension handle to the length parameter in metres. Two stored
+depths can be required: the paired crossed-cylinder STEP exports
+span 20 mm along each extrusion axis, from two 10 mm depths.
+
+The check covers save codes 4700 and 15000. It does not establish
+the other end-condition values in the file, and the earlier u32 at
+byte 10 does not reliably identify the condition.
+
 ## Sketch lists
 
 Number the line and arc lists separately from zero. A point's inline handle number can
