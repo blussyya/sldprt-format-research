@@ -583,6 +583,8 @@ in 4,082 checks. [EXP-299](https://github.com/blussyya/sldprt-research-dump/blob
 checks 4,517 lines, including 15 original rectangles with two
 diagonals. Other geometry tags use different layouts.
 
+After the three [relation lists](https://github.com/blussyya/sldprt-research-dump/blob/dfd64cef4d07ede147a182176db0f161d94c1805/knowledge/evidence/2026-12-17_v0.5-EXP503.md), ten zero bytes precede a short class tag and a u16 count. All 650 tested lists have display records at that count. Read each view count at body byte 151, then the u32 view IDs. The child tag can start ten bytes after the ordinary save-code header. Follow the handle with four Unicode CStrings; 119 code-13000 records add four bytes before these strings. The favourite-shaped tag and two words start 310 bytes after the last CString. A following item verifies widths of some intervening footers. The final footer boundary is not established by this check.
+
 ### Displayed dimension settings
 
 For the tested `moDisplay*Dim_c` declarations, read the u32 annotation-view count at byte 151
