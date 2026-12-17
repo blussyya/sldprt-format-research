@@ -720,13 +720,16 @@ display are unassigned.
 
 ### Named parameter handles
 
-In the two-handle form, read the little-endian f64 after the checked
-parameter header at offset 0 or 4. The handles start 43 bytes later,
-or 44 in the sampled late form. The u16 count sits 8 or 10 bytes
-before the first handle. Each handle stores u16 class tag, u16 slot,
-i32 −1 and u32 zero. Three u16 values of 1 follow the pair.
-[EXP-564](https://github.com/blussyya/sldprt-research-dump/blob/793054ac5434ec4caaca79ab298f65539c68d3fe/knowledge/evidence/2026-12-17_v0.5-EXP564.md) gives the boundaries and PMI comparison.
-The slots alone do not identify their targets.
+In the checked two-handle forms, read the little-endian f64 after the
+parameter header. The first handle starts 43, 44, 47 or 48 bytes after
+that value starts. Each 12-byte handle has a u16 class tag, a u16 slot,
+i32 −1 and u32 zero. Three u16 words follow the pair.
+
+The u16 8 or 10 bytes before the first handle is an indicator of unknown
+meaning. [EXP-589](https://github.com/blussyya/sldprt-research-dump/blob/80e80d59e46a83aa71a508d58ccc6b0062452a01/knowledge/evidence/2026-12-17_v0.5-EXP589.md) gives 707 rows with two handles and no 2 in
+either candidate indicator position. In the tested line-angle records,
+the third footer word is the included-angle or supplement selector.
+The handle targets are not established for all other dimensions.
 
 ### Downstream reference keys
 
