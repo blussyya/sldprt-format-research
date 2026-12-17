@@ -329,6 +329,12 @@ slot 20 bytes after the endpoints start. To check the point list, count referenc
 to each centre slot. Compare with the u16 before the i32 −2 after the two handle
 fields on the point. In `4803f393` the count includes ellipse candidates.
 
+The point-use word at byte 20 of the ordinary point payload often equals the
+sum of the active lists' references, including later curves. In the bend-line
+samples of [EXP-196](https://github.com/blussyya/sldprt-research-dump/blob/b469a561c16a8a6676989bc7f61adaadf613f7b7/knowledge/evidence/2026-12-17_v0.5-EXP196.md),
+it can exceed that sum even in arrays that are otherwise byte-identical.
+A mismatch alone does not invalidate the geometry.
+
 ### Virtual sharps
 
 When the point payload has u16 11 at byte 18 and eight zero bytes following
