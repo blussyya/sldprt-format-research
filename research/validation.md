@@ -188,9 +188,13 @@ adds 35,002 bytes of spline prefixes and splits the earlier located prefixes.
 [EXP-316](https://github.com/blussyya/sldprt-research-dump/blob/31b3eb4ca6f727053b20c671865c353ebc4c9285/knowledge/evidence/2026-12-17_v0.5-EXP316.md)
 adds 14,612 bytes of display curves, fonts and text and divides
 6,888 previously grouped vertex bytes into fields.
-The latest totals outside located records are 27,704,078 extracted,
-including 13,281,543 in ResolvedFeatures and 4,862,626 in
-DisplayLists, and 1,658,725 expanded.
+[EXP-320](https://github.com/blussyya/sldprt-research-dump/blob/fcb2cbb550aba3a1310d64c4f5ef66cf94c2092f/knowledge/evidence/2026-12-17_v0.5-EXP320.md)
+adds 1,377,793 extracted bytes from component appearances and
+copied feature links, and refines 40,488 earlier grouped bytes.
+There are 26,326,285 extracted bytes outside located ranges,
+including 12,394,707 in ResolvedFeatures, 4,862,626 in
+DisplayLists and 3,429,729 in Config-N. Another 1,658,725 bytes
+remain outside the located expanded ranges.
 
 ## Display mesh
 
