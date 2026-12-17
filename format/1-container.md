@@ -557,8 +557,17 @@ One code-11000 offset sketch has a u16 count of 282 external-edge objects.
 The boundary check walks all of them. Each edge prefix is followed by four
 20-byte naming rows whose feature IDs and whole seconds match two named
 feature nodes. See [EXP-265](https://github.com/blussyya/sldprt-research-dump/blob/3ea7f52331300a5fb4648149eedb15d2548fce9d/knowledge/evidence/2026-12-17_v0.5-EXP265.md).
-The count agrees with the offset handles, but no one-to-one mapping to
-those handles or to native edges has been established.
+The second naming row of every edge object gives the same ordered ordinal
+as both face chains at offsets 502787 and 517089. The third and fourth rows
+give the predecessor and successor, with wraparound. [EXP-269](https://github.com/blussyya/sldprt-research-dump/blob/bc0a5d4ffe67b97ade18c0115ba3a29468906a98/knowledge/evidence/2026-12-17_v0.5-EXP269.md)
+checks the ordinal order and resolves the two handles of each offset relation
+to identical point slots. The native edge IDs remain unassigned.
+
+[EXP-270](https://github.com/blussyya/sldprt-research-dump/blob/3473682d79b6d23bc94fdc09c66ea437e9bae8f9/knowledge/evidence/2026-12-17_v0.5-EXP270.md)
+matches the resulting 282-segment loop to the earlier sketch at byte 14623.
+All endpoints agree within 9.82 × 10⁻¹⁸ m, and both arc centres and radii match
+exactly. This confirms which loop the stored relation handles use. It doesn't
+locate a displaced output or reproduce a rebuilt feature.
 
 Immediately after that prefix, a 16-byte naming form stores two short class tags,
 two u16 words and a u32 ID and whole Unix second. The ID and second agree with a
