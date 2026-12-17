@@ -376,6 +376,15 @@ The 141 openly licensed parts in `test files online/` (saved 2007 to 2026) are c
 | Files in `not-a-part/`, which aren't SolidWorks files at all (4 are STEP text, 1 is undecodable text; found by the EXP-112 blind check, earlier listed as parts with no partition stream) | 5 |
 | Parts that still stop | 2: `2f121983` (a blend spine on two offset swept surfaces) and `f666f342` (doesn't finish in 2,400 s). `82981f2a` (head_back) resolves in about 14 minutes |
 
+The code-7000 sample also supports a forward check on two B-spline
+faces in one part. With the step calibrated from one saved edge per
+face, the predicted grid gives 3,193 exact positions out of 3,200 on
+the other edges. The predicted native midpoint rows match all 3,197
+saved parameter pairs and 3,191 saved position triples bit for bit.
+This does not recover the step from a meshless file.
+See [EXP-421](https://github.com/blussyya/sldprt-research-dump/blob/9ff5bc9311ea6adf02998401f08439e75ab20a4a/knowledge/evidence/2026-12-17_v0.5-EXP421.md)
+and [EXP-427](https://github.com/blussyya/sldprt-research-dump/blob/0443573266c39bedbc36a78a09374a74ff56d209/knowledge/evidence/2026-12-17_v0.5-EXP427.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
