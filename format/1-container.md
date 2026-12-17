@@ -445,6 +445,15 @@ strings give the name, type and first value; the fourth is a second value.
 The 12 bytes between rows are unknown. [EXP-585](https://github.com/blussyya/sldprt-research-dump/blob/9bbd1b4d4e4263faa441fb768f27cce3db2eb9a4/knowledge/evidence/2026-12-17_v0.5-EXP585.md) checks the width and
 compares the value strings with the independent OLE property stream.
 
+### Scene material slots
+
+A `pwSceneData_c` scene stores three Unicode CStrings, then four u32 words
+and a u32 material count. Each material row contains a u32 slot, a `.p2m`
+path, a role CString and 16 unknown bytes. The six tested roles are floor,
+ceiling, north, south, east and west. [EXP-587](https://github.com/blussyya/sldprt-research-dump/blob/83e17caa3f01246eab731214775ed224a0175e2b/knowledge/evidence/2026-12-17_v0.5-EXP587.md) checks 192 scenes and
+compares the 150 with a matching DisplayLists copy. The matching prefix
+does not locate the end of a scene.
+
 ## Definition records
 
 `Definition` stores a display transform as an optional 3 × 3 rotation, three translation values and a scale. All 442 checked rotations pass the orthonormality test, and exact 104-byte copies also appear in `DisplayLists`. These transforms do not establish a placement for the native solid.
