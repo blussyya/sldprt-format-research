@@ -425,9 +425,20 @@ evaluating at the stored parameters matched all 36 points on four curves
 where the earlier knot rule failed.
 
 [EXP-187](https://github.com/blussyya/sldprt-research-dump/blob/c0608e575f9313ea8dc127269d4ffad7fc3657ea/knowledge/evidence/2026-12-17_v0.5-EXP187.md)
-gives the downstream interval fields and lists the six cases where the raw
+gives the downstream interval fields and the six endpoint checks where the raw
 curve does not meet its saved point. Do not treat every curve as a confirmed
 match to the sketch points.
+
+In mode `ffffffff`, the extra f64s are weights, one per control point.
+[EXP-201](https://github.com/blussyya/sldprt-research-dump/blob/a3f985a48e5a84cff8e80d54d5ca5f93b9cb520d/knowledge/evidence/2026-12-17_v0.5-EXP201.md)
+matched all 23 non-unit lists to their native NURBS vertex weights. The
+sketch control coordinates are already Cartesian.
+
+The three raw curves that miss their endpoints in EXP-187 each have an
+adjacent Parasolid frame with a unique clamped curve that hits both
+endpoints exactly. [EXP-202](https://github.com/blussyya/sldprt-research-dump/blob/5420b33bbaf480ce78fcd64ae87b96b7d48e0141/knowledge/evidence/2026-12-17_v0.5-EXP202.md)
+gives the frame's length checks. Other curves need no such frame.
+
 
 ## Default planes
 
