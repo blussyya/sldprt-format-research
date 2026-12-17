@@ -30,7 +30,7 @@ Every array in the record starts with a 16-byte header `[stride, kind, 2, count]
 | `[1, 8, 2, n]` | u8 |
 | `[12, 100, 2, n]` | float32 × 3 |
 | `[4, 100, 2, n]` | float32 |
-| `[8, 100, 2, n]` | 8-byte elements (only in the surface record, kept raw) |
+| `[8, 100, 2, n]` | float32 × 2 (auxiliary coordinates in the surface record) |
 
 The third word is always `2`. "Kind" and "stride" are just names for what was measured. They
 aren't a claim about SolidWorks' own type system.
@@ -311,7 +311,7 @@ It starts 132 bytes after Block3, right after the bounding record. Read it forwa
 
 | step | content |
 |---|---|
-| 1 | typed array `[8, 100, 2, K]`. Empty except on eight distributor faces (K = 50, 54), kept raw |
+| 1 | typed array `[8, 100, 2, K]`. Empty or float32 pairs. `K` can equal one or two times the vertex count |
 | 2 | `u32`, `1` everywhere in the corpus |
 | 3 | typed array `[12, 100, 2, A]`, empty or first tangent vector per vertex |
 | 4 | typed array `[12, 100, 2, B]`, empty or second tangent vector per vertex |
@@ -325,6 +325,14 @@ It starts 132 bytes after Block3, right after the bounding record. Read it forwa
 
 Don't read the tag at a fixed offset. The arrays in steps 1, 3, 4 and 5 can be empty or not, and
 that moves it.
+
+**Auxiliary coordinate pairs.** On the tested planar faces, each pair gives the coordinates of one
+vertex in a local orthogonal frame. The scale on both axes is the inverse diagonal length of the
+whole part's displayed bounding box. Where both tangent arrays are present, their directions
+agree with those two axes. The offset varies by face. Some cylinders have two pairs per vertex;
+their interpretation and the cone mapping are still open.
+[EXP-248](https://github.com/blussyya/sldprt-research-dump/blob/78c21387377e9c3d692e5c61397c4d0648fe1241/knowledge/evidence/2026-12-17_v0.5-EXP248.md)
+gives the fitted and held-out checks.
 
 **Tangent vectors.** When the arrays in steps 3 and 4 are nonempty, each has one float32 triplet
 per vertex. Both triplets lie in the plane perpendicular to the saved normal and are perpendicular
@@ -385,8 +393,10 @@ Limits:
 - Swapping the two arrays gives metres of error only on the cone. On the sphere and the loft the
   median is about 5 mm (largest 1.0 and 1.3 cm), so the order is not proven by a large swap error
   there.
-- One closed periodic B-spline (`leva1`) stores u up to 2 on a knot range of [0, 1]. Wrapping by the
-  period brings it to 2.4e-8 m.
+- The closed periodic swept section in `15567d51` stores `u` up to 2 on a knot interval of [0, 1].
+  Wrap the out-of-range values by that interval; the error falls to 24 nm. The same rule recovers
+  some vertices on closed periodic B-surfaces. Applying it to open axes makes thousands of matches
+  worse ([EXP-247](https://github.com/blussyya/sldprt-research-dump/blob/1c77c588cd1849ff82b7f35be1c6ecbf26f23516/knowledge/evidence/2026-12-17_v0.5-EXP247.md)).
 - No plane, cylinder, torus, blend or spun face passed the join and evaluator selection. Four
   earlier records lacked decoded tags. Do not use these arrays as a substitute for the native body.
 - Boundary vertices sit off the surface: 9,250 of 39,529 are over 1e-7 m, up to 6.9e-4 m on a
