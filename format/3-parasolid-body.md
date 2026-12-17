@@ -284,6 +284,8 @@ Later deltas may contain nested branches. A branch from the main graph starts af
 
 Keep the typed values and declared array lengths for inserted and replaced nodes. A pointer-only replay cannot recover the earlier solid. With values retained, 1,454 earlier states pass the native graph checks across 166 tested files. Of those states, 1,121 contain bodies. Six saved fillets revert to the same six-face block as existing SolidWorks STEP controls, with matching surfaces and complete trim loops at 1 nm. Matching a native state does not establish a general archive feature ID join or exact display triangles. [Saved history replay](https://github.com/blussyya/sldprt-research-dump/blob/393b175ac57119271a2bd64bd10acaea04b8cf25/knowledge/evidence/2026-12-17_v0.5-EXP657.md).
 
+For eight indexed fillets, the two tangent supports share one line or circle in the earlier native state and no edge in the final state. The same geometry test gives 21 held-out earlier edges. The archive input edge is confirmed only in the original eight. Its saved tag does not equal the native edge number. [Earlier fillet edge checks](https://github.com/blussyya/sldprt-research-dump/blob/3d2ae58c7fe0e7975f21680d1e9e29f3c8aeccdd/knowledge/evidence/2026-12-17_v0.5-EXP658.md).
+
 ### ResolvedFeatures one-face bodies
 
 **Where the owner can be read, a one-face PLANE section is the support face of a face-attached
