@@ -614,6 +614,8 @@ The temporary-axis tail release equals the containing feature's last-change rele
 
 Twelve checked temporary-axis receivers and their indexed source boxes agree on an earlier native body and state. In three Net parts that restriction leaves one coaxial face where the geometry alone matched several. The source boxes were located by feature interval, not a verified archive-owner link. [Body-state checks](https://github.com/blussyya/sldprt-research-dump/blob/a72983e6fb246de7a4d79f12adaa7ad7d980073d/knowledge/evidence/2026-12-17_v0.5-EXP704.md).
 
+The empty second handle in the circle record leaves one local arc slot. At 1 nm, all 126 original and 222 Net word-0 values match the indexed radius (type 3) or diameter (type 15). Word 1 does not reliably match. The original atlas adds 4,844 extracted bytes with 6,888,383 remaining outside ResolvedFeatures ranges. [Geometry checks](https://github.com/blussyya/sldprt-research-dump/blob/9a0520669c6782b0c146b8f8c4a8070a4d74e636/knowledge/evidence/2026-12-17_v0.5-EXP705.md) and [atlas delta](https://github.com/blussyya/sldprt-research-dump/blob/9a0520669c6782b0c146b8f8c4a8070a4d74e636/knowledge/evidence/2026-12-17_v0.5-EXP706.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
