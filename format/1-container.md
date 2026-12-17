@@ -305,6 +305,16 @@ but two rows in `03afebf4` share it. Use the active flag to disambiguate.
 The flag identifies a configuration, not the age or contents of the saved
 display cache.
 
+## Configuration appearance records
+
+In Config-N, the first schema-1 `moVisualProperties_c` object ends at
+`moUnitsTable_c`. The corresponding VisualStates object ends at
+`visStateVisualStateAttribute_c` when that follower is present.
+[EXP-198](https://github.com/blussyya/sldprt-research-dump/blob/2388eaf90a4dd2e2aabf31d9074db6ca35bf9763/knowledge/evidence/2026-12-17_v0.5-EXP198.md)
+measures these boundaries and checks the CMgr copy byte for byte.
+Several configurations can share the same payload, and the display-state
+payload can differ. Do not use it to select the active configuration.
+
 ## Sketch lists
 
 Number the line and arc lists separately from zero. A point's inline handle number can
