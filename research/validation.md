@@ -578,6 +578,10 @@ Of 536 saved sketch-plane frames, 531 match complete analytic trim loops in the 
 
 Fifty-five archive box records match an earlier analytic solid and no fully compared final solid at 1 nm. Forty-two uniquely match one earlier state and body among those compared. The independently indexed source shape and complete support-face loops agree on the same saved body and state in 44 cases. A held-out counterexample reuses the body number at two different matching states. [Earlier bounds](https://github.com/blussyya/sldprt-research-dump/blob/24a6d60731e24e53f3ce34d80b8fe8d184cabe98/knowledge/evidence/2026-12-17_v0.5-EXP683.md) and [support-face joins](https://github.com/blussyya/sldprt-research-dump/blob/24a6d60731e24e53f3ce34d80b8fe8d184cabe98/knowledge/evidence/2026-12-17_v0.5-EXP684.md).
 
+## Sketch receiver points on historical faces
+
+Of 109 wrapped vertex points with a checked face-plane placement, 79 identify one exact 3D vertex on a historical body with the same complete support trim at a 1 nm tolerance. The raw native face loops contain 78 of those vertices (12 original and 66 Net). One exact point is on the same body and plane but on different faces, and one projection-only comparison has two native vertices above or below the receiving plane and none at the actual point. Moving the receiving point 1 µm gives no exact match. This does not validate the remaining vertex-reference fields. [Native pointer replay](https://github.com/blussyya/sldprt-research-dump/blob/ea2517c22395119197a9d3fbb1ed642556f7d413/knowledge/evidence/2026-12-17_v0.5-EXP685.md) and [archive feature-name joins](https://github.com/blussyya/sldprt-research-dump/blob/ea2517c22395119197a9d3fbb1ed642556f7d413/knowledge/evidence/2026-12-17_v0.5-EXP686.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
