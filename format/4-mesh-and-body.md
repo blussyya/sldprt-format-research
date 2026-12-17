@@ -86,6 +86,13 @@ either calibrated step or its reciprocal outside the second optional
 display parameter arrays in the sampled file. That does not exclude
 another encoding or a value derived during tessellation.
 
+The same calibrated step also predicts the entire interior row on each
+of these two native surfaces. Sample at the midpoint of the U domain
+from the native V minimum to the native planar trim. All 3,197 stored
+parameter pairs on the row match bit for bit; 3,191 coordinate triples
+are exact and the other six differ by at most 0.24 nm. This is not a
+general sampling rule or a triangle result. See [EXP-427](https://github.com/blussyya/sldprt-research-dump/blob/0443573266c39bedbc36a78a09374a74ff56d209/knowledge/evidence/2026-12-17_v0.5-EXP427.md).
+
 ### Curved faces in the online sample
 
 On cylinder and cone faces, the display vertices that sit off the surface are boundary vertices.
