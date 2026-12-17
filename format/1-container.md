@@ -721,6 +721,8 @@ inline handles or centre count from this record.
 [EXP-192](https://github.com/blussyya/sldprt-research-dump/blob/a5a72f1b1484db2ea51e1172700cfb412425bf15/knowledge/evidence/2026-12-17_v0.5-EXP192.md)
 gives the geometry checks and the rejected candidate paths.
 
+In one independent code-15000 sketch, four type-26 point extensions carry the two exact contact points of their 0.5 mm fillet arcs. Their positions lie at the intersection of the two endpoint tangents. Three flag-bit-0 line records refer outside the local point list, while the unflagged slots and all six arc checks pass. [EXP-461](https://github.com/blussyya/sldprt-research-dump/blob/01ddf72c23b16ef19f0e6154d8ce56c81e905416/knowledge/evidence/2026-12-17_v0.5-EXP461.md) records the bounds and the tangent test. Keep those flagged records without reading nonexistent point slots.
+
 ### Scalar parameters
 
 Read the value after the short `moNodeName_c` form whose ID is −1. In
