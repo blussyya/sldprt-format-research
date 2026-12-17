@@ -336,6 +336,10 @@ matching the full incidence graph, without trusting saved node numbers.
 A second part admits 96 complete assignments; only two IDs agree in all
 of them. Do not choose an arbitrary match for the rest.
 
+[EXP-573](https://github.com/blussyya/sldprt-research-dump/blob/8bf2b63e1f609072588ced46bf47a31ffa23f8dc/knowledge/evidence/2026-12-17_v0.5-EXP573.md) and [EXP-575](https://github.com/blussyya/sldprt-research-dump/blob/372cb212feda40413b3e786c20454dcbe72b6356/knowledge/evidence/2026-12-17_v0.5-EXP575.md) check 15,862 sign pairs
+in 1,133 long style records. The later font-relative tail fits 1,114
+records. The other 19 use the longer code-5000 form.
+
 ## Display mesh
 
 | check | result |
