@@ -191,8 +191,10 @@ adds 14,612 bytes of display curves, fonts and text and divides
 [EXP-320](https://github.com/blussyya/sldprt-research-dump/blob/fcb2cbb550aba3a1310d64c4f5ef66cf94c2092f/knowledge/evidence/2026-12-17_v0.5-EXP320.md)
 adds 1,377,793 extracted bytes from component appearances and
 copied feature links, and refines 40,488 earlier grouped bytes.
-There are 26,326,285 extracted bytes outside located ranges,
-including 12,394,707 in ResolvedFeatures, 4,862,626 in
+[EXP-323](https://github.com/blussyya/sldprt-research-dump/blob/39bb0841b5b8469fbde78c000d492301da10f5a6/knowledge/evidence/2026-12-17_v0.5-EXP323.md)
+adds 10,894 bytes of naming-list counts, contexts and ordinals.
+There are 26,315,391 extracted bytes outside located ranges,
+including 12,383,813 in ResolvedFeatures, 4,862,626 in
 DisplayLists and 3,429,729 in Config-N. Another 1,658,725 bytes
 remain outside the located expanded ranges.
 
