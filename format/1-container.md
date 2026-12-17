@@ -465,6 +465,15 @@ samples of [EXP-196](https://github.com/blussyya/sldprt-research-dump/blob/b469a
 it can exceed that sum even in arrays that are otherwise byte-identical.
 A mismatch alone does not invalidate the geometry.
 
+### Origin sketch
+
+The Origin feature's first sketch carries one point, ID 1, with XY zero. After the sketch tag,
+read the two f64 coordinates at byte 72 through sampled save code 10000 and at byte 80 from
+11000. The reference plane is joined by its saved ID.
+[EXP-256](https://github.com/blussyya/sldprt-research-dump/blob/aaa226c62235bdf6b13fe907c123d5b086297213/knowledge/evidence/2026-12-17_v0.5-EXP256.md)
+checks 500 sketches and the 20- or 24-byte feature footer after the placement. The middle
+objects are only partly read.
+
 ### Virtual sharps
 
 When the point payload has u16 11 at byte 18 and eight zero bytes following
