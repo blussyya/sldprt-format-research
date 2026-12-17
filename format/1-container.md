@@ -666,6 +666,8 @@ in the other. The words do not give local segment incidence alone.
 
 Save codes 10000 through 19000 include sampled 126-byte type-57 records. Read a u16 list count and require both row links to point back to each row. In this form the first and second handles start at bytes 42 and 54. Three u16s at bytes 108, 110 and 112 are the previous row, next row, and current index. One list can have more than one cycle. [EXP-395](https://github.com/blussyya/sldprt-research-dump/blob/68c072abbcd518e19f130e5371e1bc1a8673f7c6/knowledge/evidence/2026-12-17_v0.5-EXP395.md) verifies these links on 453 rows, including 12 held-out rows. It checks line translations separately and leaves some handle forms and tail meanings open.
 
+[EXP-397](https://github.com/blussyya/sldprt-research-dump/blob/a040e9f73d48b2541f07092e6c7cd8c72db32498/knowledge/evidence/2026-12-17_v0.5-EXP397.md) adds six lists with a flag or an inline handle class. The u16 at byte 32 selects a form, not the number of stored handles. Form 3 still has two handles in the checked rows. The u16 at byte 34 can be 1; flagged rows need not have reciprocal links. A literal slot-handle declaration lengthens its row without changing subsequent indices.
+
 ### Origin sketch
 
 The Origin feature's first sketch carries one point, ID 1, with XY zero. After the sketch tag,
