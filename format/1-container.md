@@ -1024,6 +1024,21 @@ are unknown. The u32 at byte 12 groups faces by native body in all 17
 checked multi-body parts; the last word is zero. [EXP-548](https://github.com/blussyya/sldprt-research-dump/blob/b14985f6fc718a4e87c9a60df83f8bac5c536941/knowledge/evidence/2026-12-17_v0.5-EXP548.md)
 compares the IDs with native face ownership from saved edge IDs.
 
+### Direct face trailers and bounds frames
+
+A 42- or 50-byte trailer follows some direct face metadata records.
+Its end is ten bytes before the next geometry array. Read a u32
+feature ID at byte 30 and a copied face ID in the last four bytes.
+The word at byte 34 is 0 or 1 for the short and long forms. The
+long form inserts i32 −1 and u32 1 or 2 before the copied ID.
+Check the frame boundaries in [EXP-553](https://github.com/blussyya/sldprt-research-dump/blob/e1a09de20beb3d6005e6cd098cdae2721041fce1/knowledge/evidence/2026-12-17_v0.5-EXP553.md).
+
+The separate 40-byte frame precedes the first auxiliary array.
+With both u32 flags at bytes 12 and 16 set, the three f32s at
+bytes 24–35 form a unit vector. It was perpendicular to the
+surface direction on every checked cylinder. The f32 at byte 20
+and the flag meanings are unknown.
+
 ### NSri rows
 
 In one code-18000 feature archive, two runs of 368 `NSri`
