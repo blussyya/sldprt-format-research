@@ -517,6 +517,13 @@ and vertical point-pair relations. They matched all 517 checked pairs within
 the stated tolerance and none after swapping axes. This check does not cover
 the tail with nonempty dimension lists.
 
+If a dimension list has not yet been read, a two-entity relation list can still be located by
+the internal sentinels. Require the preceding count to match the consecutive records and verify
+the following three-entity count and pattern trailer before accepting that boundary.
+[EXP-259](https://github.com/blussyya/sldprt-research-dump/blob/d5ad40c78f18fecdd6ca981b96471a80f78ce142/knowledge/evidence/2026-12-17_v0.5-EXP259.md)
+checks 2,559 such lists. Their handles still need the owning sketch. In one checked offset and
+fit-spline pair of sets, all 282 target handles are the same across both sets.
+
 ### External object tags
 
 The non-null object starts with four archive tags in the checked records. The
