@@ -632,6 +632,8 @@ Literal ring order or coordinate bits narrow three of 30 scopes with several geo
 
 Reading the dimension handle's literal class at a 67-byte prefix for save code `9000`, or 91 bytes for `11000`, restores the omitted class and object allocations. All 173 saved D1 depths match the independently read native far-cap height by bits. All 234 later wrapped vertices replay without shifting an index. The reader still stops farther into the archive. [EXP-719](https://github.com/blussyya/sldprt-research-dump/blob/22d3e7a57ee7d880e0841a7adcac2d3b3089409c/knowledge/evidence/2026-12-17_v0.5-EXP719.md).
 
+The next wrapped edge references contain four typed face names. In 365 checked lines, the receiving endpoints match one earlier native support edge at 1 nm. The names select the four faces incident to its endpoints. The two faces shared by those endpoints are the faces that meet on the edge. No final-state edge matches. A 24-byte row selects a cap and a 20-byte row selects a source-sketch side. Neither the ordering of the names nor the raw edge word gives a general ID rule. [EXP-720](https://github.com/blussyya/sldprt-research-dump/blob/97b3350b00f81a1083248c9d5c5dac23f368b90d/knowledge/evidence/2026-12-17_v0.5-EXP720.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
