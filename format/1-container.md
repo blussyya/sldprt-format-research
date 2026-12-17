@@ -666,6 +666,16 @@ f64 values and a u32 1. The third f64 is zero in the checked records.
 [EXP-367](https://github.com/blussyya/sldprt-research-dump/blob/b9667646f4004ca07a88aae4030ac9b916e730c2/knowledge/evidence/2026-12-17_v0.5-EXP367.md) checks the offset but
 does not establish an on-screen anchor.
 
+### Named parameter handles
+
+In the two-handle form, read the little-endian f64 after the checked
+parameter header at offset 0 or 4. The handles start 43 bytes later,
+or 44 in the sampled late form. The u16 count sits 8 or 10 bytes
+before the first handle. Each handle stores u16 class tag, u16 slot,
+i32 −1 and u32 zero. Three u16 values of 1 follow the pair.
+[EXP-564](https://github.com/blussyya/sldprt-research-dump/blob/793054ac5434ec4caaca79ab298f65539c68d3fe/knowledge/evidence/2026-12-17_v0.5-EXP564.md) gives the boundaries and PMI comparison.
+The slots alone do not identify their targets.
+
 ## Sketch lists
 
 Number the line and arc lists separately from zero. A point's inline handle number can
