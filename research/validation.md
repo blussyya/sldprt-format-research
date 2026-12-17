@@ -262,6 +262,8 @@ The [original byte atlas](https://github.com/blussyya/sldprt-research-dump/blob/
 
 [EXP-490](https://github.com/blussyya/sldprt-research-dump/blob/b7b0600e417e59ab70843ba20a3997fa832ab0a5/knowledge/evidence/2026-12-17_v0.5-EXP490.md) adds CAMWorks object metadata. The original total outside located extracted ranges is now 19,042,298 bytes. Another 9,096,730 extracted bytes have an explicit unknown label. There is no change to physical or expanded offsets.
 
+The [external-document map through EXP-498](https://github.com/blussyya/sldprt-research-dump/blob/d3af9022d3095274f0e83a25f785773eec394e2c/knowledge/evidence/2026-12-17_v0.5-EXP498.md) leaves 19,020,366 extracted bytes outside located ranges and 9,108,946 with an explicit unknown label. It does not change the physical or expanded offset counts.
+
 ## Display mesh
 
 | check | result |
