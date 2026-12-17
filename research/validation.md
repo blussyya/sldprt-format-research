@@ -264,7 +264,7 @@ The [original byte atlas](https://github.com/blussyya/sldprt-research-dump/blob/
 
 The [external-document map through EXP-498](https://github.com/blussyya/sldprt-research-dump/blob/d3af9022d3095274f0e83a25f785773eec394e2c/knowledge/evidence/2026-12-17_v0.5-EXP498.md) leaves 19,020,366 extracted bytes outside located ranges and 9,108,946 with an explicit unknown label. It does not change the physical or expanded offset counts.
 
-The [sketch display-list atlas](https://github.com/blussyya/sldprt-research-dump/blob/222130788a7b3014a75e88bb0e598e6b057dc354/knowledge/evidence/2026-12-17_v0.5-EXP509.md) leaves 18,498,686 extracted bytes and 187,785 expanded bytes outside mapped ranges. It marks another 9,538,838 extracted bytes explicitly unknown. ResolvedFeatures accounts for 10,008,015 of the extracted bytes outside those ranges. The three offset spaces are separate representations and cannot be added.
+The [atlas through the annotation text delta](https://github.com/blussyya/sldprt-research-dump/blob/92f30731e6958e236332ace0616d97f3c7e8e886/knowledge/evidence/2026-12-17_v0.5-EXP513.md) leaves 18,350,110 extracted bytes and 187,785 expanded bytes outside mapped ranges. It marks another 9,668,685 extracted bytes explicitly unknown. ResolvedFeatures accounts for 9,859,439 of the extracted bytes outside those ranges. The three offset spaces are separate representations and cannot be added.
 
 ## Display mesh
 
