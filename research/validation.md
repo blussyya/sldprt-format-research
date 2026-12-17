@@ -582,6 +582,8 @@ Fifty-five archive box records match an earlier analytic solid and no fully comp
 
 Of 109 wrapped vertex points with a checked face-plane placement, 79 identify one exact 3D vertex on a historical body with the same complete support trim at a 1 nm tolerance. The raw native face loops contain 78 of those vertices (12 original and 66 Net). One exact point is on the same body and plane but on different faces, and one projection-only comparison has two native vertices above or below the receiving plane and none at the actual point. Moving the receiving point 1 µm gives no exact match. This does not validate the remaining vertex-reference fields. [Native pointer replay](https://github.com/blussyya/sldprt-research-dump/blob/ea2517c22395119197a9d3fbb1ed642556f7d413/knowledge/evidence/2026-12-17_v0.5-EXP685.md) and [archive feature-name joins](https://github.com/blussyya/sldprt-research-dump/blob/ea2517c22395119197a9d3fbb1ed642556f7d413/knowledge/evidence/2026-12-17_v0.5-EXP686.md).
 
+An earlier held-out file family at codes 9000 through 14000 has 240 checked sketch support faces that match only in native history. All 239 receivers with a checked support land on one vertex within 1 nm on the exact earlier face loops. None match a final vertex. In the 173 with a sequential archive read, the point's first local f64 follows the external-reference CString by 21 bytes at code 9000 or 29 at code 11000. This gives an independent endpoint check for the archive reader. [Held-out checks](https://github.com/blussyya/sldprt-research-dump/blob/a77db39254b1b34c3a4f044b07a03bd12c2d518f/knowledge/evidence/2026-12-17_v0.5-EXP688.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
