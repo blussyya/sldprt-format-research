@@ -1561,6 +1561,8 @@ A checked reference-axis feature stores 112 bytes of little-endian f64 values: s
 
 In a code-9000 part and one independent code-10000 part, a cylinder axis is followed by a `moCylinderRef_w` body with a topology-reference prefix at byte 50. The first naming link matches a feature ID and saved second from outside the axis feature, and another stored link repeats the same pair. This identifies a source feature; it does not yield a native face ID or cylinder radius. [Source checks](https://github.com/blussyya/sldprt-research-dump/blob/71fa415b90cc80fe294bf69c5dcd522846d39024/knowledge/evidence/2026-12-17_v0.5-EXP622.md).
 
+For the checked `moPlaneRef_w` variants, read the first plane's feature ID after two short tags and the release-specific unit component. The ID selects a lightweight plane containing both saved axis endpoints within 1 nm in two original and 651 SLDPRT-Net records. The second u32 is not always the feature's saved second. The other plane in an intersection axis is not identified by this check. [Matches and counterexamples](https://github.com/blussyya/sldprt-research-dump/blob/444a0e15d8927c67a937a639183fc05c7f73fb4e/knowledge/evidence/2026-12-17_v0.5-EXP626.md).
+
 ## Curve profile and wire contacts
 
 Ten literal curve profile references name a feature ID in KeyWords. Their adjacent time-shaped words are older than the corresponding saved node times; do not require equality. In five wire-contact declarations, selector 1 leads to the child at byte 40 and selector 2 at byte 62, measured after the declaration. [EXP-474](https://github.com/blussyya/sldprt-research-dump/blob/1289e0d4307d0c22830dc5d388738e404520d93f/knowledge/evidence/2026-12-17_v0.5-EXP474.md) lists the checked layouts. They do not assign the full sweep or loft record.
