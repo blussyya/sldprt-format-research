@@ -99,6 +99,12 @@ added 144,028 extracted bytes from annotation views and display
 body property prefixes. The atlas leaves 34,875,308 extracted
 bytes and 1,736,960 expanded bytes outside selected ranges.
 
+[EXP-241](https://github.com/blussyya/sldprt-research-dump/blob/5b8d48ab3482882d00cabaa77d3fd3ae474d14bd/knowledge/evidence/2026-12-17_v0.5-EXP241.md)
+added 137,818 extracted bytes from bounded display light lists
+and matching configuration copies. The original set leaves
+34,737,490 extracted bytes and 1,736,960 expanded bytes outside
+selected ranges. The lights do not add any mesh faces.
+
 The [style check](https://github.com/blussyya/sldprt-research-dump/blob/c4622285581a539b70093457caf7f3c8b80ba5e8/knowledge/evidence/2026-12-17_v0.5-EXP180.md) counted 19,372 fonts and
 7,081 unit records. In the [sketch lists](../format/1-container.md#sketch-lists),
 all 221 records with an out-of-range endpoint or centre have bit 0 set in the
