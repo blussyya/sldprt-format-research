@@ -505,6 +505,16 @@ tag. The directional tails have two lengths in the sample.
 The first 44 bytes and first string have a configuration copy,
 including when a part has no saved display faces.
 
+## Display line-font tables
+
+The [display line-font manager](https://github.com/blussyya/sldprt-research-dump/blob/7632f30d7e9b2f43427b12eaf7a07a386157dc55/knowledge/evidence/2026-12-17_v0.5-EXP242.md)
+uses a u16 count after `uiLineFontMgr_c`. Each entry has a
+CString use key, a class tag, a CString style key and a short
+suffix. Compare keys rather than their positions with Definition:
+the display table can omit entries or use another order. The
+[expanded legacy tables](https://github.com/blussyya/sldprt-research-dump/blob/9cfa6413bdcf5a95633e0901bd528b9b746386e3/knowledge/evidence/2026-12-17_v0.5-EXP243.md)
+use the same key pairs.
+
 ## Cosmetic threads
 
 A cosmetic thread gets a record of its own: a closed band around the hole or shaft at about the
