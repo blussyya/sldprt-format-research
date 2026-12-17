@@ -439,6 +439,12 @@ checked streams ([EXP-289](https://github.com/blussyya/sldprt-research-dump/blob
 The row values and remaining numeric fields have no assigned
 application meaning.
 
+### Feature conversion tables
+
+The [conversion record](https://github.com/blussyya/sldprt-research-dump/blob/62e030b72e11f475a70c076a9dcacf0f8f18bb1a/knowledge/evidence/2026-12-17_v0.5-EXP364.md) begins at `moConvertFeatIds_c` and runs to the end of the three checked CMgr streams. It gives 30-, 16- and 8-byte tables, then a fourth table whose compact rows take 93 bytes at code 15000 or 24 at 16000. The first, second and fourth tables have the same numbers in different orders. A repeated number is the key; do not pair the three tables by row.
+
+The [cross-archive naming check](https://github.com/blussyya/sldprt-research-dump/blob/62e030b72e11f475a70c076a9dcacf0f8f18bb1a/knowledge/evidence/2026-12-17_v0.5-EXP362.md) finds the same feature IDs and stored seconds in VisualStates, Config-N and CMgr that occur in ResolvedFeatures. Learn the tag and document slot in the archive being read. They are not file-wide constants.
+
 ## Document header logs
 
 `Header2` and the active `Config-N-ModelHeader` share the counted feature-log prefix in all 246 checked pairs. Only 205 of those pairs match through the end of the stream. Use the flagged configuration row to identify the active ID rather than requiring a whole-header match.
