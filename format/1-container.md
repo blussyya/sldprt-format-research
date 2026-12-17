@@ -420,6 +420,17 @@ A `moLogs_c` object stores a counted list of `moStamp_c` objects, a little-endia
 
 Legacy `Config-N` streams can contain an embedded `moHeader_c`; the oldest checked example keeps it in `Definition`. The three repeat-class tags are two higher than in a standalone `Header2`. The [embedded header checks](https://github.com/blussyya/sldprt-research-dump/blob/891412b51ae976c3336277e77bbdd5adac2f11e1/knowledge/evidence/2026-12-17_v0.5-EXP221.md) found eight original cases in which the embedded logs differ from `Header2`. Keep the logs attached to their own configuration.
 
+### Component property list
+
+The `moUnitComponent_c` body starts with three bytes
+`02 00 00` and a u32 count. A nonempty list's first property
+body starts at byte 11, after a u32 value 1. [EXP-301](https://github.com/blussyya/sldprt-research-dump/blob/040ab724bf364b8e2fafbcd5510c247f646c8f1f/knowledge/evidence/2026-12-17_v0.5-EXP301.md)
+checks 1,559 property starts across 141 lists. Each checked
+prefix has three more u32s, two Unicode CStrings and four
+f64s. The count does not frame each later selector object.
+In 368 empty lists, the next curvature class starts at
+byte 12. Some other empty forms have a different ending.
+
 ## Configuration unit tables
 
 The configuration record contains a counted unit table. Its nested length-unit objects have four observed sizes: 36, 44, 48 and 62 bytes. A separate property document, `swXMLContents`, supplies the display linear unit. In 413 documents with both records, the first length-unit object's code `2` appeared with `mm`, `cm` and `inch`. Do not use that word as a display unit enum.
