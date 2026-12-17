@@ -233,6 +233,10 @@ and appearance spans in four archive families. The original atlas leaves
 plane placement form and first visual-state rows. The original atlas now
 leaves 20,270,299 extracted and 253,805 expanded bytes outside located ranges.
 
+[EXP-378](https://github.com/blussyya/sldprt-research-dump/blob/d6e3854eb8782f8849d7b813e88526b1479f1e1f/knowledge/evidence/2026-12-17_v0.5-EXP378.md) adds the CAMWorks
+settings and index spans. The original atlas leaves 19,828,725 extracted
+and 253,805 expanded bytes outside located ranges.
+
 ## Display mesh
 
 | check | result |
