@@ -392,6 +392,12 @@ changes give valid outputs for two other parts in [EXP-556](https://github.com/b
 blend faces despite much smaller saved spine and contact errors.
 These probes do not change the converter or establish a mesh match.
 
+[EXP-558](https://github.com/blussyya/sldprt-research-dump/blob/44b115a0fe07b3327bc32638d0c9275d1e013205/knowledge/evidence/2026-12-17_v0.5-EXP558.md) recovers the closed branch of edge 1444 from
+its two saved cylinders. All 65 checked points are within 0.198 µm
+of the paired STEP path. [EXP-559](https://github.com/blussyya/sldprt-research-dump/blob/44b115a0fe07b3327bc32638d0c9275d1e013205/knowledge/evidence/2026-12-17_v0.5-EXP559.md) checks nine more
+intersections against their native charts, not against STEP or
+saved triangles.
+
 ## Parasolid body
 
 | check | result |
