@@ -551,14 +551,25 @@ The [reference-plane form](https://github.com/blussyya/sldprt-research-dump/blob
 uses a saved plane feature ID. The rotation agrees with the lightweight
 record under that ID. The checked default-plane translations are zero.
 
-The declared [face-plane form](https://github.com/blussyya/sldprt-research-dump/blob/cdc4e2c7c282cdbc009fb9aea3776a2ed5785bad/knowledge/evidence/2026-12-17_v0.5-EXP226.md)
-follows `moFaceRefPlnData_c`. Read a 3D origin and unit normal as f64
-triplets, then a u8 rotation flag. A flag of 1 adds nine f64 coefficients
-in row order. A flag of 0 uses the identity. Read the following f64
-triplet as the translation. The third column of the matrix gives the
-normal. For the checked records, `sketchPoint = Rᵀ partPoint − Rᵀ origin`,
-and the saved translation equals `−Rᵀ origin`. The stored origin need
-not lie on any plane of the final body. Do not use it alone as a face ID.
+The declared [plane-record form](https://github.com/blussyya/sldprt-research-dump/blob/cdc4e2c7c282cdbc009fb9aea3776a2ed5785bad/knowledge/evidence/2026-12-17_v0.5-EXP226.md)
+follows `moFaceRefPlnData_c`. It can belong to a hidden sketch plane
+or a top-level reference plane. Read a 3D origin and unit normal as
+f64 triplets, then a u8 rotation flag. A flag of 1 adds nine f64
+coefficients in row order. A flag of 0 uses the identity. The third
+column gives the normal. The following f64 triplet equals
+`−Rᵀ origin`. This gives `planePoint = Rᵀ partPoint − Rᵀ origin`.
+The origin need not lie on any plane of the final body.
+
+A [repeat](https://github.com/blussyya/sldprt-research-dump/blob/08a8c1e6c550c95beb5d47fd78305aa79f2c63c6/knowledge/evidence/2026-12-17_v0.5-EXP228.md)
+uses a u16 class reference instead of the declaration. The
+[typed archive check](https://github.com/blussyya/sldprt-research-dump/blob/00cde05b80856acd5bc2627f604c96dc293c94b0/knowledge/evidence/2026-12-17_v0.5-EXP231.md)
+found 13 sketches that carry this plane and a compressed native
+copy of the supporting face. The face is separate from the final
+body and the display mesh. The four saved f64 limits are ordered
+Umax, Umin, Vmax, Vmin. They matched the face's projected extents
+plus 5% per side in those 13 cases; the [wider comparison](https://github.com/blussyya/sldprt-research-dump/blob/b572f03bad4a08a1f96a36d3c71588c85c407a94/knowledge/evidence/2026-12-17_v0.5-EXP230.md)
+found mismatches. Use the stored limits instead of assuming the
+5% rule regenerates them.
 
 ## Lightweight plane and axis records
 
