@@ -395,6 +395,8 @@ including 6,997,450 in ResolvedFeatures.
 
 [EXP-615](https://github.com/blussyya/sldprt-research-dump/blob/a98ce278d31117ed692827cd08af9b68c86b9cd7/knowledge/evidence/2026-12-17_v0.5-EXP615.md) adds 7,142 extracted and 361 expanded bytes in VisualStates face-reference wrappers. The original atlas has 13,659,914 extracted bytes outside mapped spans and 12,551,978 explicitly unknown inside them; the corresponding expanded counts are 14,828 and 179,158.
 
+[EXP-617](https://github.com/blussyya/sldprt-research-dump/blob/26415e805f78023e0e1105de993ce898cd8aef88/knowledge/evidence/2026-12-17_v0.5-EXP617.md) adds 3,221 extracted bytes in named radius dimension records and refines 232 previously mapped bytes. The original atlas has 13,656,693 extracted bytes outside mapped spans, including 6,994,229 in ResolvedFeatures.
+
 ## Display mesh
 
 | check | result |
