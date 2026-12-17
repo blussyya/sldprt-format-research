@@ -688,6 +688,8 @@ A separate sheet-metal holdout has 130 more in the same context.
 The excess values are not a count of local segment endpoints.
 See [EXP-434](https://github.com/blussyya/sldprt-research-dump/blob/731299875f532858ef23a73304a20748cd250c08/knowledge/evidence/2026-12-17_v0.5-EXP434.md).
 
+In serialized copies of the same bend-line feature, the saved point-use word can increase or decrease while the point ID, exact coordinates and both endpoint counts stay the same. The changes at the ends of an unchanged line agree in all 55 checked pairs. This does not identify what updates the word, and the copies do not establish edit order. See [EXP-488](https://github.com/blussyya/sldprt-research-dump/blob/102acdb6249c61650c91fa5600310217cd1ac2aa/knowledge/evidence/2026-12-17_v0.5-EXP488.md).
+
 ### Sketch-pattern relations
 
 Save codes 10000 through 19000 include sampled 126-byte type-57 records. Read a u16 list count and require both row links to point back to each row. In this form the first and second handles start at bytes 42 and 54. Three u16s at bytes 108, 110 and 112 are the previous row, next row, and current index. One list can have more than one cycle. [EXP-395](https://github.com/blussyya/sldprt-research-dump/blob/68c072abbcd518e19f130e5371e1bc1a8673f7c6/knowledge/evidence/2026-12-17_v0.5-EXP395.md) verifies these links on 453 rows, including 12 held-out rows. It checks line translations separately and leaves some handle forms and tail meanings open.
