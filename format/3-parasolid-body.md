@@ -562,6 +562,10 @@ cone) from their own vertices. Read this way, every end is within 1e-6 mm.
 
 On 1,000 paired SLDPRT and STEP samples, the pinned reader outputs a readable STEP for 987 without using the display streams. In 827 pairs, both shapes are valid with the same nonzero solid count, all box limits agree within 10 nm, and the relative area and volume errors are at most 10⁻⁸ under default OCP integration. The same checks at 1 µm and 10⁻⁴ pass on 965 parts. [EXP-447](https://github.com/blussyya/sldprt-research-dump/blob/b42c967c30a5e1cfa3dea2ec201fca856530abb6/knowledge/evidence/2026-12-17_v0.5-EXP447.md) records the failures and [EXP-449](https://github.com/blussyya/sldprt-research-dump/blob/b42c967c30a5e1cfa3dea2ec201fca856530abb6/knowledge/evidence/2026-12-17_v0.5-EXP449.md) tests the active configuration on the seven ambiguous inputs. The checks do not compare display triangles.
 
+Repeating the volume and area integration adaptively changes nine tighter verdicts. The latest run gives 830 tighter passes, with 824 passing every integration setting. [EXP-453](https://github.com/blussyya/sldprt-research-dump/blob/652c81ab03741e1486f11e3423ae9e73a30b7da9/knowledge/evidence/2026-12-17_v0.5-EXP453.md) separates these numerical effects from errors that persist.
+
+Three lost STEP solids trace to one-use torus seams inserted by the exporter. Their native shell edges have two uses each. Some unpaired seams share endpoints but cover opposite semicircles, so endpoint equality does not settle the problem. [EXP-454](https://github.com/blussyya/sldprt-research-dump/blob/652c81ab03741e1486f11e3423ae9e73a30b7da9/knowledge/evidence/2026-12-17_v0.5-EXP454.md) gives the arc interval checks.
+
 ## How well it reads
 
 | set | result |
