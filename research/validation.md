@@ -644,6 +644,8 @@ The later sketch placement repeats the hidden plane's rotation and translation n
 
 The profile's 285 left-trim keys match the selected contour keys in chooser order across all 173 checked profiles. Each selected contour repeats its one left key on all three edges. The right keys do not give a complete copy of either saved segment-number column. The counted name lists end at a literal `moICE_c` object. [EXP-725](https://github.com/blussyya/sldprt-research-dump/blob/5c5a8d0f89716b8ac940f2d0125b3973c2e3dde3/knowledge/evidence/2026-12-17_v0.5-EXP725.md).
 
+All 1,004 checked `moICE_c` declarations across 16 save codes open at the indexed extrusion node. The ResolvedFeatures tag identifies the exact node in 950 cases; the independently stored configuration tag identifies the other 54. In the 173 sequential replays the extrusion's sole child points to the preceding typed profile. This checks the node and child, not the extrusion's body scope or end conditions. [EXP-726](https://github.com/blussyya/sldprt-research-dump/blob/48741b33d4c260f4b5bc926cd149d945b2ee1e57/knowledge/evidence/2026-12-17_v0.5-EXP726.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
