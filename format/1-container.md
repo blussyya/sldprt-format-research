@@ -656,6 +656,8 @@ A later point pair starts 262 bytes after the first cap point in four original a
 
 In a separate radius record, `ThreeDRadiusDim_c` stores two bitwise copies of an XYZ point. Read the triples at bytes 29 and 53 from the start of the f64 radius through save code 9000, or 31 and 55 from code 10000 in the tested files. One code-9000 tolerance object moves them to 118 and 142. The points match the centre of an equal-radius STEP circle in 146 parts and lie on an equal-radius cylinder axis in 20 others. Seven paired STEP parts give neither match. Centre and radius do not always identify a unique edge. [Radius placement checks](https://github.com/blussyya/sldprt-research-dump/blob/95a35fbf682d7f1bfb2844696d0607168409409e/knowledge/evidence/2026-12-17_v0.5-EXP652.md).
 
+The native partition for the same configuration gives one matching circular edge in 119 of the STEP-confirmed cases, four ambiguous cases and 23 with no matching edge. Each of the 20 axis-only cases still matches a native cylinder axis. This uses no display mesh and does not prove the archive edge reference. [Same-configuration checks](https://github.com/blussyya/sldprt-research-dump/blob/1d674173e07cf4936a71309e624c9b5b28f1cca6/knowledge/evidence/2026-12-17_v0.5-EXP654.md).
+
 ### Feature bounds
 
 A `moBBoxCenterData_c` record starts with u32 1, three little-endian f64 center coordinates in
