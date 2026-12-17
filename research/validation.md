@@ -56,6 +56,11 @@ the external-object body fields. The newer totals are 40,019,976 bytes outside t
 selected extracted spans and 1,736,960 bytes outside the selected expanded spans.
 An appearance boundary crossed a separate plane in one file; the script drops it.
 
+[EXP-205](https://github.com/blussyya/sldprt-research-dump/blob/41025bbe7b2111c0cf84ffd11402d0c48462e6de/knowledge/evidence/2026-12-17_v0.5-EXP205.md)
+splits the earlier feature-tail spans into typed fields and unknown bytes.
+It adds 375 bytes that were outside the older extracted maps. The latest
+outside totals are 40,019,601 extracted bytes and 1,736,960 expanded bytes.
+
 The [style check](https://github.com/blussyya/sldprt-research-dump/blob/c4622285581a539b70093457caf7f3c8b80ba5e8/knowledge/evidence/2026-12-17_v0.5-EXP180.md) counted 19,372 fonts and
 7,081 unit records. In the [sketch lists](../format/1-container.md#sketch-lists),
 all 221 records with an out-of-range endpoint or centre have bit 0 set in the
