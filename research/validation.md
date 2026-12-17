@@ -427,6 +427,8 @@ EXP-648 adds 1,248 bytes for the measured distance-dimension point triples. Extr
 
 The tolerance-aware placement reader predicts the cap-point offsets in 99 distinct held-out parts. Five use an inline tolerance object and three check reversed blind direction. This extends the paired geometry evidence without changing the original atlas. [Tolerance and direction checks](https://github.com/blussyya/sldprt-research-dump/blob/f3e0e1bc375b890eccbc0ca27791d0a7da3eb6bd/knowledge/evidence/2026-12-17_v0.5-EXP649.md).
 
+EXP-651 adds 384 extracted bytes for the two later point pairs in four original parts. Twenty independent pairs support the layout without changing the original atlas. Extracted ranges leave 13,568,804 bytes outside, of which 6,914,806 are in ResolvedFeatures. The explicit unknown count stays at 12,566,824. [Translated point audit](https://github.com/blussyya/sldprt-research-dump/blob/8fdecf17dc1fdc0e154e77d86dc8b68a639f9ff9/knowledge/evidence/2026-12-17_v0.5-EXP651.md).
+
 ## Display mesh
 
 | check | result |
