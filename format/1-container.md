@@ -754,6 +754,12 @@ same file's History. [EXP-598](https://github.com/blussyya/sldprt-research-dump/
 preceding naming link independently. The small words between the naming
 link and release field remain unknown.
 
+A topology component can instead have a release word 72 bytes before its
+inner tag, followed by 66 zero bytes and an outer short tag.
+[EXP-600](https://github.com/blussyya/sldprt-research-dump/blob/03acf5401999eb279d948534fab59955fe3330a7/knowledge/evidence/2026-12-17_v0.5-EXP600.md) compares the prelude with the component's own later release:
+in 16 checked records the prelude is older while the component matches
+the current file. The zero span does not establish padding.
+
 ### Downstream reference keys
 
 In the checked `Config-N-DownstreamIdData` references, the word
