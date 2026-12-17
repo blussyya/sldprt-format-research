@@ -383,6 +383,15 @@ and 2,180 vertices; the bounding boxes are equal and the maximum
 relative volume error is 1.89 × 10^−16. This tests native STEP,
 not exact regenerated triangles. See [EXP-440](https://github.com/blussyya/sldprt-research-dump/blob/0379bfaaed8c56a77bf4e8d3d1dc98ef96c026b4/knowledge/evidence/2026-12-17_v0.5-EXP440.md).
 
+Three measured failure modes remain distinct. [EXP-555](https://github.com/blussyya/sldprt-research-dump/blob/76b3a5d702135a86e0a26de116079652c7535fb1/knowledge/evidence/2026-12-17_v0.5-EXP555.md)
+locates an intersection whose two FINs share a vertex. All 20 saved
+chart points agree with the independent STEP within 0.189 µm; the
+pinned fit uses two identical samples instead. Diagnostic seam
+changes give valid outputs for two other parts in [EXP-556](https://github.com/blussyya/sldprt-research-dump/blob/76b3a5d702135a86e0a26de116079652c7535fb1/knowledge/evidence/2026-12-17_v0.5-EXP556.md).
+[EXP-557](https://github.com/blussyya/sldprt-research-dump/blob/76b3a5d702135a86e0a26de116079652c7535fb1/knowledge/evidence/2026-12-17_v0.5-EXP557.md) finds 0.569–1.787 mm fit errors on four nested
+blend faces despite much smaller saved spine and contact errors.
+These probes do not change the converter or establish a mesh match.
+
 ## Parasolid body
 
 | check | result |
