@@ -258,6 +258,8 @@ The coverage updates through [EXP-391](https://github.com/blussyya/sldprt-resear
 
 The [original byte atlas](https://github.com/blussyya/sldprt-research-dump/blob/50f2ac069f8c2c447b5fea098716cd9adbf47dbb/knowledge/evidence/2026-12-17_v0.5-EXP477.md) covers 217 files and 20 save codes. Of 178,721,829 extracted bytes, 19,302,625 are outside located ranges and 9,076,433 have an explicit unknown label. In the expanded layer, 187,785 bytes are outside located ranges and 1,084,637 explicitly unknown. Do not add bytes across layers. These counts exclude the 1,000-part independent sample.
 
+[EXP-487](https://github.com/blussyya/sldprt-research-dump/blob/4f7dcbd511abf295af7534c5f3d89fd7e24490f8/knowledge/evidence/2026-12-17_v0.5-EXP487.md) adds counted sketch regions and their handle fields. The original atlas now leaves 19,223,639 extracted bytes outside located ranges and 9,088,702 explicitly unknown. ResolvedFeatures accounts for 10,546,830 of the extracted bytes outside located ranges. The expanded counts are unchanged.
+
 ## Display mesh
 
 | check | result |
