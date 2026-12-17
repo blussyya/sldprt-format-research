@@ -923,6 +923,19 @@ the full saved interval; one cuts it short by about 52 nm.
 A basis-curve match alone does not give the trimmed edge or
 a unique archive owner.
 
+### External document strings
+
+A declared `moExtObject_c` has two archive handles, a
+seven-byte heading and a version-dependent group of
+CStrings before the configuration string. The path and
+name agree when the path supplies a part filename.
+Later short-tag bodies can copy the configuration
+fields with two reference tokens in place of the
+inline handle strings. The checks locate the stored
+references without following the external part.
+[Declared records](https://github.com/blussyya/sldprt-research-dump/blob/62f0acfc05814cd0c1521d080d9821b86aba3deb/knowledge/evidence/2026-12-17_v0.5-EXP330.md)
+and [copied fields](https://github.com/blussyya/sldprt-research-dump/blob/62f0acfc05814cd0c1521d080d9821b86aba3deb/knowledge/evidence/2026-12-17_v0.5-EXP331.md).
+
 ### Copied feature links and counted naming lists
 
 An archive may repeat a 12-byte link from one of its
