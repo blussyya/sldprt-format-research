@@ -650,6 +650,8 @@ The ICE scope selects one earlier side in 169 of 173 checked parts by matching t
 
 The ICE node evidence also maps 260 previously unassigned bytes from 20 original class declarations. The original atlas now has 13,343,175 extracted bytes outside mapped ranges, of which 6,689,177 are in ResolvedFeatures. This changes class coverage, not geometry or archive closure. [EXP-728](https://github.com/blussyya/sldprt-research-dump/blob/a5f97bedfc1a44ee2847f405411a119e7dcb700c/knowledge/evidence/2026-12-17_v0.5-EXP728.md).
 
+The primary ICE chooser number names the child sketch's P segment in all 173 checked cases. Native history faces project to both endpoints of those segments at 1 nm; none matches in the checked pre-cut body. The 16 competing segment IDs that select different lines produce no exact projections. Sixty-one cases still have two matching native pointers across history. [EXP-729](https://github.com/blussyya/sldprt-research-dump/blob/9f4c8ce6c0210111d81b2d9ed3d168122d10ac94/knowledge/evidence/2026-12-17_v0.5-EXP729.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
