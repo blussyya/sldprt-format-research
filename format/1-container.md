@@ -806,6 +806,14 @@ Then read u32 control point count and three f64 coordinates per point. Use
 `degree = knotCount − controlPointCount − 1`. Two records have no knots. Leave
 open the bytes between the handles and the knot count.
 
+The 86 bytes before the knot count include f64 −1000 at
+bytes 8 and 16, then 48 zero bytes starting at byte 36.
+The u16 at byte 84 was 0 in all 88 checked fit-parameter
+lists. It was 1 in the other 354, including weight lists
+and three empty knot arrays. [EXP-308](https://github.com/blussyya/sldprt-research-dump/blob/78392513770c14c7c5741ff87d6c827e1f0178ce/knowledge/evidence/2026-12-17_v0.5-EXP308.md)
+checks the relation against the later mode word. The other
+prefix fields have no assigned names.
+
 For a positive count after the control vertices other than `ffffffff`, read
 the f64 parameter list after the two interval values. Keep one copy of each
 end parameter. The other values can lie between knots. In
