@@ -589,6 +589,10 @@ The [sketch trailer's u32 at byte 24](https://github.com/blussyya/sldprt-researc
 
 The same layout follows [ordinary counted relations](https://github.com/blussyya/sldprt-research-dump/blob/222130788a7b3014a75e88bb0e598e6b057dc354/knowledge/evidence/2026-12-17_v0.5-EXP508.md) at save codes 7000 through 18000. The check reads 3,400 more lists and finds the same identity matrix and empty footer strings in every displayed item. The sketch trailer can start with u16 1 instead of 2 at byte 12; the following word is still u16 1. The list reader leaves other archive objects that fail its checks unassigned.
 
+A [literal favourite handle](https://github.com/blussyya/sldprt-research-dump/blob/92f30731e6958e236332ace0616d97f3c7e8e886/knowledge/evidence/2026-12-17_v0.5-EXP510.md) can replace the short class tag. Its u32 zero and i32 −1 follow the declaration. For code 5000, read the child handle at body byte 370 plus four bytes per view, then read four Unicode CStrings after the 79-byte child payload. All 237 tested lists at that save code close; their final footer boundary was not checked by this framing test.
+
+In [annotation text](https://github.com/blussyya/sldprt-research-dump/blob/92f30731e6958e236332ace0616d97f3c7e8e886/knowledge/evidence/2026-12-17_v0.5-EXP512.md), the `moGenericText_c` declaration is followed by a Unicode caption. Checked `moTextDataChar_c` bodies have two copies of the caption's code-unit index at byte 0, and the u16 code unit at byte 36. Property substitutions and styles are not decoded by this check.
+
 ### Displayed dimension settings
 
 For the tested `moDisplay*Dim_c` declarations, read the u32 annotation-view count at byte 151
