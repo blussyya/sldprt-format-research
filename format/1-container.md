@@ -729,6 +729,15 @@ matches ([EXP-294](https://github.com/blussyya/sldprt-research-dump/blob/f1861b2
 Other declaration bodies use different layouts; the ordinal
 is not a proven native topology ID.
 
+A declared `moCompFace_c` starts with a short component tag
+and a versioned body. Use 39 body bytes at code 4400, or
+43, 67, 75, 79 or 83 at the later checked code groups.
+A zero byte follows before the face tag and checked 38-byte
+prefix. [EXP-302](https://github.com/blussyya/sldprt-research-dump/blob/460719e67903ec176b0647919611b26e1ced999b/knowledge/evidence/2026-12-17_v0.5-EXP302.md)
+checks 156 literal face tags and 252 short-tag prefixes.
+One wrapper has a different body. The byte-width check does
+not independently recover all preloaded class names.
+
 ### Textual topology naming trees
 
 A `DisplayLists` CString can contain class names and signed
