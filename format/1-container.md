@@ -277,6 +277,21 @@ remaining checks and the sizes of the unit records before a dimension font.
 
 A `moRelMgr_c` object starts with an archive count. For a nonempty list, the first `moRelation_c` declaration precedes a CString containing the equation text. The next equation strings use the same repeat-class tag. Later saves retain a typed equation-side list after the text; its complete expression tree is not decoded. The [checks](https://github.com/blussyya/sldprt-research-dump/blob/bf59e250757330215a92465316a719dae8100cc6/knowledge/evidence/2026-12-17_v0.5-EXP222.md) find 75 original strings and another 43 in a separate fixture. All 18 supported arithmetic comparisons agree with saved dimensions at printed precision.
 
+### Standard model views
+
+A [standard view group](https://github.com/blussyya/sldprt-research-dump/blob/6f5f54d8163af76260edecde3c7cb1b40be7398f/knowledge/evidence/2026-12-17_v0.5-EXP234.md)
+starts with `moView_c` and uses a repeated u16 class reference for
+the next nine records. Read a CString name and a u8 rotation flag.
+Flag 1 adds nine row-order f64 coefficients; flag 0 uses the
+identity. Use the save-code table in the evidence to advance to
+the next record.
+
+The six named axial views normally have a third matrix column
+along the expected axis. Three checked files reorient their
+standard sets. Read the matrix instead of assigning a direction
+from the view's name. The oldest checked group, save code 629,
+lives in Definition rather than Config-N.
+
 ## Named nodes
 
 Read `swXmlContents/KeyWords` after extraction. For `KeyWords__ZLB`, expand the
