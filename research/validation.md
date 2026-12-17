@@ -634,6 +634,8 @@ Reading the dimension handle's literal class at a 67-byte prefix for save code `
 
 The next wrapped edge references contain four typed face names. In 365 checked lines, the receiving endpoints match one earlier native support edge at 1 nm. The names select the four faces incident to its endpoints. The two faces shared by those endpoints are the faces that meet on the edge. No final-state edge matches. A 24-byte row selects a cap and a 20-byte row selects a source-sketch side. Neither the ordering of the names nor the raw edge word gives a general ID rule. [EXP-720](https://github.com/blussyya/sldprt-research-dump/blob/97b3350b00f81a1083248c9d5c5dac23f368b90d/knowledge/evidence/2026-12-17_v0.5-EXP720.md).
 
+The edge objects after an embedded support face also contain four names each. In 168 sketches, all 672 names select the exact earlier support edges in the saved FIN order, including its first edge. The following local words run from 2 to 5 and do not match native edge or FIN IDs. Correcting these objects reaches the literal `moOneContour_c` declaration; the reader does not yet close the contour. [EXP-721](https://github.com/blussyya/sldprt-research-dump/blob/f5051296ba5fcc61ba1172ba144caf405c13cb7e/knowledge/evidence/2026-12-17_v0.5-EXP721.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
