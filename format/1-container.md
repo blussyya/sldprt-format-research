@@ -1239,6 +1239,10 @@ unit direction from first to second, then the centre, maximum, minimum and half-
 The axis record ends at 188 bytes. The [same experiment][exp175] gives the trailer and
 the rarer point and coordinate system layouts.
 
+## Counted naming lists
+
+In five checked parts, a u16 count can precede 20-byte naming rows in ResolvedFeatures. Each row has two short tags and three u32s at offsets 8, 12 and 16. Compare that three-word tuple across archives rather than comparing the short tags. Config-N and VisualStates contain the same nonempty tuple multiset for 84 lists. Some lists are only partly duplicated, and both can use a different order. The final word is not a verified native face or edge ID. [EXP-465](https://github.com/blussyya/sldprt-research-dump/blob/2de7de511b4592bb468624c5d99e30eb9fccd6f7/knowledge/evidence/2026-12-17_v0.5-EXP465.md) gives the layout and [EXP-466](https://github.com/blussyya/sldprt-research-dump/blob/2de7de511b4592bb468624c5d99e30eb9fccd6f7/knowledge/evidence/2026-12-17_v0.5-EXP466.md) gives the updated ranges.
+
 ## Embedded databases
 
 [EXP-172][exp172] found UnQLite hash databases in `Contents/PMISemanticDataDB`,
