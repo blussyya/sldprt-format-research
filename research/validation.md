@@ -340,6 +340,11 @@ of them. Do not choose an arbitrary match for the rest.
 in 1,133 long style records. The later font-relative tail fits 1,114
 records. The other 19 use the longer code-5000 form.
 
+[EXP-579](https://github.com/blussyya/sldprt-research-dump/blob/8b4d7d0409efb55221be6ac7980fbe62faa4288b/knowledge/evidence/2026-12-17_v0.5-EXP579.md) accounts for the offsets of all 185,199 bytes
+in the four original DownstreamIdData streams. Of those bytes, 120,391
+remain explicitly unknown. This is stream-boundary coverage, not a
+complete semantic decode of the downstream data.
+
 ## Display mesh
 
 | check | result |
