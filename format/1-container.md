@@ -856,6 +856,8 @@ The component body after a literal `moCompSolidBody_c` has the release-dependent
 
 The embedded sketch face confirms the plane in all 11 copied-name cases. Its projected limits, expanded by 5% on each side, give ten saved sketch boxes within 1 nm. One differs by 2.75 mm. In the four cases with several coplanar faces, the faces all belong to one final body. Two two-solid files share one embedded face payload. No whole final loop set matches the embedded loop set. [Embedded face comparison](https://github.com/blussyya/sldprt-research-dump/blob/be259c79ce01fcbba869b3047fec8ef9e9507313/knowledge/evidence/2026-12-17_v0.5-EXP638.md).
 
+The saved support face matches all trim loops in one earlier state of the same configuration for each of the 11 scopes. Nine final coplanar faces retain the earlier face ID but have different trims. Replay the native history before assigning the saved support. The archive's source-feature ID is not a native snapshot or face ID. [Historical support-face checks](https://github.com/blussyya/sldprt-research-dump/blob/5f2ae46c73483259c2dac1c55b23601fc1306543/knowledge/evidence/2026-12-17_v0.5-EXP671.md).
+
 In 466 checked scopes a counted list follows the body reference, then a u32 repeats the earlier source feature ID from the face name. The largest list has 15 words. The next eight bytes and separator remain unassigned. A short chooser tag, u16 2 and a face reference with the same short class tag follow. [Scope tail checks](https://github.com/blussyya/sldprt-research-dump/blob/be259c79ce01fcbba869b3047fec8ef9e9507313/knowledge/evidence/2026-12-17_v0.5-EXP639.md).
 
 
@@ -1318,6 +1320,8 @@ third u16 after the two line handles. Value 1 gives the unsigned
 angle between the two endpoint directions. Value 3 gives its
 supplement. [EXP-566](https://github.com/blussyya/sldprt-research-dump/blob/d108de07be909c9fbe74137d20da5aef3453dd9c/knowledge/evidence/2026-12-17_v0.5-EXP566.md) checks the angle in radians.
 Do not use this rule for word 1 or selector 4.
+
+In 12 checked code-15000 `sgAnglDim` objects, the zero u32 precedes a typed angle parameter and two line handles at independently checked sketch slots. This continuous read reaches three more indexed feature nodes. It does not read inline tolerance variants or resolve the word-1 geometry. [Angular archive checks](https://github.com/blussyya/sldprt-research-dump/blob/7b5d533607c812906fd9fa8e7d6a2925d95ff99f/knowledge/evidence/2026-12-17_v0.5-EXP670.md).
 
 ### Topology reference prefix
 
