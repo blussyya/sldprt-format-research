@@ -316,6 +316,12 @@ measures these boundaries and checks the CMgr copy byte for byte.
 Several configurations can share the same payload, and the display-state
 payload can differ. Do not use it to select the active configuration.
 
+## Configuration unit tables
+
+The configuration record contains a counted unit table. Its nested length-unit objects have four observed sizes: 36, 44, 48 and 62 bytes. A separate property document, `swXMLContents`, supplies the display linear unit. In 413 documents with both records, the first length-unit object's code `2` appeared with `mm`, `cm` and `inch`. Do not use that word as a display unit enum.
+
+The display unit and printed precision explained 1,489 of 1,498 dimensions compared with native SI ranges. All 143 compared angles agreed at the printed precision. The nine length failures include displayed values outside their paired PMI values; do not rescale native geometry to match the summary text. See [the table layout and ends](https://github.com/blussyya/sldprt-research-dump/blob/7035cef02d9afb45611da7c48cff00feba7e7252/knowledge/evidence/2026-12-17_v0.5-EXP207.md) and [the display-unit comparison](https://github.com/blussyya/sldprt-research-dump/blob/d059e774c19c32043ff19ffd6837ca84cc83bfb6/knowledge/evidence/2026-12-17_v0.5-EXP208.md).
+
 ## CAMWorks streams
 
 A part can have both `GSSLMachineWorks` and `GSSLCAMWorksPDM`.
