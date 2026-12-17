@@ -50,6 +50,8 @@ and u16 face count in the four bytes before that body's first face tag.
 [EXP-190](https://github.com/blussyya/sldprt-research-dump/blob/87b810775b97e95babb5796849782eff4975f9f8/knowledge/evidence/2026-12-17_v0.5-EXP190.md)
 gives the offset checks on the original and held-out samples.
 
+In the 32-byte prefix directly after the two face counts, bit 8 of the fourth u32 agrees with the later plane tag 4001 on all 6,040 checked faces in save codes 17000, 18000, and 19000. Bit 21 alone does not select a layout. The other bits are not decoded. See [EXP-386](https://github.com/blussyya/sldprt-research-dump/blob/9fa2f4549d99015c116ecc57ed1e709d7a679f6a/knowledge/evidence/2026-12-17_v0.5-EXP386.md).
+
 ## Face record
 
 The stream starts with `u32 [1, 1]`. To find face records, scan for the strip-length header
