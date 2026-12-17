@@ -297,6 +297,10 @@ The flag is 0 for kind 0 and 1 elsewhere. Check that the next class after the la
 is `moRelMgr_c`. Match the [ghost bodies](3-parasolid-body.md#the-other-partition-streams)
 by ID in the same configuration.
 
+### Code-3800 configuration header
+
+The single `CMgrHdr2` row at code 3800 ends after its fourth CString. There is no row tail or stream trailer in the ten checked files. Use the code-3400 layout for these records. [EXP-450](https://github.com/blussyya/sldprt-research-dump/blob/652c81ab03741e1486f11e3423ae9e73a30b7da9/knowledge/evidence/2026-12-17_v0.5-EXP450.md) also confirms the saved active ID against the first CMgr row on all 1,000 parts in the independent test set.
+
 ### Fonts and dimension styles
 
 Between `moRelMgr_c` and `moEnvFolder_c`, look for a short MFC Unicode string with a
