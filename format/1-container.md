@@ -676,6 +676,8 @@ The older u32 count takes part of the first value. That fails on five records wi
 gives the owner checks and 18 comparisons against native bounds from the same configuration.
 The list's purpose and the two observed −1 diagonal values remain open.
 
+Fifty-five feature boxes match an earlier native body but do not match any fully compared analytic final solid. Use a replay of the same configuration and test the centre and full diagonal at 1 nm. The box alone does not identify the shape or native state. [Historical box checks](https://github.com/blussyya/sldprt-research-dump/blob/24a6d60731e24e53f3ce34d80b8fe8d184cabe98/knowledge/evidence/2026-12-17_v0.5-EXP683.md).
+
 After an annotation view's `templatewidth=` CString, a
 bitmap can start with three u32s for width, height and row
 stride, then u16 plane and bit counts. The 32 checked headers
@@ -859,6 +861,8 @@ The embedded sketch face confirms the plane in all 11 copied-name cases. Its pro
 The saved support face matches all trim loops in one earlier state of the same configuration for each of the 11 scopes. Nine final coplanar faces retain the earlier face ID but have different trims. Replay the native history before assigning the saved support. The archive's source-feature ID is not a native snapshot or face ID. [Historical support-face checks](https://github.com/blussyya/sldprt-research-dump/blob/5f2ae46c73483259c2dac1c55b23601fc1306543/knowledge/evidence/2026-12-17_v0.5-EXP671.md).
 
 In 109 wrapped planes whose geometry matches earlier faces, no fixed u16 or u32 offset repeats two distinct native stage, face or body numbers above 3. The common body number 2 matches one prefix word by itself and is insufficient evidence. This does not test indirect archive lookups. [Native ID comparison](https://github.com/blussyya/sldprt-research-dump/blob/7a05a4bc456adb07210d1679748d8b414cf1bc81/knowledge/evidence/2026-12-17_v0.5-EXP674.md).
+
+Forty-four wrapped support faces match complete trim loops on the same earlier native body and state as the box of the named source feature. Eight also have a directly decoded box owner. One held-out box and support face match different states of the same body pointer. [Source feature and support joins](https://github.com/blussyya/sldprt-research-dump/blob/24a6d60731e24e53f3ce34d80b8fe8d184cabe98/knowledge/evidence/2026-12-17_v0.5-EXP684.md).
 
 In 466 checked scopes a counted list follows the body reference, then a u32 repeats the earlier source feature ID from the face name. The largest list has 15 words. The next eight bytes and separator remain unassigned. A short chooser tag, u16 2 and a face reference with the same short class tag follow. [Scope tail checks](https://github.com/blussyya/sldprt-research-dump/blob/be259c79ce01fcbba869b3047fec8ef9e9507313/knowledge/evidence/2026-12-17_v0.5-EXP639.md).
 
