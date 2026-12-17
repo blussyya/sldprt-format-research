@@ -102,6 +102,13 @@ the neighbouring face's own copy of the edge, its fin curve, or on a tolerant ve
 A tolerant edge doesn't have to lie on both its faces, and the mesh follows the neighbour's copy. Still unexplained: 27 vertices with no vertex of another face within 1e-5 m, 26 in the
 BME280 part (`03764871`) and 1 in `3c4752f1`.
 
+In six B-spline faces, all 4,711 off-surface vertex entries have a stored
+normal within 0.00001 of the normalized surface cross product at their
+saved parameter pair, up to sign. Interpolating normals between the two
+coarse chord ends reaches that tolerance at only 56 of 3,248 distinct
+off-surface positions after normalization. The face orientation and
+exact rounding are separate questions. See [EXP-422](https://github.com/blussyya/sldprt-research-dump/blob/9ff5bc9311ea6adf02998401f08439e75ab20a4a/knowledge/evidence/2026-12-17_v0.5-EXP422.md).
+
 **Cone apexes.** A cone face meshed to its apex stores the apex once per triangle, each copy with the
 normal of its own generator. On a 118 degree drill point those normals differ by up to 62 degrees,
 180 − 2 × 59. A normal check has to skip apex vertices ([EXP-114][exp114]).
