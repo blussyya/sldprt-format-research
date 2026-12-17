@@ -658,6 +658,8 @@ In a separate radius record, `ThreeDRadiusDim_c` stores two bitwise copies of an
 
 The native partition for the same configuration gives one matching circular edge in 119 of the STEP-confirmed cases, four ambiguous cases and 23 with no matching edge. Each of the 20 axis-only cases still matches a native cylinder axis. This uses no display mesh and does not prove the archive edge reference. [Same-configuration checks](https://github.com/blussyya/sldprt-research-dump/blob/1d674173e07cf4936a71309e624c9b5b28f1cca6/knowledge/evidence/2026-12-17_v0.5-EXP654.md).
 
+The eight complete fillet archives give a separate ownership check. The radius annotation's edge points to the earlier input edge in the same fillet. Code 15000 uses a short archive reference in five cases. Code 4700 copies the input edge's tag and key in three. The input edge's naming tree points to an independently indexed extrusion. This does not identify a native edge node. [Fillet input edge references](https://github.com/blussyya/sldprt-research-dump/blob/20852ac7d2cedda561cfe34ae687d6fa66fe4b07/knowledge/evidence/2026-12-17_v0.5-EXP655.md).
+
 ### Feature bounds
 
 A `moBBoxCenterData_c` record starts with u32 1, three little-endian f64 center coordinates in
