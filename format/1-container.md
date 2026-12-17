@@ -655,6 +655,14 @@ selects the displayed one.
 
 A `moSketchChain_c` record starts with a little-endian u16 count and that many little-endian u32 entries. Select each segment by its first u32 (the P number) and follow the saved order. This closed 2,379 checked contours by endpoint slots; substituting the second u32 segment ID closed only 632. The checked layout has a further 60-byte tail whose full meaning is open. See [the chain record checks](https://github.com/blussyya/sldprt-research-dump/blob/02ecaa07dfab8e70306a7046774e8853a62c403a/knowledge/evidence/2026-12-17_v0.5-EXP213.md).
 
+The settings can also be located from the four display
+CStrings and the following favourite-shaped record.
+With templates taken from literal declarations, this
+backward check finds 3,412 more display prefixes without
+reusing short class indices across archives. The checked
+boundaries do not assign every short tag a class name.
+[Reverse framing checks](https://github.com/blussyya/sldprt-research-dump/blob/633936c4b86031f207cb6b6ea88a19f3d7670cef/knowledge/evidence/2026-12-17_v0.5-EXP333.md).
+
 ### Duplicate dimension values
 
 A sketch can store two values for the same dimension name and handle pair. Read the little-endian u16 word after the handle count. Among 314 pairs with words 1 and 0, the word-0 value agrees with saved sketch geometry in 295 cases, against four for word 1. The word is useful evidence, but does not resolve every dimension. In the checked word-0 circle records, type 3 gives the radius and type 15 gives the diameter. See [the layout and counterexamples](https://github.com/blussyya/sldprt-research-dump/blob/8310dd65585db21ac519260ae5f118afd1bc7ea4/knowledge/evidence/2026-12-17_v0.5-EXP214.md).
