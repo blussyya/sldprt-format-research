@@ -1604,6 +1604,8 @@ One code-10000 annotation has 47 top-level text objects and two 16-object custom
 
 A `moFilletSurfIdRep_c` prefix at +2 matches a stamped type-72 native owner, and its u32 at +14 gives a native face key in 118 of 130 checked literals. Ten replayed states still have several faces with the same key. A `moMirPatternSurfIdRep_c` prefix additionally holds a stamped seed at +18 in 14 of 19 records; its following number has no common checked key rule. The [literal and repeated-name tests](https://github.com/blussyya/sldprt-research-dump/blob/847c183652e55ac85ceaf58aec0572bdf3429c10/knowledge/evidence/2026-12-18_v0.5-EXP968.md) preserve the unmatched rows.
 
+Final analytic shape and release do not alone determine saved tessellation. In three code-15000 control pairs the analytic supports and every trim loop agree, but one save has four more nondegenerate display triangles. The checked native cylinder axes and local X directions reverse. Both copies retain the same base angular intervals; the copy with more triangles includes the antipodal station on each odd ring. An even-ring control retains all ring vertex bits. The [paired comparison](https://github.com/blussyya/sldprt-research-dump/blob/e93a31fb2ac5d27a7e8d1de9aa065429862f7154/knowledge/evidence/2026-12-18_v0.5-EXP969.md) does not assume the reversal caused that insertion or equate saved mesh with STL export.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
