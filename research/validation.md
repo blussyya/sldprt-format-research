@@ -1320,6 +1320,8 @@ The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-
 
 [EXP-832](https://github.com/blussyya/sldprt-research-dump/blob/077712f1458ffe139ec73f42273294b58b2fccfb/knowledge/evidence/2026-12-18_v0.5-EXP832.md) reads two closed save-code 8000 sketches with 14 points each. Two native state pairs give 16 finite cap-edge matches and four matches on extensions of the source lines, with a maximum distance of 2.776 × 10⁻¹⁷ m. The 88-byte placeholder with a missing second endpoint must stay out of the finite profile. Ten cap edges and their full clipping rules remain unassigned.
 
+[EXP-833](https://github.com/blussyya/sldprt-research-dump/blob/eb54b41e38c54b0486b710e6acd6dd2d829e2422/knowledge/evidence/2026-12-18_v0.5-EXP833.md) verifies the repeated placement fields in 12 original records and 689 outside records across save codes 7000–11000. Four tested profiles predict six native cylinder supports and four incident origin rings within 5.722 × 10⁻¹⁷ m. Three origin spans are shorter than the source profile, while a fourth partitions across two bodies. The outside records verify the placement layout, not the corresponding native geometry.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
