@@ -1496,6 +1496,8 @@ The longer zero prefix is not confined to sheet bodies. [EXP-920](https://github
 
 Use the owning native body and its immediate predecessor to check a legacy fillet radius. [EXP-921](https://github.com/blussyya/sldprt-research-dump/blob/dae0105636962d8ce7c326614379648a13d7b9bc/knowledge/evidence/2026-12-18_v0.5-EXP921.md) finds exact D1 radius bits on 18 of 19 code-8000 fillets and all 149 code-9000 holdouts. Cylinders use the radius, tori use the minor radius, and rolling `BLENDED_EDGE` type R uses the magnitudes of both range words. One source feature has only spline faces; two repeated values on a variable fillet do not identify its individual radius assignments.
 
+The spline-only fillet left open by EXP-921 does not have a constant principal radius equal to D1 on six sampled trimmed patches. [EXP-922](https://github.com/blussyya/sldprt-research-dump/blob/955cae10a0e4031cd16a9fbd20aca54eca123b81/knowledge/evidence/2026-12-18_v0.5-EXP922.md) finds a minimum 0.490301 mm difference over 17,124 points and leaves two unclosed parameter charts untested. Do not substitute D1 for the spline's actual curvature.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
