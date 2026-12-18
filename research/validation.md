@@ -1534,6 +1534,8 @@ The atlas refinement for verified mirror and curve-pattern fields leaves 12,754,
 
 The same curve pattern's typed profile selects sketch 909. The 29.336 mm line and 15.875 mm arc predict the remaining three turn angles. A tangent correction derived from the earlier 1.27 mm cylinder radius gives all 12 curved-copy analytic supports within 0.106 fm; two shifts agree on those supports. Neither gives the finite curved boundaries, and no display mesh was used to obtain the path. [EXP-940](https://github.com/blussyya/sldprt-research-dump/blob/ac14bdb58d6857283e285ede357d284cdbe9879d/knowledge/evidence/2026-12-18_v0.5-EXP940.md).
 
+A chord-count model fitted to the full sphere and torus predicts both quarter-torus grids using the same assumed setting, but predicts 68 cone sectors where both cone saves have 48. The apparent Config-N quality candidate is always 95 in 508 original and independent records, including the cones. No source setting was identified. [EXP-941](https://github.com/blussyya/sldprt-research-dump/blob/f81c86de0c4d632aaeec5fe5337da4b17ae6f54f/knowledge/evidence/2026-12-18_v0.5-EXP941.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
