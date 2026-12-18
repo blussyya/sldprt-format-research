@@ -1494,6 +1494,8 @@ The twenty checked code-7000 sheet-body templates store their f64 values after s
 
 The longer zero prefix is not confined to sheet bodies. [EXP-920](https://github.com/blussyya/sldprt-research-dump/blob/076ad4959e1492d3d9a394ceb6e7811036bda399/knowledge/evidence/2026-12-18_v0.5-EXP920.md) finds 489 scoped named scalars in original last-save codes 7000, 8000 and 9000, plus 4,293 in a separate code-9000 set. All match at the longer offset and reject the old read. Unmatched rows and save code 6000 are not covered; the label check alone does not identify the geometry that consumes a value.
 
+Use the owning native body and its immediate predecessor to check a legacy fillet radius. [EXP-921](https://github.com/blussyya/sldprt-research-dump/blob/dae0105636962d8ce7c326614379648a13d7b9bc/knowledge/evidence/2026-12-18_v0.5-EXP921.md) finds exact D1 radius bits on 18 of 19 code-8000 fillets and all 149 code-9000 holdouts. Cylinders use the radius, tori use the minor radius, and rolling `BLENDED_EDGE` type R uses the magnitudes of both range words. One source feature has only spline faces; two repeated values on a variable fillet do not identify its individual radius assignments.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
