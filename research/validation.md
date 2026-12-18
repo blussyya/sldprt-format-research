@@ -1259,6 +1259,10 @@ One code-19000 fillet stores 44 selection components. Their local references run
 
 One code-19000 `moAPattern_c` stores a seed centre, radius and 163 translations in 35 groups. Adding the saved translations to the seed predicts all hole centres and radii exactly in the matching native history state. Each cylinder has one matching circle on each of the two existing caps, 326 total. A 1 µm centre or radius shift matches none; a 1 µm pitch change leaves only the untranslated seed. This checks the stored pattern placements, not how SolidWorks selects the boundary or tessellates the holes. [Evidence and readers](https://github.com/blussyya/sldprt-research-dump/tree/62873733fc4ab34ff78633af51f6743682efd708/knowledge/evidence/scripts/EXP806).
 
+### Older fill-pattern rows and hexagonal holes
+
+A held-out code-6000 compound file also uses 38-byte fill-pattern placement rows. Here the translations lie in XZ, the group and member IDs are not ordinal positions, and the archive tail is nine bytes rather than the five-byte follower checked in code 19000. The saved seed dimensions and translations match 566 native hexagonal cap loops and 1,698 side faces within 3.11 × 10⁻¹⁷ m. Negating all translations gives the same geometry in this symmetric sample, so the geometry check does not assign instance order. The earlier body supplies the cap levels for this check. [Evidence and readers](https://github.com/blussyya/sldprt-research-dump/tree/c3609d3e393bb30180b6ae604a98ea06abcb9053/knowledge/evidence/scripts/EXP807).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
