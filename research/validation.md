@@ -1322,6 +1322,8 @@ The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-
 
 [EXP-833](https://github.com/blussyya/sldprt-research-dump/blob/eb54b41e38c54b0486b710e6acd6dd2d829e2422/knowledge/evidence/2026-12-18_v0.5-EXP833.md) verifies the repeated placement fields in 12 original records and 689 outside records across save codes 7000–11000. Four tested profiles predict six native cylinder supports and four incident origin rings within 5.722 × 10⁻¹⁷ m. Three origin spans are shorter than the source profile, while a fourth partitions across two bodies. The outside records verify the placement layout, not the corresponding native geometry.
 
+[EXP-834](https://github.com/blussyya/sldprt-research-dump/blob/3ab42d53f1873df779daf19ce0d448e5f991722b/knowledge/evidence/2026-12-18_v0.5-EXP834.md) checks 234 indexed rectangular profiles from the outside sample across save codes 7000–11000. Native comparisons find 211 incident origin rings, 10 additional cylindrical supports without an origin ring, and 13 profiles with neither support. Of the 211 rings, 168 reach the full source length in at least one snapshot. One support-only case fits both proposed axes; 161 ring matches do not select a unique historical face or owner.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
