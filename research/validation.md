@@ -1554,6 +1554,10 @@ The literal Config-N reference-plane object carries three bounding-box triples a
 
 
 
+The 246 verified reference-plane box records add 19,680 extracted bytes to the original atlas. The census leaves 12,734,172 extracted bytes outside selected records, including 6,099,980 in ResolvedFeatures. A further 12,935,232 extracted bytes have explicit unknown labels. The expanded sections retain 13,994 bytes outside selected records and 179,266 explicitly unknown bytes. These are totals across 217 parts, not a measure of missing geometry. [Atlas audit](https://github.com/blussyya/sldprt-research-dump/blob/bea522236b1189d33efac533332c5225006213ca/knowledge/evidence/2026-12-18_v0.5-EXP950.md)
+
+
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
