@@ -877,6 +877,17 @@ single planar sheet whose four trim edges match at 1 nm in the final
 state and three earlier states. The local archive index does not map
 directly to a native face number. See [EXP-771](https://github.com/blussyya/sldprt-research-dump/blob/e6ab140b5af9ca4e2e21cc365508af103a1d403c/knowledge/evidence/2026-12-18_v0.5-EXP771.md).
 
+### Three sheet copies from a saved move/copy transform
+
+In `d0d61cde`, the column-major rotation and translation reproduce
+the trim edges of output atoms 119 through 121 with matrix powers 1
+through 3. The separately stored axis and angle give the same result:
+all 36 edges match at 1 nm across three native states. The saved
+ordinals 0 through 2 match the ordered output atom list in this scope.
+A 1 µm pivot shift or the row-major reading matches no complete copy.
+The test does not establish other layouts or original tessellation.
+See [EXP-772](https://github.com/blussyya/sldprt-research-dump/blob/cdf31e9e35c7847d9227d4319e21e43be8906846/knowledge/evidence/2026-12-18_v0.5-EXP772.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
