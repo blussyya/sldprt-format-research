@@ -759,6 +759,16 @@ Some payloads remain unassigned, including the legacy mark block. This
 does not close the feature archives or test model geometry.
 See [EXP-759](https://github.com/blussyya/sldprt-research-dump/blob/39cee59755885922666e9d49d05064dfb8ae98f0/knowledge/evidence/2026-12-18_v0.5-EXP759.md).
 
+## Original custom reference planes
+
+For 12 code-11000 custom planes in two parts, the `moRefPlnData_c`
+origin and normal match their own indexed `LWDATA` plane by bits.
+The rotation and translation agree within 1e-12 in matrix components
+and 1e-12 m, respectively. A clear flag omits the rotation matrix and
+uses the identity. The final 66 bytes per object and the native source
+geometry that defines the plane remain unassigned.
+See [EXP-760](https://github.com/blussyya/sldprt-research-dump/blob/92bdd1495938b999e8f50a16c82293ea07f3f458/knowledge/evidence/2026-12-18_v0.5-EXP760.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
