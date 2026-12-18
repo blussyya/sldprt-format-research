@@ -1392,6 +1392,8 @@ The four alternative groups use five selectors with four name frames each. The f
 
 One code-13000 chamfer has a nested edge record and a compact record in the same body list. The first copies four names from result key 1. The compact record is the second selection: its earlier wrapper picks a different sharp edge, and the new plane carries result key 2. The eight native corners agree with the archived 3 mm and 45° within 2.195 × 10⁻¹⁷ m. Exchanging the result faces misses by 5.831 mm. The absolute local value 2376 has no general decoding rule here. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/ba1814eb0b4f728184d451664346fa67251eaa3d/knowledge/evidence/2026-12-18_v0.5-EXP869.md).
 
+In the checked code-4700 dimensions, all 17 word-0 copies match both the sketch and a separately saved keyword label; 16 adjacent word-1 values with the same name and handles differ. The checks include two directed line angles, a diameter equal to twice the gap between parallel lines, and an arc-centre-to-line distance. Some word-1 angles also match the finished sketch, so the flag alone does not identify an edit stage. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/d1335b10cec6cb60f3488291c3fe58939676511a/knowledge/evidence/2026-12-18_v0.5-EXP870.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
