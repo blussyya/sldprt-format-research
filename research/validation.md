@@ -1710,6 +1710,10 @@ The two older planar trim subdivisions can be evaluated from their neighboring n
 
 A CMgr component list is scoped to its stored configuration. It can keep hidden sheets or atom keys from earlier states, and its count need not equal the visible head's body count. [EXP-1065](https://github.com/blussyya/sldprt-research-dump/blob/8a415b929b07af18a5e425bbf04e037f63cb006c/knowledge/evidence/2026-12-18_v0.5-EXP1065.md) checks whole lists against the owning configuration's native atom attributes.
 
+A [wider spline check](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1071.md) found 162 exact float32 positions among 174 saved interior points on 111 checked edges. A fixed 32-interval full-domain grid produced 3,077 candidates. Four saved positions did not match the grid to 20 nm, and eight near matches differed by bits. Ordinary knots did not improve the result. This does not validate selection of retained sites or triangle order.
+
+For [wide Extrusion display attachments](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1072.md), the archived rotation and a three-word vector place the attachment points on independently selected native cap planes in 243 archive records. Two records of one code-10000 part fail all tested frame forms despite having qualifying caps. The experiment does not assign the frame of the shorter prefix or the location of a point within a finite cap trim.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
