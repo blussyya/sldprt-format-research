@@ -1298,6 +1298,8 @@ The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-
 
 [EXP-821](https://github.com/blussyya/sldprt-research-dump/blob/17146a96213f1e3613d15b4d80416e2d961624e1/knowledge/evidence/2026-12-18_v0.5-EXP821.md) reads a 251-row section table before feature 57 in code-18000 part `50af9019`. In 148 checked rows, the key is a line P number and tags 0x87c7/0x87cb choose reverse/forward endpoint order. Thirty-seven directed four-line paths match all coordinates on 19 native stop-cap loops after the saved clipping and pose, with 18 native FIN traversals and 19 reversed ones. None matches the actual predecessor. The other 103 rows have no assigned key or direction meaning. The atlas locates 6,050 new extracted bytes, with 6,245,940 bytes still outside located ResolvedFeatures ranges.
 
+[EXP-822](https://github.com/blussyya/sldprt-research-dump/blob/3749385ea638cd888bd4c950cc176bafdf22e732/knowledge/evidence/2026-12-18_v0.5-EXP822.md) reads 220 counted relations in five later sketch tables at codes 13000 and 16000. In the three repeated code-13000 scopes, the third handle's line reflects the two selected point slots in all 51 type-11 rows with paired 0x80c1 handles, within 1 nm. None of the nine paired 0x8183 rows fits that point-slot interpretation. Two code-16000 variants use a typed two-slot helper array rather than the ordinary pair tail. Their numeric helper meanings are not assigned. The atlas locates 19,821 more extracted bytes; 6,226,119 bytes remain outside located ResolvedFeatures ranges.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
