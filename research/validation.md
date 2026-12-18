@@ -1566,6 +1566,10 @@ In one code-16000 linear pattern, little-endian dimension values give counts 16 
 
 
 
+In a code-16000 thin cut, eight new type-78 walls agree with earlier type-81 walls bearing the same local indices at a 0.4 mm offset. The nearest earlier surfaces are a different owner's walls, 0.2 mm away. Separate thin cuts give cap spacing and cylinder offsets that agree with saved dimensions, but equal scalar values or already-existing caps prevent assigning every dimension role from those measurements. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/c013ea5d968813ac966327fd4ad82749128a798b/knowledge/evidence/2026-12-18_v0.5-EXP953.md)
+
+
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
