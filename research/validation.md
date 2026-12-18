@@ -1350,6 +1350,8 @@ One code-17000 mirror part keeps its input in `Config-0-StockBodies`. The archiv
 
 Five flange frames at save codes 12000 and 14000 identify earlier sheet edges by exact midpoint and the outward normals of the two adjacent faces. The saved radius and earlier sheet thickness reproduce the axes of all ten later cylinder faces in the checked parts. The two files bend to opposite sides of the sheet frame; the archive field that selects that direction is still unassigned. See [the earlier flange frame comparison](https://github.com/blussyya/sldprt-research-dump/blob/21c3234c0410f8a92948bdf9cdf8fc4add5ea074/knowledge/evidence/2026-12-18_v0.5-EXP848.md).
 
+Three archived copies of each flange selection in the code-14000 part independently name the same four earlier edges. The code-12000 part is a counterexample to picking the first ordered name copy: it selects edge 124, while the other copies and the measured frame select edge 125. See [the flange name comparison](https://github.com/blussyya/sldprt-research-dump/blob/8672b4f7354f2b4d1baad78c0c1f55d879a0a33a/knowledge/evidence/2026-12-18_v0.5-EXP849.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
