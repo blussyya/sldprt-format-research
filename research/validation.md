@@ -1194,6 +1194,19 @@ byte ledger.
 [EXP-797](https://github.com/blussyya/sldprt-research-dump/blob/c8ebab7ebf286d0862ec62323a2723744759aab4/knowledge/evidence/2026-12-18_v0.5-EXP797.md)
 has the fixtures, check and limits.
 
+## Literal offset dimensions in held-out sketches
+
+Starting at a literal `sgSkOffsetDim` and following the counted
+relation lists works on five earlier holdouts and 45 Net
+scopes. The earlier sketch coordinates support all 34
+checked line or arc offsets; Net supports 133 of 177.
+In Net, 28 of those matches also fit at least one adjacent
+second-handle slot. A matching distance therefore does not
+prove a unique slot or native feature owner. The original
+byte counts do not change.
+[EXP-798](https://github.com/blussyya/sldprt-research-dump/blob/6a42175ab07a262ce4b7738e697366bd8efcc3b4/knowledge/evidence/2026-12-18_v0.5-EXP798.md)
+gives the counts, ambiguous cases and controls.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
