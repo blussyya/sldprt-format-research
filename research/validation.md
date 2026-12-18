@@ -1592,6 +1592,8 @@ Measuring the two separate native body boxes explains why the equal-radius cone 
 
 Removing the two CAM streams leaves the native configuration and built geometry unchanged in all 124 checked parts, covering 13,268 native faces. The machine archive has its own counted text and object records. Its separate simulation facet value did not fit the three checked above-floor cone grids at the tested unit scales. Treat this metadata as separate from the native body and do not use that field as a direct display tolerance. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/352303c89df82d561a4edf9b851497917bc35353/knowledge/evidence/2026-12-18_v0.5-EXP961.md)
 
+The original atlas now places 426,930 additional counted-text bytes in the CAM archive. Across 217 parts, 12,301,855 extracted bytes remain outside selected records, including 477,508 CAM bytes and 6,094,593 ResolvedFeatures bytes. Another 12,935,219 extracted bytes have explicit unknown labels. The expanded counts stay at 13,994 outside and 179,266 explicitly unknown. The new labels identify text framing and payload ranges, not solid geometry or machining behavior. [Atlas audit](https://github.com/blussyya/sldprt-research-dump/blob/5eacf259cfaffbcb44e5ad2ebe60c9fcae267f9c/knowledge/evidence/2026-12-18_v0.5-EXP962.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
