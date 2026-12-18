@@ -1502,6 +1502,8 @@ A cone, apex, full rim and adjoining cylinder can coincide across two features i
 
 Ten checked code-8000 variable fillet rows carry two copies of a section center and several copies of the radius. [EXP-924](https://github.com/blussyya/sldprt-research-dump/blob/2f0839b9fa85e847b3675231d0bb1e819f9d2e9d/knowledge/evidence/2026-12-18_v0.5-EXP924.md) uses those values and a preceding finite native line to predict 20 trim endpoints within 3.284 × 10⁻¹⁷ m. The two procedural intersection trims get a support-distance check, not an exact curve solver. The radius law between sections remains open.
 
+Archived body atom 105 and three typed face names select all ten earlier variable-fillet corners without reading point coordinates. [EXP-925](https://github.com/blussyya/sldprt-research-dump/blob/855164c3af306138a54e682637fe55394dd78a7c/knowledge/evidence/2026-12-18_v0.5-EXP925.md) finds the same corners as EXP-924. Leaving out the face roles gives two to eight choices per row, and incrementing them can select a different valid corner. Some earlier states share the names, so the replay step still matters.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
