@@ -1686,6 +1686,8 @@ The right-side token count in an equation includes its leading equals sign. [EXP
 
 The presence of `moCThreadRefMgr_c` settings is not a cosmetic thread. [EXP-1043](https://github.com/blussyya/sldprt-research-dump/blob/56b23e82de2e49da70aaf81f625cb79ae6120e56/knowledge/evidence/2026-12-18_v0.5-EXP1043.md) found active settings in 51 files; none had a saved thread band. All seven files with a band had a separate typed reference holder. Nine more files had a holder without a saved band. This identifies distinct record forms, not a native thread or a one-to-one overlay reference.
 
+For a closed convex planar quad with four straight edges, number the directed start vertices from the first stored FIN. The native tuple order `(2, 3, 1), (1, 3, 0)` matches 17,379 of 17,380 paired saved faces in [EXP-1045](https://github.com/blussyya/sldprt-research-dump/blob/4d1458622343dc1658201d8ced0f3d008f757059/knowledge/evidence/2026-12-18_v0.5-EXP1045.md). One reflected face uses the other diagonal, and its saved stock explains the diagonal without reproducing the exact tuple order. The check matches a face against saved geometry but uses no saved triangle to propose its diagonal. It does not predict the tessellation of curved or subdivided faces, or file-wide STL order.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
