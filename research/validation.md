@@ -692,6 +692,8 @@ The native primary Partition supplies a unique same-configuration owner for 426 
 
 Same-configuration delta replay finds consistent earlier native owners for 301 original feature GUID strings without a direct owner in either checked source: 194 faces and 107 bodies. Seventy-nine strings recur across several stages with the same native owner, face ID where present and body index. This does not identify the intended stage or certify equal geometry across stages. The atlas assigns roles to 22,876 already bounded bytes. [EXP-749](https://github.com/blussyya/sldprt-research-dump/blob/70d69ac6f1cd7726e237ed12e5ce0a9be5ea512d/knowledge/evidence/2026-12-18_v0.5-EXP749.md).
 
+Among the 19 original files whose display reader returns no faces, the native reader builds 1,901 faces in 17 files: 92 named LocalBodies sections and three bodies in the two remaining primary-only partitions. The 15 solid and 80 sheet bodies pass 136,307 graph checks. Two other files have no faces in either checked native source. The test does not select the active output bodies or compare triangle exports. [EXP-750](https://github.com/blussyya/sldprt-research-dump/blob/5683911b3e07aa75faa9b76a352742cae7b9d8ca/knowledge/evidence/2026-12-18_v0.5-EXP750.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
