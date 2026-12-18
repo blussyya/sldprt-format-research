@@ -1067,6 +1067,16 @@ order reverses between configurations without changing those edge matches.
 [EXP-788](https://github.com/blussyya/sldprt-research-dump/blob/79f74f1efc1e1c93605262900be0779362d8b964/knowledge/evidence/2026-12-18_v0.5-EXP788.md)
 records the external naming trees and their archive references.
 
+## First legacy cut depth
+
+Both first code-7000 cut-extrudes end at byte 78057. Their archived scope
+names native atom 101 and source profile 117. The result is atom 102,
+last modified by cut feature 137. Its fourteen new cap-facing planes and
+forty vertices across the two configurations agree with the saved 10 mm
+depth within 1 nm. The far-cap vertex triples do not change.
+[EXP-789](https://github.com/blussyya/sldprt-research-dump/blob/b401ecff97412210af13e3dd4ac47527cf58f4fd/knowledge/evidence/2026-12-18_v0.5-EXP789.md)
+gives the typed selectors and the before-and-after checks.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
