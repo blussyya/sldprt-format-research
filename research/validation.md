@@ -1255,6 +1255,10 @@ One code-9000 part has 150 paired contour boxes across 25 configurations. Both c
 
 One code-19000 fillet stores 44 selection components. Their local references run in reverse allocation order. All 43 reference gaps agree with the earlier named-edge objects and their naming frames. On native body atom 115, all 44 new cylinders match distinct sharp edges from the preceding state through their tangent planes and axial spans. The displayed radius also identifies one cylinder and its predecessor by the saved circle centre. The final body has 70 cylinders of the same radius under a different modifier. The archive reference numbers are not native edge IDs. [Evidence and readers](https://github.com/blussyya/sldprt-research-dump/tree/af3e6e1f24f4ab2c3fc0eb2f697d55515d488449/knowledge/evidence/scripts/EXP805).
 
+### Fill-pattern placements without display data
+
+One code-19000 `moAPattern_c` stores a seed centre, radius and 163 translations in 35 groups. Adding the saved translations to the seed predicts all hole centres and radii exactly in the matching native history state. Each cylinder has one matching circle on each of the two existing caps, 326 total. A 1 µm centre or radius shift matches none; a 1 µm pitch change leaves only the untranslated seed. This checks the stored pattern placements, not how SolidWorks selects the boundary or tessellates the holes. [Evidence and readers](https://github.com/blussyya/sldprt-research-dump/tree/62873733fc4ab34ff78633af51f6743682efd708/knowledge/evidence/scripts/EXP806).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
