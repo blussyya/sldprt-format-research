@@ -1498,6 +1498,8 @@ Use the owning native body and its immediate predecessor to check a legacy fille
 
 The spline-only fillet left open by EXP-921 does not have a constant principal radius equal to D1 on six sampled trimmed patches. [EXP-922](https://github.com/blussyya/sldprt-research-dump/blob/955cae10a0e4031cd16a9fbd20aca54eca123b81/knowledge/evidence/2026-12-18_v0.5-EXP922.md) finds a minimum 0.490301 mm difference over 17,124 points and leaves two unclosed parameter charts untested. Do not substitute D1 for the spline's actual curvature.
 
+A cone, apex, full rim and adjoining cylinder can coincide across two features in one configuration. [EXP-923](https://github.com/blussyya/sldprt-research-dump/blob/0230f7ff10b8c66356647d59e7cbbc31bc62c484/knowledge/evidence/2026-12-18_v0.5-EXP923.md) rejects 57 such observations with conflicting kind-74 face claims. In 109 genuine later observations, the claim retains the originating feature and the replay chain reaches its owning state. Do not infer ownership from the geometry alone.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
