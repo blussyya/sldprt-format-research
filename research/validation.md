@@ -1574,6 +1574,10 @@ The two initial references in a literal linear-pattern surface-ID object start a
 
 
 
+For the checked linear-pattern prefixes, a pair of little-endian copy indices follows at offsets 36 and 40 in code 11000 and 40 and 44 in codes 14000 and 18000, relative to the owner prefix. The indices and two nested seed words agree with 377 native names. In four code-18000 configurations the archive retains eleven groups each, while native names show only five, four, eleven and eleven groups. Keep the saved groups separate from the copies present in a particular native state. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/56bd2c5cdd8838cdb27c9d18c5ac9121012939b1/knowledge/evidence/2026-12-18_v0.5-EXP955.md)
+
+
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
