@@ -1500,6 +1500,8 @@ The spline-only fillet left open by EXP-921 does not have a constant principal r
 
 A cone, apex, full rim and adjoining cylinder can coincide across two features in one configuration. [EXP-923](https://github.com/blussyya/sldprt-research-dump/blob/0230f7ff10b8c66356647d59e7cbbc31bc62c484/knowledge/evidence/2026-12-18_v0.5-EXP923.md) rejects 57 such observations with conflicting kind-74 face claims. In 109 genuine later observations, the claim retains the originating feature and the replay chain reaches its owning state. Do not infer ownership from the geometry alone.
 
+Ten checked code-8000 variable fillet rows carry two copies of a section center and several copies of the radius. [EXP-924](https://github.com/blussyya/sldprt-research-dump/blob/2f0839b9fa85e847b3675231d0bb1e819f9d2e9d/knowledge/evidence/2026-12-18_v0.5-EXP924.md) uses those values and a preceding finite native line to predict 20 trim endpoints within 3.284 × 10⁻¹⁷ m. The two procedural intersection trims get a support-distance check, not an exact curve solver. The radius law between sections remains open.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
