@@ -1612,6 +1612,8 @@ A body-wide chord deviation fits the measured base counts on 218 of 219 checked 
 
 A compact offset-face wrapper in `51065319` contains both its stamped local owner and a nested stamped seed/key. Thirty-one archive rows select all 18 type-55 names on the 14 native faces matched independently to cached geometry. Four faces have two names in each of four earlier states. Eleven candidate owner positions remain unmatched. The [checked name join](https://github.com/blussyya/sldprt-research-dump/blob/ccf2faa648986a75f0042f041d2ac3969691ff73/knowledge/evidence/2026-12-18_v0.5-EXP973.md) does not infer external document identity from the context words.
 
+Given the measured base counts, native cylinder evaluation rounds to the exact three float32 position words on 277,155 of 293,923 checked ring vertex records. The largest rounded position discrepancy is 2 fm, and every mismatching component lies within 0.286 pm of zero. Snapping tiny coordinates to zero improves one fixture set and worsens the other. The [position check](https://github.com/blussyya/sldprt-research-dump/blob/8352552387818f507ec7cf3d4e3ad393384ecc01/knowledge/evidence/2026-12-18_v0.5-EXP975.md) separates geometric agreement from bit-exact reproduction; it does not predict density, normals or triangle order.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
