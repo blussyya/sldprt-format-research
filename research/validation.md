@@ -696,6 +696,8 @@ Among the 19 original files whose display reader returns no faces, the native re
 
 Two cached display positions match the same earlier indexed sketch in seven original and 3,324 Net records at 1 nm. In Net they identify 1,480 unique sketch segments, of which 19 have a saved unit vector that is not perpendicular to the pair. No shifted or translated comparison matches. The geometry check does not decode an archive pointer. A fixed f64 value of −1 appears in all 10,836 records and stays semantically unknown. The original atlas adds 10,736 bytes and leaves 13,128,639 extracted outside mapped ranges. [EXP-751](https://github.com/blussyya/sldprt-research-dump/blob/aa5594e081c9f4d4e783a15d807e0b772eb39574/knowledge/evidence/2026-12-18_v0.5-EXP751.md).
 
+The checked save-6000 through save-9000 integer-dimension form has a zero word before the value. The checked save-5000 and 10000-and-later forms read the value directly. The chosen width agrees with active Keywords in 77 of 78 comparisons. In one original part, native cylindrical stations independently match stored counts 30, 25 and 60 in three configurations. The active fourth configuration still stores 60 but has seven stations in its checked group. Do not use the stored count to select output bodies. [EXP-752](https://github.com/blussyya/sldprt-research-dump/blob/7c2fb0b91b95e90c708486b6a24a86b12616221d/knowledge/evidence/2026-12-18_v0.5-EXP752.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
