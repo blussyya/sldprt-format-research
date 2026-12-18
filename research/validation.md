@@ -1594,6 +1594,8 @@ Removing the two CAM streams leaves the native configuration and built geometry 
 
 The original atlas now places 426,930 additional counted-text bytes in the CAM archive. Across 217 parts, 12,301,855 extracted bytes remain outside selected records, including 477,508 CAM bytes and 6,094,593 ResolvedFeatures bytes. Another 12,935,219 extracted bytes have explicit unknown labels. The expanded counts stay at 13,994 outside and 179,266 explicitly unknown. The new labels identify text framing and payload ranges, not solid geometry or machining behavior. [Atlas audit](https://github.com/blussyya/sldprt-research-dump/blob/5eacf259cfaffbcb44e5ad2ebe60c9fcae267f9c/knowledge/evidence/2026-12-18_v0.5-EXP962.md)
 
+The fitted body-box quality sets do not identify a stored quality word. In 77 save-code, factor and metadata-family comparisons, neither the fixed-offset search nor 714,641 comparisons relative to unique class declarations find a value in every relevant part's fitted set. This negative result does not rule out a different formula, encoding or stream. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/00d6cc44bffd2d603ce16903907cd0f78bcc4995/knowledge/evidence/2026-12-18_v0.5-EXP963.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
