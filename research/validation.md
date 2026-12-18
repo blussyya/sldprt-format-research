@@ -1470,6 +1470,8 @@ Among 283 posed receiving points without a vertex witness, 25 lie inside a nativ
 
 [The guarded combine result field agrees with four native output bodies](https://github.com/blussyya/sldprt-research-dump/blob/0df5e3b0472310f51f68eceb0ab32193b72826c4/knowledge/evidence/2026-12-18_v0.5-EXP908.md). Its offset varies after the feature-name record. Two code-16000 examples also store eleven paired source atoms that disappear across the native transition while the other body and feature pairs persist. The two other examples verify the output atom only; the earlier source references do not identify the immediate predecessor.
 
+[All 72 checked flat patterns repeat the atom of their sheet body](https://github.com/blussyya/sldprt-research-dump/blob/8ea7a684bc67cc25824fc34ee7a8e6ea83b9cad1/knowledge/evidence/2026-12-18_v0.5-EXP909.md). Read the u32 eight bytes before the class in code 7000 and twelve bytes before it in the four later tested codes. The copy assigns ten checked rectangles to separate bodies even when bounding-box sketch IDs repeat. A linked archive atom does not guarantee that a corresponding native body or matching geometry remains.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
