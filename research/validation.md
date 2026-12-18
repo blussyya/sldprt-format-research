@@ -847,6 +847,18 @@ opaque bytes between opening and self references. The ordinary form has
 24 bytes. The live document target does not select the native edge.
 See [EXP-768](https://github.com/blussyya/sldprt-research-dump/blob/1b924960b8d3019aade6e0b3dc9054d6504de2a9/knowledge/evidence/2026-12-18_v0.5-EXP768.md).
 
+### Native source body for a linear-pattern matrix scope
+
+The four checked save-code-18000 matrix helpers point to a body scope
+with atom 111. The copied source names extrusion 139. In 28 native
+states, one body has both values as its atom and last-modifying feature.
+All 26 trimmed faces agree at 1 nm across those bodies. Configuration 3
+retains this geometry in earlier states but not its final state.
+
+The 12-word array repeats unchanged. Native groups with 12 cylinder axes
+belong to different atoms. The array does not yet identify individual
+transforms. See [EXP-769](https://github.com/blussyya/sldprt-research-dump/blob/63166ba559b4ba2af4615ae3e7ce52e68c01364b/knowledge/evidence/2026-12-18_v0.5-EXP769.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
