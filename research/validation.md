@@ -1318,6 +1318,8 @@ The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-
 
 [EXP-831](https://github.com/blussyya/sldprt-research-dump/blob/8ea7ee57fcb162224fb60063509d0b6a600e57f6/knowledge/evidence/2026-12-18_v0.5-EXP831.md) traces six save-code 16000 edge lists to six native body atoms. The archived dimensions match four cylindrical fillets, one toroidal fillet and 18 chamfer planes within 2.364 × 10⁻¹⁷ m. All 17 local-reference gaps agree with four earlier name frames per edge, in reverse allocation order. None of the local keys equals a native edge pointer, node ID or section-node ID in the checked state pairs.
 
+[EXP-832](https://github.com/blussyya/sldprt-research-dump/blob/077712f1458ffe139ec73f42273294b58b2fccfb/knowledge/evidence/2026-12-18_v0.5-EXP832.md) reads two closed save-code 8000 sketches with 14 points each. Two native state pairs give 16 finite cap-edge matches and four matches on extensions of the source lines, with a maximum distance of 2.776 × 10⁻¹⁷ m. The 88-byte placeholder with a missing second endpoint must stay out of the finite profile. Ten cap edges and their full clipping rules remain unassigned.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
