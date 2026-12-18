@@ -1008,6 +1008,18 @@ The solid-folder replay reaches the equation folder at byte 7128.
 gives the atom IDs, source features and comparisons. It does not test display
 triangulation.
 
+## Default planes and the Origin point
+
+Both code-7000 archives store the same three default-plane frames as their
+separate LWDATA streams, by bits. Each Origin sketch creates an empty
+`suObList` that still takes an archive index. The first ordinary sketch names
+feature 5, point slot 0, and the matching one-vertex ghost body in its own
+configuration. Its typed dimension lists close, but stored values do not
+always match the current sketch. One radius and ten distance or angle records
+per configuration agree with the independent geometry check.
+[EXP-784](https://github.com/blussyya/sldprt-research-dump/blob/657be1a967bf6f67a2939382f59c36b034c68ec5/knowledge/evidence/2026-12-18_v0.5-EXP784.md)
+gives the field widths and controls.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
