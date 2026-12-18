@@ -1410,6 +1410,8 @@ The 14 saved profiles in code-12000 sketch 101 reproduce both native cap contour
 
 A signed word 16 bytes from the start of the cap arc's endpoint block chooses the outward half-turn. A value of +1 is counterclockwise in sketch coordinates, and −1 is clockwise. All 156 checked slot arcs give their outward midpoints within 1.666 × 10⁻¹⁶ m, including eight clockwise cases. Opposite signs miss by at least 2 mm. This checks straight slots, not other arc sweeps or their original triangles. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/bffd6e512fb3e86d593359cbf0639436b62aeebb/knowledge/evidence/2026-12-18_v0.5-EXP878.md).
 
+[EXP-879](https://github.com/blussyya/sldprt-research-dump/blob/b7a3ae1974a293749287a01d416ad8cbe773c6d1/knowledge/evidence/2026-12-18_v0.5-EXP879.md) reads 165 more straight slots with three marker forms. Save codes 4700, 5000 and 6000 use eight-byte handles; the checked codes at or above 7000 use twelve. The first handle starts 64 bytes after the marker in the checked codes through 10000 and 72 bytes after it in later examples. Both wrong width and wrong offset controls fail for every added slot. The two readers now check 243 records across 14 save codes. The signed arc rule also checks all 330 added caps, including 56 clockwise arcs. No curved slot was identified.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
