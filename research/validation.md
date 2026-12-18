@@ -1358,6 +1358,8 @@ Three helix records at save codes 10000 and 15000 store height, pitch and turns 
 
 The code-15000 coupling's four helical rails use 128 rational 45° sections. With the native axis and four starting vertices, the archived pitch and turn count reconstruct every knot and weight exactly and all 1,028 control triples within 3.274 × 10⁻¹⁷ m. The rails reproduce the four ruled faces and two cap loops. This does not imply exact f64 controls or triangle parity. See [the rational sweep comparison](https://github.com/blussyya/sldprt-research-dump/blob/403599d960a6ff337be6a752f36961f1a5f0db60/knowledge/evidence/2026-12-18_v0.5-EXP852.md).
 
+The coupling's saved D7 points and plane frame can replace the native seeds in that sweep. With the tested 60° profile proportions, the archive predicts all four starts, all 1,028 controls within 3.487 × 10⁻¹⁷ m, and both cap profiles. The same radial depth predicts two code-10000 screw root starts. The profile option and old cubic interiors remain unassigned. See [the archive-only start-frame check](https://github.com/blussyya/sldprt-research-dump/blob/e07783a98356384dfe21fa70f6a3ccc1531318c3/knowledge/evidence/2026-12-18_v0.5-EXP853.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
