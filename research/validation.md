@@ -1450,6 +1450,8 @@ Using an independently checked receiving sketch frame, 78 of 88 arc backups matc
 
 Line backups carry two linked endpoints in receiving sketch space. Of 544 complete records and one separate unresolved footer, 509 bind to counted receiver lines in the stored endpoint order at 1 pm. Reverse order and a two-byte coordinate shift miss every bound receiver. Eight of 26 resolved local source lines disagree, so the copied points should not be substituted for the named source. [EXP-898](https://github.com/blussyya/sldprt-research-dump/blob/a47ae2f3de8a49e35eb634db86038af8d7934fba/knowledge/evidence/2026-12-18_v0.5-EXP898.md)
 
+Applying the checked receiving frame gives both endpoints of a native straight edge for 343 of 462 line backups. Relative to the stored coordinates there are 248 new matches and six direct-only counterexamples. A unique native edge exists in at least one checked state for each match; five records also have ties in other states, so the endpoint test does not assign a source across history. [EXP-899](https://github.com/blussyya/sldprt-research-dump/blob/c2aa94de2375172a4532e5edcc2f3b39c0a07756/knowledge/evidence/2026-12-18_v0.5-EXP899.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
