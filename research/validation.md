@@ -1131,6 +1131,22 @@ reversal, not the trim interiors or original FIN orientation.
 [EXP-793](https://github.com/blussyya/sldprt-research-dump/blob/b89d1a146da92deff34a3d139e87f5dd450e162a/knowledge/evidence/2026-12-18_v0.5-EXP793.md)
 includes the state selection and 96 failed controls.
 
+## Where finite bend-corner prediction stops
+
+For this same part, linearly interpolating between the corners
+in the unrolled bend chart comes within 2.13 nm of the earlier
+intersection charts, but only 16 of 64 interior points are
+within 1 nm. Applying it after corner closure misses the
+native interior by up to 0.406 mm.
+
+Eight later trims use edge-level trimmed intersections. Eight
+instead store a separate curve on each FIN. The four
+corresponding inner/outer cylinder curve pairs share the exact
+quadratic UV control bits. The feature-archive origin of
+those controls remains open.
+[EXP-794](https://github.com/blussyya/sldprt-research-dump/blob/761d0e3bbada4dc17b972eaa6f645988aa1a313a/knowledge/evidence/2026-12-18_v0.5-EXP794.md)
+gives the native records and the failed interpolation test.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
