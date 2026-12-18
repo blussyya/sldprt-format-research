@@ -1508,6 +1508,8 @@ The counted code-8000 variable-fillet edge list has five rows. [EXP-926](https:/
 
 The two varying straight-edge bands use `r(t) = r0 + (r1 − r0)(3t² − 2t³)`; the other three keep a constant radius. [EXP-927](https://github.com/blussyya/sldprt-research-dump/blob/fa587ef7f33e7462ea0ea8363fd91d83894d81a6/knowledge/evidence/2026-12-18_v0.5-EXP927.md) recovers the five ordered rational spline control grids and 525 interior points. The source names set both chart directions. The 20% extension of two constant-radius support surfaces was observed in the native domains and is not yet an archive rule.
 
+Four earlier circular edges connect the five verified straight-edge bands. [EXP-928](https://github.com/blussyya/sldprt-research-dump/blob/9eedb8bce90c6b13d9b1f866c4921e8d2a2f98e3/knowledge/evidence/2026-12-18_v0.5-EXP928.md) reconstructs their torus axes, centers, radii and all sixteen finite trim bounds from the old circles and archived sections. Every minor radius matches by bits. The observed patches are bounded by quarter turns in both angular directions; this is not a tessellation rule.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
