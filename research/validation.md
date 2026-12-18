@@ -1526,6 +1526,8 @@ Four cached displays lag their model counters by 18 to 152 counts. [EXP-935](htt
 
 On the two save-code-11000 planar-footprint checks, five display IDs missing from every tested native state still have a final native plane with the same finite straight-edge footprint. The bidirectional boundary error is at most 28 nm. The ID changes are +1, +1, −3, −3 and +4, not one fixed offset. The other 30 missing plane records are not explained by this check; curved trims are outside its test. [EXP-936](https://github.com/blussyya/sldprt-research-dump/blob/fd7cfe2feec758f0c3c3da88e1551eecab9e03c6/knowledge/evidence/2026-12-18_v0.5-EXP936.md).
 
+For code-8000 curve pattern 914 in `0739c559`, the saved direction and 6.35 mm step reproduce 32 new vertices and 16 named faces' complete boundary vertex sets on copies 1–4. Native names identify the same four seed faces for all seven copies, but extrapolating the straight step does not reproduce any of copies 5–7. This does not validate the saved curve path, trim interiors or original triangles. [EXP-937](https://github.com/blussyya/sldprt-research-dump/blob/0aa1e3b9d84e8796690a72a3070b5132c70c3cea/knowledge/evidence/2026-12-18_v0.5-EXP937.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
