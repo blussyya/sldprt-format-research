@@ -680,6 +680,8 @@ All 993 records in two original imported-face tables point to a unique native fa
 
 The native `FACE_ID_2001` attribute supplies a distinct ordinal for all 1,621 faces in the two imported solids. All 5,115 related-face numbers in the larger archive table select the owner or a neighbor across a reciprocal FIN. In 931 records the number set covers the owner and all its neighbors; 15 omit faces. Only the 946-record table follows descending ordinal order. The atlas assigns meaning to 20,108 already bounded bytes and leaves the original outside count at 13,177,169 extracted bytes. [EXP-743](https://github.com/blussyya/sldprt-research-dump/blob/74da86afe254fec410fe02a9e094f3ec38c59d92/knowledge/evidence/2026-12-18_v0.5-EXP743.md).
 
+The same-configuration LocalBodies test finds 2,000 distinct native face owners and 190 body owners among counted feature-archive GUID strings in 15 original files (save codes 10000 through 17000). It leaves 36 strings unmatched. Neither held-out corpus supplies an eligible LocalBodies comparison. The atlas assigns 90,896 already bounded bytes to the checked owner roles. [EXP-744](https://github.com/blussyya/sldprt-research-dump/blob/89bf54fd6c82630fbc1895d49d592aa97a66839e/knowledge/evidence/2026-12-18_v0.5-EXP744.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
