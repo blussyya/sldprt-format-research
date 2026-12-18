@@ -793,6 +793,16 @@ diagonal within 1 nm. Each part repeats one box across its checked
 configurations. Do not use that box to select active geometry.
 See [EXP-762](https://github.com/blussyya/sldprt-research-dump/blob/71fdcd3faeae4216fa5c5b84ebdec306ea28b2fd/knowledge/evidence/2026-12-18_v0.5-EXP762.md).
 
+## Legacy extrusion depth magnitude
+
+In 27 code-9000 extrusions, the positive f64 in the typed
+`ParallelPlaneDistanceDim_c` length parameter matches the earlier
+native cap separation by bits after taking its magnitude. Only two
+agree with the signed separation along the sketch-plane normal.
+The value alone does not determine the direction or other end
+conditions. [EXP-763](https://github.com/blussyya/sldprt-research-dump/blob/b1f69cd67b7642e6ded91bf0176dea7e7167112d/knowledge/evidence/2026-12-18_v0.5-EXP763.md)
+adds the 27 checked scalars to the byte atlas.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
