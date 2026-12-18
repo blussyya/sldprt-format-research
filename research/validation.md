@@ -1546,6 +1546,8 @@ The 3D-reference atlas patch locates 283 more extracted bytes, 124 with meanings
 
 For code-14000 flange 57 in `86514282`, the parent D7 and D8 give the height and stock thickness. Their difference, 19 mm, gives all four lip heights exactly from the earlier edge. The four bend children each have a different D8, 0.75 mm, whose role remains unknown. This verifies the four lips, not the full wall and closure trim geometry. [EXP-946](https://github.com/blussyya/sldprt-research-dump/blob/8a2cc7dc239f9cc86eeb86fe9fe5cf649d370ec8/knowledge/evidence/2026-12-18_v0.5-EXP946.md).
 
+The archived path and earlier stock reproduce all 60 added curve-pattern vertex positions within 4.985 fm. Clipping gives 56 tangent-generator endpoints and four extra seam vertices on copy 5. The alternate tangent shift from EXP-940 fits the supports but misses six curved-copy vertices. This still does not recover the full native curve records or exact tessellation. [EXP-947](https://github.com/blussyya/sldprt-research-dump/blob/1454e7a2da95c4851b779adb76884ed520884cb2/knowledge/evidence/2026-12-18_v0.5-EXP947.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
