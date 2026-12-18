@@ -1618,6 +1618,8 @@ The four cylindrical rings with extra points beyond the single-anchor rule all s
 
 The fitted cylindrical density does not identify a stored quality setting. A [non-display metadata search](https://github.com/blussyya/sldprt-research-dump/blob/12085b1c05083cbe085bbcaebc48c236d8a5bed4/knowledge/evidence/2026-12-18_v0.5-EXP977.md) checks both documented quality formulae and direct deviation encodings on 180 single-body files. No fixed or class-relative position fits a discriminating group. Other encodings and density rules remain open.
 
+The [configured contour read](https://github.com/blussyya/sldprt-research-dump/blob/436d1b28fb49576e61799d8db7670352d73a5949/knowledge/evidence/2026-12-18_v0.5-EXP978.md) locates 462 four-name groups beyond the original literal-prefix tests. The checked edge header leads to one shared configuration string, sketch ID and reference second per group. A 12- or 16-byte gap follows the string. Some held-out gap bytes are nonzero. The local number still needs the appropriate segment namespace and is not a universal P-number key.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
