@@ -1532,6 +1532,8 @@ In `0739c559`, mirror feature 919's saved plane and nested native names identify
 
 The atlas refinement for verified mirror and curve-pattern fields leaves 12,754,135 extracted bytes outside selected records, including 6,100,263 in ResolvedFeatures. Another 12,935,108 extracted bytes are explicitly unknown inside located records. Expanded coverage did not change. These are totals across the original set, not missing geometry from one part. [EXP-939](https://github.com/blussyya/sldprt-research-dump/blob/01b5e23af966df58345c1871a2fe75826cdca61f/knowledge/evidence/2026-12-18_v0.5-EXP939.md).
 
+The same curve pattern's typed profile selects sketch 909. The 29.336 mm line and 15.875 mm arc predict the remaining three turn angles. A tangent correction derived from the earlier 1.27 mm cylinder radius gives all 12 curved-copy analytic supports within 0.106 fm; two shifts agree on those supports. Neither gives the finite curved boundaries, and no display mesh was used to obtain the path. [EXP-940](https://github.com/blussyya/sldprt-research-dump/blob/ac14bdb58d6857283e285ede357d284cdbe9879d/knowledge/evidence/2026-12-18_v0.5-EXP940.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
