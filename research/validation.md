@@ -953,6 +953,16 @@ indexed parameter values. Direct 3D distance misses one original record.
 gives the scalar offsets and controls. The coordinate frame and native edge
 ownership are still open.
 
+## Cached radius, diameter and angle values
+
+The f64 at byte 298 after the four-string block copies the checked named parameter
+bit for bit in 81 original records and 35 Net records. Radius and diameter also
+copy the length at byte 40. Angle records in this sample do not. Byte 274 holds
+another copy in a subset. Nineteen original records with a shorter gap from the
+parameter to the vector do not copy it at byte 298.
+[EXP-779](https://github.com/blussyya/sldprt-research-dump/blob/fa507d6315c89129bb5e3f91e6060eb6b67ff682/knowledge/evidence/2026-12-18_v0.5-EXP779.md)
+lists the offsets by form. The reference geometry is still open.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
