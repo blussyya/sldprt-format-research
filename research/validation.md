@@ -1330,6 +1330,8 @@ The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-
 
 [EXP-837](https://github.com/blussyya/sldprt-research-dump/blob/2f4ab64237adb25c933348dd5532a38ff332f0ba/knowledge/evidence/2026-12-18_v0.5-EXP837.md) adds five split features in save codes 4700, 15000, 16000 and 19000. Their archived sketches identify 18 projected native edges, with zero matches in the three available predecessor states. In the save-code 19000 case, one source line becomes eleven edge fragments; the earlier cut outline, ten stored instances and 63.5 mm pitch predict all 22 local endpoints exactly. The result does not assign native edges to individual rows or interpret the two flag arrays. The same literal layout was absent from the independent 1,000 parts.
 
+[EXP-838](https://github.com/blussyya/sldprt-research-dump/blob/031e6af9016ac7111ffe8b832bca6f83ff8b84bf/knowledge/evidence/2026-12-18_v0.5-EXP838.md) reads two parallel sketch patterns in save code 19000. The stored pitches and ordinals recover 23 arc translations at 1 nm; those targets and their three seeds match 26 native cylinders and 52 cap edges absent from the prior saved state. All 23 translated rows have reciprocal links. Neither link returns in the other eleven rows: six readable targets do not match the geometry, and five slots are outside the saved arc array. Do not use those rows to create additional cuts.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
