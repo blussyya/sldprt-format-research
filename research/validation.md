@@ -1584,6 +1584,8 @@ The checked pattern prefixes and copy indices place 5,387 additional bytes in th
 
 For the checked code-16000 linear pattern, two archived face names also supply the direction. In the earlier native state their planes meet at a single straight edge. The ordered normal cross gives −Z, opposite the edge's stored +Z. That direction and the saved pitch place all 120 earlier named faces and their 660 directed coedges within the measured bounds. Omitting the second name's final word admits a different plane; that candidate and the reversed cross fail. This does not establish a general direction selector. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/cbf1922cf345b2111b3f8456f4d661719c0e34d3/knowledge/evidence/2026-12-18_v0.5-EXP957.md)
 
+In 1,256 independently matched closed cone grids, the native circle basis gives the angular phase once the measured sector count is supplied. All 1,824 rings pass the phase check; a half-sector shift fails all of them. The coedge-order and face-sense diagonal rule fits 501 of 568 two-ring grids, including all 162 through save code 7000, but misses 67 newer ones. Twenty-eight tested faces have fewer than 24 sectors, so do not impose that floor on every complete cone. The grid count and strip seeds still need separate source rules. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/c9626a34ee8ab2f39c5154ccb7f69bb0afadc6b0/knowledge/evidence/2026-12-18_v0.5-EXP958.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
