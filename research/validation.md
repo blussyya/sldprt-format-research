@@ -1462,6 +1462,8 @@ Among 283 posed receiving points without a vertex witness, 25 lie inside a nativ
 
 [A counted terminal span also identifies external point backups when there is no version marker](https://github.com/blussyya/sldprt-research-dump/blob/16853cf2de508c73064742f369db2f9368af5580/knowledge/evidence/2026-12-18_v0.5-EXP904.md). All 81 accepted rows repeat nonzero receiving sketch coordinates exactly in the checked layout. Two competing typed rows in the independent set miss by 0.166 mm. The two original rows with a checked receiving pose also land on native vertices in the owning context; all 78 posed independent rows lack a native vertex match in the checked states. The field identifies a receiving point, not necessarily a native vertex.
 
+[Three archived flat boxes independently preserve the earlier bracket's smaller flange span](https://github.com/blussyya/sldprt-research-dump/blob/534d49dc20aa67f4434cea8d3d0fb6705f8e16e1/knowledge/evidence/2026-12-18_v0.5-EXP905.md). Adding the inverse of the previously measured 2.794 mm display offset to the lower native region makes all four bounds agree in ten of sixteen box and state comparisons. The unmodified body, opposite sign, and 1 µm larger shift give no matches. The first archived box still differs. The offset is measured from a separate display comparison; the result does not recover a native state with that shape or predict the shift without that measurement.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
