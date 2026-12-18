@@ -749,6 +749,16 @@ come from 203 parts. The reader has not checked 717 links at save code
 10000, and 995 more do not resolve at 9000 or 11000.
 See [EXP-758](https://github.com/blussyya/sldprt-research-dump/blob/0fd4fd2dbd03994360b46f07928c8dcd8ceb8ca2/knowledge/evidence/2026-12-18_v0.5-EXP758.md).
 
+## Original configuration object sequences
+
+At save codes 9000 and 11000, 30 checked original configuration streams
+from five parts reach their byte ends. Each final object index matches
+the first index in the feature archive it precedes. Independent readers
+and extraction maps agree on the counted atoms, ghost records and views.
+Some payloads remain unassigned, including the legacy mark block. This
+does not close the feature archives or test model geometry.
+See [EXP-759](https://github.com/blussyya/sldprt-research-dump/blob/39cee59755885922666e9d49d05064dfb8ae98f0/knowledge/evidence/2026-12-18_v0.5-EXP759.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
