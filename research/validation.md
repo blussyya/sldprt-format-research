@@ -1480,6 +1480,8 @@ Among 283 posed receiving points without a vertex witness, 25 lie inside a nativ
 
 [The thirty-one remaining scoped box sketches explicitly store zero point and line counts](https://github.com/blussyya/sldprt-research-dump/blob/74b956ac0169fd7e86ba28ccdbe2a3155c5300a1/knowledge/evidence/2026-12-18_v0.5-EXP913.md). Their short array class matches the populated boxes in the same stream. Thirty empty sketches still name an atom and modifier present in native history, so the zero sketch counts do not imply a missing native body. The writer's reason for leaving those arrays empty remains unknown.
 
+[The stored D2 value of 0.125 predicts two flat flange widths](https://github.com/blussyya/sldprt-research-dump/blob/5217315c089b1ada7524afa6b96f279feb20089d/knowledge/evidence/2026-12-18_v0.5-EXP914.md). Use the native inner radius plus D2 times stock thickness when developing the arc. Both boxes agree within 2.776 × 10⁻¹⁷ m. The former half-thickness rule misses by 0.884 and 1.178 mm, and the simple sum still does not explain a third flange on a previously combined body.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
