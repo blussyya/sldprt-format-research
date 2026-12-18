@@ -1263,6 +1263,10 @@ One code-19000 `moAPattern_c` stores a seed centre, radius and 163 translations 
 
 A held-out code-6000 compound file also uses 38-byte fill-pattern placement rows. Here the translations lie in XZ, the group and member IDs are not ordinal positions, and the archive tail is nine bytes rather than the five-byte follower checked in code 19000. The saved seed dimensions and translations match 566 native hexagonal cap loops and 1,698 side faces within 3.11 × 10⁻¹⁷ m. Negating all translations gives the same geometry in this symmetric sample, so the geometry check does not assign instance order. The earlier body supplies the cap levels for this check. [Evidence and readers](https://github.com/blussyya/sldprt-research-dump/tree/c3609d3e393bb30180b6ae604a98ea06abcb9053/knowledge/evidence/scripts/EXP807).
 
+### A complete held-out patterned plate
+
+The code-6000 plate’s four-edge sketch, reference-plane pose and blind extrusion predict its six outer faces, including both cap levels. The separately checked hexagon placements supply 1,698 hole sides and 566 inner cap loops. These checks account for all 1,704 final native faces and all 568 cap loops, with maximum vertex error of 3.11 × 10⁻¹⁷ m. This is whole-part analytic geometry for one held-out part, without using the display mesh to construct it. The loop comparison allows reversal and rotation; it does not establish SolidWorks’ exact FIN or triangle order. [Evidence and readers](https://github.com/blussyya/sldprt-research-dump/tree/a5c359a1a1ad781c2f59ce350d9a30a71cc5d9f1/knowledge/evidence/scripts/EXP808).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
