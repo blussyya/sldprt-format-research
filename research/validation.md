@@ -1116,6 +1116,21 @@ axes, not finite trims or a general choice of datum.
 [EXP-792](https://github.com/blussyya/sldprt-research-dump/blob/d080071136763aabf3d822fdc4cb8937b27d01e5/knowledge/evidence/2026-12-18_v0.5-EXP792.md)
 has the prediction, replay and negative controls.
 
+## Finite sheet-bend corners
+
+For the same part, the four base-sketch corners give the axial
+half-span of each bend. The root ends lie one outer radius
+inside that span. The flange ends lie one thickness and the
+projected corner gap inside it. The early bent state fits a
+1 mm gap (the thickness); the two later states use the 0.1 mm
+corner value. The flange ends extend by about 0.6364 mm each.
+
+Archive-only predictions match all 96 corners of 24 native
+trim loops to 4.45e−15 m. This checks cyclic order up to
+reversal, not the trim interiors or original FIN orientation.
+[EXP-793](https://github.com/blussyya/sldprt-research-dump/blob/b89d1a146da92deff34a3d139e87f5dd450e162a/knowledge/evidence/2026-12-18_v0.5-EXP793.md)
+includes the state selection and 96 failed controls.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
