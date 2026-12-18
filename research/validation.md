@@ -1466,6 +1466,8 @@ Among 283 posed receiving points without a vertex witness, 25 lie inside a nativ
 
 [Counted sheet-metal tables link body atoms to the features that last changed them](https://github.com/blussyya/sldprt-research-dump/blob/69bcdfcaba3fd12655d18c5f52ca1acc07fe46a0/knowledge/evidence/2026-12-18_v0.5-EXP906.md). Both saved IDs agree with native history for 68 of 72 entries over five save codes. All 65 parent links resolve inside the table, and 54 identify bodies in the immediately preceding native state. One five-parent entry names five bodies that coexist in that state. Four entries in the code-18000 panel have no matching atom in the checked native partition.
 
+[Five named combine inputs predict sixteen new vertices without display data](https://github.com/blussyya/sldprt-research-dump/blob/de376315f0e5b132caf7bb6668961f2b94e01bd4/knowledge/evidence/2026-12-18_v0.5-EXP907.md). Intersecting the finite source lines with the two source circles yields exactly the sixteen new vertices, within 6.993 × 10⁻¹⁸ m. A 1 µm larger radius gives no matches, and unbounded lines produce sixty-four extra occurrences. This checks one combine's geometry, not a general boolean or triangle-order rule.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
