@@ -1464,6 +1464,8 @@ Among 283 posed receiving points without a vertex witness, 25 lie inside a nativ
 
 [Three archived flat boxes independently preserve the earlier bracket's smaller flange span](https://github.com/blussyya/sldprt-research-dump/blob/534d49dc20aa67f4434cea8d3d0fb6705f8e16e1/knowledge/evidence/2026-12-18_v0.5-EXP905.md). Adding the inverse of the previously measured 2.794 mm display offset to the lower native region makes all four bounds agree in ten of sixteen box and state comparisons. The unmodified body, opposite sign, and 1 µm larger shift give no matches. The first archived box still differs. The offset is measured from a separate display comparison; the result does not recover a native state with that shape or predict the shift without that measurement.
 
+[Counted sheet-metal tables link body atoms to the features that last changed them](https://github.com/blussyya/sldprt-research-dump/blob/69bcdfcaba3fd12655d18c5f52ca1acc07fe46a0/knowledge/evidence/2026-12-18_v0.5-EXP906.md). Both saved IDs agree with native history for 68 of 72 entries over five save codes. All 65 parent links resolve inside the table, and 54 identify bodies in the immediately preceding native state. One five-parent entry names five bodies that coexist in that state. Four entries in the code-18000 panel have no matching atom in the checked native partition.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
