@@ -1608,6 +1608,8 @@ Final analytic shape and release do not alone determine saved tessellation. In t
 
 For a two-ended cylindrical face with complete circular trims, express each native trim circle's X direction in the cylinder's chart. Given the measured regular sector count, retain that direction as an extra sample when it falls off the regular grid. The [cross-corpus check](https://github.com/blussyya/sldprt-research-dump/blob/7d09e4b8f7bfb751634d4bd74e01943dd0c35304/knowledge/evidence/2026-12-18_v0.5-EXP971.md) explains all 251 single extra stations and matches 11,101 of 11,105 rings that admit a regular base. Four rings have other stations and one has no checked base. This is a source rule for the trim station, conditional on base density; it does not select the sector count.
 
+A body-wide chord deviation fits the measured base counts on 218 of 219 checked analytic bodies before any off-grid trim station is added. In `3edbf014`, four 1.5 mm cylinders and four 2 mm cylinders each use 315 sectors on the same body. The two radii require disjoint deviation intervals, so changing the shared box alone cannot make the chord rule fit. The [body-box test](https://github.com/blussyya/sldprt-research-dump/blob/3c7b4c6b8f62f37589cfb444773d3e8795e86d8b/knowledge/evidence/2026-12-18_v0.5-EXP972.md) does not recover a stored quality value or an angular control for the exception.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
