@@ -1706,6 +1706,10 @@ Two unchanged native planar FIN loops yield different display counts after a re-
 
 On the controlled holed caps, adding one unknown weight per loop still leaves 12 of 31 impossible under the tested local rule, even when the quadratic metric varies by cap. [EXP-1064](https://github.com/blussyya/sldprt-research-dump/blob/865f28bdb4523b3b2917d84fb52bf4ddfb9056d8/knowledge/evidence/2026-12-18_v0.5-EXP1064.md) finds strict per-vertex weight fits when supplied the exported triangles. This does not choose those weights from native data. The twelve paired caps have identical XY sites but different connectivity, so one strict weighting of those shared sites cannot give both meshes.
 
+The two older planar trim subdivisions can be evaluated from their neighboring native splines. Eight equal intervals over the full U domain put stations 3 and 4 on each finite edge; all four stored points match the native evaluations in signed float32. Sixteen intervals contain all sixteen measured extra points across the checked old and newer edges, but also unretained points. The grid is therefore a location rule for those cases, not a selection rule or an order rule. [EXP-1067](https://github.com/blussyya/sldprt-research-dump/blob/0cbff3f920b88038c4b2e2267c3c24504c8b6c35/knowledge/evidence/2026-12-18_v0.5-EXP1067.md) gives the native stations and negative controls.
+
+A CMgr component list is scoped to its stored configuration. It can keep hidden sheets or atom keys from earlier states, and its count need not equal the visible head's body count. [EXP-1065](https://github.com/blussyya/sldprt-research-dump/blob/8a415b929b07af18a5e425bbf04e037f63cb006c/knowledge/evidence/2026-12-18_v0.5-EXP1065.md) checks whole lists against the owning configuration's native atom attributes.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
