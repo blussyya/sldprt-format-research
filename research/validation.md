@@ -1400,6 +1400,8 @@ The seven old failed modern relation groups close with two handles even when the
 
 A code-10000 copied plane with two elliptical trims reproduces a native offset face in seven earlier states. The source frame, exact 0.1 mm parameter and body atom are independently indexed. Translating the complete eight-edge loop along its normal gives positions within 1.063 × 10⁻¹⁵ m, with no difference in the ellipse radii or absolute spans. Zero, reversed and 1 µm larger offsets all fail. The body's history, not its final state, supplies the matches. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/aaf326736cb9d37c1a7d8d05037ff5154be4a61a/knowledge/evidence/2026-12-18_v0.5-EXP873.md).
 
+The full-loop comparison also matches all five cached plane faces with ellipses across save codes 8000, 10000, 11000 and 16000. Four match the native faces at their written positions and the fifth uses the separately checked 0.1 mm offset. Wrong-radius and in-plane shift controls fail all 13 state-and-face comparisons. One held-out snapshot matches the same face through three body modifications, so geometry does not identify one of those states by itself. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/ed26835e203da084dba930fc3ddffe2325416407/knowledge/evidence/2026-12-18_v0.5-EXP874.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
