@@ -1672,6 +1672,14 @@ For one code-9000 part, neither of the two measured historical widths is just a 
 
 The remaining irregular cylinder ring in the base-grid check is shared with a torus. The two unshared rings give 53 cylinder stations and 75 torus stations in their native charts. The shared edge retains all 75 torus stations and 51 cylinder stations. The two omitted cylinder stations lie 61.70 µm from a torus station, versus at least 185.10 µm for a retained cylinder station. Each face stores all 126 shared stations; 125 match their coordinate bits. [The same-edge comparison](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1029.md) explains the irregular ring with measured counts. It does not give a source-only density rule or a general merge threshold.
 
+### Choosing between shared-edge grids
+
+The two-grid ring is an exception in the checked parts. In 74 of 75 comparisons, the torus grid alone accounts for the shared cylinder-to-torus edge. In 44 of those cases, retaining independent cylinder stations would add points absent from the file. A second code-19000 file with the same 53 and 75 counts and phases saves only the 75 torus stations. The [cohort comparison](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1031.md) therefore does not support a rule that always merges the two grids. [No fixed chord-deviation ratio](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1034.md) fits the 12 unequal pairs under the tested radius choices.
+
+### Compact configuration object references
+
+In the five checked CnfgObjs streams, read compact references after the named configuration or property helper record. The first u16 is an object slot in the archive's class/object table. After ten bytes of unassigned fields, a u16 value of 8 refers to a parameter and 128 refers to a part object. All 1,505 references resolve to an earlier object of that class in the same configuration. The slots do not name native faces or edges. See [the allocation replay and scope checks](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1032.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
