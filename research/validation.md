@@ -1658,6 +1658,12 @@ OleItems starts with a little-endian u32 count. The tested zero-count streams en
 
 Replacing the calculated native body box with the checked saved configuration box changes no candidate quality list across 181 single-body parts. The two diagonals are identical in the dense part whose two radii require disjoint chord intervals. [This box substitution does not resolve the grid count](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1017.md).
 
+### The named link closes a configuration object group
+
+In the checked CnfgObjs design-table part, read each feature object under the first named configuration link that follows it. The link's counted name and ID agree with the manager records. The preceding and following assignments both happened to pass the original limited native check. The independent workbook separates them: the group before its own named link matches all 1,160 lengths and all 580 suppression states, while moving it one link in either direction matches 849 of 1,140 lengths and 544 of 570 states.
+
+Read the parameter count 12 bytes after the object flag when the four bytes before the count are zero. Each checked item has a declared or referenced class, a counted Unicode name, an f64 value and a 16-byte tail. The parameter grammar reads in five save codes; the workbook ownership check comes from one code-9000 part. See [the boundary and state comparisons](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1022.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
