@@ -1380,6 +1380,8 @@ A cached native body under a sketch can be a copy of a support face. In one code
 
 [EXP-863](https://github.com/blussyya/sldprt-research-dump/blob/80f85557841303e5e135a4f75208569a8c1fec3c/knowledge/evidence/2026-12-18_v0.5-EXP863.md) resolves the fifteen changed words in the code-16000 dock's body records. Reverse their order to pair with the earlier named wrappers, then match each set of four typed names to the later result face. This binds every word to the native predecessor already checked in EXP-861. Keeping body-list order gives fourteen wrong bindings. These local references are not raw edge IDs, and the absolute starting word is still unverified.
 
+[EXP-864](https://github.com/blussyya/sldprt-research-dump/blob/2b7f767433150580e1d714c16c2998754c3a0422/knowledge/evidence/2026-12-18_v0.5-EXP864.md) checks reverse order on 178 compact words in 44 named wrapper groups across four save codes, including 36 independent groups. Each recognized four-name wrapper step is nine in reverse order. Two original groups have extra wrappers and remain outside this simple pairing. This is an archive ordering check; it does not identify every corresponding native edge.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
