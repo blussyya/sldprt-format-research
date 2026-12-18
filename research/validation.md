@@ -1346,6 +1346,8 @@ The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-
 
 The ordered name check also recovered 104 earlier sharp edges in four fillet parts at save codes 12000 and 16000, including the eight earlier edges from four full rounds. Two code-12000 rows reverse both the FIN and endpoint pairs; the other matched rows use positive order. Eight checked code-16000 rows have all four names somewhere in the body but no matching edge. See [the fillet name comparison](https://github.com/blussyya/sldprt-research-dump/blob/dc7ac926bed68db582ac8016a181f057952f8e3e/knowledge/evidence/2026-12-18_v0.5-EXP845.md).
 
+One code-17000 mirror part keeps its input in `Config-0-StockBodies`. The archived plane at Z = −50 mm reproduces all 270 final vertex triples bit for bit. The 453 edge references and 186 full face-name lists agree. All 209 loops reverse both order and coedge sense. The initial trim comparison used the default native chart on each edge; it does not establish that all curve interiors agree. See [the mirror stock comparison](https://github.com/blussyya/sldprt-research-dump/blob/4b74ffbfbb01901412f614cdce307bf56d9b76f4/knowledge/evidence/2026-12-18_v0.5-EXP846.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
