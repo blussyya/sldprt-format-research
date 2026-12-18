@@ -898,6 +898,20 @@ two zero point slots are unassigned. A later tail contains points
 on both edges, so a coordinate search alone does not select the
 source edge. See [EXP-773](https://github.com/blussyya/sldprt-research-dump/blob/693a37237c11ed83206414dbda953cd4de183d26/knowledge/evidence/2026-12-18_v0.5-EXP773.md).
 
+### Constructing a sheet from an archived 3D sketch
+
+One checked 3D sketch in `d0d61cde` gives eight stored points and nine
+lines. Its two contour chains name P12 and P11 and give directed
+endpoint handles. The two rails and the saved copy transform construct
+the source sheet and all three copies without native vertices or
+display data as construction inputs.
+
+All 52 checked trim edges agree with native geometry at 1 nm across
+13 sheets in four states. All 104 endpoint comparisons match in
+float32 in metres and millimetres; 28 match in float64. This tests
+one planar sheet family, not general lofts, triangle splits, normals
+or ordering. See [EXP-774](https://github.com/blussyya/sldprt-research-dump/blob/33cc196c28be67941a1b570faa60b0d52e27d205/knowledge/evidence/2026-12-18_v0.5-EXP774.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
