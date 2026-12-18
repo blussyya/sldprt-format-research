@@ -1280,6 +1280,8 @@ In [EXP-811](https://github.com/blussyya/sldprt-research-dump/blob/3288c69ce084c
 
 Feature 472 rounds the vertical edges of those same 24 stops. [EXP-812](https://github.com/blussyya/sldprt-research-dump/blob/c26f84745ad889a9232736517375ffc337929df9/knowledge/evidence/2026-12-18_v0.5-EXP812.md) joins all 96 named side pairs to the earlier sharp edges. The two boundary keys replace a sketch P number where a stop meets the plate side. The saved 1 mm radius and those footprints reproduce all 244 analytic supports and 346 trim loops in state 7146 at 1 nm. This comparison does not use display data or establish a general fillet or tessellation rule.
 
+The final saved body of that code-18000 part also matches. [EXP-813](https://github.com/blussyya/sldprt-research-dump/blob/05962b5a1a39e697cd9b2c5e081bcdf404499d92/knowledge/evidence/2026-12-18_v0.5-EXP813.md) reads 28 lower hole rims and two upper long edges from the final fillet's names. The archive predicts all 274 analytic supports and 404 trim loops at 1 nm without display data. This is one complete scoped support and trim comparison, not proof of general format support, absolute archive indices for the short references, or exact FIN or triangle order.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
