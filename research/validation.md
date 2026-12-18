@@ -731,26 +731,17 @@ This does not recover the step from a meshless file.
 See [EXP-421](https://github.com/blussyya/sldprt-research-dump/blob/9ff5bc9311ea6adf02998401f08439e75ab20a4a/knowledge/evidence/2026-12-17_v0.5-EXP421.md)
 and [EXP-427](https://github.com/blussyya/sldprt-research-dump/blob/0443573266c39bedbc36a78a09374a74ff56d209/knowledge/evidence/2026-12-17_v0.5-EXP427.md).
 
-## Copied feature documents at save code 11000
+## Copied feature documents at save codes 9000 and 11000
 
-The configuration archive resolves the document slot for 268 of 276
-copied feature links in 51 earlier held-out parts. Both configuration
-manager streams identify the same configuration in all 50 verified
-parts. The saved document name and path basename agree with the part
-node name. Eight links in one file refer to a slot the reader has not
-reached. These checks locate the document and configuration; they do
-not identify the source sketch number or native edge.
-See [EXP-755](https://github.com/blussyya/sldprt-research-dump/blob/65a01c5174f2ad02bfa382dfba46f0239708ee04/knowledge/evidence/2026-12-18_v0.5-EXP755.md).
-
-## Copied feature documents at save code 9000
-
-The earlier layout resolves 612 of 660 copied feature links in 122
-held-out parts. Its document object reuses the two string handles from
-the document header. Both configuration manager streams and the part node
-confirm the same document and configuration in 115 parts. Seven archives
-leave 48 copied links unassigned. The source sketch segment and native
-edge have not been identified by these checks.
-See [EXP-756](https://github.com/blussyya/sldprt-research-dump/blob/6bf113e17035984b4daca2eaa7f586f49bb3f69a/knowledge/evidence/2026-12-18_v0.5-EXP756.md).
+The configuration archive resolves all 936 selected copied feature links
+in 173 earlier held-out parts to their own saved document and configuration.
+The checks cover 660 links at save code 9000 and 276 at 11000. Both
+configuration manager streams confirm the matching ID, and the saved
+document and path basename agree with the part node. These checks do not
+identify the sketch segment or native edge, or close either whole archive.
+See [EXP-755](https://github.com/blussyya/sldprt-research-dump/blob/65a01c5174f2ad02bfa382dfba46f0239708ee04/knowledge/evidence/2026-12-18_v0.5-EXP755.md),
+[EXP-756](https://github.com/blussyya/sldprt-research-dump/blob/6bf113e17035984b4daca2eaa7f586f49bb3f69a/knowledge/evidence/2026-12-18_v0.5-EXP756.md) and
+[EXP-757](https://github.com/blussyya/sldprt-research-dump/blob/864913ada8f7027615481258b3721a95ca5815a8/knowledge/evidence/2026-12-18_v0.5-EXP757.md).
 
 ## What isn't validated
 
