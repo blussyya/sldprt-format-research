@@ -1282,6 +1282,8 @@ Feature 472 rounds the vertical edges of those same 24 stops. [EXP-812](https://
 
 The final saved body of that code-18000 part also matches. [EXP-813](https://github.com/blussyya/sldprt-research-dump/blob/05962b5a1a39e697cd9b2c5e081bcdf404499d92/knowledge/evidence/2026-12-18_v0.5-EXP813.md) reads 28 lower hole rims and two upper long edges from the final fillet's names. The archive predicts all 274 analytic supports and 404 trim loops at 1 nm without display data. This is one complete scoped support and trim comparison, not proof of general format support, absolute archive indices for the short references, or exact FIN or triangle order.
 
+In one code-9000 part, [EXP-814](https://github.com/blussyya/sldprt-research-dump/blob/71b11c6e414b9ce9db3141215a16f523790bf3b1/knowledge/evidence/2026-12-18_v0.5-EXP814.md) reads 150 line profiles and full-turn angles across 25 configurations. The two older pose forms either omit the identity matrix or store a rotation that matches LWDATA. All 50 profiles with owning native states match the cone support, singular apex, circular rim and adjacent cylindrical bore at 1 nm. The other 100 have no owning state in the replay, so they do not count as geometry checks.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
