@@ -1460,6 +1460,8 @@ Checked receiving sketch placements give a native vertex for 203 of 486 standalo
 
 Among 283 posed receiving points without a vertex witness, 25 lie inside a native finite edge trim and 21 are at a midpoint within 1 nm. Only two of these supports reject every tested placement control. The midpoint is a geometric observation, not a decoded sketch relation, and no source feature is assigned by the trim match. [EXP-903](https://github.com/blussyya/sldprt-research-dump/blob/9cc1d2d082872716fbcc70aa01ab69b7fc339e18/knowledge/evidence/2026-12-18_v0.5-EXP903.md)
 
+[A counted terminal span also identifies external point backups when there is no version marker](https://github.com/blussyya/sldprt-research-dump/blob/16853cf2de508c73064742f369db2f9368af5580/knowledge/evidence/2026-12-18_v0.5-EXP904.md). All 81 accepted rows repeat nonzero receiving sketch coordinates exactly in the checked layout. Two competing typed rows in the independent set miss by 0.166 mm. The two original rows with a checked receiving pose also land on native vertices in the owning context; all 78 posed independent rows lack a native vertex match in the checked states. The field identifies a receiving point, not necessarily a native vertex.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
