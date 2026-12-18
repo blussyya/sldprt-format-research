@@ -1176,6 +1176,24 @@ still have no semantic assignment.
 lists the record offsets and explains which parts remain
 unknown.
 
+## Directed bend angles on held-out sheets
+
+Five public code-16000 parts confirm the local bend radius and
+angle using 132 directed native circle intervals. The rolled
+sheet has a 120 mm inner radius and a 357.61 degree sweep. The
+unsigned endpoint angle of 2.39 degrees is the complement,
+not the saved sweep. Read the positive edge FIN and the curve
+sense to distinguish them.
+
+The distance of a copied chart point to default plane 2
+equals the outer radius in only one of the five parts. It
+equals the inner radius in two and is zero in two. Treat the
+code-14000 outer-radius witness above as a checked case, not
+a general rule. The new parts are outside the original
+byte ledger.
+[EXP-797](https://github.com/blussyya/sldprt-research-dump/blob/c8ebab7ebf286d0862ec62323a2723744759aab4/knowledge/evidence/2026-12-18_v0.5-EXP797.md)
+has the fixtures, check and limits.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
