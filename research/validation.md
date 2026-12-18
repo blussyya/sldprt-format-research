@@ -942,6 +942,17 @@ slots do not identify a unique native edge or describe the interior of a curve.
 [EXP-777](https://github.com/blussyya/sldprt-research-dump/blob/bd4506929aac92b61f685808187062dd3140fc7f/knowledge/evidence/2026-12-18_v0.5-EXP777.md)
 gives the offsets and the 1 µm shift check.
 
+## Linear display lengths
+
+For the checked 310-byte display form, read two f64 anchor triples at offsets 56 and
+104 after the four strings. Each triple has a bit-exact copy 24 bytes later.
+The XY distance perpendicular to the stored vector matches the linear dimension
+at 1 nm for 258 original records with PMI and 46 separate Net records with
+indexed parameter values. Direct 3D distance misses one original record.
+[EXP-778](https://github.com/blussyya/sldprt-research-dump/blob/4ac04e20ef77069bfd462065739480a3d48e7eb9/knowledge/evidence/2026-12-18_v0.5-EXP778.md)
+gives the scalar offsets and controls. The coordinate frame and native edge
+ownership are still open.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
