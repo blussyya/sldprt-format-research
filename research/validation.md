@@ -1536,6 +1536,8 @@ The same curve pattern's typed profile selects sketch 909. The 29.336 mm line an
 
 A chord-count model fitted to the full sphere and torus predicts both quarter-torus grids using the same assumed setting, but predicts 68 cone sectors where both cone saves have 48. The apparent Config-N quality candidate is always 95 in 508 original and independent records, including the cones. No source setting was identified. [EXP-941](https://github.com/blussyya/sldprt-research-dump/blob/f81c86de0c4d632aaeec5fe5337da4b17ae6f54f/knowledge/evidence/2026-12-18_v0.5-EXP941.md).
 
+For three closed spheres, growing strips backwards through the seed list and stopping at a pole gives all 13,464 ordered triples without any measured strip lengths. The SW2011 seed list also gives all 4,488 triples on the separate SW2016 sphere. The grid size and initial seed list still came from display witnesses; the transfer does not select them in a new file. [EXP-942](https://github.com/blussyya/sldprt-research-dump/blob/c12a1dcd2de51b31303e5ede3abbf9d0a97cffd8/knowledge/evidence/2026-12-18_v0.5-EXP942.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
