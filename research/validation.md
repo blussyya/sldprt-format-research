@@ -1416,6 +1416,8 @@ A signed word 16 bytes from the start of the cap arc's endpoint block chooses th
 
 [EXP-881](https://github.com/blussyya/sldprt-research-dump/blob/9f284b8e4a6c047fceb04df8c77de29206579ed1/knowledge/evidence/2026-12-18_v0.5-EXP881.md) resolves the native spline array warning in the second flange example. Read the declared prefix of 67 controls and 67 knot entries for type-136 node 1823. The larger stored arrays contain 18 extra zero control scalars and six extra knot slots, four with positive multiplicities. The counted prefix gives 71 expanded knots and passes the topology audit in three states. Thirty-two native trim positions on eight swept faces agree to 14.016 nm at a 20 nm tolerance. This was the only nonzero knot tail in the three checked sets; the extra bytes' provenance remains unknown.
 
+[EXP-882](https://github.com/blussyya/sldprt-research-dump/blob/9f6afae5f30a5d8341f6d86c8f8e82c6ee9a0226/knowledge/evidence/2026-12-18_v0.5-EXP882.md) reads two bit-identical placements 173 bytes apart in each of the three checked flange sketches. With the rotation stored as three rows, use Rᵀx + t. The stored construction segment gives the earlier edge, and the four profile lines give the six native cylinder trim extents. The tip is at the stored D7 height minus stock thickness. In the shortened 140 mm edge, two typed 50 mm constraints name the corresponding profile and stock-end construction lines and leave a 40 mm bend. The other checked profiles use the whole edge. This does not select the archived bend-axis convention.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
