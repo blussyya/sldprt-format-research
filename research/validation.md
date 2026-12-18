@@ -1474,6 +1474,8 @@ Among 283 posed receiving points without a vertex witness, 25 lie inside a nativ
 
 [Seven archived rectangles select a unique native body state](https://github.com/blussyya/sldprt-research-dump/blob/f24bfd0e925558e8da84c31c96bac46df77f88a7/knowledge/evidence/2026-12-18_v0.5-EXP910.md). Two tray boxes match their own bend development, and three bracket boxes match their own bodies only with the earlier 2.794 mm displacement. The smallest tray box still differs from its earlier stock by 500 mm in width, and the earliest bracket box misses by 17.158 mm without the displacement. Three other rectangles name atoms absent from the checked native partition.
 
+[Eight legacy flat boxes use shorter point and line records](https://github.com/blussyya/sldprt-research-dump/blob/fafefe1fdcf9826f18f349ffaf0e1ec0528040e8/knowledge/evidence/2026-12-18_v0.5-EXP911.md). Code 7000 uses 178-byte points and 84-byte lines. Twenty-three separately sourced code-16000 rectangles use the newer widths, and five have duplicate full-width placements. In both layouts, the four lines close and each point's two saved references identify those lines. The shapes alone do not establish that the owning native body has the same developed extents.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
