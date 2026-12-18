@@ -1600,6 +1600,8 @@ The 585 literal right- and left-trim prefixes each identify an indexed sketch. S
 
 Literal right/left trim references give an indexed sketch and a local number. Check both sketch segment columns: they point to different rows in 152 comparisons. On the finite native-line tests, only the second column fits 25 configurations of the code-9000 part `118a3cb0`, while only the P-number column fits `1ee60868` at code 15000. Congruent native loops can still give several edge pairs. The two files do not establish a save-code rule. The [prefix offsets](https://github.com/blussyya/sldprt-research-dump/blob/b8dc2d6bfa2e520eed3b48110640780a111187b6/knowledge/evidence/2026-12-18_v0.5-EXP964.md), [atlas patch](https://github.com/blussyya/sldprt-research-dump/blob/6f115d4d6a435fc82653dc7c68090442b0437ec5/knowledge/evidence/2026-12-18_v0.5-EXP965.md) and [native comparison](https://github.com/blussyya/sldprt-research-dump/blob/8968a8362086e9794a56b5317920c6727c57fcea/knowledge/evidence/2026-12-18_v0.5-EXP966.md) keep that distinction.
 
+One code-10000 annotation has 47 top-level text objects and two 16-object custom-property lists. The property prefixes select an exact caption substring; the nested glyphs reproduce a brace-form copy of the expression. The saved bare key does not prove the note stores an evaluated value. The [checked annotation reader](https://github.com/blussyya/sldprt-research-dump/blob/54730ea81b876019876d439aa9c96308949510d5/knowledge/evidence/2026-12-18_v0.5-EXP967.md) locates these bytes without reading them as native geometry.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
