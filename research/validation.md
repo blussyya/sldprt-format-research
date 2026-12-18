@@ -1275,6 +1275,9 @@ Two code-11000 sketches have type-6 relation helpers that store 1 or 0 for one s
 
 One code-18000 sketch stores 30 regions and only 29 active chains. The two counts are distinct. Match the regions to chains through their saved segment keys; chain ordinal 2 selects region 29, and region 0 has no selected chain. One rectangle and 28 circles, together with the saved plane and 0.007 m depth, predict all 34 faces of the earlier native extrusion within 1.74 × 10⁻¹⁸ m. The extra rectangle does not belong to that profile. This does not establish a general rule for which region is omitted. [Evidence and reader](https://github.com/blussyya/sldprt-research-dump/tree/2061019a255f20fb6a4b198418e7521e2faf2940/knowledge/evidence/scripts/EXP810).
 
+The next feature in the same code-18000 part adds 24 raised stops.
+In [EXP-811](https://github.com/blussyya/sldprt-research-dump/blob/3288c69ce084c348e65978eff28640c8bbf75909/knowledge/evidence/2026-12-18_v0.5-EXP811.md), the archive supplies selected region handles, a face-based pose and the reused blind end spec. Six stop footprints touch the plate boundary. All 148 faces match native state 7147 at 1 nm, including both main cap trims and the 28 inherited holes. This is the state before either later fillet. The construction-line exceptions in the evidence still need independent checks on other profiles.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
