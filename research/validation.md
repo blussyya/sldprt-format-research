@@ -1396,6 +1396,8 @@ In the checked code-4700 dimensions, all 17 word-0 copies match both the sketch 
 
 A custom-named 90° dimension opens three code-4700 relation lists with 41 records. The preceding D4 names the same line slots but stores 120°. The measured directed lines support 90°, and all four selector-zero axis constraints and both selector-zero mirror pairs match. The two perpendicular rows have a dispatch word of three but only two stored handles. This checks the bounds of a 2,813-byte legacy gap; 1,929 of those bytes still have unknown meaning. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/26e00eac707711722238765713f5ef8b294eff4c/knowledge/evidence/2026-12-18_v0.5-EXP871.md).
 
+The seven old failed modern relation groups close with two handles even when the dispatch word is three, and with an extra i32 −1 in twelve code-19000 records. One reader had treated the last −1 as a count of 65,535. All nine checked selector-zero point pairs coincide, and both checked kind-14 pairs agree in line length. Some selector-one values do not match the saved sketch. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/702df2b9078b4a44d7d07b8f30e56ccce2545293/knowledge/evidence/2026-12-18_v0.5-EXP872.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
