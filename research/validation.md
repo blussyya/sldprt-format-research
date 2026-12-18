@@ -1590,6 +1590,8 @@ All 68 native shared-ring components with at least two checked cone bands use th
 
 Measuring the two separate native body boxes explains why the equal-radius cone bands can admit different counts under one fitted setting. At the older deviation factor and Q=22 their 52 and 44 sectors both fit. The newer factor needs disjoint integer Q sets for the pair, although it fits 47 of 50 parts on the broader sample; the older factor fits 42. Neither uses a quality field recovered from source or gives one Q across parts. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/42b759a1e6164c8a404ab4e11e50015636fef01b/knowledge/evidence/2026-12-18_v0.5-EXP960.md)
 
+Removing the two CAM streams leaves the native configuration and built geometry unchanged in all 124 checked parts, covering 13,268 native faces. The machine archive has its own counted text and object records. Its separate simulation facet value did not fit the three checked above-floor cone grids at the tested unit scales. Treat this metadata as separate from the native body and do not use that field as a direct display tolerance. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/352303c89df82d561a4edf9b851497917bc35353/knowledge/evidence/2026-12-18_v0.5-EXP961.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
