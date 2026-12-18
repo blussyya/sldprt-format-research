@@ -1682,6 +1682,8 @@ In the five checked CnfgObjs streams, read compact references after the named co
 
 Secondary Parasolid frames can store a pre-edit body. [EXP-1039](https://github.com/blussyya/sldprt-research-dump/blob/0fe31e3c3e27f923eae0d8db90653b5aebd4cdab/knowledge/evidence/2026-12-18_v0.5-EXP1039.md) read thirteen auxiliary frames without display streams. Six face signatures matched the selected final body, four matched an earlier state, two stored no faces and one held stock before a reflection. Match the configuration and state before you use a secondary frame. Its face count alone does not identify the final body.
 
+The right-side token count in an equation includes its leading equals sign. [EXP-1040](https://github.com/blussyya/sldprt-research-dump/blob/5d4179f3172cac64be2b943535fdd0d300785663/knowledge/evidence/2026-12-18_v0.5-EXP1040.md) checked 154 count-one equations against their stored formula text. Later records repeat the quoted left operand; codes 6000 and 7000 put an empty or unquoted string first. The code-6000 operator object's text can also be empty. Equation references and evaluation still require separate checks.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
