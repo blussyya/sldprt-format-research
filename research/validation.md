@@ -1296,6 +1296,8 @@ The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-
 
 [EXP-820](https://github.com/blussyya/sldprt-research-dump/blob/650c7ef66d20e31cf7ec2802b49f3a836c8c29aa/knowledge/evidence/2026-12-18_v0.5-EXP820.md) resolves the 68 equator position mismatches in the independent code-9000 closed sphere. With the measured 68-by-35 grid, a polar cosine recurrence matches all 2,246 distinct f32 positions and all 4,884 raw records. Choosing the step sign from the native SPHERE sense fits the three checked saves; using the archived axis relative to native cannot explain the difference. The code-9000 sphere also matches all 4,488 oriented triangles with the rising diagonals of the 4700 control, whereas the 15000 control uses falling diagonals. Counts, serialized order and the diagonal change's version boundary remain open.
 
+[EXP-821](https://github.com/blussyya/sldprt-research-dump/blob/17146a96213f1e3613d15b4d80416e2d961624e1/knowledge/evidence/2026-12-18_v0.5-EXP821.md) reads a 251-row section table before feature 57 in code-18000 part `50af9019`. In 148 checked rows, the key is a line P number and tags 0x87c7/0x87cb choose reverse/forward endpoint order. Thirty-seven directed four-line paths match all coordinates on 19 native stop-cap loops after the saved clipping and pose, with 18 native FIN traversals and 19 reversed ones. None matches the actual predecessor. The other 103 rows have no assigned key or direction meaning. The atlas locates 6,050 new extracted bytes, with 6,245,940 bytes still outside located ResolvedFeatures ranges.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
