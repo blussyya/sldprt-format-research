@@ -1452,6 +1452,8 @@ Line backups carry two linked endpoints in receiving sketch space. Of 544 comple
 
 Applying the checked receiving frame gives both endpoints of a native straight edge for 343 of 462 line backups. Relative to the stored coordinates there are 248 new matches and six direct-only counterexamples. A unique native edge exists in at least one checked state for each match; five records also have ties in other states, so the endpoint test does not assign a source across history. [EXP-899](https://github.com/blussyya/sldprt-research-dump/blob/c2aa94de2375172a4532e5edcc2f3b39c0a07756/knowledge/evidence/2026-12-18_v0.5-EXP899.md)
 
+The linked points in the arc backups are checked, but the candidate footer is not a proven boundary in 71 original records. Sixty-five purported text fields contain control bytes and six are empty after a nonzero prefix. The earlier footer label assignments were withdrawn where they lacked independent support. The receiver and native geometry checks use the earlier point fields and remain valid. [EXP-900](https://github.com/blussyya/sldprt-research-dump/blob/0c418c161622503f3b4f20863d3bc2daf67ecb9a/knowledge/evidence/2026-12-18_v0.5-EXP900.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
