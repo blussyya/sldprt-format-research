@@ -1044,6 +1044,18 @@ alone does not distinguish the bends.
 [EXP-786](https://github.com/blussyya/sldprt-research-dump/blob/6565ef9816e0f0a5e13b6e9a8a22e6ae68649cee/knowledge/evidence/2026-12-18_v0.5-EXP786.md)
 gives the corrected read and the native comparison.
 
+## Legacy bend centres and angles
+
+All three bend children in both code-7000 base flange nodes point to their
+own source sketch. Their six archived centres each match one native
+coaxial cylinder pair by bits. The angle measured from twelve trim loops
+matches the stored angle to within 1 nrad; the first stored rotation gives
+the signed angle by bits. The radius parameter names the outer cylinder in
+the two small bends and the inner cylinder in the larger one. The angle
+display uses the outer radius in all three cases.
+[EXP-787](https://github.com/blussyya/sldprt-research-dump/blob/124fb2d81956d1096523c36645a5b4b73f134891/knowledge/evidence/2026-12-18_v0.5-EXP787.md)
+gives the centre offsets, owner checks and controls.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
