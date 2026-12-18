@@ -1422,6 +1422,8 @@ A signed word 16 bytes from the start of the cap arc's endpoint block chooses th
 
 [EXP-884](https://github.com/blussyya/sldprt-research-dump/blob/2d4c1deb752c1a0b22429e2b6c99aa34dcead7e8/knowledge/evidence/2026-12-18_v0.5-EXP884.md) reconstructs all eight rim centres from two archived sheet-cut supports. The paired f64 reference triples sit on the outer and inner stock edges, separated by the named 1.2192 mm thickness. The cached rectangle and two one-inch sketch labels give the inward offsets from its ends. All centres agree with the native replay within 3.899 × 10⁻¹⁷ m. Interpreting the labels as millimetres misses by at least 24.4 mm. The displayed diameter rounds to 0.17 inch; neither it nor the separate D2 length in a cut record gives the exact radius.
 
+[EXP-885](https://github.com/blussyya/sldprt-research-dump/blob/56294bad07c9960f91cbcb10a4b60d6183b8d663/knowledge/evidence/2026-12-18_v0.5-EXP885.md) solves the three named datum planes in code-10000 part `51065319` as three perpendicular plane equations. Their independently solved intersection equals the translation of a repeated common placement and the world origin of each centred placement. Fourteen later Surface-Offset2 placements repeat the same translation to within 9.814 × 10⁻¹⁸ m of the intersection. None of the three planes coincides with a parallel native face in the seventeen checked states. The comparison locates the datum geometry and does not identify the source face of any later cached offset.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
