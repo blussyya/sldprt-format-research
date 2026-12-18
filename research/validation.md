@@ -1528,6 +1528,8 @@ On the two save-code-11000 planar-footprint checks, five display IDs missing fro
 
 For code-8000 curve pattern 914 in `0739c559`, the saved direction and 6.35 mm step reproduce 32 new vertices and 16 named faces' complete boundary vertex sets on copies 1–4. Native names identify the same four seed faces for all seven copies, but extrapolating the straight step does not reproduce any of copies 5–7. This does not validate the saved curve path, trim interiors or original triangles. [EXP-937](https://github.com/blussyya/sldprt-research-dump/blob/0aa1e3b9d84e8796690a72a3070b5132c70c3cea/knowledge/evidence/2026-12-18_v0.5-EXP937.md).
 
+In `0739c559`, mirror feature 919's saved plane and nested native names identify and reflect all 32 added faces to within 5.12 fm at the boundary vertices. An unlabelled vertex match cannot distinguish this reflection from a translation; the translation fails 16 of the named face comparisons. The literal mirror plane word joins 9 of 18 original configuration rows and 2 of 2 independent rows to same-configuration lightweight planes. This does not identify the nonjoining words or establish the other mirror modes, curve interiors or tessellation. [EXP-938](https://github.com/blussyya/sldprt-research-dump/blob/b4bab16de157e1f59f27727f81da0c28eadfdbe6/knowledge/evidence/2026-12-18_v0.5-EXP938.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
