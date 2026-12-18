@@ -1312,6 +1312,8 @@ The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-
 
 [EXP-828](https://github.com/blussyya/sldprt-research-dump/blob/49496cae27100ba725604d43493aa842cf9923ef/knowledge/evidence/2026-12-18_v0.5-EXP828.md) reconstructs the code-8000 plane 876 in `0739c559`. The typed pointer selects sketch 852 point slot 8; evaluating its earlier saved frame yields the referenced world point bit for bit. The new plane keeps base plane 5's normal and rotation and moves its origin along the normal through that point. The resulting pose agrees with the independent LWDATA record. Adjacent slots and using the wrong translation sign miss the world point by millimetres. The atlas locates 482 additional extracted bytes.
 
+[EXP-829](https://github.com/blussyya/sldprt-research-dump/blob/480443b2d49ea53b7b0618de6a2c7a8b6faed591/knowledge/evidence/2026-12-18_v0.5-EXP829.md) checks point-defined planes at save codes 15000 and 16000. The cached point projected onto the reference normal gives the saved origin in both parts. One record omits its rotation; the other stores it. The earlier sketch point was recovered bit-for-bit in the 16000 file, but its duplicate slots are indistinguishable by geometry. The 15000 source slot remains unchecked against its sketch.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
