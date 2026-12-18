@@ -1478,6 +1478,8 @@ Among 283 posed receiving points without a vertex witness, 25 lie inside a nativ
 
 [Twenty placements use the abbreviated form without a stored rotation matrix](https://github.com/blussyya/sldprt-research-dump/blob/7963f405d9645da4174518cf0b6a8a35af2dbcef/knowledge/evidence/2026-12-18_v0.5-EXP912.md). A zero flag precedes three zero translations and unit scale; the two records are 101 bytes apart instead of 173. This resolves the apparent missing placements for the two larger tray boxes and eighteen code-16000 boxes. Three newer boxes agree with their owning native XY vertex bounds, but the other fifteen do not match folded vertex bounds.
 
+[The thirty-one remaining scoped box sketches explicitly store zero point and line counts](https://github.com/blussyya/sldprt-research-dump/blob/74b956ac0169fd7e86ba28ccdbe2a3155c5300a1/knowledge/evidence/2026-12-18_v0.5-EXP913.md). Their short array class matches the populated boxes in the same stream. Thirty empty sketches still name an atom and modifier present in native history, so the zero sketch counts do not imply a missing native body. The writer's reason for leaving those arrays empty remains unknown.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
