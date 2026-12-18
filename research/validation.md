@@ -700,6 +700,8 @@ The checked save-6000 through save-9000 integer-dimension form has a zero word b
 
 Two changed words in the linear-pattern record of `c613782b` are configuration-local `moAtom_c` references. Indices 85 and 86 swap between configurations, but their resolved atom IDs are always 108 and 107 in that order. The replay matches 71 independently counted atoms in four configurations. The third differing word, 669 versus 754, does not acquire a role from the atom check. The atlas adds 16 original bytes. [EXP-753](https://github.com/blussyya/sldprt-research-dump/blob/bc7149817e2959240f329bdb982e90d7958e22d9/knowledge/evidence/2026-12-18_v0.5-EXP753.md).
 
+The indexed pattern in `c613782b` uses a preloaded `moPMarkRecord_c` tag identified independently from its configuration's counted annotation views. All four mark records have the checked zero-entry shape and end at two counted object lists. The leading word increases from 669 to 754 between configurations 2 and 3. Six indexed features share that increase of 85 and one other paired feature rises by 29, so the pattern comparison does not identify a suppression field. The atlas adds 312 original bytes, of which 248 remain semantically unknown. [EXP-754](https://github.com/blussyya/sldprt-research-dump/blob/7103a343fc2502e82cbaaa0e59f97ff89428a0e1/knowledge/evidence/2026-12-18_v0.5-EXP754.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
