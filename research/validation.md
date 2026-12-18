@@ -1426,6 +1426,8 @@ A signed word 16 bytes from the start of the cap arc's endpoint block chooses th
 
 [EXP-886](https://github.com/blussyya/sldprt-research-dump/blob/836a52972867cbd1b85506d10e39df0699e0f6f3/knowledge/evidence/2026-12-18_v0.5-EXP886.md) reads D1 and the placement 156 bytes later in seven Move Face records of code-10000 part `51065319`. Use the rotation’s first column U: the source plane is U·x + tₓ = 0 and the moved plane is U·x + tₓ = D1. Intersect the moved plane with each corner’s two unchanged neighbour planes. Thirty such corners agree with replayed native positions to 2.711 × 10⁻¹⁵ m; 42 other vertex occurrences stay fixed. Simply translating the old corner by D1 misses six corners at slanted joins. The comparison covers planar faces with straight trims only.
 
+[EXP-887](https://github.com/blussyya/sldprt-research-dump/blob/69793f6422b027acd7e6848618676d52ab182472/knowledge/evidence/2026-12-18_v0.5-EXP887.md) matches all fourteen Surface-Offset2 caches to the fourteen faces on four native bodies. The remaining cache at byte 28,715 uses two finite line wrappers. Evaluate their stored trim endpoints on the basis lines before comparing the closed loop. The native trim intervals are bit-identical in four replayed states, and all fourteen matched loops agree at zero measured endpoint error. Neither the preceding native state nor the final state retains a face owned by this feature. This check does not assign a source selector or a tessellation rule.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
