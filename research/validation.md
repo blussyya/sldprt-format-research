@@ -1550,6 +1550,10 @@ The archived path and earlier stock reproduce all 60 added curve-pattern vertex 
 
 The same curve pattern's earlier stock and copied supports give four ellipse supports and all 159 saved positions in twelve two-cylinder charts. The wide rows carry optional surface parameter pairs and ordered unit tangents. Four charts include positions on the opposite cylinder half, so the chart extent is not the retained trim. [EXP-948](https://github.com/blussyya/sldprt-research-dump/blob/200656acfaac9325e3f20a739d8f7d94b152ea81/knowledge/evidence/2026-12-18_v0.5-EXP948.md).
 
+The literal Config-N reference-plane object carries three bounding-box triples and a half-diagonal in 246 original and 250 held-out parts. The candidate is checked by corner order, midpoint and diagonal, and 12 original records do not pass. Eight analytic controls agree with bounds computed from native geometry; the cone and sphere controls even store bit-identical boxes and use the same 5 mm radius, yet save 48 and 68 sectors. Replacing an approximate box with the exact saved one does not resolve their sector-count difference. This does not identify the document's quality setting or a shape-specific selection rule. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/e2a28040b82d523f456220c4560e485bdd43e678/knowledge/evidence/2026-12-18_v0.5-EXP949.md)
+
+
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
