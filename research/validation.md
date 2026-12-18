@@ -1544,6 +1544,8 @@ All nine literal 3D point-to-plane envelopes reach their point slot and plane cl
 
 The 3D-reference atlas patch locates 283 more extracted bytes, 124 with meanings still unknown. It leaves 12,753,852 extracted bytes outside selected records, including 6,099,980 in ResolvedFeatures; another 12,935,232 are explicitly unknown inside located records. Expanded coverage is unchanged. [EXP-945](https://github.com/blussyya/sldprt-research-dump/blob/fe26e11e1e58aaaa390bf272a9d5bff9017e78c3/knowledge/evidence/2026-12-18_v0.5-EXP945.md).
 
+For code-14000 flange 57 in `86514282`, the parent D7 and D8 give the height and stock thickness. Their difference, 19 mm, gives all four lip heights exactly from the earlier edge. The four bend children each have a different D8, 0.75 mm, whose role remains unknown. This verifies the four lips, not the full wall and closure trim geometry. [EXP-946](https://github.com/blussyya/sldprt-research-dump/blob/8a2cc7dc239f9cc86eeb86fe9fe5cf649d370ec8/knowledge/evidence/2026-12-18_v0.5-EXP946.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
