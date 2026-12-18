@@ -1718,6 +1718,10 @@ A [paired legacy spline check](https://github.com/blussyya/sldprt-research-dump/
 
 The [legacy contour frame check](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1075.md) reads a fixed placement in save codes 9000, 10000 and 11000. It places both endpoints of 593 counted sketch lines on native straight edges. All tested lines match a single native face and state in 57 scopes; 29 of the original scopes test only one line. Two independent complete scopes reject every tested alternate frame. No native display triangles are needed; owning features and untested arcs and constraints remain open.
 
+The [short bounding-box check](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1078.md) reads an empty list after the coordinates in 562 checked records across six save codes. Native centers and full diagonals match 226 records; typed literal boxes independently match 106. The witnesses overlap. Neither the short tag nor the box dimensions select a unique native history state.
+
+A [feature-stream appearance check](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1077.md) reproduces a 1,001-byte payload in four configurations and the same bytes in the configuration manager. The match identifies appearance fields, not the face or feature to which they apply.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
