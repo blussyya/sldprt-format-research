@@ -1056,6 +1056,17 @@ display uses the outer radius in all three cases.
 [EXP-787](https://github.com/blussyya/sldprt-research-dump/blob/124fb2d81956d1096523c36645a5b4b73f134891/knowledge/evidence/2026-12-18_v0.5-EXP787.md)
 gives the centre offsets, owner checks and controls.
 
+## Legacy flange depth and derived edges
+
+Both code-7000 base flanges end at byte 75155. Their component records name
+native atom 101, the three indexed bends and source sketch 22. The 336 mm
+distance matches native cap separation by bits. The derived sketch names
+plane 3 and stores two externally referenced lines whose endpoint triples
+match eight native cap edges. The other two lines do not match. Its chain
+order reverses between configurations without changing those edge matches.
+[EXP-788](https://github.com/blussyya/sldprt-research-dump/blob/79f74f1efc1e1c93605262900be0779362d8b964/knowledge/evidence/2026-12-18_v0.5-EXP788.md)
+records the external naming trees and their archive references.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
