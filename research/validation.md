@@ -912,6 +912,15 @@ float32 in metres and millimetres; 28 match in float64. This tests
 one planar sheet family, not general lofts, triangle splits, normals
 or ordering. See [EXP-774](https://github.com/blussyya/sldprt-research-dump/blob/33cc196c28be67941a1b570faa60b0d52e27d205/knowledge/evidence/2026-12-18_v0.5-EXP774.md).
 
+### Literal body scope atoms across save codes
+
+The first component word resolves to a unique native body of the
+expected type in 212 of 216 checked literal scopes over 16 save codes.
+Only six match a final body; 206 only match earlier states. The second
+word resolves in 209 scopes. In 25 scopes the body carrying the first
+atom has different face counts in different states. Read the atom as
+body context, not as a snapshot selector. See [EXP-775](https://github.com/blussyya/sldprt-research-dump/blob/cbabf341f5f5c77563080cee544dfd08f65765ae/knowledge/evidence/2026-12-18_v0.5-EXP775.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
