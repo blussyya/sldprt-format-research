@@ -742,6 +742,16 @@ reached. These checks locate the document and configuration; they do
 not identify the source sketch number or native edge.
 See [EXP-755](https://github.com/blussyya/sldprt-research-dump/blob/65a01c5174f2ad02bfa382dfba46f0239708ee04/knowledge/evidence/2026-12-18_v0.5-EXP755.md).
 
+## Copied feature documents at save code 9000
+
+The earlier layout resolves 612 of 660 copied feature links in 122
+held-out parts. Its document object reuses the two string handles from
+the document header. Both configuration manager streams and the part node
+confirm the same document and configuration in 115 parts. Seven archives
+leave 48 copied links unassigned. The source sketch segment and native
+edge have not been identified by these checks.
+See [EXP-756](https://github.com/blussyya/sldprt-research-dump/blob/6bf113e17035984b4daca2eaa7f586f49bb3f69a/knowledge/evidence/2026-12-18_v0.5-EXP756.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
