@@ -1370,6 +1370,8 @@ A cached native body under a sketch can be a copy of a support face. In one code
 
 [EXP-858](https://github.com/blussyya/sldprt-research-dump/blob/32ee73eca83a5cd2263a4ac3b1429a94831fc015/knowledge/evidence/2026-12-18_v0.5-EXP858.md) checks a code-16000 encoder's copied sketch. Replacing the nested configuration context with the compact context makes all six enlarged edge records match their original names in order. Both repeated boxes give exact binary64 bounds of the preceding native annulus clipped on the source chord's centre side. The next cap retains the outer 240° arc and chord, without the inner ring. The boxes lie at 11.8 mm, while the 15 mm extrusion length starts from the separate 6.3 mm reference. The nested context outside its configuration name remains unknown.
 
+[EXP-859](https://github.com/blussyya/sldprt-research-dump/blob/518f9070042240fe674dcc2196807076d03ab7d7/knowledge/evidence/2026-12-18_v0.5-EXP859.md) reads ten flat-pattern rectangles across save codes 12000, 14000 and 18000. The 186-byte point records contain three coordinates and two incident-line slots each. For one code-18000 panel, applying the stored frame and developing three connected native edges with a half-thickness radius correction agrees with all four bounds of each of its three boxes within 9.715 × 10⁻¹⁷ m. Its folded projection misses the far bound by 22.778 µm. The same geometry check has not been shown for the older records.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
