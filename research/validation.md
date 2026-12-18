@@ -662,11 +662,13 @@ The four derived chooser cases add 40 direct references when child names are vis
 
 The four derived cases use a two-byte shorter zero field on the last chooser face. The following box repeats its centre and diagonal in a second record, bit for bit. This reaches the next indexed sketch in all 173 tested ICE records. It does not close the containing archive or match the boxes to a specific native solid. [EXP-733](https://github.com/blussyya/sldprt-research-dump/blob/1f1ccabcffaed690436a497854abd42b9e32ecad/knowledge/evidence/2026-12-17_v0.5-EXP733.md).
 
-The next indexed sketch has 511 checked receiving points that match unique native vertex pointers on the earlier support loops at 1 nm. In all 216 two-source wrappers, the long row with a signed −1 trailer names the preceding ICE feature. The test does not assign individual incident faces to each name. [EXP-734](https://github.com/blussyya/sldprt-research-dump/blob/d342219068d2151f8e1e02a23b4b90279b01a35f/knowledge/evidence/2026-12-18_v0.5-EXP734.md).
+The next indexed sketch has 511 checked receiving points that match unique native vertex pointers on the earlier support loops at 1 nm. In all 216 two-source wrappers, the long row with a signed −1 trailer names the preceding ICE feature. [EXP-734](https://github.com/blussyya/sldprt-research-dump/blob/d342219068d2151f8e1e02a23b4b90279b01a35f/knowledge/evidence/2026-12-18_v0.5-EXP734.md).
 
 Three f64 values after four counted display strings have unit norm within 1e−12 in 1,300 original records and 9,536 held-out Net records. That assigns 31,200 original bytes. The vector is usually planar; its native entity and display owner remain unassigned. The atlas now leaves 13,311,975 extracted bytes outside mapped ranges. [EXP-735](https://github.com/blussyya/sldprt-research-dump/blob/c3dce8d83b39ecaf0c5b55be9e98d2c35511abae/knowledge/evidence/2026-12-18_v0.5-EXP735.md).
 
 The four derived cases have eight receivers with a 50-byte header instead of 52. Their signed sentinels and `Vertex` string move back by two bytes. The shorter form exposes four later ordinary receivers, making 12 new exact native-loop matches and 523 independently checked receiver bounds. These records stop at later wrapped edges. [EXP-737](https://github.com/blussyya/sldprt-research-dump/blob/2ff987f915e7f3f7b816c553132e3b96e7fed274/knowledge/evidence/2026-12-18_v0.5-EXP737.md).
+
+For the 511 original next-sketch receivers, each of 702 checked native states has exactly one assignment of the three names to distinct incident faces. The face pointers remain the same across all checked states in 328 cases. The other 183 have different valid faces in two states. The signed rows project to the same source line by both columns; the state and that identifier choice remain open. [EXP-738](https://github.com/blussyya/sldprt-research-dump/blob/006a359efe55e7e20613e71e748958a0c10d0faf/knowledge/evidence/2026-12-18_v0.5-EXP738.md).
 
 ## Exact volume
 
