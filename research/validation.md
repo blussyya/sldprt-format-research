@@ -1516,6 +1516,8 @@ The counted variable-fillet lists and duplicated triples transfer across six sam
 
 Projection onto two earlier support planes recovers all eight endpoints of four code-11000 trims. [EXP-931](https://github.com/blussyya/sldprt-research-dump/blob/e7ebafe13069aa0eb88f923a0bb7b859d2ea9483/knowledge/evidence/2026-12-18_v0.5-EXP931.md) finds that their spline-plane intersection charts nevertheless bow 91.286 µm out of the predicted planar section arcs. Do not substitute a circle just because the endpoints and radius agree.
 
+The later code-16000 variable fillet retains both zero-radius vertices. [EXP-932](https://github.com/blussyya/sldprt-research-dump/blob/d6f55d153155ddc7e815c7cc2558e90e9ca023fd/knowledge/evidence/2026-12-18_v0.5-EXP932.md) reads two ordered old intersection edges and all four vertices from 20 archived face names. The edge list selects atom 162; the individual vertex body slots are zero, and companion 143 is unassigned. The two 2 mm triples are not unchanged vertex coordinates.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
