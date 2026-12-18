@@ -1398,6 +1398,8 @@ A custom-named 90° dimension opens three code-4700 relation lists with 41 recor
 
 The seven old failed modern relation groups close with two handles even when the dispatch word is three, and with an extra i32 −1 in twelve code-19000 records. One reader had treated the last −1 as a count of 65,535. All nine checked selector-zero point pairs coincide, and both checked kind-14 pairs agree in line length. Some selector-one values do not match the saved sketch. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/702df2b9078b4a44d7d07b8f30e56ccce2545293/knowledge/evidence/2026-12-18_v0.5-EXP872.md).
 
+A code-10000 copied plane with two elliptical trims reproduces a native offset face in seven earlier states. The source frame, exact 0.1 mm parameter and body atom are independently indexed. Translating the complete eight-edge loop along its normal gives positions within 1.063 × 10⁻¹⁵ m, with no difference in the ellipse radii or absolute spans. Zero, reversed and 1 µm larger offsets all fail. The body's history, not its final state, supplies the matches. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/aaf326736cb9d37c1a7d8d05037ff5154be4a61a/knowledge/evidence/2026-12-18_v0.5-EXP873.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
