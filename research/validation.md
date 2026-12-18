@@ -1384,6 +1384,8 @@ A cached native body under a sketch can be a copy of a support face. In one code
 
 [EXP-865](https://github.com/blussyya/sldprt-research-dump/blob/78610096635c778497304c0cd88ab70dd7c4c397/knowledge/evidence/2026-12-18_v0.5-EXP865.md) resolves one extra-wrapper case from EXP-864. Of six declared encoder chamfer keys, only 5 and 6 survive in native state 3209. Their named supports select the earlier top chord and arc. The 0.5 mm by 45° chamfer reproduces the four common corners within 2.169 × 10⁻¹⁸ m and both cap arc spans within 1.333 × 10⁻¹⁵ rad. The two intersection charts hold only endpoints; no interior comparison is claimed.
 
+The code-15000 collar's three compact words and one nested end-face selector account for all five chamfer cones. The nested selector's three names resolve to an end face and two cylinders in the earlier native body; their common circular edges select the first two results. The other three results use the compact words in reverse order. The archived 0.2 mm and 45° parameters predict all ten native trim circles within 7.373 × 10⁻¹⁸ m. A 1 µm increase fails all five comparisons. [Evidence and reader](https://github.com/blussyya/sldprt-research-dump/blob/2148d56c22ef51ffcde9e5971f140b6ea8b7cc7b/knowledge/evidence/2026-12-18_v0.5-EXP866.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
