@@ -1314,6 +1314,8 @@ The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-
 
 [EXP-829](https://github.com/blussyya/sldprt-research-dump/blob/480443b2d49ea53b7b0618de6a2c7a8b6faed591/knowledge/evidence/2026-12-18_v0.5-EXP829.md) checks point-defined planes at save codes 15000 and 16000. The cached point projected onto the reference normal gives the saved origin in both parts. One record omits its rotation; the other stores it. The earlier sketch point was recovered bit-for-bit in the 16000 file, but its duplicate slots are indistinguishable by geometry. The 15000 source slot remains unchecked against its sketch.
 
+[EXP-830](https://github.com/blussyya/sldprt-research-dump/blob/7f8914ae17d5fa77b493fc94a069c7bb48427341/knowledge/evidence/2026-12-18_v0.5-EXP830.md) reads three cycles of eight cap-path rows in a save-code 16000 part. The last cycle names every FIN of a tilted terminal cap and all eight incident side faces. Projecting the four-line, four-arc source profile onto the referenced plane at a signed 2 mm offset matches the native cap within 0.072 femtometres. The first two cycles close by name, but their feature owner was not found in native history; the clipped opening is also outside this check.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
