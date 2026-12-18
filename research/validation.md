@@ -1524,6 +1524,8 @@ The two later zero-radius sections each collapse a complete spline control colum
 
 Four cached displays lag their model counters by 18 to 152 counts. [EXP-935](https://github.com/blussyya/sldprt-research-dump/blob/d34561bb06e0d89e0d94f5bea39554eccf2575e5/knowledge/evidence/2026-12-18_v0.5-EXP935.md) finds none of their 148 missing face IDs in the 64 earlier native states or the four final states. Counter differences do not show whether a missing number reflects a different shape or a different naming scheme, and the checked histories do not supply those IDs.
 
+On the two save-code-11000 planar-footprint checks, five display IDs missing from every tested native state still have a final native plane with the same finite straight-edge footprint. The bidirectional boundary error is at most 28 nm. The ID changes are +1, +1, −3, −3 and +4, not one fixed offset. The other 30 missing plane records are not explained by this check; curved trims are outside its test. [EXP-936](https://github.com/blussyya/sldprt-research-dump/blob/fd7cfe2feec758f0c3c3da88e1551eecab9e03c6/knowledge/evidence/2026-12-18_v0.5-EXP936.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
