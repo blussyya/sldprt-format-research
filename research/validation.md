@@ -1412,6 +1412,8 @@ A signed word 16 bytes from the start of the cap arc's endpoint block chooses th
 
 [EXP-879](https://github.com/blussyya/sldprt-research-dump/blob/b7a3ae1974a293749287a01d416ad8cbe773c6d1/knowledge/evidence/2026-12-18_v0.5-EXP879.md) reads 165 more straight slots with three marker forms. Save codes 4700, 5000 and 6000 use eight-byte handles; the checked codes at or above 7000 use twelve. The first handle starts 64 bytes after the marker in the checked codes through 10000 and 72 bytes after it in later examples. Both wrong width and wrong offset controls fail for every added slot. The two readers now check 243 records across 14 save codes. The signed arc rule also checks all 330 added caps, including 56 clockwise arcs. No curved slot was identified.
 
+[EXP-880](https://github.com/blussyya/sldprt-research-dump/blob/074760e50e262026ad1fe91ba6045d672750afcd/knowledge/evidence/2026-12-18_v0.5-EXP880.md) checks three independent code-16000 flange frames. Use the paired earlier straight edges to identify the actual thickness normal N: it is U in two frames and V in the third. The new cylinders are coaxial at C + rN with no offset along the side normal. Both older axis formulas fail here. The inset along the thickness normal is one tenth of stock thickness. The other inset points toward an opposite plane in two files and an earlier bend axis in the third. One part still fails the full native spline array check; its selected lines, planes and two new cylinders can be checked separately. The archive word that selects the bend convention remains unknown.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
