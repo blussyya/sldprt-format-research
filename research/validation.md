@@ -1378,6 +1378,8 @@ A cached native body under a sketch can be a copy of a support face. In one code
 
 [EXP-862](https://github.com/blussyya/sldprt-research-dump/blob/f0cfc20e0f4e897d13b1bad52a5b897cb4e29d21/knowledge/evidence/2026-12-18_v0.5-EXP862.md) checks the compact 148-byte body-reference records across save codes 13000 to 16000. Their repeated words agree with the native body atom and archived feature in 50 of 50 original and 51 of 54 independent groups. One unmatched independent group has no resolved feature index; two have no matching native owner and atom. Only one of 149 tested changing words equals a raw edge ID in the corresponding predecessor, which does not identify it as the selected edge.
 
+[EXP-863](https://github.com/blussyya/sldprt-research-dump/blob/80f85557841303e5e135a4f75208569a8c1fec3c/knowledge/evidence/2026-12-18_v0.5-EXP863.md) resolves the fifteen changed words in the code-16000 dock's body records. Reverse their order to pair with the earlier named wrappers, then match each set of four typed names to the later result face. This binds every word to the native predecessor already checked in EXP-861. Keeping body-list order gives fourteen wrong bindings. These local references are not raw edge IDs, and the absolute starting word is still unverified.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
