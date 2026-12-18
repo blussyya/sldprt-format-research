@@ -674,6 +674,8 @@ The first word after a copied feature link cannot be assigned from a sketch-numb
 
 The original configuration table folder reaches the next exact indexed sketch in 40 configurations across five files. Its 39 design-table children end at their typed node. The enclosing footer then accounts for the intervening bytes. The atlas adds 926 original bytes and leaves 13,311,049 extracted outside mapped ranges. No containing archive closes. [EXP-740](https://github.com/blussyya/sldprt-research-dump/blob/054d184c3c8f1777873dc197a3ff8a2f31904afb/knowledge/evidence/2026-12-18_v0.5-EXP740.md).
 
+Six original imported base-body records repeat their exact indexed feature name in a counted CString after the typed P-mark. Three continue to the next indexed feature; three reach the extracted stream end after zero padding. The atlas adds 252 original bytes and leaves 13,310,797 extracted outside mapped ranges. [EXP-741](https://github.com/blussyya/sldprt-research-dump/blob/2fe745c75f2803b4a0b70d1d99e20fa45e7f711d/knowledge/evidence/2026-12-18_v0.5-EXP741.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
