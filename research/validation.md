@@ -1334,6 +1334,8 @@ The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-
 
 [EXP-839](https://github.com/blussyya/sldprt-research-dump/blob/8f1b2e9973f5a4e15121b256fb3f11232590ec55/knowledge/evidence/2026-12-18_v0.5-EXP839.md) ties four save-code 12000 and 16000 fillets to their native body atoms. Their stored radii and retained tangent supports identify 104 distinct earlier sharp edges: 96 ordinary cylinder cases and eight split into four pairs around removed bridge planes. Eight spherical corners also match the common endpoint of three earlier sharp edges. The four archives store 72 edge components, so these checks do not assign each component to one resulting face. The two tori and 32 blend surfaces have checked incidence but no construction rule from this test.
 
+[EXP-840](https://github.com/blussyya/sldprt-research-dump/blob/5c2b17dcd6bf19cfe96444f401624b134c4b5ae6/knowledge/evidence/2026-12-18_v0.5-EXP840.md) recovers all 80 trim vertices of a 20-edge asymmetric chamfer, once the matching earlier native edges are identified. The stored 0.3 mm distance and 60° angle, with the ordering and surface sense of the earlier FINs, predict the corners within 1.088 × 10⁻¹⁷ m. All 80 predictions round to the same f32 bits as the saved native vertices. This test does not select the old edges from archive names alone or establish display triangle parity.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
