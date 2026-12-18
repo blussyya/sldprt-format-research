@@ -1302,6 +1302,8 @@ The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-
 
 [EXP-823](https://github.com/blussyya/sldprt-research-dump/blob/9016717d4a638ed66a14293ad1c14eae7201097b/knowledge/evidence/2026-12-18_v0.5-EXP823.md) reads three identical procedural tables in code-13000 part `72b08e3e`. One-based line starts 5, 11 and 17 each select six consecutive lines forming a regular hexagon. The signed centre value agrees bit for bit with the typed point slot. A fourth row has a centre but a sentinel in the line-start slot. Two sides of one archive hexagon match the trimmed supports on native faces 756 and 752, within 8.68×10⁻¹⁹ m. The witness does not give a complete native hexagonal face. ResolvedFeatures outside located ranges falls to 6,224,691 bytes.
 
+[EXP-824](https://github.com/blussyya/sldprt-research-dump/blob/122136767603c6ddd64a699d81a320930315245c/knowledge/evidence/2026-12-18_v0.5-EXP824.md) reads four ordered rectangular chains and 69 typed trim names in code-16000 part `4803f393`. Three source chains, the saved rotation and inverse origin, and a signed 4 mm cut reproduce 18 complete native loops on 16 faces of modifier 485 within 1.74×10⁻¹⁷ m. The fourth valid chain matches neither a complete opening, floor nor wall in that native body. Four right-name groups reverse the chain order; three left-name groups preserve it and one does not follow cyclic order. The selection state of the fourth chain and the general stored direction rule remain open. ResolvedFeatures has 6,222,537 bytes outside located ranges.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
