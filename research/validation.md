@@ -1430,6 +1430,8 @@ A signed word 16 bytes from the start of the cap arc's endpoint block chooses th
 
 [EXP-888](https://github.com/blussyya/sldprt-research-dump/blob/2e45743ab2fae9c8bd5fc76d82a9b11ada3a37c5/knowledge/evidence/2026-12-18_v0.5-EXP888.md) repeats the finite straight-trim comparison with the decoder rule on and off. It admits 70 previously skipped cached faces in 31 separate held-out parts at nine save codes. Each matches earlier native history, none the final body. The same check admits four more original caches: two have direct earlier matches, one matches only after a normal shift, and one remains unmatched. Four already readable held-out caches gain alternative normal shifts without changing match status. This supports finite lines, not arbitrary trimmed curves.
 
+Two code-16000 face moves use the same positive normal translation as the code-10000 examples. In the eight-selection move, the earlier cap loops independently identify four planar walls and four cylinder walls. The cap planes translate 2 mm and the cylinders keep their axes while changing radius from 9 mm to 7 mm. The resulting boundaries recover all 16 cap vertices within 7e-18 m. Forty other vertex occurrences stay fixed, seven with new vertex IDs but unchanged incident edge IDs. The order that ties individual selection rows to faces is not known. [EXP-889](https://github.com/blussyya/sldprt-research-dump/blob/48833377bd75e63a94eb92562858a2680a62efb4/knowledge/evidence/2026-12-18_v0.5-EXP889.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
