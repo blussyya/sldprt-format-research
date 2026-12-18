@@ -1548,6 +1548,8 @@ For code-14000 flange 57 in `86514282`, the parent D7 and D8 give the height and
 
 The archived path and earlier stock reproduce all 60 added curve-pattern vertex positions within 4.985 fm. Clipping gives 56 tangent-generator endpoints and four extra seam vertices on copy 5. The alternate tangent shift from EXP-940 fits the supports but misses six curved-copy vertices. This still does not recover the full native curve records or exact tessellation. [EXP-947](https://github.com/blussyya/sldprt-research-dump/blob/1454e7a2da95c4851b779adb76884ed520884cb2/knowledge/evidence/2026-12-18_v0.5-EXP947.md).
 
+The same curve pattern's earlier stock and copied supports give four ellipse supports and all 159 saved positions in twelve two-cylinder charts. The wide rows carry optional surface parameter pairs and ordered unit tangents. Four charts include positions on the opposite cylinder half, so the chart extent is not the retained trim. [EXP-948](https://github.com/blussyya/sldprt-research-dump/blob/200656acfaac9325e3f20a739d8f7d94b152ea81/knowledge/evidence/2026-12-18_v0.5-EXP948.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
