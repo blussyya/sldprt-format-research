@@ -1484,6 +1484,8 @@ Among 283 posed receiving points without a vertex witness, 25 lie inside a nativ
 
 [Walking connected native bend faces reproduces seven flat boxes without using prior boxes or display data](https://github.com/blussyya/sldprt-research-dump/blob/4ed49549aa0cb1200fef19dce9b6e62ae24b5c66/knowledge/evidence/2026-12-18_v0.5-EXP915.md). Six contain bends; one requires carrying the development through two successive bends before reaching the other box axis. All seven agree within 10.735 pm on the tested part. Four other states have no qualifying connection from the stock plane in this walk. Matching these bounds does not recover display triangles.
 
+[The older sheet-metal templates store D2 = 0.5](https://github.com/blussyya/sldprt-research-dump/blob/609aa1a21a1f47d8c0a5485f7b6647164610afd2/knowledge/evidence/2026-12-18_v0.5-EXP916.md). Their factors agree with eight checked widths over three save codes; substituting the newer example's 0.125 fails all eight. Use the actual native radius and measured stock thickness: per-body template defaults can differ from the effective bend. The comparison does not establish the selector for a custom bend allowance.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
