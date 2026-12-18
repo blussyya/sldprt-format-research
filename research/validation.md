@@ -868,6 +868,15 @@ keep their face IDs and analytic supports at 1 nm. Only one keeps all
 its trim loops. Both configuration maps reproduce the scope offsets
 and native checks. See [EXP-770](https://github.com/blussyya/sldprt-research-dump/blob/dd0089dab08c3525c89a792d9c13ef4356788485/knowledge/evidence/2026-12-18_v0.5-EXP770.md).
 
+### Reference to an earlier sheet face
+
+In `d0d61cde` the move/copy sheet scope reuses the face allocated by
+a literal surface-body object earlier in the same feature. The two
+79-byte component bodies are identical. Their atom 118 identifies a
+single planar sheet whose four trim edges match at 1 nm in the final
+state and three earlier states. The local archive index does not map
+directly to a native face number. See [EXP-771](https://github.com/blussyya/sldprt-research-dump/blob/e6ab140b5af9ca4e2e21cc365508af103a1d403c/knowledge/evidence/2026-12-18_v0.5-EXP771.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
