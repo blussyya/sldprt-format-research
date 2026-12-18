@@ -1428,6 +1428,8 @@ A signed word 16 bytes from the start of the cap arc's endpoint block chooses th
 
 [EXP-887](https://github.com/blussyya/sldprt-research-dump/blob/69793f6422b027acd7e6848618676d52ab182472/knowledge/evidence/2026-12-18_v0.5-EXP887.md) matches all fourteen Surface-Offset2 caches to the fourteen faces on four native bodies. The remaining cache at byte 28,715 uses two finite line wrappers. Evaluate their stored trim endpoints on the basis lines before comparing the closed loop. The native trim intervals are bit-identical in four replayed states, and all fourteen matched loops agree at zero measured endpoint error. Neither the preceding native state nor the final state retains a face owned by this feature. This check does not assign a source selector or a tessellation rule.
 
+[EXP-888](https://github.com/blussyya/sldprt-research-dump/blob/2e45743ab2fae9c8bd5fc76d82a9b11ada3a37c5/knowledge/evidence/2026-12-18_v0.5-EXP888.md) repeats the finite straight-trim comparison with the decoder rule on and off. It admits 70 previously skipped cached faces in 31 separate held-out parts at nine save codes. Each matches earlier native history, none the final body. The same check admits four more original caches: two have direct earlier matches, one matches only after a normal shift, and one remains unmatched. Four already readable held-out caches gain alternative normal shifts without changing match status. This supports finite lines, not arbitrary trimmed curves.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
