@@ -686,6 +686,8 @@ Another 22 counted imported-face tables cover all 948 faces of their matching na
 
 The 15-face save-17000 sibling names its owner and both FIN neighbors in every row. All 45 source IDs match the indexed feature; none of the stored seconds matches that feature's indexed creation second. In the 933 save-16000 records, the nonzero short-word count equals all native FINs plus one in 917 cases and one loop's FINs plus one in the other 16. This does not identify the short objects or the loop selector. All 948 release suffixes agree with both creation and last change on the indexed feature. The atlas assigns roles to 9,570 already bounded bytes. [EXP-746](https://github.com/blussyya/sldprt-research-dump/blob/19a495bcdcc47bca9412441308854ccec494b3a4/knowledge/evidence/2026-12-18_v0.5-EXP746.md).
 
+Eight imported tables repeat their indexed feature name after the final face GUID. Six reach the next feature node and two reach the stream end. A fixed 62-byte footer in one original file reaches the next indexed node after all 15 tables. Those fixed words remain unassigned. The atlas adds 1,906 original bytes and leaves 13,139,375 extracted bytes outside mapped ranges. [EXP-747](https://github.com/blussyya/sldprt-research-dump/blob/1339ddef442ca574cc219732d41effe481083af5/knowledge/evidence/2026-12-18_v0.5-EXP747.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
