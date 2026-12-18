@@ -1522,6 +1522,8 @@ The first edge-dimension body word at byte 11 matches the native owning atom on 
 
 The two later zero-radius sections each collapse a complete spline control column to an unchanged native vertex. [EXP-934](https://github.com/blussyya/sldprt-research-dump/blob/6a01125113253faebd27fdbc6924287edae29747/knowledge/evidence/2026-12-18_v0.5-EXP934.md) verifies one three-coedge boundary at each tip. The two positive triples are 2 mm from their old plane and cylinder supports but are not on either new 2 mm cylinder's axis. Do not infer the resulting surface from radius agreement alone.
 
+Four cached displays lag their model counters by 18 to 152 counts. [EXP-935](https://github.com/blussyya/sldprt-research-dump/blob/d34561bb06e0d89e0d94f5bea39554eccf2575e5/knowledge/evidence/2026-12-18_v0.5-EXP935.md) finds none of their 148 missing face IDs in the 64 earlier native states or the four final states. Counter differences do not show whether a missing number reflects a different shape or a different naming scheme, and the checked histories do not supply those IDs.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
