@@ -834,8 +834,18 @@ configuration maps reproduce the checked counts and indices. Two mark
 records use version 57, with a 193-byte prefix before one typed annotation
 view. Its meaning is unknown.
 
-These checks do not resolve the remaining 123 feature-archive links.
-See [EXP-767](https://github.com/blussyya/sldprt-research-dump/blob/70dcdd75fa9908ca0c01b86d3036a44780b8f7ed/knowledge/evidence/2026-12-18_v0.5-EXP767.md).
+Those checks establish the configuration namespaces, not the feature
+references. See [EXP-767](https://github.com/blussyya/sldprt-research-dump/blob/70dcdd75fa9908ca0c01b86d3036a44780b8f7ed/knowledge/evidence/2026-12-18_v0.5-EXP767.md).
+
+### Local document links at save code 10000
+
+All 717 selected links now resolve to the same document and active
+configuration. In 22 checked feature archives, 714 use the document
+object allocated by the first extrusion. The other three use a preloaded
+object. The alternate cabinet has a literal closing-note class with 20
+opaque bytes between opening and self references. The ordinary form has
+24 bytes. The live document target does not select the native edge.
+See [EXP-768](https://github.com/blussyya/sldprt-research-dump/blob/1b924960b8d3019aade6e0b3dc9054d6504de2a9/knowledge/evidence/2026-12-18_v0.5-EXP768.md).
 
 ## What isn't validated
 
