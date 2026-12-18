@@ -1271,6 +1271,10 @@ The code-6000 plate’s four-edge sketch, reference-plane pose and blind extrusi
 
 Two code-11000 sketches have type-6 relation helpers that store 1 or 0 for one side and a null object for the other. The saved value selects the last or first spline point, respectively. Both chosen points coincide exactly with the referenced line endpoint; the alternative endpoints miss by more than 23 mm. The adjacent control chords are parallel to those lines. This checks two endpoints and the counted relation layout, not arbitrary spline parameters or derivatives. [Evidence and reader](https://github.com/blussyya/sldprt-research-dump/tree/a73e4413868a14e4d0eeba03fd0c80e20b5a00c3/knowledge/evidence/scripts/EXP809).
 
+### Saved regions and selected extrusion chains
+
+One code-18000 sketch stores 30 regions and only 29 active chains. The two counts are distinct. Match the regions to chains through their saved segment keys; chain ordinal 2 selects region 29, and region 0 has no selected chain. One rectangle and 28 circles, together with the saved plane and 0.007 m depth, predict all 34 faces of the earlier native extrusion within 1.74 × 10⁻¹⁸ m. The extra rectangle does not belong to that profile. This does not establish a general rule for which region is omitted. [Evidence and reader](https://github.com/blussyya/sldprt-research-dump/tree/2061019a255f20fb6a4b198418e7521e2faf2940/knowledge/evidence/scripts/EXP810).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
