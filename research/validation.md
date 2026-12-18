@@ -1247,6 +1247,10 @@ For one code-18000 part, local line and arc handles recover two closed profiles.
 
 The two saved region lists of one independent code-13000 part produce closed 32- and 16-edge profiles. The archive's mode 6 centers the full 0.498 m depth on reference plane 3. The prediction matches all 50 native faces and both caps at ±0.249 m, including semicircle midpoints that would differ on the complementary arcs. The paired SolidWorks STEP has 53 faces: three cylinder supports contain an extra axial seam. Joining those identified STEP edges restores the matching 50-face geometry. The maximum residual is 7.68 × 10⁻¹⁸ m. This checks the geometry for one part, not the exporter’s general face-splitting or triangle rules. [Evidence and predictor](https://github.com/blussyya/sldprt-research-dump/tree/8036c018034610068dc1df9eed736e3179153c59/knowledge/evidence/scripts/EXP803).
 
+### Contour boxes copied between configurations
+
+One code-9000 part has 150 paired contour boxes across 25 configurations. Both copies in each pair agree by bits, and all 3,600 saved names refer to the indexed sketch. Of 100 placements that agree with same-configuration LWDATA, ten boxes lie 3.5–18.5 mm off that plane. Their bytes match boxes of the same sketches in configurations where the boxes do lie on the plane. The copied boxes cannot substitute for current geometry. None matches the tested whole sketch triangles or saved native planar loops. [Evidence and reader](https://github.com/blussyya/sldprt-research-dump/tree/5a585680374263c841fa7ef8727cd1509f364ba7/knowledge/evidence/scripts/EXP804).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
