@@ -1688,6 +1688,10 @@ The presence of `moCThreadRefMgr_c` settings is not a cosmetic thread. [EXP-1043
 
 For a closed convex planar quad with four straight edges, number the directed start vertices from the first stored FIN. The native tuple order `(2, 3, 1), (1, 3, 0)` matches 17,379 of 17,380 paired saved faces in [EXP-1045](https://github.com/blussyya/sldprt-research-dump/blob/4d1458622343dc1658201d8ced0f3d008f757059/knowledge/evidence/2026-12-18_v0.5-EXP1045.md). One reflected face uses the other diagonal, and its saved stock explains the diagonal without reproducing the exact tuple order. The check matches a face against saved geometry but uses no saved triangle to propose its diagonal. It does not predict the tessellation of curved or subdivided faces, or file-wide STL order.
 
+A three-corner planar face saves `(1, 2, 0)` in native FIN order. All 1,576 checked triangular faces also match the float32 position bits in [EXP-1046](https://github.com/blussyya/sldprt-research-dump/blob/e713efd3234f67f65b8e2f62ed3e36cd767d95d3/knowledge/evidence/2026-12-18_v0.5-EXP1046.md). The pentagon strips require a measured start; the tested geometric rankings do not choose it.
+
+[EXP-1049](https://github.com/blussyya/sldprt-research-dump/blob/b7767ec74da1628d6a52098b5c9c976b737e0857/knowledge/evidence/2026-12-18_v0.5-EXP1049.md) reconstructs the 604-byte STL payload in twelve existing six-face pairs without display data. Swap the final two faces in the native enumeration, use the quad tuples, and scale metres to millimetres. The tested code-4700 exports use positive-zero normal components; code 15000 keeps the cross product's signs. All 144 triangles and their attribute words match. There are six distinct payloads; this test excludes the 80-byte header, other part layouts and other export settings. [EXP-1048](https://github.com/blussyya/sldprt-research-dump/blob/af1133eb59a788706e305016606b8af8e6af4be7/knowledge/evidence/2026-12-18_v0.5-EXP1048.md) has a code-3400 saved face-order counterexample.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
