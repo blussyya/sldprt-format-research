@@ -1382,6 +1382,8 @@ A cached native body under a sketch can be a copy of a support face. In one code
 
 [EXP-864](https://github.com/blussyya/sldprt-research-dump/blob/2b7f767433150580e1d714c16c2998754c3a0422/knowledge/evidence/2026-12-18_v0.5-EXP864.md) checks reverse order on 178 compact words in 44 named wrapper groups across four save codes, including 36 independent groups. Each recognized four-name wrapper step is nine in reverse order. Two original groups have extra wrappers and remain outside this simple pairing. This is an archive ordering check; it does not identify every corresponding native edge.
 
+[EXP-865](https://github.com/blussyya/sldprt-research-dump/blob/78610096635c778497304c0cd88ab70dd7c4c397/knowledge/evidence/2026-12-18_v0.5-EXP865.md) resolves one extra-wrapper case from EXP-864. Of six declared encoder chamfer keys, only 5 and 6 survive in native state 3209. Their named supports select the earlier top chord and arc. The 0.5 mm by 45° chamfer reproduces the four common corners within 2.169 × 10⁻¹⁸ m and both cap arc spans within 1.333 × 10⁻¹⁵ rad. The two intersection charts hold only endpoints; no interior comparison is claimed.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
