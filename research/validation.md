@@ -1644,6 +1644,20 @@ An option value of 0.01 occurs in both parts with 315-station cylinder rings and
 
 The atlas leaves 12,099,658 extracted bytes outside selected records across the 217 originals, of which 5,892,396 are in ResolvedFeatures. Another 12,997,663 extracted bytes lie inside selected records with explicitly unknown meanings. The checked display gaps add 132,696 bytes, including 68,424 whose purpose remains unknown. These are range counts, not a count of missing native geometry. [Updated atlas](https://github.com/blussyya/sldprt-research-dump/blob/f7ff94d5b71bc03fc7d2b55a36e5c801ccab6060/knowledge/evidence/2026-12-18_v0.5-EXP1011.md).
 
+### Legacy extrusion state and dimension tails
+
+In the checked code-9000 extrusion class, read u32 at 18 bytes after the end of the feature ID. Zero has a directly named native face in the same configuration's head; one has none in the checked heads or histories. The six states independently read from the embedded design table agree. All 39 one-word cases come from configurations of one part, so do not extend this offset to other versions or feature classes. See [the native and workbook checks](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1015.md).
+
+The two projected-length fields are not interchangeable. In the tested distance form with zero at q+40 and a unit vector at q+194, q+274 holds the projected separation when checked. In the tested positive q+40 form, q+40 agrees instead; q+274 need not agree. See [the transfer tests](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1013.md).
+
+### Embedded items
+
+OleItems starts with a little-endian u32 count. The tested zero-count streams end there. In the one-item streams, a counted ASCII class name follows the marker and schema. The u32 18 bytes after the name gives the nested compound-file length. The OLE signature begins at 41 for CRectItem or 45 for CWordRectItem. The SolidWorks trailer is outside that length; its extent pair can differ from the cached presentation dimensions. [All 14 nested allocations close](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1018.md). The payload formats and unknown wrapper fields remain separate from native geometry.
+
+### Stored boxes and cylinder counts
+
+Replacing the calculated native body box with the checked saved configuration box changes no candidate quality list across 181 single-body parts. The two diagonals are identical in the dense part whose two radii require disjoint chord intervals. [This box substitution does not resolve the grid count](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1017.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
