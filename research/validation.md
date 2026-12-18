@@ -1616,6 +1616,8 @@ Given the measured base counts, native cylinder evaluation rounds to the exact t
 
 The four cylindrical rings with extra points beyond the single-anchor rule all share those points with the native adjoining planar face under the same saved edge label. Forty-four of the 46 positions agree bit-for-bit. In the code-9000 case, the two faces split 22 consecutive intervals of a 23-station base at their midpoints and leave the closing interval unsplit. The [shared-edge check](https://github.com/blussyya/sldprt-research-dump/blob/2445c4bb73dddaf228ea19f2eb9569d7891fdfaa/knowledge/evidence/2026-12-18_v0.5-EXP976.md) does not identify the source trigger for this pattern.
 
+The fitted cylindrical density does not identify a stored quality setting. A [non-display metadata search](https://github.com/blussyya/sldprt-research-dump/blob/12085b1c05083cbe085bbcaebc48c236d8a5bed4/knowledge/evidence/2026-12-18_v0.5-EXP977.md) checks both documented quality formulae and direct deviation encodings on 180 single-body files. No fixed or class-relative position fits a discriminating group. Other encodings and density rules remain open.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
