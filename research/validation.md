@@ -1696,6 +1696,10 @@ Use `SHELL.face` and follow `FACE.next` for the order of faces in one solid shel
 
 The earlier bare-body quad layout needs a separate start rule. In [EXP-1050](https://github.com/blussyya/sldprt-research-dump/blob/3092718d9a129b55f3f6ada8a8381ee3cfac1d80/knowledge/evidence/2026-12-18_v0.5-EXP1050.md), only five of nine checked code-629 quads use the newer FIN start. The other four keep the alternating strip but shift its start. [EXP-1051](https://github.com/blussyya/sldprt-research-dump/blob/5eb4cd910bf1fdd98f2ef84855b4c65e3dffc5d8/knowledge/evidence/2026-12-18_v0.5-EXP1051.md) verifies whole face and tuple order on three entirely triangular bodies; 24 of their 1,452 triangles still differ in position bits.
 
+Native shell order has one checked trim-level exception. In one code-11000 part, all 15 saved boundaries match finite native trims within 3.279 nm, but the first linked face occurs seventh in the saved mesh. The first nine raw IDs match an earlier shell order, although two of those nine boundaries already include the later holes. Do not use that earlier shell as a replacement. [EXP-1059](https://github.com/blussyya/sldprt-research-dump/blob/5d6aa67c5b408a6d12549d7e0163a5daaa9a9990/knowledge/evidence/2026-12-18_v0.5-EXP1059.md) compares the exact states and trims.
+
+The existing through-hole exports also rule out one guessed cap triangulation rule. Of 31 exported caps in the controlled code-4700 and code-15000 parts, 21 cannot satisfy local Delaunay constraints under any constant positive planar metric, even when each cap gets its own metric. [EXP-1058](https://github.com/blussyya/sldprt-research-dump/blob/d68995f8988606e5e5c4805d7c424dd5e556bedf/knowledge/evidence/2026-12-18_v0.5-EXP1058.md) uses the exported vertices as a diagnostic; it does not choose the connectivity or order from native data.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
