@@ -1530,6 +1530,8 @@ For code-8000 curve pattern 914 in `0739c559`, the saved direction and 6.35 mm s
 
 In `0739c559`, mirror feature 919's saved plane and nested native names identify and reflect all 32 added faces to within 5.12 fm at the boundary vertices. An unlabelled vertex match cannot distinguish this reflection from a translation; the translation fails 16 of the named face comparisons. The literal mirror plane word joins 9 of 18 original configuration rows and 2 of 2 independent rows to same-configuration lightweight planes. This does not identify the nonjoining words or establish the other mirror modes, curve interiors or tessellation. [EXP-938](https://github.com/blussyya/sldprt-research-dump/blob/b4bab16de157e1f59f27727f81da0c28eadfdbe6/knowledge/evidence/2026-12-18_v0.5-EXP938.md).
 
+The atlas refinement for verified mirror and curve-pattern fields leaves 12,754,135 extracted bytes outside selected records, including 6,100,263 in ResolvedFeatures. Another 12,935,108 extracted bytes are explicitly unknown inside located records. Expanded coverage did not change. These are totals across the original set, not missing geometry from one part. [EXP-939](https://github.com/blussyya/sldprt-research-dump/blob/01b5e23af966df58345c1871a2fe75826cdca61f/knowledge/evidence/2026-12-18_v0.5-EXP939.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
