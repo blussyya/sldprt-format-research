@@ -1562,6 +1562,10 @@ The saved box can mix native states. In one code-12000 part its limits agree wit
 
 
 
+In one code-16000 linear pattern, little-endian dimension values give counts 16 and 1 and pitches 3.2 mm and 10 mm. The active pitch and native copy ordinals place all 120 named faces at their earlier trim shape along native −Z. All 660 directed coedges agree at five samples each to within 0.016 fm; sign reversal and the X/Y substitutions fail. The first five words of each nested name select the earlier face in this control. The sixth can change for a copied type-74 name. The observed −Z direction is not yet read from a general direction selector. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/2c5279d83f1340bc4d5a083d18c9d6cae655d9d3/knowledge/evidence/2026-12-18_v0.5-EXP952.md)
+
+
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
