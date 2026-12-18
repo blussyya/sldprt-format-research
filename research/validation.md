@@ -1366,6 +1366,8 @@ A cached native body under a sketch can be a copy of a support face. In one code
 
 [EXP-856](https://github.com/blussyya/sldprt-research-dump/blob/ad62a521574c1494db68bd171d9606897f6c7516/knowledge/evidence/2026-12-18_v0.5-EXP856.md) reads three cubic guide wires from save codes 10000 and 15000. The older screw's consuming sweep repeats all 266 guide controls. Two corners of its saved profile give both native root starts by exact bits. Across those wires, the archived axial selector changes the sign of the rise, while all three guides turn clockwise around the archived frame normal. This does not recover either 300-control root spline's interior from the guide alone.
 
+[EXP-857](https://github.com/blussyya/sldprt-research-dump/blob/a542f9c37ebc625059d13cdee250843d8de09450/knowledge/evidence/2026-12-18_v0.5-EXP857.md) identifies the three retained code-10000 screw sweep surfaces as ruled between four 300-control cubic rails. All four rail starts match the saved profile, and the two inner rows repeat the native root edge coefficients. The common 149-span knot grid is tied to the archived guide's 263-span grid, but rotating and translating the archived guide at equal angle still misses the stored rails by up to 3.781 µm. Exact rail generation from the guide remains unverified.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
