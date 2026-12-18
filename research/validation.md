@@ -1362,6 +1362,8 @@ The coupling's saved D7 points and plane frame can replace the native seeds in t
 
 A cached native body under a sketch can be a copy of a support face. In one code-12000 part, a cache under Sketch16 matches an earlier filleted face with all 16 edges in nine loops. A second cache under that same sketch matches only two trimmed side supports in the later cut. Identical frame copies and packed lengths don't distinguish the two roles. See [the cached profile comparison](https://github.com/blussyya/sldprt-research-dump/blob/90848e48162e46370f3fdef14a7df2a57cb460b3/knowledge/evidence/2026-12-18_v0.5-EXP854.md).
 
+[EXP-855](https://github.com/blussyya/sldprt-research-dump/blob/250ce12d35adee9272682c790271ec69866c9ed2/knowledge/evidence/2026-12-18_v0.5-EXP855.md) checks one-face planar caches with line and circle boundaries. Of 497 original and 1,488 independent comparable caches, 425 and 1,430 match a complete face only in native history. Direct matches use a 1 nm world-space tolerance; the controls shift each accepted cache 1 µm in its own plane and get no matches. The check does not identify which feature created the cached face, and it excludes spline trims.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
