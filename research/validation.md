@@ -825,6 +825,18 @@ object in the first extrusion. The last 123 and the native edge
 identities remain open. See [EXP-766](https://github.com/blussyya/sldprt-research-dump/blob/0be80e5b159a360455a34c546999ce6034dc583e/knowledge/evidence/2026-12-18_v0.5-EXP766.md). The 195-byte final manager still has unassigned
 fields. See [EXP-765](https://github.com/blussyya/sldprt-research-dump/blob/5d7f61ff4668773d26b87567ee298f70639ba2d5/knowledge/evidence/2026-12-18_v0.5-EXP765.md).
 
+### Four code-10000 configuration variants
+
+Four more configuration streams reach their exact byte ends and the
+independently stored first feature index. All 22 namespaces required by
+the local copied links now close across 634,512 extracted bytes. Both
+configuration maps reproduce the checked counts and indices. Two mark
+records use version 57, with a 193-byte prefix before one typed annotation
+view. Its meaning is unknown.
+
+These checks do not resolve the remaining 123 feature-archive links.
+See [EXP-767](https://github.com/blussyya/sldprt-research-dump/blob/70dcdd75fa9908ca0c01b86d3036a44780b8f7ed/knowledge/evidence/2026-12-18_v0.5-EXP767.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
