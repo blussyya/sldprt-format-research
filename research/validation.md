@@ -1219,6 +1219,22 @@ does not recompute area, cutting length or mass.
 [EXP-799](https://github.com/blussyya/sldprt-research-dump/blob/78cde8e7f5da3aa7c3b67150dd39584ea2fcdb63/knowledge/evidence/2026-12-18_v0.5-EXP799.md)
 gives the boundaries and independent comparisons.
 
+## Relation dispatch before display lists
+
+Seventeen original gaps close as counted sketch relation
+tables immediately before a known display class. Their 644
+relations span eight parts and five save codes. The
+dispatch word is separate from the list's handle count:
+valid two-handle records use dispatch values 3 or 6 as
+well as 2. An arc-line tangent and two point-on-line
+relations provide geometry checks for the non-2 cases.
+
+These tables locate 56,656 bytes, including 38,416 which
+remain explicitly unknown. The geometry checks do not
+assign every sketch handle to a native owner.
+[EXP-800](https://github.com/blussyya/sldprt-research-dump/blob/f5bedceb3f99f84e86c13ce79904efdf971676a7/knowledge/evidence/2026-12-18_v0.5-EXP800.md)
+gives the boundaries, shifted-slot controls and exceptions.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
