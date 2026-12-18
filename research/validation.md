@@ -1394,6 +1394,8 @@ One code-13000 chamfer has a nested edge record and a compact record in the same
 
 In the checked code-4700 dimensions, all 17 word-0 copies match both the sketch and a separately saved keyword label; 16 adjacent word-1 values with the same name and handles differ. The checks include two directed line angles, a diameter equal to twice the gap between parallel lines, and an arc-centre-to-line distance. Some word-1 angles also match the finished sketch, so the flag alone does not identify an edit stage. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/d1335b10cec6cb60f3488291c3fe58939676511a/knowledge/evidence/2026-12-18_v0.5-EXP870.md).
 
+A custom-named 90° dimension opens three code-4700 relation lists with 41 records. The preceding D4 names the same line slots but stores 120°. The measured directed lines support 90°, and all four selector-zero axis constraints and both selector-zero mirror pairs match. The two perpendicular rows have a dispatch word of three but only two stored handles. This checks the bounds of a 2,813-byte legacy gap; 1,929 of those bytes still have unknown meaning. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/26e00eac707711722238765713f5ef8b294eff4c/knowledge/evidence/2026-12-18_v0.5-EXP871.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
