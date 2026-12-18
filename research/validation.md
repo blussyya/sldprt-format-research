@@ -1388,6 +1388,8 @@ The code-15000 collar's three compact words and one nested end-face selector acc
 
 Four three-name selectors across save codes 13000 and 15000 pick the two circular edges of a single older face. In three cases the shared face is a cylinder; in the collar it is a plane. The archived parameters reproduce 16 trim circles on six cones and two tori to within 1.388 × 10⁻¹⁷ m, including two held-out files. Four other candidate groups have more name frames than the byte-99 value and do not follow this rule. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/192b64c5c7e968030b9c5da70f8044d8ea3f2a8b/knowledge/evidence/2026-12-18_v0.5-EXP867.md).
 
+The four alternative groups use five selectors with four name frames each. The first two names pick the two old support faces. For a straight edge, the last two name the faces incident to its start and end vertices. This distinguishes two collinear edges where the support planes and infinite fillet cylinders coincide. The five comparisons recover three fillet axes, four planar bevel corners and two cone trim circles within 2.082 × 10⁻¹⁷ m. The full-circle selector repeats one plane name instead of naming two endpoints. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/02b2ec8501d7d23064c007c33f709354541d9e6a/knowledge/evidence/2026-12-18_v0.5-EXP868.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
