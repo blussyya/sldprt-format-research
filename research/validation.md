@@ -1444,6 +1444,8 @@ The literal arc-backup record carries two linked points and a separate center. B
 
 The same three-point layout appears in 144 short-tag arc backups. Each participating stream has one structurally checked short tag; the full archive index was not replayed. Native history supports 35 of the original backups, including nine exact finite trims and twelve full turns. The held-out short forms read the same way but did not match a native circle at the stored location. [EXP-895](https://github.com/blussyya/sldprt-research-dump/blob/cc43fd2e6e1750e3825423ef6f859a3b2559addc/knowledge/evidence/2026-12-18_v0.5-EXP895.md)
 
+The arc backup is not a substitute for its named source curve. In 103 counted receiving arcs, all 309 backup XY pairs match the receiving sketch bits and the third coordinates are zero. Nineteen of 27 comparable local source arcs disagree even after reversal. This check establishes the receiving sketch coordinate space, not the part-space placement or source geometry. [EXP-896](https://github.com/blussyya/sldprt-research-dump/blob/008390d9f4acb96149534e1c9aece7cc33a341a8/knowledge/evidence/2026-12-18_v0.5-EXP896.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
