@@ -1290,6 +1290,8 @@ The shade-quality formula does not by itself give the minimum circumferential co
 
 The uniform-grid position rule is exact on the four untrimmed sphere and ring-torus controls if the grid counts are supplied. [EXP-817](https://github.com/blussyya/sldprt-research-dump/blob/76a1a992ef4367dc0521eb0b470581de1baf0e1f/knowledge/evidence/2026-12-18_v0.5-EXP817.md) advances the azimuth pair by a rotation recurrence and starts the torus meridian recurrence at −π. All 10,412 distinct float32 positions match apart from the sign of zero. The independent sphere still differs in 68 axial equator values, so the precise latitude rule is not general. Grid counts and serialized triangle order remain open.
 
+The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-818](https://github.com/blussyya/sldprt-research-dump/blob/df95afb18d6f662ec6c88911fa4a39a5cc22ddba/knowledge/evidence/2026-12-18_v0.5-EXP818.md) applies the native rim phase after stepping the azimuth and makes a three-triangle fan at each extra rim point. With the measured grid counts, both saves reproduce every float32 position and all 2,862 triangle triples with winding. The planar cap meshes and serialized order are outside this test.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
