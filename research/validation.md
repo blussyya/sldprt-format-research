@@ -1344,6 +1344,8 @@ The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-
 
 [EXP-844](https://github.com/blussyya/sldprt-research-dump/blob/c0e9c77e833adc7dbe9896cd1ac614e9c9d56bd6/knowledge/evidence/2026-12-18_v0.5-EXP844.md) closes the earlier-edge selection gap in EXP-840. The ordered archive names select one sharp edge in the prior native body for each of the twenty rows, without using the finished chamfer. The first two names are the positive and negative FIN faces; the other two identify faces at the start and end vertices. Ignoring order leaves four ambiguous rows. The named predecessors and stored dimensions recover all eighty corners at the same f32 rounding as the native result. This check does not establish other chamfer schemas or triangle order.
 
+The ordered name check also recovered 104 earlier sharp edges in four fillet parts at save codes 12000 and 16000, including the eight earlier edges from four full rounds. Two code-12000 rows reverse both the FIN and endpoint pairs; the other matched rows use positive order. Eight checked code-16000 rows have all four names somewhere in the body but no matching edge. See [the fillet name comparison](https://github.com/blussyya/sldprt-research-dump/blob/dc7ac926bed68db582ac8016a181f057952f8e3e/knowledge/evidence/2026-12-18_v0.5-EXP845.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
