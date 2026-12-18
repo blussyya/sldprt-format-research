@@ -1424,6 +1424,8 @@ A signed word 16 bytes from the start of the cap arc's endpoint block chooses th
 
 [EXP-885](https://github.com/blussyya/sldprt-research-dump/blob/56294bad07c9960f91cbcb10a4b60d6183b8d663/knowledge/evidence/2026-12-18_v0.5-EXP885.md) solves the three named datum planes in code-10000 part `51065319` as three perpendicular plane equations. Their independently solved intersection equals the translation of a repeated common placement and the world origin of each centred placement. Fourteen later Surface-Offset2 placements repeat the same translation to within 9.814 × 10⁻¹⁸ m of the intersection. None of the three planes coincides with a parallel native face in the seventeen checked states. The comparison locates the datum geometry and does not identify the source face of any later cached offset.
 
+[EXP-886](https://github.com/blussyya/sldprt-research-dump/blob/836a52972867cbd1b85506d10e39df0699e0f6f3/knowledge/evidence/2026-12-18_v0.5-EXP886.md) reads D1 and the placement 156 bytes later in seven Move Face records of code-10000 part `51065319`. Use the rotation’s first column U: the source plane is U·x + tₓ = 0 and the moved plane is U·x + tₓ = D1. Intersect the moved plane with each corner’s two unchanged neighbour planes. Thirty such corners agree with replayed native positions to 2.711 × 10⁻¹⁵ m; 42 other vertex occurrences stay fixed. Simply translating the old corner by D1 misses six corners at slanted joins. The comparison covers planar faces with straight trims only.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
