@@ -997,6 +997,17 @@ solid-body folder at byte 2720.
 [EXP-782](https://github.com/blussyya/sldprt-research-dump/blob/551ab51a4b42177b51a732cceb5f9495ad4332c8/knowledge/evidence/2026-12-18_v0.5-EXP782.md)
 gives the archive boundaries and checks.
 
+## Earlier solids in a legacy cut list
+
+A seven-member list in each code-7000 configuration names seven separate earlier
+solid bodies, not the final body. Across the matching snapshots, 336 vertex triples
+and 246 face signatures agree by bits. The comparisons include the oriented trim
+loops and the parsed plane, cylinder, line, circle and trimmed-curve data.
+The solid-folder replay reaches the equation folder at byte 7128.
+[EXP-783](https://github.com/blussyya/sldprt-research-dump/blob/653401b9577e4f7a05310d711b845ae7c770041d/knowledge/evidence/2026-12-18_v0.5-EXP783.md)
+gives the atom IDs, source features and comparisons. It does not test display
+triangulation.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
