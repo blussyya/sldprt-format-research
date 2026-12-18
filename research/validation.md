@@ -1372,6 +1372,8 @@ A cached native body under a sketch can be a copy of a support face. In one code
 
 [EXP-859](https://github.com/blussyya/sldprt-research-dump/blob/518f9070042240fe674dcc2196807076d03ab7d7/knowledge/evidence/2026-12-18_v0.5-EXP859.md) reads ten flat-pattern rectangles across save codes 12000, 14000 and 18000. The 186-byte point records contain three coordinates and two incident-line slots each. For one code-18000 panel, applying the stored frame and developing three connected native edges with a half-thickness radius correction agrees with all four bounds of each of its three boxes within 9.715 × 10⁻¹⁷ m. Its folded projection misses the far bound by 22.778 µm. The same geometry check has not been shown for the older records.
 
+[EXP-860](https://github.com/blussyya/sldprt-research-dump/blob/ce3a07a46b25c1e030b6fc81e5ae1882ce83c42e/knowledge/evidence/2026-12-18_v0.5-EXP860.md) extends the native check to older sheets. A code-14000 tray's four developed flanges give all four bounds of two larger saved rectangles within 3.331 × 10⁻¹⁶ m; the smaller rectangle remains unexplained. A code-12000 bracket gives both transverse bounds and its positive developed bound within 6.939 × 10⁻¹⁸ m in four checked states, but the other side still differs by millimetres. No saved placement is claimed for the two larger tray boxes.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
