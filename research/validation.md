@@ -1518,6 +1518,8 @@ Projection onto two earlier support planes recovers all eight endpoints of four 
 
 The later code-16000 variable fillet retains both zero-radius vertices. [EXP-932](https://github.com/blussyya/sldprt-research-dump/blob/d6f55d153155ddc7e815c7cc2558e90e9ca023fd/knowledge/evidence/2026-12-18_v0.5-EXP932.md) reads two ordered old intersection edges and all four vertices from 20 archived face names. The edge list selects atom 162; the individual vertex body slots are zero, and companion 143 is unassigned. The two 2 mm triples are not unchanged vertex coordinates.
 
+The first edge-dimension body word at byte 11 matches the native owning atom on all 976 tested rows across six save codes. [EXP-933](https://github.com/blussyya/sldprt-research-dump/blob/7d7adcef9569b3d8f001a7bdc7c99474beeffe55/knowledge/evidence/2026-12-18_v0.5-EXP933.md) rejects the second word as a general owner: it differs in 33 scopes, and no differing nonzero value identifies the same body node on its earlier native chain. The later checked vertex-body slots are zero; use the parent edge scope rather than interpreting those zeros as object IDs.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
