@@ -1414,6 +1414,8 @@ A signed word 16 bytes from the start of the cap arc's endpoint block chooses th
 
 [EXP-880](https://github.com/blussyya/sldprt-research-dump/blob/074760e50e262026ad1fe91ba6045d672750afcd/knowledge/evidence/2026-12-18_v0.5-EXP880.md) checks three independent code-16000 flange frames. Use the paired earlier straight edges to identify the actual thickness normal N: it is U in two frames and V in the third. The new cylinders are coaxial at C + rN with no offset along the side normal. Both older axis formulas fail here. The inset along the thickness normal is one tenth of stock thickness. The other inset points toward an opposite plane in two files and an earlier bend axis in the third. One part still fails the full native spline array check; its selected lines, planes and two new cylinders can be checked separately. The archive word that selects the bend convention remains unknown.
 
+[EXP-881](https://github.com/blussyya/sldprt-research-dump/blob/9f284b8e4a6c047fceb04df8c77de29206579ed1/knowledge/evidence/2026-12-18_v0.5-EXP881.md) resolves the native spline array warning in the second flange example. Read the declared prefix of 67 controls and 67 knot entries for type-136 node 1823. The larger stored arrays contain 18 extra zero control scalars and six extra knot slots, four with positive multiplicities. The counted prefix gives 71 expanded knots and passes the topology audit in three states. Thirty-two native trim positions on eight swept faces agree to 14.016 nm at a 20 nm tolerance. This was the only nonzero knot tail in the three checked sets; the extra bytes' provenance remains unknown.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
