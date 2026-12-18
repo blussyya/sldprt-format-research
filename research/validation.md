@@ -1610,6 +1610,8 @@ For a two-ended cylindrical face with complete circular trims, express each nati
 
 A body-wide chord deviation fits the measured base counts on 218 of 219 checked analytic bodies before any off-grid trim station is added. In `3edbf014`, four 1.5 mm cylinders and four 2 mm cylinders each use 315 sectors on the same body. The two radii require disjoint deviation intervals, so changing the shared box alone cannot make the chord rule fit. The [body-box test](https://github.com/blussyya/sldprt-research-dump/blob/3c7b4c6b8f62f37589cfb444773d3e8795e86d8b/knowledge/evidence/2026-12-18_v0.5-EXP972.md) does not recover a stored quality value or an angular control for the exception.
 
+A compact offset-face wrapper in `51065319` contains both its stamped local owner and a nested stamped seed/key. Thirty-one archive rows select all 18 type-55 names on the 14 native faces matched independently to cached geometry. Four faces have two names in each of four earlier states. Eleven candidate owner positions remain unmatched. The [checked name join](https://github.com/blussyya/sldprt-research-dump/blob/ccf2faa648986a75f0042f041d2ac3969691ff73/knowledge/evidence/2026-12-18_v0.5-EXP973.md) does not infer external document identity from the context words.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
