@@ -1338,6 +1338,8 @@ The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-
 
 [EXP-841](https://github.com/blussyya/sldprt-research-dump/blob/c0470cbefcbfe68d375bba40e628848799e83b7c/knowledge/evidence/2026-12-18_v0.5-EXP841.md) predicts four rectangular bosses in save code 12000 from one archived rectangle, its construction centreline, the stored pitch, the sketch frame and the extrusion depth. All 20 wall and cap loops match in the owning native state and none match in its predecessor. The 32 distinct vertices agree after f32 rounding. Eight stored translation links fit exactly; ten other relations in the checked list still do not identify the current geometry. The reconstruction does not depend on those links or on display meshes.
 
+[EXP-842](https://github.com/blussyya/sldprt-research-dump/blob/28f1eedc56b89ddc0157827e9ff72add16ff061e/knowledge/evidence/2026-12-18_v0.5-EXP842.md) joins all 118 archived wrap keys in a save-code 18000 part to the root trim edge, cap trim edge and connecting wall. The feature ID, stamp and permanent key agree in the native edge and face attributes. Every cap loop occupies a contiguous run in the archive; twelve recover native order up to rotation, and two run in reverse. Radial contraction by the saved 0.5 mm matches all trim endpoints, but 43 of the 74 spline pairs differ by more than 1 nm in the sampled nearest-point comparison. Exact curve interiors and display triangles remain open.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
