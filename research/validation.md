@@ -690,6 +690,8 @@ Eight imported tables repeat their indexed feature name after the final face GUI
 
 The native primary Partition supplies a unique same-configuration owner for 426 original GUID strings, 1,433 earlier held-out strings and 2,842 Net strings. Every match uses the exact `SW_INTERNAL_BODY_NAME` attribute without using the display mesh. No original matched offset overlaps the LocalBodies joins in EXP-744. The atlas assigns roles to 32,376 already bounded original bytes. Missing GUIDs may refer to earlier states or other record families. [EXP-748](https://github.com/blussyya/sldprt-research-dump/blob/973106578729657aee880926b8d2db5bff874a5f/knowledge/evidence/2026-12-18_v0.5-EXP748.md).
 
+Same-configuration delta replay finds consistent earlier native owners for 301 original feature GUID strings without a direct owner in either checked source: 194 faces and 107 bodies. Seventy-nine strings recur across several stages with the same native owner, face ID where present and body index. This does not identify the intended stage or certify equal geometry across stages. The atlas assigns roles to 22,876 already bounded bytes. [EXP-749](https://github.com/blussyya/sldprt-research-dump/blob/70d69ac6f1cd7726e237ed12e5ce0a9be5ea512d/knowledge/evidence/2026-12-18_v0.5-EXP749.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
