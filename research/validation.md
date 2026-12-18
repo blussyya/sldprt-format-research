@@ -781,6 +781,18 @@ all 27 cases. The evidence does not supply a general native history
 selector or a decoder for the following extrusion.
 See [EXP-761](https://github.com/blussyya/sldprt-research-dump/blob/8d8b0cf6e67b94b86028d8f577e20ab9358d410b/knowledge/evidence/2026-12-18_v0.5-EXP761.md).
 
+## Native cap names in original legacy extrusions
+
+Across 27 code-9000 extrusions, the main chooser's end 0 follows the
+earlier sketch-plane cap's FIN order and end 1 follows the opposite
+cap's FIN order. The projected endpoints agree at 1 nm. P numbers
+reproduce all 54 directed cycles; the second segment ID column
+reproduces 50. The main boxes all point to the named extrusion,
+but only 6 of 27 match the selected earlier body's center and
+diagonal within 1 nm. Each part repeats one box across its checked
+configurations. Do not use that box to select active geometry.
+See [EXP-762](https://github.com/blussyya/sldprt-research-dump/blob/71fdcd3faeae4216fa5c5b84ebdec306ea28b2fd/knowledge/evidence/2026-12-18_v0.5-EXP762.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
