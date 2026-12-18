@@ -1304,6 +1304,8 @@ The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-
 
 [EXP-824](https://github.com/blussyya/sldprt-research-dump/blob/122136767603c6ddd64a699d81a320930315245c/knowledge/evidence/2026-12-18_v0.5-EXP824.md) reads four ordered rectangular chains and 69 typed trim names in code-16000 part `4803f393`. Three source chains, the saved rotation and inverse origin, and a signed 4 mm cut reproduce 18 complete native loops on 16 faces of modifier 485 within 1.74×10⁻¹⁷ m. The fourth valid chain matches neither a complete opening, floor nor wall in that native body. Four right-name groups reverse the chain order; three left-name groups preserve it and one does not follow cyclic order. The selection state of the fourth chain and the general stored direction rule remain open. ResolvedFeatures has 6,222,537 bytes outside located ranges.
 
+[EXP-825](https://github.com/blussyya/sldprt-research-dump/blob/1e94c5417cebadb73b259f3ed5e8b5d7fd661555/knowledge/evidence/2026-12-18_v0.5-EXP825.md) finds that the hexagon start word is not a universal one-based line slot. The first row stores 5 in five sampled files, but begins at zero-based line slot 1 in the independent 7000/9000/11000 parts, 4 in the 13000 part, and 5 in the 16000 part. Both stored centre doubles agree bit for bit with the selected point in all eleven checked rows. The offset from the word to the actual slot is consistent within each sampled table; the format rule that chooses it is open. The code-16000 witness accounts for 1,276 more extracted bytes, including the preceding counted relations.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
