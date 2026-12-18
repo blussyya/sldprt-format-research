@@ -985,6 +985,18 @@ indexes. A further 1,560 links of the same class in these streams are unproved.
 [EXP-781](https://github.com/blussyya/sldprt-research-dump/blob/ca10c91310c70ad6e7e8877bec5e7559c70b4e26/knowledge/evidence/2026-12-18_v0.5-EXP781.md)
 reports the counts by part. The slot alone does not select native geometry.
 
+## Two code-7000 configuration archives
+
+Both configuration archives of the checked legacy part replay to their physical
+ends, covering 60,310 bytes with some fields still unassigned. The feature reader
+continues those actual namespaces and allocates local document slots 388 and 385.
+Those slots resolve 612 copied links and 16 spatial curve links. Both documents
+name the current part and configuration 0, including the one in the
+configuration-1 feature stream. The feature prefix stops in the first
+solid-body folder at byte 2720.
+[EXP-782](https://github.com/blussyya/sldprt-research-dump/blob/551ab51a4b42177b51a732cceb5f9495ad4332c8/knowledge/evidence/2026-12-18_v0.5-EXP782.md)
+gives the archive boundaries and checks.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
