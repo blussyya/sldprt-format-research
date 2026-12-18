@@ -888,6 +888,16 @@ A 1 µm pivot shift or the row-major reading matches no complete copy.
 The test does not establish other layouts or original tessellation.
 See [EXP-772](https://github.com/blussyya/sldprt-research-dump/blob/cdf31e9e35c7847d9227d4319e21e43be8906846/knowledge/evidence/2026-12-18_v0.5-EXP772.md).
 
+### Coordinates in two network-blend selector groups
+
+In `d0d61cde`, four nonzero primary point slots match two complete
+endpoints on each of native sheet edges 7 and 8 at 1 nm. Selector 1
+selects edge 7 and selector 2 selects edge 8 in these records. Both
+edges agree across four native states. Eight alternate records and
+two zero point slots are unassigned. A later tail contains points
+on both edges, so a coordinate search alone does not select the
+source edge. See [EXP-773](https://github.com/blussyya/sldprt-research-dump/blob/693a37237c11ed83206414dbda953cd4de183d26/knowledge/evidence/2026-12-18_v0.5-EXP773.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
