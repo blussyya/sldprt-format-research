@@ -1284,6 +1284,8 @@ The final saved body of that code-18000 part also matches. [EXP-813](https://git
 
 In one code-9000 part, [EXP-814](https://github.com/blussyya/sldprt-research-dump/blob/71b11c6e414b9ce9db3141215a16f523790bf3b1/knowledge/evidence/2026-12-18_v0.5-EXP814.md) reads 150 line profiles and full-turn angles across 25 configurations. The two older pose forms either omit the identity matrix or store a rotation that matches LWDATA. All 50 profiles with owning native states match the cone support, singular apex, circular rim and adjacent cylindrical bore at 1 nm. The other 100 have no owning state in the replay, so they do not count as geometry checks.
 
+[EXP-815](https://github.com/blussyya/sldprt-research-dump/blob/94b806ece5071a44ad262da098afbcee75594c24/knowledge/evidence/2026-12-18_v0.5-EXP815.md) reads the axis, section keys and sweep independently in eight controls saved at codes 4700 and 15000. The cone, sphere, full torus and quarter torus match all 14 checked analytic faces and 14 loops. The measured quarter sweep is +π/2 about the archived axis in both versions. Neither result fixes display grid size or triangle order.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
