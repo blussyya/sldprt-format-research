@@ -1288,6 +1288,8 @@ In one code-9000 part, [EXP-814](https://github.com/blussyya/sldprt-research-dum
 
 The shade-quality formula does not by itself give the minimum circumferential count. In [EXP-816](https://github.com/blussyya/sldprt-research-dump/blob/b2a55381ea236da7c0ed5a0f6fb62439fa29ea05/knowledge/evidence/2026-12-18_v0.5-EXP816.md), two 3 mm cylinders use 26 sectors where the 2024 formula and a minimum-count rule with a floor of 24 would use 24. A pair of actual native trim vertices supplies the bound, independent of an estimate of the enclosing box. An older published factor is compatible with this example. No metadata scalar was identified as the saved setting.
 
+The uniform-grid position rule is exact on the four untrimmed sphere and ring-torus controls if the grid counts are supplied. [EXP-817](https://github.com/blussyya/sldprt-research-dump/blob/76a1a992ef4367dc0521eb0b470581de1baf0e1f/knowledge/evidence/2026-12-18_v0.5-EXP817.md) advances the azimuth pair by a rotation recurrence and starts the torus meridian recurrence at −π. All 10,412 distinct float32 positions match apart from the sign of zero. The independent sphere still differs in 68 axial equator values, so the precise latitude rule is not general. Grid counts and serialized triangle order remain open.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
