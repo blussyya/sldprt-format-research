@@ -1436,6 +1436,8 @@ In one code-6000 derived-edge list, all 23 outer wrappers reuse the same local f
 
 Nine component-body capsules in code-6000, 10000 and 19000 files match their own native configuration by face, edge and vertex IDs and exact geometry, despite different body and atom IDs. The 535-face pair at the oldest and newest codes is the same geometry and should not count as two independent shapes. An identity matrix follows each capsule at one of three checked offsets. No nonidentity capsule placement was tested, and one candidate translation word carries nonzero low bits despite an exact vertex match. [EXP-891](https://github.com/blussyya/sldprt-research-dump/blob/307bf40cd427750f39fd46865b1ead44d6269980/knowledge/evidence/2026-12-18_v0.5-EXP891.md)
 
+Two older Move/Copy records each preserve five indexed datum rotations. In the nonzero case the five archived origins follow the negative of the same 46.645 mm Move/Copy translation, rather than the unadjusted LWDATA origins. The fourth datum matches native support planes in both parts, but neither Move/Copy feature owns a body in the available history. In an independent face-plane record the correct sign matches face 83, while the wrong sign matches a different parallel face. [EXP-892](https://github.com/blussyya/sldprt-research-dump/blob/07c3723da768a2c5a876bd1526e4ae1d4ca46c99/knowledge/evidence/2026-12-18_v0.5-EXP892.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
