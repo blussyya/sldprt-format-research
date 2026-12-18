@@ -1243,6 +1243,10 @@ Two `ResolvedFeatures` streams of one code-7000 part have eight zero bytes befor
 
 For one code-18000 part, local line and arc handles recover two closed profiles. Subtract either of the two identical saved chain translations, then extrude from zero to negative D1. All 72 analytic faces of the four earlier native bodies agree within 1.12e−16 m at the trim loops. Both translation and depth controls failed all 16 altered comparisons. The four configurations share one profile. This checks its earlier bodies without reading their native geometry or triangles into the predictor. It does not establish a general chain placement, extrusion direction, oriented FIN or tessellation rule. [Evidence and predictor](https://github.com/blussyya/sldprt-research-dump/tree/10e6d53439b72801eb4080467ae7fd4bba252646/knowledge/evidence/scripts/EXP802).
 
+### Held-out mid-plane extrusion
+
+The two saved region lists of one independent code-13000 part produce closed 32- and 16-edge profiles. The archive's mode 6 centers the full 0.498 m depth on reference plane 3. The prediction matches all 50 native faces and both caps at ±0.249 m, including semicircle midpoints that would differ on the complementary arcs. The paired SolidWorks STEP has 53 faces: three cylinder supports contain an extra axial seam. Joining those identified STEP edges restores the matching 50-face geometry. The maximum residual is 7.68 × 10⁻¹⁸ m. This checks the geometry for one part, not the exporter’s general face-splitting or triangle rules. [Evidence and predictor](https://github.com/blussyya/sldprt-research-dump/tree/8036c018034610068dc1df9eed736e3179153c59/knowledge/evidence/scripts/EXP803).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
