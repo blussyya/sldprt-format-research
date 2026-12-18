@@ -1390,6 +1390,8 @@ Four three-name selectors across save codes 13000 and 15000 pick the two circula
 
 The four alternative groups use five selectors with four name frames each. The first two names pick the two old support faces. For a straight edge, the last two name the faces incident to its start and end vertices. This distinguishes two collinear edges where the support planes and infinite fillet cylinders coincide. The five comparisons recover three fillet axes, four planar bevel corners and two cone trim circles within 2.082 × 10⁻¹⁷ m. The full-circle selector repeats one plane name instead of naming two endpoints. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/02b2ec8501d7d23064c007c33f709354541d9e6a/knowledge/evidence/2026-12-18_v0.5-EXP868.md).
 
+One code-13000 chamfer has a nested edge record and a compact record in the same body list. The first copies four names from result key 1. The compact record is the second selection: its earlier wrapper picks a different sharp edge, and the new plane carries result key 2. The eight native corners agree with the archived 3 mm and 45° within 2.195 × 10⁻¹⁷ m. Exchanging the result faces misses by 5.831 mm. The absolute local value 2376 has no general decoding rule here. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/ba1814eb0b4f728184d451664346fa67251eaa3d/knowledge/evidence/2026-12-18_v0.5-EXP869.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
