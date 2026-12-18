@@ -1031,6 +1031,19 @@ endpoints do not share a slot.
 [EXP-785](https://github.com/blussyya/sldprt-research-dump/blob/382c06b9b71d2c0847d15b1b79790baa916c26f3/knowledge/evidence/2026-12-18_v0.5-EXP785.md)
 records the controls and the two unresolved relation references.
 
+## Legacy sheet template values
+
+Both code-7000 sheet-metal template records close at byte 37484. Their radius
+and preloaded thickness are each 1 mm. The parallel-plane dimension references
+the same configuration's thickness object, whose f64 follows an extra zero u32.
+The following base flange, feature 80, references sketch 22 and is the last
+modifier of the first native solid. Six coaxial cylinder pairs from those
+native states agree with the template thickness within 1 nm. Four pairs
+also have exact 1 mm inner and 2 mm outer radii, so the template radius
+alone does not distinguish the bends.
+[EXP-786](https://github.com/blussyya/sldprt-research-dump/blob/6565ef9816e0f0a5e13b6e9a8a22e6ae68649cee/knowledge/evidence/2026-12-18_v0.5-EXP786.md)
+gives the corrected read and the native comparison.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
