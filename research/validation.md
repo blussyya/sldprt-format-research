@@ -1402,6 +1402,8 @@ A code-10000 copied plane with two elliptical trims reproduces a native offset f
 
 The full-loop comparison also matches all five cached plane faces with ellipses across save codes 8000, 10000, 11000 and 16000. Four match the native faces at their written positions and the fifth uses the separately checked 0.1 mm offset. Wrong-radius and in-plane shift controls fail all 13 state-and-face comparisons. One held-out snapshot matches the same face through three body modifications, so geometry does not identify one of those states by itself. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/ed26835e203da084dba930fc3ddffe2325416407/knowledge/evidence/2026-12-18_v0.5-EXP874.md).
 
+Two named configuration thicknesses, 1.2192 mm and 0.889 mm, reproduce the native parallel-plane distances within 8.674 × 10⁻¹⁹ m. Seven coaxial bend pairs in the first part also agree by radius difference. The second scalar copy in each template matches the named value by bits; one earlier copy differs by eight representable f64 steps. These checks do not identify which of the two separate 0.5 values controls the bend correction. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/ca7c4e874b890cc4d652435e2571b95902d0e7e7/knowledge/evidence/2026-12-18_v0.5-EXP875.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
