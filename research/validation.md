@@ -1716,6 +1716,8 @@ For [wide Extrusion display attachments](https://github.com/blussyya/sldprt-rese
 
 A [paired legacy spline check](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1074.md) places all four non-dyadic samples at a supplied fraction of 0.56 on four edges. The later save omits all four. Each of the eight remaining bit discrepancies is a near-zero midpoint component; seven source midpoint evaluations miss the saved bits. The tested files do not establish when to select 0.56 or how the writer rounds those midpoints.
 
+The [legacy contour frame check](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1075.md) reads a fixed placement in save codes 9000, 10000 and 11000. It places both endpoints of 593 counted sketch lines on native straight edges. All tested lines match a single native face and state in 57 scopes; 29 of the original scopes test only one line. Two independent complete scopes reject every tested alternate frame. No native display triangles are needed; owning features and untested arcs and constraints remain open.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
