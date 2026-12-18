@@ -1606,6 +1606,8 @@ A `moFilletSurfIdRep_c` prefix at +2 matches a stamped type-72 native owner, and
 
 Final analytic shape and release do not alone determine saved tessellation. In three code-15000 control pairs the analytic supports and every trim loop agree, but one save has four more nondegenerate display triangles. The checked native cylinder axes and local X directions reverse. Both copies retain the same base angular intervals; the copy with more triangles includes the antipodal station on each odd ring. An even-ring control retains all ring vertex bits. The [paired comparison](https://github.com/blussyya/sldprt-research-dump/blob/e93a31fb2ac5d27a7e8d1de9aa065429862f7154/knowledge/evidence/2026-12-18_v0.5-EXP969.md) does not assume the reversal caused that insertion or equate saved mesh with STL export.
 
+For a two-ended cylindrical face with complete circular trims, express each native trim circle's X direction in the cylinder's chart. Given the measured regular sector count, retain that direction as an extra sample when it falls off the regular grid. The [cross-corpus check](https://github.com/blussyya/sldprt-research-dump/blob/7d09e4b8f7bfb751634d4bd74e01943dd0c35304/knowledge/evidence/2026-12-18_v0.5-EXP971.md) explains all 251 single extra stations and matches 11,101 of 11,105 rings that admit a regular base. Four rings have other stations and one has no checked base. This is a source rule for the trim station, conditional on base density; it does not select the sector count.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
