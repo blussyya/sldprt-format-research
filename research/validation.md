@@ -1099,6 +1099,23 @@ do not distinguish the bends.
 [EXP-791](https://github.com/blussyya/sldprt-research-dump/blob/5b8703dde30b19ed9893420a6d99eb27c9b53703/knowledge/evidence/2026-12-18_v0.5-EXP791.md)
 gives the frame offsets and the native comparisons.
 
+## Archive-only sheet-bend axes
+
+For one code-14000 part, the four saved bend frames, D1 and D4,
+default plane 2 and a repeated chart position fix four cylinder
+axis lines without reading native geometry or saved triangles.
+The chart position gives the outer radius; subtract the bend's
+D1 to get sheet thickness. Offset the frame along its normal by
+the bend allowance minus outer radius, and set its distance from
+the plane to the outer radius on the original side.
+
+All 12 assignments across three native states are unique at
+1 nm. The largest axis separation is 4.11e−15 m and the largest
+radius error is 2.52e−17 m. This test fixes infinite cylinder
+axes, not finite trims or a general choice of datum.
+[EXP-792](https://github.com/blussyya/sldprt-research-dump/blob/d080071136763aabf3d822fdc4cb8937b27d01e5/knowledge/evidence/2026-12-18_v0.5-EXP792.md)
+has the prediction, replay and negative controls.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
