@@ -1570,6 +1570,10 @@ In a code-16000 thin cut, eight new type-78 walls agree with earlier type-81 wal
 
 
 
+The two initial references in a literal linear-pattern surface-ID object start at body offsets 2 and 18. Each has a little-endian class word, document word, feature ID and saved second. Across 8 original and 6 independent records in six save codes, the first ID and second match the native pattern owner and the second pair matches one nested seed. More seeds can follow at other offsets; the second reference is not an exhaustive seed list. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/d19839d019663c62076d9e063590e4b71ac5d8e4/knowledge/evidence/2026-12-18_v0.5-EXP954.md)
+
+
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
