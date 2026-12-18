@@ -1558,6 +1558,10 @@ The 246 verified reference-plane box records add 19,680 extracted bytes to the o
 
 
 
+The saved box can mix native states. In one code-12000 part its limits agree with the final native envelope, while the centre and half-diagonal agree with state 413. Neither state matches the whole record. In three code-18000 configurations exact final limits coexist with half-diagonal errors of 82.076–437.514 µm, so do not accept the half-diagonal on the strength of the limits alone. The atlas leaves these exceptions unassigned. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/b2a69df6b57efddb246fff53d189dab318158ab8/knowledge/evidence/2026-12-18_v0.5-EXP951.md)
+
+
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
