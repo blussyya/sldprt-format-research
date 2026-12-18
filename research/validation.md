@@ -1077,6 +1077,17 @@ depth within 1 nm. The far-cap vertex triples do not change.
 [EXP-789](https://github.com/blussyya/sldprt-research-dump/blob/b401ecff97412210af13e3dd4ac47527cf58f4fd/knowledge/evidence/2026-12-18_v0.5-EXP789.md)
 gives the typed selectors and the before-and-after checks.
 
+## Template radius versus effective radius
+
+The template radius layout agrees across save codes 12000, 14000 and 18000.
+The value matches native cylinders in two of the three parts. In the
+code-14000 counterexample, the 1.2 mm template value never appears on a
+native cylinder. Four later bend records store 1.9 mm, which agrees with
+the inner radii of twelve native cylinder pairs across three saved states.
+Do not use a template radius in place of a later bend parameter.
+[EXP-790](https://github.com/blussyya/sldprt-research-dump/blob/c7860590eb3d331fcd76759bb889adcbaad59428/knowledge/evidence/2026-12-18_v0.5-EXP790.md)
+gives the offsets and native comparison.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
