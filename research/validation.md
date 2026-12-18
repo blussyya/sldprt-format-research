@@ -1364,6 +1364,8 @@ A cached native body under a sketch can be a copy of a support face. In one code
 
 [EXP-855](https://github.com/blussyya/sldprt-research-dump/blob/250ce12d35adee9272682c790271ec69866c9ed2/knowledge/evidence/2026-12-18_v0.5-EXP855.md) checks one-face planar caches with line and circle boundaries. Of 497 original and 1,488 independent comparable caches, 425 and 1,430 match a complete face only in native history. Direct matches use a 1 nm world-space tolerance; the controls shift each accepted cache 1 µm in its own plane and get no matches. The check does not identify which feature created the cached face, and it excludes spline trims.
 
+[EXP-856](https://github.com/blussyya/sldprt-research-dump/blob/ad62a521574c1494db68bd171d9606897f6c7516/knowledge/evidence/2026-12-18_v0.5-EXP856.md) reads three cubic guide wires from save codes 10000 and 15000. The older screw's consuming sweep repeats all 266 guide controls. Two corners of its saved profile give both native root starts by exact bits. Across those wires, the archived axial selector changes the sign of the rise, while all three guides turn clockwise around the archived frame normal. This does not recover either 300-control root spline's interior from the guide alone.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
