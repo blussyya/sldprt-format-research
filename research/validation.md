@@ -694,6 +694,8 @@ Same-configuration delta replay finds consistent earlier native owners for 301 o
 
 Among the 19 original files whose display reader returns no faces, the native reader builds 1,901 faces in 17 files: 92 named LocalBodies sections and three bodies in the two remaining primary-only partitions. The 15 solid and 80 sheet bodies pass 136,307 graph checks. Two other files have no faces in either checked native source. The test does not select the active output bodies or compare triangle exports. [EXP-750](https://github.com/blussyya/sldprt-research-dump/blob/5683911b3e07aa75faa9b76a352742cae7b9d8ca/knowledge/evidence/2026-12-18_v0.5-EXP750.md).
 
+Two cached display positions match the same earlier indexed sketch in seven original and 3,324 Net records at 1 nm. In Net they identify 1,480 unique sketch segments, of which 19 have a saved unit vector that is not perpendicular to the pair. No shifted or translated comparison matches. The geometry check does not decode an archive pointer. A fixed f64 value of −1 appears in all 10,836 records and stays semantically unknown. The original atlas adds 10,736 bytes and leaves 13,128,639 extracted outside mapped ranges. [EXP-751](https://github.com/blussyya/sldprt-research-dump/blob/aa5594e081c9f4d4e783a15d807e0b772eb39574/knowledge/evidence/2026-12-18_v0.5-EXP751.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
