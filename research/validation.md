@@ -1360,6 +1360,8 @@ The code-15000 coupling's four helical rails use 128 rational 45° sections. Wit
 
 The coupling's saved D7 points and plane frame can replace the native seeds in that sweep. With the tested 60° profile proportions, the archive predicts all four starts, all 1,028 controls within 3.487 × 10⁻¹⁷ m, and both cap profiles. The same radial depth predicts two code-10000 screw root starts. The profile option and old cubic interiors remain unassigned. See [the archive-only start-frame check](https://github.com/blussyya/sldprt-research-dump/blob/e07783a98356384dfe21fa70f6a3ccc1531318c3/knowledge/evidence/2026-12-18_v0.5-EXP853.md).
 
+A cached native body under a sketch can be a copy of a support face. In one code-12000 part, a cache under Sketch16 matches an earlier filleted face with all 16 edges in nine loops. A second cache under that same sketch matches only two trimmed side supports in the later cut. Identical frame copies and packed lengths don't distinguish the two roles. See [the cached profile comparison](https://github.com/blussyya/sldprt-research-dump/blob/90848e48162e46370f3fdef14a7df2a57cb460b3/knowledge/evidence/2026-12-18_v0.5-EXP854.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
