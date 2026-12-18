@@ -698,6 +698,8 @@ Two cached display positions match the same earlier indexed sketch in seven orig
 
 The checked save-6000 through save-9000 integer-dimension form has a zero word before the value. The checked save-5000 and 10000-and-later forms read the value directly. The chosen width agrees with active Keywords in 77 of 78 comparisons. In one original part, native cylindrical stations independently match stored counts 30, 25 and 60 in three configurations. The active fourth configuration still stores 60 but has seven stations in its checked group. Do not use the stored count to select output bodies. [EXP-752](https://github.com/blussyya/sldprt-research-dump/blob/7c2fb0b91b95e90c708486b6a24a86b12616221d/knowledge/evidence/2026-12-18_v0.5-EXP752.md).
 
+Two changed words in the linear-pattern record of `c613782b` are configuration-local `moAtom_c` references. Indices 85 and 86 swap between configurations, but their resolved atom IDs are always 108 and 107 in that order. The replay matches 71 independently counted atoms in four configurations. The third differing word, 669 versus 754, does not acquire a role from the atom check. The atlas adds 16 original bytes. [EXP-753](https://github.com/blussyya/sldprt-research-dump/blob/bc7149817e2959240f329bdb982e90d7958e22d9/knowledge/evidence/2026-12-18_v0.5-EXP753.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
