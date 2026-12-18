@@ -1374,6 +1374,8 @@ A cached native body under a sketch can be a copy of a support face. In one code
 
 [EXP-860](https://github.com/blussyya/sldprt-research-dump/blob/ce3a07a46b25c1e030b6fc81e5ae1882ce83c42e/knowledge/evidence/2026-12-18_v0.5-EXP860.md) extends the native check to older sheets. A code-14000 tray's four developed flanges give all four bounds of two larger saved rectangles within 3.331 × 10⁻¹⁶ m; the smaller rectangle remains unexplained. A code-12000 bracket gives both transverse bounds and its positive developed bound within 6.939 × 10⁻¹⁸ m in four checked states, but the other side still differs by millimetres. No saved placement is claimed for the two larger tray boxes.
 
+[EXP-861](https://github.com/blussyya/sldprt-research-dump/blob/ba40c1b08052cc8da0b5de0f28967c466ecdf6c3/knowledge/evidence/2026-12-18_v0.5-EXP861.md) resolves fifteen code-16000 fillets from the archived wall names and endpoint-incident face key. The repeated wall pair alone leaves two candidates per edge. The correct end key selects the stated cylinder trim; its alternative is displaced 110 mm along the same infinite axis. Using the named predecessors and the saved radius reproduces the fifteen native axes within 4.287 × 10⁻¹⁷ m and all sixty trim corners within 7.758 × 10⁻¹⁸ m. The adjacent body record's varying word is not a direct predecessor edge ID. Tessellation remains untested.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
