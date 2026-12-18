@@ -1482,6 +1482,8 @@ Among 283 posed receiving points without a vertex witness, 25 lie inside a nativ
 
 [The stored D2 value of 0.125 predicts two flat flange widths](https://github.com/blussyya/sldprt-research-dump/blob/5217315c089b1ada7524afa6b96f279feb20089d/knowledge/evidence/2026-12-18_v0.5-EXP914.md). Use the native inner radius plus D2 times stock thickness when developing the arc. Both boxes agree within 2.776 × 10⁻¹⁷ m. The former half-thickness rule misses by 0.884 and 1.178 mm, and the simple sum still does not explain a third flange on a previously combined body.
 
+[Walking connected native bend faces reproduces seven flat boxes without using prior boxes or display data](https://github.com/blussyya/sldprt-research-dump/blob/4ed49549aa0cb1200fef19dce9b6e62ae24b5c66/knowledge/evidence/2026-12-18_v0.5-EXP915.md). Six contain bends; one requires carrying the development through two successive bends before reaching the other box axis. All seven agree within 10.735 pm on the tested part. Four other states have no qualifying connection from the stock plane in this walk. Matching these bounds does not recover display triangles.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
