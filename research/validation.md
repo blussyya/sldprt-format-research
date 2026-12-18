@@ -1454,6 +1454,8 @@ Applying the checked receiving frame gives both endpoints of a native straight e
 
 The linked points in the arc backups are checked, but the candidate footer is not a proven boundary in 71 original records. Sixty-five purported text fields contain control bytes and six are empty after a nonzero prefix. The earlier footer label assignments were withdrawn where they lacked independent support. The receiver and native geometry checks use the earlier point fields and remain valid. [EXP-900](https://github.com/blussyya/sldprt-research-dump/blob/0c418c161622503f3b4f20863d3bc2daf67ecb9a/knowledge/evidence/2026-12-18_v0.5-EXP900.md)
 
+The standalone point layout gives 508 receiving point copies with identical XY bits and zero third coordinates. A short point tag gives a coordinate start 20 or 24 bytes after the saved version word; an inline class declaration adds 25 bytes. The shift control rejects all nonzero receiving points. One comparable named local source disagrees with its receiving copy, and the zero fields still lack a semantic assignment. [EXP-901](https://github.com/blussyya/sldprt-research-dump/blob/0fd56e595ec790baaf1d772e40e8b69c8ea0f8b7/knowledge/evidence/2026-12-18_v0.5-EXP901.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
