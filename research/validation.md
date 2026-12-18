@@ -1446,6 +1446,8 @@ The same three-point layout appears in 144 short-tag arc backups. Each participa
 
 The arc backup is not a substitute for its named source curve. In 103 counted receiving arcs, all 309 backup XY pairs match the receiving sketch bits and the third coordinates are zero. Nineteen of 27 comparable local source arcs disagree even after reversal. This check establishes the receiving sketch coordinate space, not the part-space placement or source geometry. [EXP-896](https://github.com/blussyya/sldprt-research-dump/blob/008390d9f4acb96149534e1c9aece7cc33a341a8/knowledge/evidence/2026-12-18_v0.5-EXP896.md)
 
+Using an independently checked receiving sketch frame, 78 of 88 arc backups match native circle geometry, versus 22 left in their stored coordinates. The 56 extra matches include 17 exact finite trims. Twenty-three matches fail all three untransformed, wrong-sign and transposed controls; other cases are less discriminating. This validates the receiving transform on those scopes, not the identity of their external sources. [EXP-897](https://github.com/blussyya/sldprt-research-dump/blob/0703caa3d7c3d4c9b9aabb7f36fa07e9034c7f6c/knowledge/evidence/2026-12-18_v0.5-EXP897.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
