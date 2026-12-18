@@ -975,6 +975,16 @@ records where it does not identify the edge.
 [EXP-780](https://github.com/blussyya/sldprt-research-dump/blob/dd1aec1636696c6994fe69f2374009fd1ff55bf9/knowledge/evidence/2026-12-18_v0.5-EXP780.md)
 describes the source checks and the scope limits.
 
+## Copied links to preloaded documents
+
+In six checked feature archives, 11,163 copied link slots resolve to a typed
+document object with the correct path and part title. The saved context names the
+owning active configuration in both managers for 9,438 links. The remaining 1,725
+resolve to the current document with a configuration name absent from both
+indexes. A further 1,560 links of the same class in these streams are unproved.
+[EXP-781](https://github.com/blussyya/sldprt-research-dump/blob/ca10c91310c70ad6e7e8877bec5e7559c70b4e26/knowledge/evidence/2026-12-18_v0.5-EXP781.md)
+reports the counts by part. The slot alone does not select native geometry.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
