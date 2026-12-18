@@ -1368,6 +1368,8 @@ A cached native body under a sketch can be a copy of a support face. In one code
 
 [EXP-857](https://github.com/blussyya/sldprt-research-dump/blob/a542f9c37ebc625059d13cdee250843d8de09450/knowledge/evidence/2026-12-18_v0.5-EXP857.md) identifies the three retained code-10000 screw sweep surfaces as ruled between four 300-control cubic rails. All four rail starts match the saved profile, and the two inner rows repeat the native root edge coefficients. The common 149-span knot grid is tied to the archived guide's 263-span grid, but rotating and translating the archived guide at equal angle still misses the stored rails by up to 3.781 µm. Exact rail generation from the guide remains unverified.
 
+[EXP-858](https://github.com/blussyya/sldprt-research-dump/blob/32ee73eca83a5cd2263a4ac3b1429a94831fc015/knowledge/evidence/2026-12-18_v0.5-EXP858.md) checks a code-16000 encoder's copied sketch. Replacing the nested configuration context with the compact context makes all six enlarged edge records match their original names in order. Both repeated boxes give exact binary64 bounds of the preceding native annulus clipped on the source chord's centre side. The next cap retains the outer 240° arc and chord, without the inner ring. The boxes lie at 11.8 mm, while the 15 mm extrusion length starts from the separate 6.3 mm reference. The nested context outside its configuration name remains unknown.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
