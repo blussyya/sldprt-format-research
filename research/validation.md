@@ -1340,6 +1340,8 @@ The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-
 
 [EXP-842](https://github.com/blussyya/sldprt-research-dump/blob/28f1eedc56b89ddc0157827e9ff72add16ff061e/knowledge/evidence/2026-12-18_v0.5-EXP842.md) joins all 118 archived wrap keys in a save-code 18000 part to the root trim edge, cap trim edge and connecting wall. The feature ID, stamp and permanent key agree in the native edge and face attributes. Every cap loop occupies a contiguous run in the archive; twelve recover native order up to rotation, and two run in reverse. Radial contraction by the saved 0.5 mm matches all trim endpoints, but 43 of the 74 spline pairs differ by more than 1 nm in the sampled nearest-point comparison. Exact curve interiors and display triangles remain open.
 
+[EXP-843](https://github.com/blussyya/sldprt-research-dump/blob/95554ec3c94e9e3bb3901535258475f7be45fdaf/knowledge/evidence/2026-12-18_v0.5-EXP843.md) checks a save-code 16000 wrap. Four archive keys identify five native walls and ten trims: key 7 names two pieces. Group by permanent name, then use shared wall incidence to pair the trims. The named sequence agrees with the native cap loop in reverse after ignoring five unnamed edges and collapsing the two adjacent occurrences of key 7. The native cap is an inward 0.4 mm offset from a swept face. The check does not recover the unnamed edges or the exact spline interiors.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
