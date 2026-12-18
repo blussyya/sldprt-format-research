@@ -1294,6 +1294,8 @@ The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-
 
 [EXP-819](https://github.com/blussyya/sldprt-research-dump/blob/4d633bb8ef25445162d504b0fb6515c9815758a3/knowledge/evidence/2026-12-18_v0.5-EXP819.md) reproduces every f32 metre position on the cone sides and planar caps of the C13 pair (save codes 4700 and 15000), given 48 measured sectors on their shared native rim. Side azimuth uses a pair rotation; the cap accumulates scalar azimuth and evaluates the wrapped zero at 2π. Re-evaluating the raw native cone at the tip gives the stored residual radius, which the raw tip vertex lacks. Each side matches all 48 oriented fan triangles, and the 15000 cap matches all 48 centre-fan triangles. The 4700 cap has no centre; its diagonals and the original sector-count rule remain open.
 
+[EXP-820](https://github.com/blussyya/sldprt-research-dump/blob/650c7ef66d20e31cf7ec2802b49f3a836c8c29aa/knowledge/evidence/2026-12-18_v0.5-EXP820.md) resolves the 68 equator position mismatches in the independent code-9000 closed sphere. With the measured 68-by-35 grid, a polar cosine recurrence matches all 2,246 distinct f32 positions and all 4,884 raw records. Choosing the step sign from the native SPHERE sense fits the three checked saves; using the archived axis relative to native cannot explain the difference. The code-9000 sphere also matches all 4,488 oriented triangles with the rising diagonals of the 4700 control, whereas the 15000 control uses falling diagonals. Counts, serialized order and the diagonal change's version boundary remain open.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
