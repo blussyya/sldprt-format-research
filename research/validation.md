@@ -1542,6 +1542,8 @@ The legacy 3D sketch in `300f9732` stores 52 world-coordinate triples in each of
 
 All nine literal 3D point-to-plane envelopes reach their point slot and plane class across five save codes. The seven independent samples confirm the scalar and handle widths. A zero first plane word occurs in both continuation forms, so it cannot pick the format alone. The plane identity, scalar's geometric meaning and two exceptional continuations remain unassigned. [EXP-944](https://github.com/blussyya/sldprt-research-dump/blob/bc65926ef039bfbd773349907110bcd060c9059b/knowledge/evidence/2026-12-18_v0.5-EXP944.md).
 
+The 3D-reference atlas patch locates 283 more extracted bytes, 124 with meanings still unknown. It leaves 12,753,852 extracted bytes outside selected records, including 6,099,980 in ResolvedFeatures; another 12,935,232 are explicitly unknown inside located records. Expanded coverage is unchanged. [EXP-945](https://github.com/blussyya/sldprt-research-dump/blob/fe26e11e1e58aaaa390bf272a9d5bff9017e78c3/knowledge/evidence/2026-12-18_v0.5-EXP945.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
