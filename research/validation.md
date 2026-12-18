@@ -1239,6 +1239,10 @@ gives the boundaries, shifted-slot controls and exceptions.
 
 Two `ResolvedFeatures` streams of one code-7000 part have eight zero bytes before a relation table. Each table has 19 one-handle, six two-handle and 11 three-handle rows. Both stop at the next checked record. Testing other starts through 80 bytes did not reproduce those boundaries. Seven of 11 axis candidates in each stream agreed with saved sketch geometry; shifted slots can also agree. The table bounds do not establish universal handle ownership or an eight-byte lead for other code-7000 tables. [Evidence and reader](https://github.com/blussyya/sldprt-research-dump/tree/6cd096577e2e924409e215897f9b3563900377a1/knowledge/evidence/scripts/EXP801).
 
+### First offset extrusion from the feature archive
+
+For one code-18000 part, local line and arc handles recover two closed profiles. Subtract either of the two identical saved chain translations, then extrude from zero to negative D1. All 72 analytic faces of the four earlier native bodies agree within 1.12e−16 m at the trim loops. Both translation and depth controls failed all 16 altered comparisons. The four configurations share one profile. This checks its earlier bodies without reading their native geometry or triangles into the predictor. It does not establish a general chain placement, extrusion direction, oriented FIN or tessellation rule. [Evidence and predictor](https://github.com/blussyya/sldprt-research-dump/tree/10e6d53439b72801eb4080467ae7fd4bba252646/knowledge/evidence/scripts/EXP802).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
