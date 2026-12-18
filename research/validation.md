@@ -931,6 +931,17 @@ configuration at 1 nm, including 112 nonzero positions. A 1 µm X shift
 matches none. The positions do not establish native vertex identity
 or the following curve layout. See [EXP-776](https://github.com/blussyya/sldprt-research-dump/blob/51614678388fe33e099a84d4d57a32f800772120/knowledge/evidence/2026-12-18_v0.5-EXP776.md).
 
+## 3D profile curve endpoints
+
+Six 3D profiles at save codes 7000 and 18000 store two endpoint slots per curve.
+Both endpoints match one native edge at 1 nm for 22 of 24 rows, including all four
+later rows. All 22 matches occur in earlier states of their own configuration;
+13 also occur in the final state. The four later rows copy the endpoint triples
+bit for bit. The same ordinary line misses in both older configurations. The
+slots do not identify a unique native edge or describe the interior of a curve.
+[EXP-777](https://github.com/blussyya/sldprt-research-dump/blob/bd4506929aac92b61f685808187062dd3140fc7f/knowledge/evidence/2026-12-18_v0.5-EXP777.md)
+gives the offsets and the 1 µm shift check.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
