@@ -813,6 +813,17 @@ repeats the transform by bits and follows it with a scale of 1.
 The intervening bytes and the geometry that defines each plane are
 unassigned. See [EXP-764](https://github.com/blussyya/sldprt-research-dump/blob/154d7a3d96efd7d7e485cdb666fb4ec274e4cf32/knowledge/evidence/2026-12-18_v0.5-EXP764.md).
 
+## Code-10000 configuration archives
+
+Eighteen earlier code-10000 configuration streams reach both their
+byte ends and the first index in their own feature archives. The
+counted views and real light objects are part of that walk. A
+separate configuration supplies the registered same-document and
+same-configuration object for three copied links. Another 714
+target indices in this set belong to the feature archive and
+remain unresolved. The 195-byte final manager still has unassigned
+fields. See [EXP-765](https://github.com/blussyya/sldprt-research-dump/blob/5d7f61ff4668773d26b87567ee298f70639ba2d5/knowledge/evidence/2026-12-18_v0.5-EXP765.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
