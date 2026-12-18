@@ -1147,6 +1147,18 @@ those controls remains open.
 [EXP-794](https://github.com/blussyya/sldprt-research-dump/blob/761d0e3bbada4dc17b972eaa6f645988aa1a313a/knowledge/evidence/2026-12-18_v0.5-EXP794.md)
 gives the native records and the failed interpolation test.
 
+## Earlier flange cap planes
+
+The code-14000 corner record has four centre and normal pairs
+under a counted planar-face class. Each plane is coplanar
+with two earlier native quads. The saved centre, sheet
+thickness, bend-axis level and 20 mm flange depth resolve the
+right quad of each pair and reproduce all 16 corners within
+1.34e−15 m. No coplanar quad matches in the later states.
+The nearby 30 mm scalar does not describe these caps.
+[EXP-795](https://github.com/blussyya/sldprt-research-dump/blob/708a8db6a0427f314b8a526486a3cf13a1915d7f/knowledge/evidence/2026-12-18_v0.5-EXP795.md)
+has the byte offsets and comparisons.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
