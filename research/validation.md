@@ -859,6 +859,15 @@ The 12-word array repeats unchanged. Native groups with 12 cylinder axes
 belong to different atoms. The array does not yet identify individual
 transforms. See [EXP-769](https://github.com/blussyya/sldprt-research-dump/blob/63166ba559b4ba2af4615ae3e7ce52e68c01364b/knowledge/evidence/2026-12-18_v0.5-EXP769.md).
 
+### Two matrix scopes on one native body
+
+The code-16000 scopes in `4803f393` carry atom pairs (127, 127) and
+(132, 127). Those atoms occur in different earlier states of one native
+body, with 11 and 16 faces and last modifiers 493 and 527. Seven planes
+keep their face IDs and analytic supports at 1 nm. Only one keeps all
+its trim loops. Both configuration maps reproduce the scope offsets
+and native checks. See [EXP-770](https://github.com/blussyya/sldprt-research-dump/blob/dd0089dab08c3525c89a792d9c13ef4356788485/knowledge/evidence/2026-12-18_v0.5-EXP770.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
