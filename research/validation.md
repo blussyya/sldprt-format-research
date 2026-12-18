@@ -1456,6 +1456,8 @@ The linked points in the arc backups are checked, but the candidate footer is no
 
 The standalone point layout gives 508 receiving point copies with identical XY bits and zero third coordinates. A short point tag gives a coordinate start 20 or 24 bytes after the saved version word; an inline class declaration adds 25 bytes. The shift control rejects all nonzero receiving points. One comparable named local source disagrees with its receiving copy, and the zero fields still lack a semantic assignment. [EXP-901](https://github.com/blussyya/sldprt-research-dump/blob/0fd56e595ec790baaf1d772e40e8b69c8ea0f8b7/knowledge/evidence/2026-12-18_v0.5-EXP901.md)
 
+Checked receiving sketch placements give a native vertex for 203 of 486 standalone point backups. Relative to using the stored points directly, there are 120 new matches and one direct-only counterexample. Every match has a state with one matching vertex; two point backups have ties in other states. These are part-space geometry checks, not external source assignments. [EXP-902](https://github.com/blussyya/sldprt-research-dump/blob/c2244a7eb245dda3241619308aea87517ffc5c0f/knowledge/evidence/2026-12-18_v0.5-EXP902.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
