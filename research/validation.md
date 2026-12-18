@@ -1458,6 +1458,8 @@ The standalone point layout gives 508 receiving point copies with identical XY b
 
 Checked receiving sketch placements give a native vertex for 203 of 486 standalone point backups. Relative to using the stored points directly, there are 120 new matches and one direct-only counterexample. Every match has a state with one matching vertex; two point backups have ties in other states. These are part-space geometry checks, not external source assignments. [EXP-902](https://github.com/blussyya/sldprt-research-dump/blob/c2244a7eb245dda3241619308aea87517ffc5c0f/knowledge/evidence/2026-12-18_v0.5-EXP902.md)
 
+Among 283 posed receiving points without a vertex witness, 25 lie inside a native finite edge trim and 21 are at a midpoint within 1 nm. Only two of these supports reject every tested placement control. The midpoint is a geometric observation, not a decoded sketch relation, and no source feature is assigned by the trim match. [EXP-903](https://github.com/blussyya/sldprt-research-dump/blob/9cc1d2d082872716fbcc70aa01ab69b7fc339e18/knowledge/evidence/2026-12-18_v0.5-EXP903.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
