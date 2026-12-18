@@ -1348,6 +1348,8 @@ The ordered name check also recovered 104 earlier sharp edges in four fillet par
 
 One code-17000 mirror part keeps its input in `Config-0-StockBodies`. The archived plane at Z = −50 mm reproduces all 270 final vertex triples bit for bit. The 453 edge references and 186 full face-name lists agree. All 209 loops reverse both order and coedge sense. Matching charts by owning face instead of default position resolves the 18 initial spline-trim mismatches: all 120 parameter controls on 40 charts agree byte for byte after the applicable coordinate change, and 680 sampled positions agree within 1 nm. All 129 intersection seed points reflect bit for bit, but interpolation between them wasn't checked. See [the paired trim comparison](https://github.com/blussyya/sldprt-research-dump/blob/c950644a0e311d9437b0c8e3ee6d0ea623044f9c/knowledge/evidence/2026-12-18_v0.5-EXP847.md). See [the mirror stock comparison](https://github.com/blussyya/sldprt-research-dump/blob/4b74ffbfbb01901412f614cdce307bf56d9b76f4/knowledge/evidence/2026-12-18_v0.5-EXP846.md).
 
+Five flange frames at save codes 12000 and 14000 identify earlier sheet edges by exact midpoint and the outward normals of the two adjacent faces. The saved radius and earlier sheet thickness reproduce the axes of all ten later cylinder faces in the checked parts. The two files bend to opposite sides of the sheet frame; the archive field that selects that direction is still unassigned. See [the earlier flange frame comparison](https://github.com/blussyya/sldprt-research-dump/blob/21c3234c0410f8a92948bdf9cdf8fc4add5ea074/knowledge/evidence/2026-12-18_v0.5-EXP848.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
