@@ -1434,6 +1434,8 @@ Two code-16000 face moves use the same positive normal translation as the code-1
 
 In one code-6000 derived-edge list, all 23 outer wrappers reuse the same local feature, document object and stamp. Forty-one more typed name prefixes use a different document object and name 13 other features. The native 732-face body independently names the local feature as its last modifier. Neither that attribute nor the archive prefixes assign individual names to edges, and the external document handles are unresolved. [EXP-890](https://github.com/blussyya/sldprt-research-dump/blob/b56410e8a7c4e06cc50694b8134dfb81008e7b45/knowledge/evidence/2026-12-18_v0.5-EXP890.md)
 
+Nine component-body capsules in code-6000, 10000 and 19000 files match their own native configuration by face, edge and vertex IDs and exact geometry, despite different body and atom IDs. The 535-face pair at the oldest and newest codes is the same geometry and should not count as two independent shapes. An identity matrix follows each capsule at one of three checked offsets. No nonidentity capsule placement was tested, and one candidate translation word carries nonzero low bits despite an exact vertex match. [EXP-891](https://github.com/blussyya/sldprt-research-dump/blob/307bf40cd427750f39fd46865b1ead44d6269980/knowledge/evidence/2026-12-18_v0.5-EXP891.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
