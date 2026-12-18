@@ -1596,6 +1596,8 @@ The original atlas now places 426,930 additional counted-text bytes in the CAM a
 
 The fitted body-box quality sets do not identify a stored quality word. In 77 save-code, factor and metadata-family comparisons, neither the fixed-offset search nor 714,641 comparisons relative to unique class declarations find a value in every relevant part's fitted set. This negative result does not rule out a different formula, encoding or stream. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/00d6cc44bffd2d603ce16903907cd0f78bcc4995/knowledge/evidence/2026-12-18_v0.5-EXP963.md)
 
+The 585 literal right- and left-trim prefixes each identify an indexed sketch. Short forms place the local trim number at body byte 14; longer forms include a counted configuration name before the same indexed fields. Comparing independently read sketch arrays, the two number columns both give a unique row in 243 cases but point to different rows in 152 of those. Do not choose a column just because the value exists in it. The saved reference seconds are earlier than the indexed sketch seconds in these cases. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/b8dc2d6bfa2e520eed3b48110640780a111187b6/knowledge/evidence/2026-12-18_v0.5-EXP964.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
