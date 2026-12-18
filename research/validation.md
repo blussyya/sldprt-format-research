@@ -1404,6 +1404,8 @@ The full-loop comparison also matches all five cached plane faces with ellipses 
 
 Two named configuration thicknesses, 1.2192 mm and 0.889 mm, reproduce the native parallel-plane distances within 8.674 × 10⁻¹⁹ m. Seven coaxial bend pairs in the first part also agree by radius difference. The second scalar copy in each template matches the named value by bits; one earlier copy differs by eight representable f64 steps. These checks do not identify which of the two separate 0.5 values controls the bend correction. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/ca7c4e874b890cc4d652435e2571b95902d0e7e7/knowledge/evidence/2026-12-18_v0.5-EXP875.md).
 
+The six handles of every checked straight-slot record select the centreline, midpoint, two sides and two cap arcs in that order. This holds in 30 original and 48 held-out records across six save codes, with geometric residuals below 2.776 × 10⁻¹⁶ m; moving the last arc slot fails all 122 valid controls. The atlas locates 4,488 more extracted bytes, including 2,370 still-unknown bytes inside the slot records. These checks do not yet choose an arc traversal or a native cut state. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/852b4e8d40ad9690ae8b1df43b76a584119bfc0d/knowledge/evidence/2026-12-18_v0.5-EXP876.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
