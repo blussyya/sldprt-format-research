@@ -1700,6 +1700,8 @@ Native shell order has one checked trim-level exception. In one code-11000 part,
 
 The existing through-hole exports also rule out one guessed cap triangulation rule. Of 31 exported caps in the controlled code-4700 and code-15000 parts, 21 cannot satisfy local Delaunay constraints under any constant positive planar metric, even when each cap gets its own metric. [EXP-1058](https://github.com/blussyya/sldprt-research-dump/blob/d68995f8988606e5e5c4805d7c424dd5e556bedf/knowledge/evidence/2026-12-18_v0.5-EXP1058.md) uses the exported vertices as a diagnostic; it does not choose the connectivity or order from native data.
 
+The 310-byte dimension display tail has a second little-endian f64 direction at +194, measured from the end of the four counted strings. In the independently tagged Net set, projecting the difference of two repeated attachment points onto this axis gives both saved lengths at +274 and +298 in all 3,346 eligible cases at 1 nm. The two directions need not have the same sign or be perpendicular: 15 Net examples are opposite and two are oblique. [EXP-1060](https://github.com/blussyya/sldprt-research-dump/blob/723a6fe9929b3461c24b513fec0619bc487ab59c/knowledge/evidence/2026-12-18_v0.5-EXP1060.md) gives the test conditions. The 282-byte form has no checked second direction at that offset. The direction is not a world-space placement, and the original controls in EXP-1010 include exceptions to treating +298 as a universal length.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
