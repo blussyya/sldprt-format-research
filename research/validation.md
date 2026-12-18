@@ -1376,6 +1376,8 @@ A cached native body under a sketch can be a copy of a support face. In one code
 
 [EXP-861](https://github.com/blussyya/sldprt-research-dump/blob/ba40c1b08052cc8da0b5de0f28967c466ecdf6c3/knowledge/evidence/2026-12-18_v0.5-EXP861.md) resolves fifteen code-16000 fillets from the archived wall names and endpoint-incident face key. The repeated wall pair alone leaves two candidates per edge. The correct end key selects the stated cylinder trim; its alternative is displaced 110 mm along the same infinite axis. Using the named predecessors and the saved radius reproduces the fifteen native axes within 4.287 × 10⁻¹⁷ m and all sixty trim corners within 7.758 × 10⁻¹⁸ m. The adjacent body record's varying word is not a direct predecessor edge ID. Tessellation remains untested.
 
+[EXP-862](https://github.com/blussyya/sldprt-research-dump/blob/f0cfc20e0f4e897d13b1bad52a5b897cb4e29d21/knowledge/evidence/2026-12-18_v0.5-EXP862.md) checks the compact 148-byte body-reference records across save codes 13000 to 16000. Their repeated words agree with the native body atom and archived feature in 50 of 50 original and 51 of 54 independent groups. One unmatched independent group has no resolved feature index; two have no matching native owner and atom. Only one of 149 tested changing words equals a raw edge ID in the corresponding predecessor, which does not identify it as the selected edge.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
