@@ -1235,6 +1235,10 @@ assign every sketch handle to a native owner.
 [EXP-800](https://github.com/blussyya/sldprt-research-dump/blob/f5bedceb3f99f84e86c13ce79904efdf971676a7/knowledge/evidence/2026-12-18_v0.5-EXP800.md)
 gives the boundaries, shifted-slot controls and exceptions.
 
+### Legacy relation-table lead
+
+Two `ResolvedFeatures` streams of one code-7000 part have eight zero bytes before a relation table. Each table has 19 one-handle, six two-handle and 11 three-handle rows. Both stop at the next checked record. Testing other starts through 80 bytes did not reproduce those boundaries. Seven of 11 axis candidates in each stream agreed with saved sketch geometry; shifted slots can also agree. The table bounds do not establish universal handle ownership or an eight-byte lead for other code-7000 tables. [Evidence and reader](https://github.com/blussyya/sldprt-research-dump/tree/6cd096577e2e924409e215897f9b3563900377a1/knowledge/evidence/scripts/EXP801).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
