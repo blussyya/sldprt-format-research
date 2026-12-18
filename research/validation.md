@@ -1510,6 +1510,8 @@ The two varying straight-edge bands use `r(t) = r0 + (r1 − r0)(3t² − 2t³)`
 
 Four earlier circular edges connect the five verified straight-edge bands. [EXP-928](https://github.com/blussyya/sldprt-research-dump/blob/9eedb8bce90c6b13d9b1f866c4921e8d2a2f98e3/knowledge/evidence/2026-12-18_v0.5-EXP928.md) reconstructs their torus axes, centers, radii and all sixteen finite trim bounds from the old circles and archived sections. Every minor radius matches by bits. The observed patches are bounded by quarter turns in both angular directions; this is not a tessellation rule.
 
+The five spline bands' 20 finite trim bounds agree with the reconstructed section law on 174 points. [EXP-929](https://github.com/blussyya/sldprt-research-dump/blob/0549f34de3bbc1d00a29a309499b20e43de1d473/knowledge/evidence/2026-12-18_v0.5-EXP929.md) also finds two exact quarter-circle intersection charts whose stored parameter span differs from true arc length by 15.357 µm. These parameters cannot be substituted for arc length when placing interior mesh points. Neighboring old-face trimming and the original triangle order remain unverified.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
