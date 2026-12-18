@@ -803,6 +803,16 @@ The value alone does not determine the direction or other end
 conditions. [EXP-763](https://github.com/blussyya/sldprt-research-dump/blob/b1f69cd67b7642e6ded91bf0176dea7e7167112d/knowledge/evidence/2026-12-18_v0.5-EXP763.md)
 adds the 27 checked scalars to the byte atlas.
 
+## Fixed reference-plane frames
+
+Across 595 literal `moFixedRefPlnData_c` records and 15 save codes,
+the normal matches column three of the right-handed rotation and
+the translation equals the negative transpose applied to the origin.
+A clear flag uses the identity. In 501 records a later placement
+repeats the transform by bits and follows it with a scale of 1.
+The intervening bytes and the geometry that defines each plane are
+unassigned. See [EXP-764](https://github.com/blussyya/sldprt-research-dump/blob/154d7a3d96efd7d7e485cdb666fb4ec274e4cf32/knowledge/evidence/2026-12-18_v0.5-EXP764.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
