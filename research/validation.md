@@ -688,6 +688,8 @@ The 15-face save-17000 sibling names its owner and both FIN neighbors in every r
 
 Eight imported tables repeat their indexed feature name after the final face GUID. Six reach the next feature node and two reach the stream end. A fixed 62-byte footer in one original file reaches the next indexed node after all 15 tables. Those fixed words remain unassigned. The atlas adds 1,906 original bytes and leaves 13,139,375 extracted bytes outside mapped ranges. [EXP-747](https://github.com/blussyya/sldprt-research-dump/blob/1339ddef442ca574cc219732d41effe481083af5/knowledge/evidence/2026-12-18_v0.5-EXP747.md).
 
+The native primary Partition supplies a unique same-configuration owner for 426 original GUID strings, 1,433 earlier held-out strings and 2,842 Net strings. Every match uses the exact `SW_INTERNAL_BODY_NAME` attribute without using the display mesh. No original matched offset overlaps the LocalBodies joins in EXP-744. The atlas assigns roles to 32,376 already bounded original bytes. Missing GUIDs may refer to earlier states or other record families. [EXP-748](https://github.com/blussyya/sldprt-research-dump/blob/973106578729657aee880926b8d2db5bff874a5f/knowledge/evidence/2026-12-18_v0.5-EXP748.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
