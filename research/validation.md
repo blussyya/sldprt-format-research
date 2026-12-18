@@ -1438,6 +1438,8 @@ Nine component-body capsules in code-6000, 10000 and 19000 files match their own
 
 Two older Move/Copy records each preserve five indexed datum rotations. In the nonzero case the five archived origins follow the negative of the same 46.645 mm Move/Copy translation, rather than the unadjusted LWDATA origins. The fourth datum matches native support planes in both parts, but neither Move/Copy feature owns a body in the available history. In an independent face-plane record the correct sign matches face 83, while the wrong sign matches a different parallel face. [EXP-892](https://github.com/blussyya/sldprt-research-dump/blob/07c3723da768a2c5a876bd1526e4ae1d4ca46c99/knowledge/evidence/2026-12-18_v0.5-EXP892.md)
 
+One code-10000 Move/Copy record selects a native imported LocalBodies atom and produces a new atom in a directly owned historical state. Its identity rotation and zero translation preserve all eight faces, 18 edges and 12 vertices by ID and exact geometry. The final configuration is a poor control because later features changed all 12 positions. The transform starts at a different offset than the newer checked records, and the mate's own edge selectors remain unresolved. [EXP-893](https://github.com/blussyya/sldprt-research-dump/blob/25d73d56dba90866c33d760a9cb35ef0971b4fca/knowledge/evidence/2026-12-18_v0.5-EXP893.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
