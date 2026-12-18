@@ -1506,6 +1506,8 @@ Archived body atom 105 and three typed face names select all ten earlier variabl
 
 The counted code-8000 variable-fillet edge list has five rows. [EXP-926](https://github.com/blussyya/sldprt-research-dump/blob/d1b3ec463f4afb57526863b9044977aa837f59a0/knowledge/evidence/2026-12-18_v0.5-EXP926.md) independently selects all five earlier native lines, with the first two face names giving their sides and the next two setting the endpoint order. Swapping the endpoint names reverses all five. The reader reaches the following ten-vertex list without a byte search; the 74-byte edge trailers are still unassigned.
 
+The two varying straight-edge bands use `r(t) = r0 + (r1 − r0)(3t² − 2t³)`; the other three keep a constant radius. [EXP-927](https://github.com/blussyya/sldprt-research-dump/blob/fa587ef7f33e7462ea0ea8363fd91d83894d81a6/knowledge/evidence/2026-12-18_v0.5-EXP927.md) recovers the five ordered rational spline control grids and 525 interior points. The source names set both chart directions. The 20% extension of two constant-radius support surfaces was observed in the native domains and is not yet an archive rule.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
