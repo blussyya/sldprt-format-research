@@ -1512,6 +1512,8 @@ Four earlier circular edges connect the five verified straight-edge bands. [EXP-
 
 The five spline bands' 20 finite trim bounds agree with the reconstructed section law on 174 points. [EXP-929](https://github.com/blussyya/sldprt-research-dump/blob/0549f34de3bbc1d00a29a309499b20e43de1d473/knowledge/evidence/2026-12-18_v0.5-EXP929.md) also finds two exact quarter-circle intersection charts whose stored parameter span differs from true arc length by 15.357 µm. These parameters cannot be substituted for arc length when placing interior mesh points. Neighboring old-face trimming and the original triangle order remain unverified.
 
+The counted variable-fillet lists and duplicated triples transfer across six sampled save codes. [EXP-930](https://github.com/blussyya/sldprt-research-dump/blob/2f35a10b38a63af138c8a11985f4eaafb5ace0cf/knowledge/evidence/2026-12-18_v0.5-EXP930.md) checks 240 independent later files: not one of their 1,938 nonzero sections reproduces the finite endpoint pair with the right-angle rule from the code-8000 part. The newer original also fails both of its nonzero sections. A repeated triple and even a matching corner distance do not establish that geometry.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
