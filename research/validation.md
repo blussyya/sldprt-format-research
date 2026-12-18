@@ -1251,6 +1251,10 @@ The two saved region lists of one independent code-13000 part produce closed 32-
 
 One code-9000 part has 150 paired contour boxes across 25 configurations. Both copies in each pair agree by bits, and all 3,600 saved names refer to the indexed sketch. Of 100 placements that agree with same-configuration LWDATA, ten boxes lie 3.5–18.5 mm off that plane. Their bytes match boxes of the same sketches in configurations where the boxes do lie on the plane. The copied boxes cannot substitute for current geometry. None matches the tested whole sketch triangles or saved native planar loops. [Evidence and reader](https://github.com/blussyya/sldprt-research-dump/tree/5a585680374263c841fa7ef8727cd1509f364ba7/knowledge/evidence/scripts/EXP804).
 
+### A 44-edge fillet and its native predecessors
+
+One code-19000 fillet stores 44 selection components. Their local references run in reverse allocation order. All 43 reference gaps agree with the earlier named-edge objects and their naming frames. On native body atom 115, all 44 new cylinders match distinct sharp edges from the preceding state through their tangent planes and axial spans. The displayed radius also identifies one cylinder and its predecessor by the saved circle centre. The final body has 70 cylinders of the same radius under a different modifier. The archive reference numbers are not native edge IDs. [Evidence and readers](https://github.com/blussyya/sldprt-research-dump/tree/af3e6e1f24f4ab2c3fc0eb2f697d55515d488449/knowledge/evidence/scripts/EXP805).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
