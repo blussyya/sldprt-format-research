@@ -1490,6 +1490,8 @@ Among 283 posed receiving points without a vertex witness, 25 lie inside a nativ
 
 [Twenty code-7000 boxes carry explicit placement pairs 167 bytes apart](https://github.com/blussyya/sldprt-research-dump/blob/33600246b2a535fd7be159047a1181a025bba8e9/knowledge/evidence/2026-12-18_v0.5-EXP918.md), including twelve boxes with no stored points or lines. The later 173-byte stride fails each of them. For the populated records, the stored orientation and translation identify an exact native plane in four of eight cases. The boxes belong to two configurations of one part.
 
+The twenty checked code-7000 sheet-body templates store their f64 values after six zero bytes, measured from the preceding `ff ff ff ff` sentinel. The older short read expects two. Separate dimension labels confirm 56 values. Four native sheet gaps agree with the stored 1 mm thickness, but the folded-to-flat X extent still differs by 108.219 mm in the tested bend walk. [EXP-919](https://github.com/blussyya/sldprt-research-dump/blob/134cf54fd5e75c85491460dcd46f38f53c039961/knowledge/evidence/2026-12-18_v0.5-EXP919.md) records the fields and failed bounds.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
