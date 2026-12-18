@@ -1520,6 +1520,8 @@ The later code-16000 variable fillet retains both zero-radius vertices. [EXP-932
 
 The first edge-dimension body word at byte 11 matches the native owning atom on all 976 tested rows across six save codes. [EXP-933](https://github.com/blussyya/sldprt-research-dump/blob/7d7adcef9569b3d8f001a7bdc7c99474beeffe55/knowledge/evidence/2026-12-18_v0.5-EXP933.md) rejects the second word as a general owner: it differs in 33 scopes, and no differing nonzero value identifies the same body node on its earlier native chain. The later checked vertex-body slots are zero; use the parent edge scope rather than interpreting those zeros as object IDs.
 
+The two later zero-radius sections each collapse a complete spline control column to an unchanged native vertex. [EXP-934](https://github.com/blussyya/sldprt-research-dump/blob/6a01125113253faebd27fdbc6924287edae29747/knowledge/evidence/2026-12-18_v0.5-EXP934.md) verifies one three-coedge boundary at each tip. The two positive triples are 2 mm from their old plane and cylinder supports but are not on either new 2 mm cylinder's axis. Do not infer the resulting surface from radius agreement alone.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
