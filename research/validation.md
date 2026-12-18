@@ -1406,6 +1406,8 @@ Two named configuration thicknesses, 1.2192 mm and 0.889 mm, reproduce the nativ
 
 The six handles of every checked straight-slot record select the centreline, midpoint, two sides and two cap arcs in that order. This holds in 30 original and 48 held-out records across six save codes, with geometric residuals below 2.776 × 10⁻¹⁶ m; moving the last arc slot fails all 122 valid controls. The atlas locates 4,488 more extracted bytes, including 2,370 still-unknown bytes inside the slot records. These checks do not yet choose an arc traversal or a native cut state. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/852b4e8d40ad9690ae8b1df43b76a584119bfc0d/knowledge/evidence/2026-12-18_v0.5-EXP876.md).
 
+The 14 saved profiles in code-12000 sketch 101 reproduce both native cap contours for each slot in the later Cut-Extrude4. All 28 loops, including the arc midpoints, match within 2.433 × 10⁻¹⁶ m. The prior body provides the two levels, 0 and 2.5 mm, and has none of those contours. Two alternative rotations, the opposite half-turn and a 1 µm cap displacement fail. This verifies the trimmed boundary, not its display triangles or the later cut's archived sketch pointer. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/f3806c42cec7c8f62577605be5b62e3899f4b66c/knowledge/evidence/2026-12-18_v0.5-EXP877.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
