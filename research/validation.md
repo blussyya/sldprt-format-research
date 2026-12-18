@@ -963,6 +963,18 @@ parameter to the vector do not copy it at byte 298.
 [EXP-779](https://github.com/blussyya/sldprt-research-dump/blob/fa507d6315c89129bb5e3f91e6060eb6b67ff682/knowledge/evidence/2026-12-18_v0.5-EXP779.md)
 lists the offsets by form. The reference geometry is still open.
 
+## Source of four 3D curves
+
+In four configurations of the checked code-18000 part, the saved curve endpoints
+match native edge 110 on body atom 101 from an earlier state. Both the copied
+feature names and that body's last modifier identify extrusion 57. Three curve
+records reuse a preloaded document and the fourth writes an inline one. Both
+documents name the part; neither saved configuration name matches either current
+configuration index. A repeated value of 110 also appears in 16 older curve
+records where it does not identify the edge.
+[EXP-780](https://github.com/blussyya/sldprt-research-dump/blob/dd1aec1636696c6994fe69f2374009fd1ff55bf9/knowledge/evidence/2026-12-18_v0.5-EXP780.md)
+describes the source checks and the scope limits.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
