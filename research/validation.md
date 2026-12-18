@@ -676,6 +676,8 @@ The original configuration table folder reaches the next exact indexed sketch in
 
 Six original imported base-body records repeat their exact indexed feature name in a counted CString after the typed P-mark. Three continue to the next indexed feature; three reach the extracted stream end after zero padding. The atlas adds 252 original bytes and leaves 13,310,797 extracted outside mapped ranges. [EXP-741](https://github.com/blussyya/sldprt-research-dump/blob/2fe745c75f2803b4a0b70d1d99e20fa45e7f711d/knowledge/evidence/2026-12-18_v0.5-EXP741.md).
 
+All 993 records in two original imported-face tables point to a unique native face through the `SW_INTERNAL_BODY_NAME` attribute on the same configuration's LocalBodies. One table covers all 946 faces of its solid, and the other covers 47 of 675. The record's raw topology word is zero. The atlas accounts for 133,628 additional original extracted bytes, 131,636 of which remain semantically unknown, and identifies the owners of 75,544 already bounded GUID bytes. [EXP-742](https://github.com/blussyya/sldprt-research-dump/blob/5b1a3afba370c38a432a9c36cbedf33b15bc7c6b/knowledge/evidence/2026-12-18_v0.5-EXP742.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
