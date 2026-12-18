@@ -1620,6 +1620,8 @@ The fitted cylindrical density does not identify a stored quality setting. A [no
 
 The [configured contour read](https://github.com/blussyya/sldprt-research-dump/blob/436d1b28fb49576e61799d8db7670352d73a5949/knowledge/evidence/2026-12-18_v0.5-EXP978.md) locates 462 four-name groups beyond the original literal-prefix tests. The checked edge header leads to one shared configuration string, sketch ID and reference second per group. A 12- or 16-byte gap follows the string. Some held-out gap bytes are nonzero. The local number still needs the appropriate segment namespace and is not a universal P-number key.
 
+Four code-18000 configurations of `c613782b` store 38 counted sketch regions followed by the [eight selected groups](https://github.com/blussyya/sldprt-research-dump/blob/ef4d21b445163eaf40ed287921820de1a354650f/knowledge/evidence/2026-12-18_v0.5-EXP983.md): seven single circles named by their P numbers and a slot ordered by the 1-based permutation 4, 3, 1, 2. Selection order changes between saves. The [native comparison](https://github.com/blussyya/sldprt-research-dump/blob/10ee456e9bca932df138f62556aed1f75d0489dc/knowledge/evidence/2026-12-18_v0.5-EXP981.md) recovers the same eight loops on 18 caps; adjacent face names select one of four geometrically symmetric placements. The [counted region read](https://github.com/blussyya/sldprt-research-dump/blob/8e991e5e82244b1c9db6d39130d312ac3fac3a71/knowledge/evidence/2026-12-18_v0.5-EXP980.md) still leaves the higher line slots outside its checked source table.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
