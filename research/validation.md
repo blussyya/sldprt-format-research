@@ -1326,6 +1326,8 @@ The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-
 
 [EXP-835](https://github.com/blussyya/sldprt-research-dump/blob/5b928b4b224d42291aad2d0e86ec7d1c69881364/knowledge/evidence/2026-12-18_v0.5-EXP835.md) uses native endpoint limits and oriented surface normals to recover the analytic branch and directed sweep of 22 distinct cylinder intersection edges. All 864 chart samples and four trim vertices agree within 4.984 × 10⁻¹⁶ m; all 820 sampled steps follow the predicted direction. The tested axes are perpendicular and intersect, and uniform sampling does not reproduce the saved angles.
 
+[EXP-836](https://github.com/blussyya/sldprt-research-dump/blob/3f2db125fb35c0a49e074fdb134f75c76232dbeb/knowledge/evidence/2026-12-18_v0.5-EXP836.md) reads two save-code 8000 split-line lists with 24 and 159 rows. Their keys name one and five source profile segments respectively. Sixteen native edges separate faces on the same surface object and project onto the named finite paths within 5.003 × 10⁻¹⁵ m. Neither the predecessor states nor shifted profiles give matches. The two per-row flag arrays and individual row-to-edge assignments remain unknown.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
