@@ -1488,6 +1488,8 @@ Among 283 posed receiving points without a vertex witness, 25 lie inside a nativ
 
 [The remaining late boxes need coplanar patches and finite arc extrema](https://github.com/blussyya/sldprt-research-dump/blob/071ba3bbdcc33619c139a88445db16f60c4fad67/knowledge/evidence/2026-12-18_v0.5-EXP917.md). One box agrees exactly with both five-face native skins. Three others miss by 15.826 mm if only vertices are used; extrema inside the supported circles reduce that gap to 24–37 nm. That is not a 1 nm match, and the surface-parametric trims remain outside the check.
 
+[Twenty code-7000 boxes carry explicit placement pairs 167 bytes apart](https://github.com/blussyya/sldprt-research-dump/blob/33600246b2a535fd7be159047a1181a025bba8e9/knowledge/evidence/2026-12-18_v0.5-EXP918.md), including twelve boxes with no stored points or lines. The later 173-byte stride fails each of them. For the populated records, the stored orientation and translation identify an exact native plane in four of eight cases. The boxes belong to two configurations of one part.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
