@@ -1267,6 +1267,10 @@ A held-out code-6000 compound file also uses 38-byte fill-pattern placement rows
 
 The code-6000 plate’s four-edge sketch, reference-plane pose and blind extrusion predict its six outer faces, including both cap levels. The separately checked hexagon placements supply 1,698 hole sides and 566 inner cap loops. These checks account for all 1,704 final native faces and all 568 cap loops, with maximum vertex error of 3.11 × 10⁻¹⁷ m. This is whole-part analytic geometry for one held-out part, without using the display mesh to construct it. The loop comparison allows reversal and rotation; it does not establish SolidWorks’ exact FIN or triangle order. [Evidence and readers](https://github.com/blussyya/sldprt-research-dump/tree/a5c359a1a1ad781c2f59ce350d9a30a71cc5d9f1/knowledge/evidence/scripts/EXP808).
 
+### Endpoint helpers in a spline relation
+
+Two code-11000 sketches have type-6 relation helpers that store 1 or 0 for one side and a null object for the other. The saved value selects the last or first spline point, respectively. Both chosen points coincide exactly with the referenced line endpoint; the alternative endpoints miss by more than 23 mm. The adjacent control chords are parallel to those lines. This checks two endpoints and the counted relation layout, not arbitrary spline parameters or derivatives. [Evidence and reader](https://github.com/blussyya/sldprt-research-dump/tree/a73e4413868a14e4d0eeba03fd0c80e20b5a00c3/knowledge/evidence/scripts/EXP809).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
