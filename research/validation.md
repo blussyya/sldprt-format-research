@@ -1582,6 +1582,8 @@ The checked pattern prefixes and copy indices place 5,387 additional bytes in th
 
 
 
+For the checked code-16000 linear pattern, two archived face names also supply the direction. In the earlier native state their planes meet at a single straight edge. The ordered normal cross gives −Z, opposite the edge's stored +Z. That direction and the saved pitch place all 120 earlier named faces and their 660 directed coedges within the measured bounds. Omitting the second name's final word admits a different plane; that candidate and the reversed cross fail. This does not establish a general direction selector. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/cbf1922cf345b2111b3f8456f4d661719c0e34d3/knowledge/evidence/2026-12-18_v0.5-EXP957.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
