@@ -1602,6 +1602,8 @@ Literal right/left trim references give an indexed sketch and a local number. Ch
 
 One code-10000 annotation has 47 top-level text objects and two 16-object custom-property lists. The property prefixes select an exact caption substring; the nested glyphs reproduce a brace-form copy of the expression. The saved bare key does not prove the note stores an evaluated value. The [checked annotation reader](https://github.com/blussyya/sldprt-research-dump/blob/54730ea81b876019876d439aa9c96308949510d5/knowledge/evidence/2026-12-18_v0.5-EXP967.md) locates these bytes without reading them as native geometry.
 
+A `moFilletSurfIdRep_c` prefix at +2 matches a stamped type-72 native owner, and its u32 at +14 gives a native face key in 118 of 130 checked literals. Ten replayed states still have several faces with the same key. A `moMirPatternSurfIdRep_c` prefix additionally holds a stamped seed at +18 in 14 of 19 records; its following number has no common checked key rule. The [literal and repeated-name tests](https://github.com/blussyya/sldprt-research-dump/blob/847c183652e55ac85ceaf58aec0572bdf3429c10/knowledge/evidence/2026-12-18_v0.5-EXP968.md) preserve the unmatched rows.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
