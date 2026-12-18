@@ -1088,6 +1088,17 @@ Do not use a template radius in place of a later bend parameter.
 [EXP-790](https://github.com/blussyya/sldprt-research-dump/blob/c7860590eb3d331fcd76759bb889adcbaad59428/knowledge/evidence/2026-12-18_v0.5-EXP790.md)
 gives the offsets and native comparison.
 
+## Frames distinguish equal-radius bends
+
+Each of the four code-14000 edge-bend frames selects a different native
+cylinder axis. In three states, the signed normal offset agrees with
+`angle × (inner radius + 0.5 × thickness) − outer radius` in all twelve
+assignments. This check uses the measured native thickness; changing the
+frame, angle or coefficient fails all controls. The repeated display points
+do not distinguish the bends.
+[EXP-791](https://github.com/blussyya/sldprt-research-dump/blob/5b8703dde30b19ed9893420a6d99eb27c9b53703/knowledge/evidence/2026-12-18_v0.5-EXP791.md)
+gives the frame offsets and the native comparisons.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
