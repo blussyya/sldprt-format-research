@@ -1540,6 +1540,8 @@ For three closed spheres, growing strips backwards through the seed list and sto
 
 The legacy 3D sketch in `300f9732` stores 52 world-coordinate triples in each of two configurations; all 52 copy exactly. Twenty nonzero rows match same-configuration native history and none of their point words is a native vertex ID. Two measured distances use positional slots rather than those words; one alternative slot shares the same coordinates. The other 19 nonzero rows and the following relations remain unassigned. [EXP-943](https://github.com/blussyya/sldprt-research-dump/blob/82a176e3f15b3e92199caabe618a5eb31a0fe4f8/knowledge/evidence/2026-12-18_v0.5-EXP943.md).
 
+All nine literal 3D point-to-plane envelopes reach their point slot and plane class across five save codes. The seven independent samples confirm the scalar and handle widths. A zero first plane word occurs in both continuation forms, so it cannot pick the format alone. The plane identity, scalar's geometric meaning and two exceptional continuations remain unassigned. [EXP-944](https://github.com/blussyya/sldprt-research-dump/blob/bc65926ef039bfbd773349907110bcd060c9059b/knowledge/evidence/2026-12-18_v0.5-EXP944.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
