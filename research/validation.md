@@ -1714,6 +1714,8 @@ A [wider spline check](https://github.com/blussyya/sldprt-research-dump/blob/mai
 
 For [wide Extrusion display attachments](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1072.md), the archived rotation and a three-word vector place the attachment points on independently selected native cap planes in 243 archive records. Two records of one code-10000 part fail all tested frame forms despite having qualifying caps. The experiment does not assign the frame of the shorter prefix or the location of a point within a finite cap trim.
 
+A [paired legacy spline check](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1074.md) places all four non-dyadic samples at a supplied fraction of 0.56 on four edges. The later save omits all four. Each of the eight remaining bit discrepancies is a near-zero midpoint component; seven source midpoint evaluations miss the saved bits. The tested files do not establish when to select 0.56 or how the writer rounds those midpoints.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
