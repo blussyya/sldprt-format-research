@@ -1354,6 +1354,8 @@ Three archived copies of each flange selection in the code-14000 part independen
 
 One code-12000 patterned sketch reaches 22 dimensions and 44 relations before a trailer the earlier reader rejected. Four zero-selector rows reproduce its reflected point pairs; 16 other symmetry rows do not match a direct reflection. The alternate trailer occurs in one original and no independently screened ResolvedFeatures streams. See [the patterned sketch checks](https://github.com/blussyya/sldprt-research-dump/blob/4e629b7a98a603e2a9750cb5562089d02c69bf0a/knowledge/evidence/2026-12-18_v0.5-EXP850.md).
 
+Three helix records at save codes 10000 and 15000 store height, pitch and turns together: height divided by pitch gives the saved turn count by exact bits. Native curves verify two of those records. A nearby 5 mm value in the coupling is not the 3.175 mm source circle radius. See [the cross-version helix checks](https://github.com/blussyya/sldprt-research-dump/blob/3f23435e757717dca4826d09090c882d939a0a55/knowledge/evidence/2026-12-18_v0.5-EXP851.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
