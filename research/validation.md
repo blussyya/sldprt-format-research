@@ -921,6 +921,16 @@ word resolves in 209 scopes. In 25 scopes the body carrying the first
 atom has different face counts in different states. Read the atom as
 body context, not as a snapshot selector. See [EXP-775](https://github.com/blussyya/sldprt-research-dump/blob/cbabf341f5f5c77563080cee544dfd08f65765ae/knowledge/evidence/2026-12-18_v0.5-EXP775.md).
 
+### Versioned 3D sketch point arrays
+
+A checked counted-point layout reads 423 positions in 30 indexed
+3D profiles over ten save codes. The later accepted form has eight
+zero bytes before the coordinate marker; the earlier form does not.
+Of the positions, 199 match a native or ghost vertex in the same
+configuration at 1 nm, including 112 nonzero positions. A 1 µm X shift
+matches none. The positions do not establish native vertex identity
+or the following curve layout. See [EXP-776](https://github.com/blussyya/sldprt-research-dump/blob/51614678388fe33e099a84d4d57a32f800772120/knowledge/evidence/2026-12-18_v0.5-EXP776.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
