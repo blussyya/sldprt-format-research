@@ -1207,6 +1207,18 @@ byte counts do not change.
 [EXP-798](https://github.com/blussyya/sldprt-research-dump/blob/6a42175ab07a262ce4b7738e697366bd8efcc3b4/knowledge/evidence/2026-12-18_v0.5-EXP798.md)
 gives the counts, ambiguous cases and controls.
 
+## Legacy cut-list property cache
+
+Both code-7000 configurations store an identical 16-property
+table. Each row reads as a property name, display type,
+expression, flags and evaluated text. A flag after the
+evaluated text distinguishes the empty values. Parsing the
+cached length, thickness and radius reproduces the already
+checked flange and template values by f64 bits. This test
+does not recompute area, cutting length or mass.
+[EXP-799](https://github.com/blussyya/sldprt-research-dump/blob/78cde8e7f5da3aa7c3b67150dd39584ea2fcdb63/knowledge/evidence/2026-12-18_v0.5-EXP799.md)
+gives the boundaries and independent comparisons.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
