@@ -1159,6 +1159,23 @@ The nearby 30 mm scalar does not describe these caps.
 [EXP-795](https://github.com/blussyya/sldprt-research-dump/blob/708a8db6a0427f314b8a526486a3cf13a1915d7f/knowledge/evidence/2026-12-18_v0.5-EXP795.md)
 has the byte offsets and comparisons.
 
+## Offset-sketch relation handle companions
+
+Four code-18000 configurations preserve a 63-row sketch
+relation table after a 2 mm offset dimension. A handle's
+u32 companion is not always the all-ones sentinel. There
+are 36 exceptions; treating them as errors stops the walk.
+
+All 32 saved offset pairs agree with the sketch's independent
+line and arc coordinates at 1 nm. Another 32 tangent pairs
+and 16 extended-line intersections agree. These checks
+cover one sketch repeated in four configurations. The
+non-sentinel companions and most relation payload bytes
+still have no semantic assignment.
+[EXP-796](https://github.com/blussyya/sldprt-research-dump/blob/76b5227976da62f91dbf9351f8c830e3859347f4/knowledge/evidence/2026-12-18_v0.5-EXP796.md)
+lists the record offsets and explains which parts remain
+unknown.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
