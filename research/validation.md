@@ -1332,6 +1332,8 @@ The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-
 
 [EXP-838](https://github.com/blussyya/sldprt-research-dump/blob/031e6af9016ac7111ffe8b832bca6f83ff8b84bf/knowledge/evidence/2026-12-18_v0.5-EXP838.md) reads two parallel sketch patterns in save code 19000. The stored pitches and ordinals recover 23 arc translations at 1 nm; those targets and their three seeds match 26 native cylinders and 52 cap edges absent from the prior saved state. All 23 translated rows have reciprocal links. Neither link returns in the other eleven rows: six readable targets do not match the geometry, and five slots are outside the saved arc array. Do not use those rows to create additional cuts.
 
+[EXP-839](https://github.com/blussyya/sldprt-research-dump/blob/8f1b2e9973f5a4e15121b256fb3f11232590ec55/knowledge/evidence/2026-12-18_v0.5-EXP839.md) ties four save-code 12000 and 16000 fillets to their native body atoms. Their stored radii and retained tangent supports identify 104 distinct earlier sharp edges: 96 ordinary cylinder cases and eight split into four pairs around removed bridge planes. Eight spherical corners also match the common endpoint of three earlier sharp edges. The four archives store 72 edge components, so these checks do not assign each component to one resulting face. The two tori and 32 blend surfaces have checked incidence but no construction rule from this test.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
