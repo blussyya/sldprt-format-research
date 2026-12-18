@@ -769,6 +769,18 @@ uses the identity. The final 66 bytes per object and the native source
 geometry that defines the plane remain unassigned.
 See [EXP-760](https://github.com/blussyya/sldprt-research-dump/blob/92bdd1495938b999e8f50a16c82293ea07f3f458/knowledge/evidence/2026-12-18_v0.5-EXP760.md).
 
+## Earlier native faces of original legacy profiles
+
+All 27 code-9000 profiles from two parts match one earlier native face
+each. The four stored segments match both endpoints at 1 nm in their
+own configurations. None matches a final face or a plane shifted by
+1 µm. The 54 word-0 stored distances match the local point slots at
+the same bar, while none of the paired word-1 values does. The
+20-byte profile footer reaches the separately indexed extrusion in
+all 27 cases. The evidence does not supply a general native history
+selector or a decoder for the following extrusion.
+See [EXP-761](https://github.com/blussyya/sldprt-research-dump/blob/8d8b0cf6e67b94b86028d8f577e20ab9358d410b/knowledge/evidence/2026-12-18_v0.5-EXP761.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
