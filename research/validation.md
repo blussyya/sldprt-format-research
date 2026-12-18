@@ -1420,6 +1420,8 @@ A signed word 16 bytes from the start of the cap arc's endpoint block chooses th
 
 [EXP-883](https://github.com/blussyya/sldprt-research-dump/blob/98db8546081ef834ebf873511cb0ac601b350d26/knowledge/evidence/2026-12-18_v0.5-EXP883.md) locates four repeated 1,798-byte radius records in a code-12000 part. Their copied origin and third frame direction identify native faces 127 and 135 on the earlier base bend, retained through the final state. The other bend has the same radii but is 30.491 mm off that axis. All bytes agree apart from a signed ±21 field whose meaning remains open. The records also copy a counted workbook path; this does not show whether the workbook is used. The atlas assigns locations to all four records but retains 5,600 of their bytes as explicitly unknown.
 
+[EXP-884](https://github.com/blussyya/sldprt-research-dump/blob/2d4c1deb752c1a0b22429e2b6c99aa34dcead7e8/knowledge/evidence/2026-12-18_v0.5-EXP884.md) reconstructs all eight rim centres from two archived sheet-cut supports. The paired f64 reference triples sit on the outer and inner stock edges, separated by the named 1.2192 mm thickness. The cached rectangle and two one-inch sketch labels give the inward offsets from its ends. All centres agree with the native replay within 3.899 × 10⁻¹⁷ m. Interpreting the labels as millimetres misses by at least 24.4 mm. The displayed diameter rounds to 0.17 inch; neither it nor the separate D2 length in a cut record gives the exact radius.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
