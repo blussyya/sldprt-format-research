@@ -1278,6 +1278,8 @@ One code-18000 sketch stores 30 regions and only 29 active chains. The two count
 The next feature in the same code-18000 part adds 24 raised stops.
 In [EXP-811](https://github.com/blussyya/sldprt-research-dump/blob/3288c69ce084c348e65978eff28640c8bbf75909/knowledge/evidence/2026-12-18_v0.5-EXP811.md), the archive supplies selected region handles, a face-based pose and the reused blind end spec. Six stop footprints touch the plate boundary. All 148 faces match native state 7147 at 1 nm, including both main cap trims and the 28 inherited holes. This is the state before either later fillet. The construction-line exceptions in the evidence still need independent checks on other profiles.
 
+Feature 472 rounds the vertical edges of those same 24 stops. [EXP-812](https://github.com/blussyya/sldprt-research-dump/blob/c26f84745ad889a9232736517375ffc337929df9/knowledge/evidence/2026-12-18_v0.5-EXP812.md) joins all 96 named side pairs to the earlier sharp edges. The two boundary keys replace a sketch P number where a stop meets the plate side. The saved 1 mm radius and those footprints reproduce all 244 analytic supports and 346 trim loops in state 7146 at 1 nm. This comparison does not use display data or establish a general fillet or tessellation rule.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
