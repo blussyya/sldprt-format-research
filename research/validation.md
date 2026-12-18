@@ -1418,6 +1418,8 @@ A signed word 16 bytes from the start of the cap arc's endpoint block chooses th
 
 [EXP-882](https://github.com/blussyya/sldprt-research-dump/blob/9f6afae5f30a5d8341f6d86c8f8e82c6ee9a0226/knowledge/evidence/2026-12-18_v0.5-EXP882.md) reads two bit-identical placements 173 bytes apart in each of the three checked flange sketches. With the rotation stored as three rows, use Rᵀx + t. The stored construction segment gives the earlier edge, and the four profile lines give the six native cylinder trim extents. The tip is at the stored D7 height minus stock thickness. In the shortened 140 mm edge, two typed 50 mm constraints name the corresponding profile and stock-end construction lines and leave a 40 mm bend. The other checked profiles use the whole edge. This does not select the archived bend-axis convention.
 
+[EXP-883](https://github.com/blussyya/sldprt-research-dump/blob/98db8546081ef834ebf873511cb0ac601b350d26/knowledge/evidence/2026-12-18_v0.5-EXP883.md) locates four repeated 1,798-byte radius records in a code-12000 part. Their copied origin and third frame direction identify native faces 127 and 135 on the earlier base bend, retained through the final state. The other bend has the same radii but is 30.491 mm off that axis. All bytes agree apart from a signed ±21 field whose meaning remains open. The records also copy a counted workbook path; this does not show whether the workbook is used. The atlas assigns locations to all four records but retains 5,600 of their bytes as explicitly unknown.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
