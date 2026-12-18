@@ -1472,6 +1472,8 @@ Among 283 posed receiving points without a vertex witness, 25 lie inside a nativ
 
 [All 72 checked flat patterns repeat the atom of their sheet body](https://github.com/blussyya/sldprt-research-dump/blob/8ea7a684bc67cc25824fc34ee7a8e6ea83b9cad1/knowledge/evidence/2026-12-18_v0.5-EXP909.md). Read the u32 eight bytes before the class in code 7000 and twelve bytes before it in the four later tested codes. The copy assigns ten checked rectangles to separate bodies even when bounding-box sketch IDs repeat. A linked archive atom does not guarantee that a corresponding native body or matching geometry remains.
 
+[Seven archived rectangles select a unique native body state](https://github.com/blussyya/sldprt-research-dump/blob/f24bfd0e925558e8da84c31c96bac46df77f88a7/knowledge/evidence/2026-12-18_v0.5-EXP910.md). Two tray boxes match their own bend development, and three bracket boxes match their own bodies only with the earlier 2.794 mm displacement. The smallest tray box still differs from its earlier stock by 500 mm in width, and the earliest bracket box misses by 17.158 mm without the displacement. Three other rectangles name atoms absent from the checked native partition.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
