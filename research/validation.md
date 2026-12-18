@@ -743,6 +743,12 @@ See [EXP-755](https://github.com/blussyya/sldprt-research-dump/blob/65a01c5174f2
 [EXP-756](https://github.com/blussyya/sldprt-research-dump/blob/6bf113e17035984b4daca2eaa7f586f49bb3f69a/knowledge/evidence/2026-12-18_v0.5-EXP756.md) and
 [EXP-757](https://github.com/blussyya/sldprt-research-dump/blob/864913ada8f7027615481258b3721a95ca5815a8/knowledge/evidence/2026-12-18_v0.5-EXP757.md).
 
+The wider earlier set verifies the same document and configuration for
+8,025 of 9,737 compared links, including those 936. The verified links
+come from 203 parts. The reader has not checked 717 links at save code
+10000, and 995 more do not resolve at 9000 or 11000.
+See [EXP-758](https://github.com/blussyya/sldprt-research-dump/blob/0fd4fd2dbd03994360b46f07928c8dcd8ceb8ca2/knowledge/evidence/2026-12-18_v0.5-EXP758.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
