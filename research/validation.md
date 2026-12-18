@@ -1386,6 +1386,8 @@ A cached native body under a sketch can be a copy of a support face. In one code
 
 The code-15000 collar's three compact words and one nested end-face selector account for all five chamfer cones. The nested selector's three names resolve to an end face and two cylinders in the earlier native body; their common circular edges select the first two results. The other three results use the compact words in reverse order. The archived 0.2 mm and 45° parameters predict all ten native trim circles within 7.373 × 10⁻¹⁸ m. A 1 µm increase fails all five comparisons. [Evidence and reader](https://github.com/blussyya/sldprt-research-dump/blob/2148d56c22ef51ffcde9e5971f140b6ea8b7cc7b/knowledge/evidence/2026-12-18_v0.5-EXP866.md).
 
+Four three-name selectors across save codes 13000 and 15000 pick the two circular edges of a single older face. In three cases the shared face is a cylinder; in the collar it is a plane. The archived parameters reproduce 16 trim circles on six cones and two tori to within 1.388 × 10⁻¹⁷ m, including two held-out files. Four other candidate groups have more name frames than the byte-99 value and do not follow this rule. [Comparison](https://github.com/blussyya/sldprt-research-dump/blob/192b64c5c7e968030b9c5da70f8044d8ea3f2a8b/knowledge/evidence/2026-12-18_v0.5-EXP867.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
