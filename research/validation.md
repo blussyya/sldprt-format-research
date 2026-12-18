@@ -1440,6 +1440,8 @@ Two older Move/Copy records each preserve five indexed datum rotations. In the n
 
 One code-10000 Move/Copy record selects a native imported LocalBodies atom and produces a new atom in a directly owned historical state. Its identity rotation and zero translation preserve all eight faces, 18 edges and 12 vertices by ID and exact geometry. The final configuration is a poor control because later features changed all 12 positions. The transform starts at a different offset than the newer checked records, and the mate's own edge selectors remain unresolved. [EXP-893](https://github.com/blussyya/sldprt-research-dump/blob/25d73d56dba90866c33d760a9cb35ef0971b4fca/knowledge/evidence/2026-12-18_v0.5-EXP893.md)
 
+The literal arc-backup record carries two linked points and a separate center. Both endpoint radii agree in 31 original and held-out records. Six find a native circle in the same configuration or its history: one finite 30° trim and five full turns. One full turn is split across native edge segments. The remaining backups have no native circle match in the checked states, and equal endpoints alone do not prove a full turn. [EXP-894](https://github.com/blussyya/sldprt-research-dump/blob/dd2a8018e0abd128f2f11c47f2e0fe775c4a3ff0/knowledge/evidence/2026-12-18_v0.5-EXP894.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
