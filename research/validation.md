@@ -1352,6 +1352,8 @@ Five flange frames at save codes 12000 and 14000 identify earlier sheet edges by
 
 Three archived copies of each flange selection in the code-14000 part independently name the same four earlier edges. The code-12000 part is a counterexample to picking the first ordered name copy: it selects edge 124, while the other copies and the measured frame select edge 125. See [the flange name comparison](https://github.com/blussyya/sldprt-research-dump/blob/8672b4f7354f2b4d1baad78c0c1f55d879a0a33a/knowledge/evidence/2026-12-18_v0.5-EXP849.md).
 
+One code-12000 patterned sketch reaches 22 dimensions and 44 relations before a trailer the earlier reader rejected. Four zero-selector rows reproduce its reflected point pairs; 16 other symmetry rows do not match a direct reflection. The alternate trailer occurs in one original and no independently screened ResolvedFeatures streams. See [the patterned sketch checks](https://github.com/blussyya/sldprt-research-dump/blob/4e629b7a98a603e2a9750cb5562089d02c69bf0a/knowledge/evidence/2026-12-18_v0.5-EXP850.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
