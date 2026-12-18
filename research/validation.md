@@ -1308,6 +1308,8 @@ The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-
 
 [EXP-826](https://github.com/blussyya/sldprt-research-dump/blob/70db10205ca350ccefdc00e72cf133386b648c4e/knowledge/evidence/2026-12-18_v0.5-EXP826.md) reads an eight-row backup outline in code-16000 part `4803f393`: four lines and four 9 mm-radius arcs. The rows name earlier sketch 127, whose non-construction geometry matches every edge; receiving sketch 303 has matching construction copies. Reversing each arc's stored endpoint order closes the outline within 6.94×10⁻¹⁸ m. Both sketches have geometric aliases, and just two saved handle slots select a match as direct source array indices. The atlas locates 2,098 additional bytes without assigning a general slot mapping.
 
+[EXP-827](https://github.com/blussyya/sldprt-research-dump/blob/21b1dd838fc7eb268bb53b7f3b4df77b4b7bc868/knowledge/evidence/2026-12-18_v0.5-EXP827.md) rebuilds the eight-segment non-construction inset in that code-16000 sketch from its saved 0.2 mm offset and the copied clockwise outline. Move the straight edges inward and reduce each arc radius without moving its centre. Every predicted segment matches both saved copies within 1.39×10⁻¹⁷ m; zero, outward and double offsets match none. The eight later type-16 pairs name identical inset copies, while only five of the eight earlier pairs agree under direct slot interpretation. The atlas ranges are unchanged.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
