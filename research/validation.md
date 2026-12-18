@@ -1306,6 +1306,8 @@ The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-
 
 [EXP-825](https://github.com/blussyya/sldprt-research-dump/blob/1e94c5417cebadb73b259f3ed5e8b5d7fd661555/knowledge/evidence/2026-12-18_v0.5-EXP825.md) finds that the hexagon start word is not a universal one-based line slot. The first row stores 5 in five sampled files, but begins at zero-based line slot 1 in the independent 7000/9000/11000 parts, 4 in the 13000 part, and 5 in the 16000 part. Both stored centre doubles agree bit for bit with the selected point in all eleven checked rows. The offset from the word to the actual slot is consistent within each sampled table; the format rule that chooses it is open. The code-16000 witness accounts for 1,276 more extracted bytes, including the preceding counted relations.
 
+[EXP-826](https://github.com/blussyya/sldprt-research-dump/blob/70db10205ca350ccefdc00e72cf133386b648c4e/knowledge/evidence/2026-12-18_v0.5-EXP826.md) reads an eight-row backup outline in code-16000 part `4803f393`: four lines and four 9 mm-radius arcs. The rows name earlier sketch 127, whose non-construction geometry matches every edge; receiving sketch 303 has matching construction copies. Reversing each arc's stored endpoint order closes the outline within 6.94×10⁻¹⁸ m. Both sketches have geometric aliases, and just two saved handle slots select a match as direct source array indices. The atlas locates 2,098 additional bytes without assigning a general slot mapping.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
