@@ -670,6 +670,8 @@ The four derived cases have eight receivers with a 50-byte header instead of 52.
 
 For the 511 original next-sketch receivers, each of 702 checked native states has exactly one assignment of the three names to distinct incident faces. The face pointers remain the same across all checked states in 328 cases. The other 183 have different valid faces in two states. The signed rows project to the same source line by both columns; the state and that identifier choice remain open. [EXP-738](https://github.com/blussyya/sldprt-research-dump/blob/006a359efe55e7e20613e71e748958a0c10d0faf/knowledge/evidence/2026-12-18_v0.5-EXP738.md).
 
+The first word after a copied feature link cannot be assigned from a sketch-number lookup alone. In 1,034 original and 3,843 earlier held-out records, both columns match different entities in the indexed sketch. The document context is nonzero and unresolved in every checked record. These comparisons did not change the atlas. [EXP-739](https://github.com/blussyya/sldprt-research-dump/blob/0317b6b4cfe147549172f750970e5ddd1b56128d/knowledge/evidence/2026-12-18_v0.5-EXP739.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
