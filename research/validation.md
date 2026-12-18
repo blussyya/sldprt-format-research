@@ -678,6 +678,8 @@ Six original imported base-body records repeat their exact indexed feature name 
 
 All 993 records in two original imported-face tables point to a unique native face through the `SW_INTERNAL_BODY_NAME` attribute on the same configuration's LocalBodies. One table covers all 946 faces of its solid, and the other covers 47 of 675. The record's raw topology word is zero. The atlas accounts for 133,628 additional original extracted bytes, 131,636 of which remain semantically unknown, and identifies the owners of 75,544 already bounded GUID bytes. [EXP-742](https://github.com/blussyya/sldprt-research-dump/blob/5b1a3afba370c38a432a9c36cbedf33b15bc7c6b/knowledge/evidence/2026-12-18_v0.5-EXP742.md).
 
+The native `FACE_ID_2001` attribute supplies a distinct ordinal for all 1,621 faces in the two imported solids. All 5,115 related-face numbers in the larger archive table select the owner or a neighbor across a reciprocal FIN. In 931 records the number set covers the owner and all its neighbors; 15 omit faces. Only the 946-record table follows descending ordinal order. The atlas assigns meaning to 20,108 already bounded bytes and leaves the original outside count at 13,177,169 extracted bytes. [EXP-743](https://github.com/blussyya/sldprt-research-dump/blob/74da86afe254fec410fe02a9e094f3ec38c59d92/knowledge/evidence/2026-12-18_v0.5-EXP743.md).
+
 ## Exact volume
 
 See [exact volume](../export/exact-volume.md). Against SolidWorks' STEP on the 49 controlled models
