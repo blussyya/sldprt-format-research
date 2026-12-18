@@ -1680,6 +1680,8 @@ The two-grid ring is an exception in the checked parts. In 74 of 75 comparisons,
 
 In the five checked CnfgObjs streams, read compact references after the named configuration or property helper record. The first u16 is an object slot in the archive's class/object table. After ten bytes of unassigned fields, a u16 value of 8 refers to a parameter and 128 refers to a part object. All 1,505 references resolve to an earlier object of that class in the same configuration. The slots do not name native faces or edges. See [the allocation replay and scope checks](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1032.md).
 
+Secondary Parasolid frames can store a pre-edit body. [EXP-1039](https://github.com/blussyya/sldprt-research-dump/blob/0fe31e3c3e27f923eae0d8db90653b5aebd4cdab/knowledge/evidence/2026-12-18_v0.5-EXP1039.md) read thirteen auxiliary frames without display streams. Six face signatures matched the selected final body, four matched an earlier state, two stored no faces and one held stock before a reflection. Match the configuration and state before you use a secondary frame. Its face count alone does not identify the final body.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
