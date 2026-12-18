@@ -1468,6 +1468,8 @@ Among 283 posed receiving points without a vertex witness, 25 lie inside a nativ
 
 [Five named combine inputs predict sixteen new vertices without display data](https://github.com/blussyya/sldprt-research-dump/blob/de376315f0e5b132caf7bb6668961f2b94e01bd4/knowledge/evidence/2026-12-18_v0.5-EXP907.md). Intersecting the finite source lines with the two source circles yields exactly the sixteen new vertices, within 6.993 × 10⁻¹⁸ m. A 1 µm larger radius gives no matches, and unbounded lines produce sixty-four extra occurrences. This checks one combine's geometry, not a general boolean or triangle-order rule.
 
+[The guarded combine result field agrees with four native output bodies](https://github.com/blussyya/sldprt-research-dump/blob/0df5e3b0472310f51f68eceb0ab32193b72826c4/knowledge/evidence/2026-12-18_v0.5-EXP908.md). Its offset varies after the feature-name record. Two code-16000 examples also store eleven paired source atoms that disappear across the native transition while the other body and feature pairs persist. The two other examples verify the output atom only; the earlier source references do not identify the immediate predecessor.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
