@@ -1316,6 +1316,8 @@ The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-
 
 [EXP-830](https://github.com/blussyya/sldprt-research-dump/blob/7f8914ae17d5fa77b493fc94a069c7bb48427341/knowledge/evidence/2026-12-18_v0.5-EXP830.md) reads three cycles of eight cap-path rows in a save-code 16000 part. The last cycle names every FIN of a tilted terminal cap and all eight incident side faces. Projecting the four-line, four-arc source profile onto the referenced plane at a signed 2 mm offset matches the native cap within 0.072 femtometres. The first two cycles close by name, but their feature owner was not found in native history; the clipped opening is also outside this check.
 
+[EXP-831](https://github.com/blussyya/sldprt-research-dump/blob/8ea7ee57fcb162224fb60063509d0b6a600e57f6/knowledge/evidence/2026-12-18_v0.5-EXP831.md) traces six save-code 16000 edge lists to six native body atoms. The archived dimensions match four cylindrical fillets, one toroidal fillet and 18 chamfer planes within 2.364 × 10⁻¹⁷ m. All 17 local-reference gaps agree with four earlier name frames per edge, in reverse allocation order. None of the local keys equals a native edge pointer, node ID or section-node ID in the checked state pairs.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
