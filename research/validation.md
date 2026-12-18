@@ -1578,6 +1578,10 @@ For the checked linear-pattern prefixes, a pair of little-endian copy indices fo
 
 
 
+The checked pattern prefixes and copy indices place 5,387 additional bytes in the original ResolvedFeatures atlas. Across 217 parts, 12,728,785 extracted bytes remain outside selected records, including 6,094,593 in ResolvedFeatures. Another 12,935,219 extracted bytes have explicit unknown labels; the two expanded counts remain 13,994 outside and 179,266 explicitly unknown. These are byte totals, not missing-geometry totals. [Atlas audit](https://github.com/blussyya/sldprt-research-dump/blob/5c89d754207e39d68fa0885851fd9bcc82c959f1/knowledge/evidence/2026-12-18_v0.5-EXP956.md)
+
+
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
