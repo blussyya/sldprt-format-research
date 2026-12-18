@@ -1292,6 +1292,8 @@ The uniform-grid position rule is exact on the four untrimmed sphere and ring-to
 
 The two quarter-torus controls match on the trimmed toroidal face as well. [EXP-818](https://github.com/blussyya/sldprt-research-dump/blob/df95afb18d6f662ec6c88911fa4a39a5cc22ddba/knowledge/evidence/2026-12-18_v0.5-EXP818.md) applies the native rim phase after stepping the azimuth and makes a three-triangle fan at each extra rim point. With the measured grid counts, both saves reproduce every float32 position and all 2,862 triangle triples with winding. The planar cap meshes and serialized order are outside this test.
 
+[EXP-819](https://github.com/blussyya/sldprt-research-dump/blob/4d633bb8ef25445162d504b0fb6515c9815758a3/knowledge/evidence/2026-12-18_v0.5-EXP819.md) reproduces every f32 metre position on the cone sides and planar caps of the C13 pair (save codes 4700 and 15000), given 48 measured sectors on their shared native rim. Side azimuth uses a pair rotation; the cap accumulates scalar azimuth and evaluates the wrapped zero at 2π. Re-evaluating the raw native cone at the tip gives the stored residual radius, which the raw tip vertex lacks. Each side matches all 48 oriented fan triangles, and the 15000 cap matches all 48 centre-fan triangles. The 4700 cap has no centre; its diagonals and the original sector-count rule remain open.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
