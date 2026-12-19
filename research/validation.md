@@ -2024,6 +2024,14 @@ The Definition count rule predicts an independent 39 × 20 sphere. Both frozen s
 
 The Config-N style ending contains counted lengths and, in some versions, three document template strings. A stored length named for thickness matches native primary-body plane separation in six of seven original cases and three of 28 independent cases. It cannot generally select the active sheet body ([EXP-1260](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1260.md)).
 
+Definition's document prefix reads in 216 original and 993 independent streams. The final named environment frame reads in 201 and 971; all 176 and 561 applicable comparisons to the root transform agree by bits. The +12 word is not a display presence flag. See [EXP-1264](https://github.com/blussyya/sldprt-research-dump/blob/776f43d10e8f8ee35f205e8006f41bbc01d15926/knowledge/evidence/2026-12-19_v0.5-EXP1264.md).
+
+MATERIALTREE closes as UTF-16LE XML in all nonempty original records and 604 of 605 nonempty Net records. The density agrees with the same-configuration binary value in 35 of 36 original and 333 of 360 independent comparisons; keep both values, since a match does not identify the active material. See [EXP-1265](https://github.com/blussyya/sldprt-research-dump/blob/776f43d10e8f8ee35f205e8006f41bbc01d15926/knowledge/evidence/2026-12-19_v0.5-EXP1265.md).
+
+MBLinkData reaches stream end in all 660 sampled streams. Eight contain counted pairs of face-name holders and a final external-object wrapper. Same-part native name checks match the full selector in 2,059 of 2,160 non-null B slots and in none of 2,296 A slots. The pair key, A destinations and wrapper text roles remain unknown. See [EXP-1267](https://github.com/blussyya/sldprt-research-dump/blob/776f43d10e8f8ee35f205e8006f41bbc01d15926/knowledge/evidence/2026-12-19_v0.5-EXP1267.md).
+
+The legacy forward link after three native type-83 names shares a target with four adjacent link records in each of 25 configurations. The primary partition independently contains that named target in 21 configurations; the Net structural match has ambiguous naming. See [EXP-1263](https://github.com/blussyya/sldprt-research-dump/blob/776f43d10e8f8ee35f205e8006f41bbc01d15926/knowledge/evidence/2026-12-19_v0.5-EXP1263.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
