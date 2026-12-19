@@ -1918,6 +1918,8 @@ The [signed end-spec check](https://github.com/blussyya/sldprt-research-dump/blo
 
 The [isolated profile check](https://github.com/blussyya/sldprt-research-dump/blob/7697fb5efc05b43081b7c91a51490c2c82701ca0/knowledge/evidence/2026-12-19_v0.5-EXP1203.md) predicts side quads from the archived straight contour, frame and signed depth without reading a native body or mesh. All 326 eligible native side corner sets agree after Float32 rounding. Saved position words match in order on every side of one original and 16 independent parts. Twelve further Net saved faces have the same finite footprint but more than two triangles. This predicts the exact sides in the matched scope, not cap triangles, whole-model order or a separate STL export.
 
+The [whole-prism check](https://github.com/blussyya/sldprt-research-dump/blob/4d1af853854e730b102c718b369f24e5bb0a160a/knowledge/evidence/2026-12-19_v0.5-EXP1204.md) combines source-generated sides with the two native cap loops and the native face chain. It reproduces all 12 triangles’ ordered Float32 position words in one original and 12 independent prisms, without the display mesh as an input. Each complete match contains 432 position bytes. All exact cases have equal display and model counters, but another 43 parts with equal counters do not match. Normals, separate STL exports and arbitrary curved parts are outside this result.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
