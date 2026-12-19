@@ -1886,6 +1886,8 @@ The [native-body controls](https://github.com/blussyya/sldprt-research-dump/blob
 
 Compact sweep-side names can copy two i32 words from the same configuration's native `FACE_ID_2001` type-46 suffix at +16 after the short tag. The [original gaps and independent sweep check](https://github.com/blussyya/sldprt-research-dump/blob/237480f7d5b3c3c4b772b4cfbfea9fcd998b7b5c/knowledge/evidence/2026-12-19_v0.5-EXP1187.md) verify 52 original gap rows and 848 rows in four public parts; a literal `moSweepSideSurfIdRep_c` corroborates the width. The second word narrows 253 independent ambiguous first-word matches to one native body/face pair. It does not yet identify the profile or path role, and the full pair can still occur on several saved faces. The 452-byte original atlas delta also locates corroborated compact suffix words of types 44, 78 and 100.
 
+Checked form-2 wire contacts can lead to an indexed sketch or curve. The [wire-component test](https://github.com/blussyya/sldprt-research-dump/blob/71f274b2a0b02cf87a4a08d395a63c757dd82e59/knowledge/evidence/2026-12-19_v0.5-EXP1188.md) found three tag shapes, with the target at child +85 or +128 in code 16000, and at +111 and +115 in the literal reference-curve variant in codes 15000 and 18000. In `0d68d32d`, the reference selects helix 382 before any fit, and the stored native sweep curves independently agree with its pitch and turn count. The adjacent release-shaped word is not always the document save code. The legacy short, circle and loft synchronization variants remain unassigned.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
