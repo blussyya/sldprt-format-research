@@ -1946,6 +1946,8 @@ In Config-N, [EXP-1215](https://github.com/blussyya/sldprt-research-dump/blob/c7
 
 [EXP-1220](https://github.com/blussyya/sldprt-research-dump/blob/9c0c71dd9b98cf23ab8af21198a3e4fa02a12112/knowledge/evidence/2026-12-19_v0.5-EXP1220.md) reads a release u32 95 bytes before the older parameter block's first f64. It agrees with counted History in 255 original and 4,549 Net records, including 2,566 earlier releases. Another 131 original blocks follow copied topology names. None of their 100 comparable triples is a native vertex within 1 nm. The atlas locates 59,607 ResolvedFeatures bytes, 58,063 still explicitly unknown. Across extracted streams, 8,995,913 bytes remain outside located fields and 15,521,655 have explicitly unknown meanings.
 
+[EXP-1221](https://github.com/blussyya/sldprt-research-dump/blob/7947d6f4f3e052233e642300615fbde59a2fcc64/knowledge/evidence/2026-12-19_v0.5-EXP1221.md) verifies the f64 at body +6 in 12 longer dimension operands. Eight match rounded keyword labels and four match active PMI bits. Two Net parallel dimensions repeat those value bits in a nested parameter. The end of each long operand and the next token's address remain open. The atlas adds 244 Config-N bytes and leaves 8,995,669 extracted bytes outside located fields and 15,521,763 explicitly unknown.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
