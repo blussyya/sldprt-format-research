@@ -1822,6 +1822,8 @@ For a straight fillet between two planes, the archived owner's checked radius an
 
 A straight fillet rail can end where it meets the next selected rail on the shared FIN plane. The tested neighbour rule intersects a straight rail with another predicted line or a predicted offset circle, or uses an earlier adjacent plane when neither selected neighbour yields one candidate. It recovers 85 additional endpoints at 1 nm without losing any earlier matches. The result is 1,314 of 1,360 endpoints, with both finite rails exact for 313 of 340 cylinders. Eight endpoints on one original part miss the adjacent-line prediction by 0.475 mm, so this is not a general corner rule. End-arc and triangle-grid recovery remain open. [EXP-1155](https://github.com/blussyya/sldprt-research-dump/blob/25b4b10b2114a2c9f1d30ef7d4522e4666333f77/knowledge/evidence/2026-12-19_v0.5-EXP1155.md)
 
+The earlier cut plane and predicted rail ends recover 642 of 680 finite cylinder end curves: 628 circular arcs and 14 elliptical arcs from oblique planes. Both rails and both end curves account for one four-edge native boundary in 311 of 340 faces. The rule uses the minor cylinder sweep and rejects the opposite interval in every tested match. Nineteen ends lack a valid common cut plane; another 19 have a plane candidate without a matching edge. The width of the saved triangle grid and the original FIN order remain open. [EXP-1156](https://github.com/blussyya/sldprt-research-dump/blob/c460770501a5c75b9b475ec086adfe31fdc31b6f/knowledge/evidence/2026-12-19_v0.5-EXP1156.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
