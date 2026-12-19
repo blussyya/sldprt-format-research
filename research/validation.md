@@ -1792,6 +1792,8 @@ In the checked code-18000 part, the live preloaded side and cap classes give exa
 
 [EXP-1139](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1139.md) compares the archive-only side predictions against the independent cap-checked native state in 67 parts. All 282 four-edge side loops match the native start, winding and corner positions with zero residual; the float32 bits agree. This includes all 12 sides of the three reversed extrusions whose display quads did not match. Across those 282 sides, 204 have no matching saved display quad. A matched native extrusion state does not by itself identify the state shown in the saved mesh.
 
+[EXP-1140](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1140.md) compares the saved display in 54 parts where at least one source side misses. The tested Net extrusion states match 27 of 291 eligible saved quads; the same configurations' primary native shapes match 201 with exact ordered position bits. Twenty Net parts match every eligible quad only in the primary shape. For the three reversed profiles, the extrusion states match none of 37 eligible saved quads, while primary bodies with different last modifying feature IDs match 31. The original counterexample still has six unmatched saved quads. This distinguishes the body state in some display comparisons without decoding the modifying features or recovering a whole mesh.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
