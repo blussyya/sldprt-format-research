@@ -1950,6 +1950,8 @@ In Config-N, [EXP-1215](https://github.com/blussyya/sldprt-research-dump/blob/c7
 
 [EXP-1222](https://github.com/blussyya/sldprt-research-dump/blob/bc5d9fede2b226b8b6df256d57faa3aeabdb506d/knowledge/evidence/2026-12-19_v0.5-EXP1222.md) resolves two legacy sketch keys against same-owner native trim lines in 24 configurations of one file. The opening key uses the second segment-number column; the closing key uses P. Only that column combination passes, with two congruent pairs per configuration. Another 25 blocks select an arc by P; the 11 configurations with an owning native state match the arc radius and miss its finite chord by at least 4.24 mm. No matching layout appeared in 182 independent code-9000 parts. The new atlas leaves 8,994,599 extracted bytes outside and 15,522,057 explicitly unknown.
 
+[EXP-1223](https://github.com/blussyya/sldprt-research-dump/blob/291fd1aadaed42518860e2a0e811777457654f09/knowledge/evidence/2026-12-19_v0.5-EXP1223.md) tests native body scales against held-out bore counts. The fitted body vertex diagonal succeeds in 11 of 29 readable cases and the saved configuration box in 15 of 31, even with an allowed choice of sector floor. Generated-rail tangents recover four complete Net normal arrays, compared with 68 direct radial arrays. SOLIDWORKS exposes [separate system options for STL export](https://help.solidworks.com/2022/English/api/swconst/FileSaveAsSTLOptions.htm), so export parity needs the actual export settings as well as native geometry. The atlas does not change.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
