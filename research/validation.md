@@ -1960,6 +1960,10 @@ In Config-N, [EXP-1215](https://github.com/blussyya/sldprt-research-dump/blob/c7
 
 Five long compiled dimension operands have a bit-identical nested f64 and a length recovered from the preceding embedded sketch array. Four select aligned point pairs and one selects a circle diameter; all agree within 3.47 × 10⁻¹⁸ m. Four alternative records with the same counted name carry different values, including two with the same slots as the matching record. The embedded handles do not identify the native body state or explain those alternatives. [EXP-1226](https://github.com/blussyya/sldprt-research-dump/blob/9ded043df8d141164aa904f1bec18489808f4fad/knowledge/evidence/2026-12-19_v0.5-EXP1226.md) refines 214 previously bounded bytes; 68 move out of explicit unknown.
 
+
+
+A checked copied-circle envelope selects the source arc by its P number and stores its world centre at +32 and the full-circle bounding-box diagonal at +56. The diagonal is 2√2 times the radius. Across 21 original and three held-out code-16000 records, these values and the saved sketch axis identify one primary native circle per record without display data. Two other structurally valid, closed-arc candidates disagree, so the bytes and P number alone do not decide the geometric role. [EXP-1227](https://github.com/blussyya/sldprt-research-dump/blob/72267ba964fb8f260c3fb4e7aa2e49face652d24/knowledge/evidence/2026-12-19_v0.5-EXP1227.md) adds 2,034 ResolvedFeatures bytes, including 942 explicitly unknown bytes. The recovered circle support does not tell us its tessellation count.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
