@@ -1824,6 +1824,8 @@ A straight fillet rail can end where it meets the next selected rail on the shar
 
 The earlier cut plane and predicted rail ends recover 642 of 680 finite cylinder end curves: 628 circular arcs and 14 elliptical arcs from oblique planes. Both rails and both end curves account for one four-edge native boundary in 311 of 340 faces. The rule uses the minor cylinder sweep and rejects the opposite interval in every tested match. Nineteen ends lack a valid common cut plane; another 19 have a plane candidate without a matching edge. The width of the saved triangle grid and the original FIN order remain open. [EXP-1156](https://github.com/blussyya/sldprt-research-dump/blob/c460770501a5c75b9b475ec086adfe31fdc31b6f/knowledge/evidence/2026-12-19_v0.5-EXP1156.md)
 
+The fourth compound edge name can carry one or two additional native integer words at offset +20 from its short tag. Matching the earlier second-endpoint labels confirms the words in 673 of 779 comparisons; 176 reject every tested shifted read. The next edge's tag bounds the test but does not select the word count, so the remaining terminal bytes and the end of the last edge stay open. [EXP-1157](https://github.com/blussyya/sldprt-research-dump/blob/1e255dd6107e09a1fcea49f376a9b444b5592723/knowledge/evidence/2026-12-19_v0.5-EXP1157.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
