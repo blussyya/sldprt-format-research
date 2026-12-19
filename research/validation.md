@@ -1894,6 +1894,8 @@ A scoped [display lead-in family](https://github.com/blussyya/sldprt-research-du
 
 The [display-prefix frame check](https://github.com/blussyya/sldprt-research-dump/blob/d7190e676cf08864b62d6187dfa284683669d85c/knowledge/evidence/2026-12-19_v0.5-EXP1191.md) verifies a proper 3×3 binary64 rotation at −113 before the four strings in 221 original and 4,680 independent records. All shifted matrix reads fail. The following three words are finite but do not give a universal plane origin or attachment point. Only five of 58 oblique independent rotations match stored reference-plane rotations, and no nonzero triple furnishes the same plane's origin or inverse offset. The original map adds 15,912 matrix bytes and 5,304 explicitly unknown following bytes.
 
+For the [checked radius records](https://github.com/blussyya/sldprt-research-dump/blob/d167760a1713c81edf900889e23d476b77f98bec/knowledge/evidence/2026-12-19_v0.5-EXP1192.md), the three words after the proper rotation can be used as `t` in `local = Rᵀ·world + t`. Computing the origin `−Rt` finds a native circle of the named radius, with its normal parallel to column three of `R`, in 15 original and 73 independent rows. The original map refines only those 15 witnessed triples. Diameter-marked rows do not share this exact circle-center rule, and an exact match in one saved state need not identify an active edge.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
