@@ -1922,6 +1922,8 @@ The [whole-prism check](https://github.com/blussyya/sldprt-research-dump/blob/4d
 
 The [primary-state comparison](https://github.com/blussyya/sldprt-research-dump/blob/14a52cd2c8e2d0501ccdabfd7eea029f395aa6cb/knowledge/evidence/2026-12-19_v0.5-EXP1205.md) finds 333 exact saved quad arrays in the Net primary shapes, compared with 104 in the selected earlier extrusion bodies. The 39 changed modifiers with exact matches all occur later in the same archive. On the remaining six-face, equal-counter prism, the corner-mapped index order agrees, but the cached sides and caps disagree in near-zero Y bits by up to 3.47 × 10⁻¹⁸ m. The counters and body owner narrow this scope; they do not establish exact rounding.
 
+For a native planar face with a single closed loop of three straight FINs, [EXP-1206](https://github.com/blussyya/sldprt-research-dump/blob/dbba02085ac71512449b8ab34d1443b86cdcbb56/knowledge/evidence/2026-12-19_v0.5-EXP1206.md) takes the directed FIN starts in order `[1,2,0]`, with zero at the first stored FIN. All 1,575 uniquely matched Float32 corner sets use that order and agree in position bits. Another 78 match the order within 20 nm with differing near-zero bits. Three complete code-18000 triangle shells also match the native linked face order; each still differs in 12 near-zero components. The comparison does not assign those rounding differences or check separate STL exports.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
