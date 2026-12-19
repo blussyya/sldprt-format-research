@@ -1888,6 +1888,8 @@ Compact sweep-side names can copy two i32 words from the same configuration's na
 
 Checked form-2 wire contacts can lead to an indexed sketch or curve. The [wire-component test](https://github.com/blussyya/sldprt-research-dump/blob/71f274b2a0b02cf87a4a08d395a63c757dd82e59/knowledge/evidence/2026-12-19_v0.5-EXP1188.md) found three tag shapes, with the target at child +85 or +128 in code 16000, and at +111 and +115 in the literal reference-curve variant in codes 15000 and 18000. In `0d68d32d`, the reference selects helix 382 before any fit, and the stored native sweep curves independently agree with its pitch and turn count. The adjacent release-shaped word is not always the document save code. The legacy short, circle and loft synchronization variants remain unassigned.
 
+The [linked code-18000 helix check](https://github.com/blussyya/sldprt-research-dump/blob/2bfb43ea27a2713dcc67524741106b55825528f0/knowledge/evidence/2026-12-19_v0.5-EXP1189.md) reads 5.8 mm, 0.45 mm and 12.888888888888888 turns, with exact typed copies. Three native sweep-side charts named by the linked feature run about one extra turn on the same body cylinder axis. The stored pitch gives at most 0.678 µm axial residual on nine full-chart paths and 1.332 µm on four long trimmed edges. The finite edges have different turn spans from the full charts and from the nominal helix. This verifies the linked pitch in one additional part, not the chart extension rule or exact spline generation.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
