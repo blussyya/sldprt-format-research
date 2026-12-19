@@ -1860,6 +1860,8 @@ The archived Hole Wizard entry plane and named counterbore depth give both signe
 
 The archived Hole Wizard placement, counterbore depth and two named diameters predict 198 complete native shoulder annuli in 30 Net parts. Both circular trims close and join the named outer and inner walls. All 205 checked placements reach a shoulder plane at the predicted depth; seven retain a one-loop or noncircular trim. Another 16 have both an annular and a nonannular saved state. The [shoulder comparison](https://github.com/blussyya/sldprt-research-dump/blob/8a5c757c20d3247cc525b03a33a9d19fa7ec670b/knowledge/evidence/2026-12-19_v0.5-EXP1174.md) verifies the analytic boundary without selecting a replay or reconstructing the mesh.
 
+With a fixed 24-sector grid and no saved count or start, the source shoulder geometry reproduces the complete Float32 oriented triangle set for 54 of 59 distinct checked annular display faces. It reproduces the original sequence for only two. Supplying the measured count and starting sector gives 57 of 59 in original order. The [annular triangle comparison](https://github.com/blussyya/sldprt-research-dump/blob/c6d7851c5ddf94e585a8c031b1f2f1f4d9b3dad8/knowledge/evidence/2026-12-19_v0.5-EXP1175.md) separates exact oriented sets from sequence matches and excludes unequal-ring grids from those counts.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
