@@ -1842,6 +1842,8 @@ Evaluating the angular samples in the stored native cylinder frame recovers anot
 
 For 1,560 favourites, an independently located next display dimension confirms the fixed suffix end. In the last 16 bytes, an isolated little-endian u32 starts six bytes before that end in codes below 15000 and ten bytes before it in later codes. The other 12 bytes are zero in these records. In 188 of 207 nonzero examples, every two- or four-byte shift fails. The word does not copy the checked part color and its role remains open. The [suffix check](https://github.com/blussyya/sldprt-research-dump/blob/88e495fcf7ece4c7f1248610d9a27e0b1f6804c6/knowledge/evidence/2026-12-19_v0.5-EXP1165.md) separates confirmed boundaries from versions and records that still lack a typed end.
 
+In CMgr, the nonempty CString at configuration appearance-end +43 matches the CMgrHdr2 alias in all 110 checked rows. Move 46 bytes past the end of that string to read a FILETIME, with its high u32 first. The word pair repeats immediately before the corresponding named node in 1,061 rows, at versioned offsets. It survives the controlled 2011-to-2022 save without rebuild. The clock and nearby release-and-build pair do not identify the same checked History entry. An empty CString here also does not mean an empty header alias. See the [alias and clock check](https://github.com/blussyya/sldprt-research-dump/blob/4e23d2ddeed7adaa6131fc3cc8e472c3c9fdd871/knowledge/evidence/2026-12-19_v0.5-EXP1166.md) for the field markers and counterexamples.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
