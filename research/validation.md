@@ -1818,6 +1818,8 @@ Within that counted edge list, seek the first name 18 bytes after the marker sta
 
 Child order carries the edge association in the tested compound layout. Geometry alone selects one later type-72 face for 1,050 straight edges between two planes; every chosen name is at the same index as the edge. The matches include 457 cylindrical fillets and 593 planar bevels, so the literal fillet class does not determine the surface type. Neighboring keys produce no matches in 2,721 comparisons. Another 28 cases have more than one possible face, and 21 have none. This checks native geometry and name order, not trim reconstruction or tessellation. [EXP-1153](https://github.com/blussyya/sldprt-research-dump/blob/d61b04b419fefef53ad2f44e6f40654fe335d9f5/knowledge/evidence/2026-12-19_v0.5-EXP1153.md)
 
+For a straight fillet between two planes, the archived owner's checked radius and the earlier ordered FIN normals give the cylinder axis. Offset both sharp-edge endpoints by the sum of the outward normals scaled by the signed radius divided by one plus their dot product. The sign comes from the FIN turn about the ordered edge. The later faces agree in all 340 checked cases; the largest axis separation is 0.509 femtometres. Both tangent line supports agree for every case, but the same construction recovers both finite rail endpoints only for 300 cylinders. This uses earlier native geometry and no display data. End-arc trims and the triangle grid remain open. [EXP-1154](https://github.com/blussyya/sldprt-research-dump/blob/eb300fd7d8b59b72e1982930e1474c4e6b923fed/knowledge/evidence/2026-12-19_v0.5-EXP1154.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
