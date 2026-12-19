@@ -1856,6 +1856,8 @@ The second type-49 Hole Wizard name word acts as a zero-based child-sketch point
 
 For the checked placed Hole Wizard families, a uniquely named source dimension predicts all 554 compared cylindrical bore diameters and all ten near-countersink diameters and included angles. Read those f64 values four bytes past the generic offset at codes 6000 through 9000 and at the generic offset in the other tested codes. The [dimension check](https://github.com/blussyya/sldprt-research-dump/blob/3c7d8f1ea0856d6f29687827bf68f5848cc60382/knowledge/evidence/2026-12-19_v0.5-EXP1172.md) separates those quantities from the hole's axial limits and saved tessellation.
 
+The archived Hole Wizard entry plane and named counterbore depth give both signed end levels for all 210 compared counterbore faces. The depth does not generally give the length of a through or tap-drill face. In one original part, two coexisting body faces reach the through depth only in later native replay states. The [axial limit checks](https://github.com/blussyya/sldprt-research-dump/blob/80eb2e664e7a481421b1a02c071f93102fc7cf26/knowledge/evidence/2026-12-19_v0.5-EXP1173.md) distinguish contiguous spans from cases whose outer limits match but leave a gap.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
