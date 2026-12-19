@@ -1906,6 +1906,8 @@ The [older parameter-marker check](https://github.com/blussyya/sldprt-research-d
 
 The [drafting exclusion list](https://github.com/blussyya/sldprt-research-dump/blob/10b80621e059095458d3a59d7b84e716a8188e37/knowledge/evidence/2026-12-19_v0.5-EXP1197.md) precedes the first checked drafting font in 224 original and 720 Net configurations. A u32 count of 10 or 20 introduces one or two exact copies of a sequence of wide unit strings. The same ordered labels appear in SolidWorks’ capitalization exclusions. The count does not select the configuration’s separate length unit. The two words before the count and the settings between the list and the font stay unknown.
 
+The [shared rectangle edge check](https://github.com/blussyya/sldprt-research-dump/blob/101356a1700e0f5faedef1da428efd19a412ce5b/knowledge/evidence/2026-12-19_v0.5-EXP1198.md) finds 45 saved rectangular faces with extra triangles in 13 Net parts. All 84 added positions lie on native edges and reappear in the adjacent planar cache; 80 have identical Float32 coordinates. The current native vertices and 114 verified replay states do not contain them. Only 21 are edge midpoints within the comparison tolerance. A rectangle-to-two-triangle rule loses these shared samples, and the native-only subdivision selector remains open.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
