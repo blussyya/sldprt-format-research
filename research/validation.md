@@ -1858,6 +1858,8 @@ For the checked placed Hole Wizard families, a uniquely named source dimension p
 
 The archived Hole Wizard entry plane and named counterbore depth give both signed end levels for all 210 compared counterbore faces. The depth does not generally give the length of a through or tap-drill face. In one original part, two coexisting body faces reach the through depth only in later native replay states. The [axial limit checks](https://github.com/blussyya/sldprt-research-dump/blob/80eb2e664e7a481421b1a02c071f93102fc7cf26/knowledge/evidence/2026-12-19_v0.5-EXP1173.md) distinguish contiguous spans from cases whose outer limits match but leave a gap.
 
+The archived Hole Wizard placement, counterbore depth and two named diameters predict 198 complete native shoulder annuli in 30 Net parts. Both circular trims close and join the named outer and inner walls. All 205 checked placements reach a shoulder plane at the predicted depth; seven retain a one-loop or noncircular trim. Another 16 have both an annular and a nonannular saved state. The [shoulder comparison](https://github.com/blussyya/sldprt-research-dump/blob/8a5c757c20d3247cc525b03a33a9d19fa7ec670b/knowledge/evidence/2026-12-19_v0.5-EXP1174.md) verifies the analytic boundary without selecting a replay or reconstructing the mesh.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
