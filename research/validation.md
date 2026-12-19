@@ -1754,6 +1754,15 @@ Before the detailed CMgr atom graph, [EXP-1109](https://github.com/blussyya/sldp
 
 [EXP-1112](https://github.com/blussyya/sldprt-research-dump/blob/ec50ddee7f42647c4700d67b9e580fd86bb2a964/knowledge/evidence/2026-12-19_v0.5-EXP1112.md) checks exact native body atoms in the owning configurations. No checked compact-only key occurs in a readable native state. Of the shared keys, 844 occur at the saved head and 2,769 occur only in history. Do not use either roster as an active body list. The [original atlas patch](https://github.com/blussyya/sldprt-research-dump/blob/f1cdfbd677dddb371becb2c2d6c80cd7e13161fb/knowledge/evidence/2026-12-19_v0.5-EXP1111.md) locates 15,588 CMgr bytes without assigning the trailer or second words.
 
+
+### Cached mass properties and build metadata
+
+[EXP-1116](https://github.com/blussyya/sldprt-research-dump/blob/acc86bd4d666edcf120038c1de176772f7d791c5/knowledge/evidence/2026-12-19_v0.5-EXP1116.md) verifies centroid, volume, area and the centroid-relative inertia layout against independent native boundary integrals in 176 configurations. The CMgr core agrees with the owning native head in all 161 analytically checked cases with an exact Config-N copy. [EXP-1119](https://github.com/blussyya/sldprt-research-dump/blob/b6e0f0f584f6f05123d2f753420c7f7257cbc093/knowledge/evidence/2026-12-19_v0.5-EXP1119.md) uses separately decoded material density to verify the mass in kilograms and all six inertia terms. No display triangles enter the calculation.
+
+[EXP-1117](https://github.com/blussyya/sldprt-research-dump/blob/8d0aedd2104fa5f5bdf49cd705b6ef4c6b36cae6/knowledge/evidence/2026-12-19_v0.5-EXP1117.md) finds seven uncopied CMgr caches that match earlier native states instead of the head. Eighteen other mismatches remain unmatched. Matching mass properties can check a state, but are not a unique signature of an arbitrary shape.
+
+[EXP-1113](https://github.com/blussyya/sldprt-research-dump/blob/698b04a41bf50f7a27d0746297db37764f762783/knowledge/evidence/2026-12-19_v0.5-EXP1113.md) verifies the unaligned CMgr release and build-day words after the appearance record. They do not necessarily date the file's creation. [EXP-1115](https://github.com/blussyya/sldprt-research-dump/blob/df989d85911e8a8677494c6fa3bc9909fae14e9e/knowledge/evidence/2026-12-19_v0.5-EXP1115.md) checks their use as tessellation selectors: files with the same save code, exact CMgr build pair and native schema still use different cylinder strip orders and different minimum sector counts.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
