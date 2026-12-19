@@ -1898,6 +1898,8 @@ For the [checked radius records](https://github.com/blussyya/sldprt-research-dum
 
 The [coaxial display-axis check](https://github.com/blussyya/sldprt-research-dump/blob/41d36a643e26733c42ede5ee97c7f5eccb22aca2/knowledge/evidence/2026-12-19_v0.5-EXP1193.md) finds 67 independent diameter rows whose frame origin and third column give the native circle's axis at the named diameter. In all 67 the nearest qualifying circle center is at another axial level (0.2455 to 22.3235 mm away), and the match exists in the primary partition. Four additional original radius frames satisfy the axis and size test without a center witness. The frame selects an axis in these cases, not a finite station or a uniquely active edge.
 
+Six named surface axes in each of 25 code-9000 configurations have a [checked trailing cache](https://github.com/blussyya/sldprt-research-dump/blob/5f4a03e98729f105dd69b40590f58f8b50a2b234/knowledge/evidence/2026-12-19_v0.5-EXP1194.md): span at +80, start at +104 and unit direction at +128 relative to the checked naming prefix's end. Twenty caches describe another parallel line. The source line matches a native cylinder in every changed case; the cache line never does. One independent code-7000 case instead moves the cached start along the same line and preserves the endpoint. The final scalar equals a cylinder radius in two independent parts but fails that interpretation in all 52 comparable original rows.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
