@@ -1846,6 +1846,8 @@ In CMgr, the nonempty CString at configuration appearance-end +43 matches the CM
 
 Under one topology prefix, two independently checked naming rows 20 bytes apart bound a little-endian i32 at +16 in the first row. The word matches a complete stamped native face name in 171 original and 3,714 independent rows. Other bounded words stay unassigned, including 19,852 original rows without a complete native one-word face name at that owner and second. A match does not select an active configuration or resolve the last row of the group. The [cross-archive word check](https://github.com/blussyya/sldprt-research-dump/blob/e763a9fc213ea2cbca1375842c1060991fe35b27/knowledge/evidence/2026-12-19_v0.5-EXP1167.md) gives the per-archive counts and shift controls.
 
+In 1,957 original and 28 held-out VisualStates trailers, the checked inner triplet `1, 1, 2` precedes 16 all-ones bytes by 63 bytes. An independently checked next topology prefix closes the trailer, and the short tag immediately before that prefix repeats the preceding topology tag. The distance from the sentinel to the next prefix changes between and within save codes. The [trailer check](https://github.com/blussyya/sldprt-research-dump/blob/2271b74144b09ad72902d530a4945423e5632a4b/knowledge/evidence/2026-12-19_v0.5-EXP1168.md) locates the ranges and leaves the settings meanings open.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
