@@ -2008,6 +2008,8 @@ The exact historical feature boundary does not supply a common bore-count scale.
 
 [EXP-1249](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1249.md) matches 69 original and 1,120 independent indexed reference-plane poses bit for bit against their same-configuration lightweight records. It verifies the identity branch when the rotation is omitted and the translation relation `−Rᵀ origin`. Two different plane IDs can still have the same pose; the owner comes from the indexed feature.
 
+[EXP-1250](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1250.md) checks the SW2022-fitted falling-diagonal schedule on independent code-13000 and code-15000 spheres at the same specified 68 × 34 grid. Both holdouts match all 4,488 ordered index triples. The first holdout exposes an equator precision error; a direct-latitude control then matches the position bytes on both, including a third-file check on the tilted sphere without refitting. Six normal records still differ on the first holdout, 147 on the tilted sphere. The experiment does not choose the grid from native data or validate a different-sized grid.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
