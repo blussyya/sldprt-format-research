@@ -1930,6 +1930,8 @@ The angular dimension tail in [EXP-1208](https://github.com/blussyya/sldprt-rese
 
 Before the four parameter display CStrings, [EXP-1209](https://github.com/blussyya/sldprt-research-dump/blob/3595db279d593344359b6d1791a897f7fb2b06b9/knowledge/evidence/2026-12-19_v0.5-EXP1209.md) found a 104-byte packet at −113 or −115 bytes in 5,537 validated records. The first nine little-endian f64s form orthonormal axes, three values follow at +72, and +96 is 1.0. The arrangement matches the first 13 values of the public MathTransform layout. Native-vertex matches from inverse transforms were limited. Do not infer a coordinate-space direction from the frame alone.
 
+The three code-18000 shells that fail direct native position reads in EXP-1206 pass [EXP-1210](https://github.com/blussyya/sldprt-research-dump/blob/9f6bedbc21b2c72674b7bb80bf793e5198bec004/knowledge/evidence/2026-12-19_v0.5-EXP1210.md) in full. Start at the native plane origin `o`, use its `x` axis and `y = unit(n × x)`, and for each directed FIN start `p` compute `(o + x * dot(p-o,x)) + y * dot(p-o,y)` before Float32 rounding. The native linked face order and `[1,2,0]` within each face reproduce all 1,452 positions-by-triangle; repeat the sense-adjusted plane normal with positive zeros to reproduce all three saved normal arrays as well. The independent Net face check gives 126 of 172 exact positions, compared with 120 for direct reads. Net has no complete shell in this three-straight-FIN class; separate STL parity is untested.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
