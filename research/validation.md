@@ -1748,6 +1748,12 @@ The [planar shell boundary check](https://github.com/blussyya/sldprt-research-du
 
 [EXP-1104](https://github.com/blussyya/sldprt-research-dump/blob/f35bbfc21bf5a4e096e3874302fa3e4ea740ef51/knowledge/evidence/2026-12-19_v0.5-EXP1104.md) checks two cap selectors on five native extrusion pairs. Selector 0 names the nearer plane; on two features that plane is already offset from the sketch. The native cap span, not the height from the sketch, matches the checked 6 mm D1. This test does not read the start offset. The [atlas refinement](https://github.com/blussyya/sldprt-research-dump/blob/5919ee00824ed8f2adbe9fc5e30bc9a5600504bd/knowledge/evidence/2026-12-19_v0.5-EXP1106.md) assigns meanings to 9,316 previously unknown key bytes without changing the outside-range totals.
 
+### Compact and detailed configuration graphs
+
+Before the detailed CMgr atom graph, [EXP-1109](https://github.com/blussyya/sldprt-research-dump/blob/386149c2b17e32d7022dbf22014c93362bfa1914/knowledge/evidence/2026-12-19_v0.5-EXP1109.md) reads counted atom-key pairs, an unknown word and counted links in child-parent order. All fields are little-endian u32. The second word of each key pair remains unknown. [EXP-1110](https://github.com/blussyya/sldprt-research-dump/blob/f1cdfbd677dddb371becb2c2d6c80cd7e13161fb/knowledge/evidence/2026-12-19_v0.5-EXP1110.md) extends the bounded reader to 693 tables: 305 graphs are identical, 381 detailed graphs are proper induced subsets and seven configurations have other edge differences. Six detailed edges have no compact path, even through removed keys.
+
+[EXP-1112](https://github.com/blussyya/sldprt-research-dump/blob/ec50ddee7f42647c4700d67b9e580fd86bb2a964/knowledge/evidence/2026-12-19_v0.5-EXP1112.md) checks exact native body atoms in the owning configurations. No checked compact-only key occurs in a readable native state. Of the shared keys, 844 occur at the saved head and 2,769 occur only in history. Do not use either roster as an active body list. The [original atlas patch](https://github.com/blussyya/sldprt-research-dump/blob/f1cdfbd677dddb371becb2c2d6c80cd7e13161fb/knowledge/evidence/2026-12-19_v0.5-EXP1111.md) locates 15,588 CMgr bytes without assigning the trailer or second words.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
