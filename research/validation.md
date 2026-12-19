@@ -1902,6 +1902,8 @@ Six named surface axes in each of 25 code-9000 configurations have a [checked tr
 
 In the [checked code-9000 forward references](https://github.com/blussyya/sldprt-research-dump/blob/6cb542b9122da090459e35951d48f535bb91b4eb/knowledge/evidence/2026-12-19_v0.5-EXP1195.md), a 126-byte interval following a stamped topology prefix stores a later feature ID at +78, the containing numeric configuration ID at +86, and save code at +106. All 100 original rows resolve these fields. Only 28 target IDs have a named face in the checked native configuration; the reference alone is not a body-state selector. Nine independent older prefixes with configuration zero fail the original ending guard and do not establish the full layout.
 
+The [older parameter-marker check](https://github.com/blussyya/sldprt-research-dump/blob/56a9b4db345ab90fcc8db338c89b0922612b8ddb/knowledge/evidence/2026-12-19_v0.5-EXP1196.md) finds the same empty string and +62/+120 unit f64 values as the later layout in 124 original and 4,549 Net records. The +176 `(0, -1)` pair occurs in all matching code-11000 to code-13000 records and none of the matching code-7000 to code-10000 records. A nearby triple matches zero of 86 original and seven of 1,238 readable Net native vertex cases within 1 nm. The marker sequence locates a range; its object class and most field roles remain open.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
