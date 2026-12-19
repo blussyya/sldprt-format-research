@@ -1994,6 +1994,10 @@ The exact historical feature boundary does not supply a common bore-count scale.
 
 [EXP-1235](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1235.md) follows 4,019 direct naming continuations from checked topology prefixes. The runs add 80,380 bytes to the original ResolvedFeatures map. [EXP-1236](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1236.md) verifies that the word before the new name completes the preceding native face name in 3,808 original rows and 1,158 of 1,253 independent rows. The same word reaches several native face IDs in 1,192 original rows, so it does not select an active face or a triangle grid.
 
+[EXP-1237](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1237.md) bounds 401 body-scope lists before the topology chooser. The member words do not match the same-feature native face or edge name suffixes. [EXP-1238](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1238.md) checks the release and marker placement in 135 legacy display lead-ins, including an earlier code-7000 variant. Their trailing gap bytes remain unknown.
+
+[EXP-1239](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1239.md) reads the compiled equation's left-side dimension f64 in 56 original and 46 independent operands. All 29 available active PMI f64s agree by bits. The embedded sketch calculation agrees by bits and geometry in 12 original and nine independent operands; it does not validate every handle type. [EXP-1240](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1240.md) matches the configuration stamp and copied header detail in 1,152 checked manager records. The trailing parent list reconstructs the corresponding detailed graph in 195 checked records, but three lists miss edges.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
