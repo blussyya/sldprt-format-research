@@ -1956,6 +1956,10 @@ In Config-N, [EXP-1215](https://github.com/blussyya/sldprt-research-dump/blob/c7
 
 [EXP-1225](https://github.com/blussyya/sldprt-research-dump/blob/da7a06c2c4ad47a2756fd790cda61e7f0f92a1b4/knowledge/evidence/2026-12-19_v0.5-EXP1225.md) closes 49 additional compiled equations, including all 12 long dimension references checked in EXP-1221. It locates each end from a unique typed continuation and saved right-side copy before checking the reference name. All 235 measured span widths match their token's UTF-16 length; 69 do not index the matching token in either saved spelling. The atlas adds 63,492 Config-N bytes, 60,784 still explicitly unknown. Across extracted streams, 8,929,035 bytes remain outside located ranges and 15,583,361 explicitly unknown.
 
+
+
+Five long compiled dimension operands have a bit-identical nested f64 and a length recovered from the preceding embedded sketch array. Four select aligned point pairs and one selects a circle diameter; all agree within 3.47 × 10⁻¹⁸ m. Four alternative records with the same counted name carry different values, including two with the same slots as the matching record. The embedded handles do not identify the native body state or explain those alternatives. [EXP-1226](https://github.com/blussyya/sldprt-research-dump/blob/9ded043df8d141164aa904f1bec18489808f4fad/knowledge/evidence/2026-12-19_v0.5-EXP1226.md) refines 214 previously bounded bytes; 68 move out of explicit unknown.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
