@@ -1980,6 +1980,10 @@ A code-9000 copied-name packet repeats four f64s around two packed u16 lists. Th
 
 Code 10000 starts the two lists eight bytes after the checked feature body, four bytes earlier than the code-11000-and-later form. After the list trailer, its 65-byte body matches the older layout. The native +4 result word passes all four original and 202 of 208 independent checks; the paired +29 word has a different modifier in a saved state in four and 200 cases. The list entry targets remain unassigned. [EXP-1231](https://github.com/blussyya/sldprt-research-dump/blob/3be0961a337c458ae2b787b1e2c10fcca9529504/knowledge/evidence/2026-12-19_v0.5-EXP1231.md) adds 356 original ResolvedFeatures bytes, including 224 explicitly unknown bytes.
 
+
+
+Code 4700 and 5000 place the lists four bytes after the verified feature body. A stricter check identifies the main-chain step where the indexed feature’s faces disappear during rollback, while its body slot survives and changes atom ID. The result and earlier atom words reproduce that pair in all four original and 346 independent qualifying cases, with no swapped or neighboring matches. Checking mere face membership instead accepts a later atom in 242 independent records, so it cannot choose the state. [EXP-1232](https://github.com/blussyya/sldprt-research-dump/blob/b53bbbbc878dab8bdd8da968826744eb1c791266/knowledge/evidence/2026-12-19_v0.5-EXP1232.md) adds 356 original bytes and keeps 220 explicitly unknown.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
