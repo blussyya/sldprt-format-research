@@ -1866,6 +1866,8 @@ For the four checked 24-inner/25-outer shoulder meshes, the two native circle ba
 
 A measured grid does not determine the starting sector of a cached annular shoulder. The best tested geometric start rule matched 15 of 59 distinct cached faces. Nine groups in the same feature and configuration, with equal ring radii, directions and counts, still use different starts; their centres differ, so this does not rule out a centre-dependent or another archived selector. Given the measured grids and starts, 192 numerical forms raise the best ordered match from 2,745 to 2,749 of 2,760 triangles without adding to the 57 complete faces. The two remaining faces disagree in near-zero position components. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1177.md).
 
+The configuration's literal hatch, material and model-data declarations close 252 original and 1,003 independent material records. Read the versioned hatch width, the counted density comment when present, and the density f64 before the model-data declaration. The first Config-N size boundary confirms model-data bodies of 18, 22, 30 or 34 bytes in 1,214 records; 41 wider intervals are not assigned. The hatch name copies the same configuration's lightweight name in all 1,254 comparisons, but 24 numeric settings blocks differ. The atlas maps 79,870 additional bytes and retains 43,798 of those as unknown in meaning. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1178.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
