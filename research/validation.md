@@ -1938,6 +1938,8 @@ The native linked shell order with projected triangle corners, direct quad corne
 
 In Config-N, [EXP-1215](https://github.com/blussyya/sldprt-research-dump/blob/c7c417fb2e43d337e9a89dd6a6253a9992888dd1/knowledge/evidence/2026-12-19_v0.5-EXP1215.md) verifies 3,756 topology-component bodies using the reference sentinel and the known writer width. The body ends before the short reference tag in 168 cases and is followed by one zero byte in 3,588; literal outer classes identify SolidBody or SurfaceBody in 17 records. The +15 word stays zero and does not identify a ghost body in these records. Separately, [EXP-1214](https://github.com/blussyya/sldprt-research-dump/blob/c7c417fb2e43d337e9a89dd6a6253a9992888dd1/knowledge/evidence/2026-12-19_v0.5-EXP1214.md) shows that the top two fixed-address bore quality fits read class-name lengths. A source field selecting the tested bore tolerance remains unassigned.
 
+[EXP-1216](https://github.com/blussyya/sldprt-research-dump/blob/3869f9207c8ee7003574a383cab6ea5e7a7121b0/knowledge/evidence/2026-12-19_v0.5-EXP1216.md) verifies the native linked order against twelve existing, digest-checked SolidWorks STL exports from the exact-display set. In these six-face boxes, linked order equals node-table order with the final two faces swapped, so the linked traversal needs no explicit swap. Scaling to millimetres and using the previously checked zero-sign rule reproduces each 604-byte payload after the header. The remaining 21 exact-display shells have no paired STL in the checked roots. Two further boxes reconstruct natively with no DisplayLists stream, but neither has an export witness.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
