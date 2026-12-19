@@ -1848,6 +1848,8 @@ Under one topology prefix, two independently checked naming rows 20 bytes apart 
 
 In 1,957 original and 28 held-out VisualStates trailers, the checked inner triplet `1, 1, 2` precedes 16 all-ones bytes by 63 bytes. An independently checked next topology prefix closes the trailer, and the short tag immediately before that prefix repeats the preceding topology tag. The distance from the sentinel to the next prefix changes between and within save codes. The [trailer check](https://github.com/blussyya/sldprt-research-dump/blob/2271b74144b09ad72902d530a4945423e5632a4b/knowledge/evidence/2026-12-19_v0.5-EXP1168.md) locates the ranges and leaves the settings meanings open.
 
+A single rounding tolerance for the angular sector rule cannot fit all 178 checked fillet faces. Seven angular reads, including the stored native circle end intervals, fail with both the fixed 15-degree and stored-box chord steps. Choosing one tolerance per save code for each tested angular read still fails. In one fillet feature the two 3 mm faces have the same earlier angular ratio, stored box and FIN traversal rule, yet save with six and seven sectors. See the [rounding bounds](https://github.com/blussyya/sldprt-research-dump/blob/ad1bd8ae5a4740fe2c06edfe4ac4082252136a76/knowledge/evidence/2026-12-19_v0.5-EXP1169.md) for the counterexample and the failed absolute-phase control.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
