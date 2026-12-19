@@ -2044,6 +2044,14 @@ A counted DisplayLists table between the line fonts and the later root frame cop
 
 For the code-4100 PracticalStudent whole sphere, the maximum extent and outer tangent deviation predict 129 × 65 intervals without an added count. That branch was chosen after seeing this miss. A same-writer short-header cylinder requires the diagonal instead, and the older native census found no second whole sphere from writer 4100 to test a sphere-specific branch. The source sizes remain unverified as a general selector. See [EXP-1275](https://github.com/blussyya/sldprt-research-dump/blob/2718dcac9f6b1d5fff132b4342680da751ec4107/knowledge/evidence/2026-12-19_v0.5-EXP1275.md).
 
+The Config-N annotation tail contains counted mark packets and a terminal manager. The manager's release and low 24 build-date bits match counted History in 192 original, 239 earlier holdout and 712 Net records. Mark-entry IDs and the upper build-date byte remain unverified. A separate configuration tail copies the first 96 bytes of a native-checked CMgr mass record. See [EXP-1276](https://github.com/blussyya/sldprt-research-dump/blob/78a1bf7a9107912328f11aa8a280889b1de5e4d4/knowledge/evidence/2026-12-19_v0.5-EXP1276.md).
+
+Same-stream short class witnesses resolve 25 native type-74 suffixes in one code-11000 part. Row and width comparisons still leave more than one native face in 11 cases. The same class rule gives no accepted result in the disjoint checked Net sample. See [EXP-1277](https://github.com/blussyya/sldprt-research-dump/blob/78a1bf7a9107912328f11aa8a280889b1de5e4d4/knowledge/evidence/2026-12-19_v0.5-EXP1277.md).
+
+Definition +0 and the native body diagonal predict 43 of 46 larger cone-band sector counts, but only 7 of 800 bounded held-out cone faces. All 793 misses undercount full-turn trims. Equal counters, matching versions and the tested archive state groups do not select the successful cases. The three controlled saves use 48 sectors while their paired STLs use 55. See [EXP-1278](https://github.com/blussyya/sldprt-research-dump/blob/78a1bf7a9107912328f11aa8a280889b1de5e4d4/knowledge/evidence/2026-12-19_v0.5-EXP1278.md).
+
+Earlier named Definition environment transforms and settings transfer across both independent cohorts. Four original code-9000 configuration tables copy all 87 ordered configuration names and 34 feature-name/ID pairs. The final workbook row accounts for 18 of 20 tested numeric entries in one part; the two other values and status fields remain unknown. See [EXP-1279](https://github.com/blussyya/sldprt-research-dump/blob/78a1bf7a9107912328f11aa8a280889b1de5e4d4/knowledge/evidence/2026-12-19_v0.5-EXP1279.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
