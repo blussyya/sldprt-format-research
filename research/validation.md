@@ -1908,6 +1908,8 @@ The [drafting exclusion list](https://github.com/blussyya/sldprt-research-dump/b
 
 The [shared rectangle edge check](https://github.com/blussyya/sldprt-research-dump/blob/101356a1700e0f5faedef1da428efd19a412ce5b/knowledge/evidence/2026-12-19_v0.5-EXP1198.md) finds 45 saved rectangular faces with extra triangles in 13 Net parts. All 84 added positions lie on native edges and reappear in the adjacent planar cache; 80 have identical Float32 coordinates. The current native vertices and 114 verified replay states do not contain them. Only 21 are edge midpoints within the comparison tolerance. A rectangle-to-two-triangle rule loses these shared samples, and the native-only subdivision selector remains open.
 
+The [planar chart-ray check](https://github.com/blussyya/sldprt-research-dump/blob/aadcf5fe9bdc0d5457e05da954706825cb496324/knowledge/evidence/2026-12-19_v0.5-EXP1199.md) matches all 84 shared rectangle positions to chart-axis rays through the adjacent face’s saved samples, including 78 exact Float32 positions. Native chart candidates cover 18; a further test with measured same-radius bore counts covers six and still uses display-derived inputs. Fractions of the full neighboring plane’s extent fit 43 of 80 eligible positions but do not supply a grid selector.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
