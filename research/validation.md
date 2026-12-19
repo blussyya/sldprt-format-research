@@ -1790,6 +1790,8 @@ In the checked code-18000 part, the live preloaded side and cap classes give exa
 
 [EXP-1138](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1138.md) verifies the blind depth and direction against 109 native cap pairs. In all 36 tested code-6000 through code-9000 cases, D1 lies four bytes after the generic value offset. The regular offset matches the other 73. The direction flag agrees with six reversed parts, including the three whose source profiles still miss the saved display. The width correction adds 28 exact ordered saved triangles. Combined with EXP-1136, the archive-only comparison matches 88 quads in 28 parts across nine save codes, with all predicted sides matching in 15 parts.
 
+[EXP-1139](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1139.md) compares the archive-only side predictions against the independent cap-checked native state in 67 parts. All 282 four-edge side loops match the native start, winding and corner positions with zero residual; the float32 bits agree. This includes all 12 sides of the three reversed extrusions whose display quads did not match. Across those 282 sides, 204 have no matching saved display quad. A matched native extrusion state does not by itself identify the state shown in the saved mesh.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
