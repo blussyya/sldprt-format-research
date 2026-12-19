@@ -1968,6 +1968,10 @@ A checked copied-circle envelope selects the source arc by its P number and stor
 
 Two counted lists of four-byte entries precede a release-dependent body and a checked topology reference in 643 original and 1,137 independent records. The original sample includes both empty lists, two populated lists and a first list with an empty second list. The eight earlier checked configuration atom references sit in the second words of these entries. Most other words do not identify indexed sketch numbers, so their role remains open. [EXP-1228](https://github.com/blussyya/sldprt-research-dump/blob/336193a15c2018c573f6a0ca2a7f6f4555f7b7f4/knowledge/evidence/2026-12-19_v0.5-EXP1228.md) adds 68,095 ResolvedFeatures bytes and keeps 48,117 explicitly unknown.
 
+
+
+The counted prelude's +4 body word selects a native atom modified by the indexed feature in 488 original and 1,030 Net records. Its +29 word selects an atom recorded with a different feature modifier in history in 487 original and 1,017 Net cases. The +33 word sometimes repeats that second ID, but it remains open where it differs. Nine code-15000 list pairs also replay to the same two configuration atom IDs. An atom can survive with different modifiers, so these joins do not select a unique saved body state. [EXP-1229](https://github.com/blussyya/sldprt-research-dump/blob/55b8b565dd9781c55422520373e7d1b7bdf4945c/knowledge/evidence/2026-12-19_v0.5-EXP1229.md) moves 5,664 previously located bytes out of explicit unknown.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
