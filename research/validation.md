@@ -2068,6 +2068,16 @@ Earlier named Definition environment transforms and settings transfer across bot
 
 [EXP-1284](https://github.com/blussyya/sldprt-research-dump/blob/93581ab6afb9658d682c3100451785059e06f12e/knowledge/evidence/2026-12-19_v0.5-EXP1284.md) builds 95 body candidates and 1,901 faces in 17 of 19 parts without readable display faces. The head read excludes ghost partitions. Two unmarked imported solids have independent archived owner evidence. In a separate group with complete saved face tags, 16 of 20 selected configurations agree with the checked display face set and sampled analytic supports. An alternate configuration does not recover the other four. This evidence does not establish the intended exported body set or triangle parity.
 
+### Legacy dimensions and saved display tails
+
+[EXP-1287](https://github.com/blussyya/sldprt-research-dump/blob/7d12ffdd7c34bc534bdd790b5d81763f69eae0c8/knowledge/evidence/2026-12-19_v0.5-EXP1287.md) reads the code-4400 annotation view count and the 57-byte feature-handle body. The older favourite frame uses an identity matrix at +54. One radial copy layout transfers to seven Net cases; the other holds in two original records and none of the eleven Net comparisons.
+
+[EXP-1285](https://github.com/blussyya/sldprt-research-dump/blob/1aa1ca6659023faab244c0dad8882f47f48bf41c/knowledge/evidence/2026-12-19_v0.5-EXP1285.md), [EXP-1286](https://github.com/blussyya/sldprt-research-dump/blob/4ad71f9a68c420e0a51325120b97526f6225da81/knowledge/evidence/2026-12-19_v0.5-EXP1286.md), and [EXP-1289](https://github.com/blussyya/sldprt-research-dump/blob/23aa4ac22dc9df4c0783967e73d4a8b25be444e2/knowledge/evidence/2026-12-19_v0.5-EXP1289.md) check the old terminal appearance, face footer, and same-file settings copies. The code-4700 compact footer's last two words fit before either the next face or the counted body-property header. One original and one Net longer footer hold a reused visual class and RGB instead. There are 749 bytes outside the expanded atlas after these checks; many located fields retain unknown meanings.
+
+### Independent primary-head checks
+
+[EXP-1288](https://github.com/blussyya/sldprt-research-dump/blob/a347744beaf348fb0825605f4fefc1135dda5cc5/knowledge/evidence/2026-12-19_v0.5-EXP1288.md) finds 1,378 explicitly in-part solids in 1,255 independent files. The selected current heads agree with 558 checked atom-owner tuples and 978 saved STEP solid counts. This pass does not recheck STEP geometry. The independent series has no LocalBodies, so the three additional import checks are withheld files from the original collection. Their separately checked saved displays agree with the archived owner rule.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
