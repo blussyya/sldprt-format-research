@@ -1812,6 +1812,10 @@ In the checked code-18000 part, the live preloaded side and cap classes give exa
 
 [EXP-1150](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1150.md) checks inline document tails before the feature ID. The word 12 bytes after the configuration string is either the feature ID or zero followed by the ID four bytes later. That rule agrees with all 599 matched native name frames. The audit adds 13,543 original bytes and leaves 3,195 of them explicitly unknown; 174 earlier unknown bytes are assigned. Other inline links without an exact native match remain open.
 
+A compound face name can repeat the same 14-byte context and feature link in one literal fillet child and further 20-byte short children. The following edge count equals the child count in the 385 checked groups, including a group of 100. Native type 72 confirms 1,421 of 1,508 child keys; shifting the key offset by two or four bytes matches none. The first edge marker checks the count boundary. It does not resolve the context reference. [EXP-1151](https://github.com/blussyya/sldprt-research-dump/blob/6a45f2289ec50e6f0e4356b6a374ebdc3a04dffe/knowledge/evidence/2026-12-19_v0.5-EXP1151.md)
+
+Within that counted edge list, seek the first name 18 bytes after the marker starts, then require one four-name path with 20-, 24- or 28-byte advances and matching link and document fields. The ordered FIN faces and endpoint names select one earlier native edge for 1,135 of 1,336 tested records. One original and one Net record are ambiguous. Swapping the FIN names or endpoints can select a different edge. The counted path does not locate the end of the last edge or recover saved triangles. [EXP-1152](https://github.com/blussyya/sldprt-research-dump/blob/5e87d1f6ba8bbe39bc52688b9e4f75e9a16e0823/knowledge/evidence/2026-12-19_v0.5-EXP1152.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
