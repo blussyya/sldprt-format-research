@@ -1778,6 +1778,8 @@ For the checked older revolve wrappers, the u32 at +45 from the short unit-compo
 
 The same axis cache also checks out in seven Net parts/configurations that use short wrappers, and in one literal reference-axis case, code 10000. In the latter, use the named earlier axis payload; no sketch line is needed. Separately, exact style-template copies locate another 396,237 original Config-N bytes between checked fonts. Those bytes have checked extents and unknown meanings. See [short axis wrappers](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1128.md) and [style template bounds](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1127.md).
 
+In the checked code-18000 part, the live preloaded side and cap classes give exact native name tuples for 830 of 1,018 side references and 32 of 40 cap references. Four source poses recover all 472 comparable finite planar side spans. A secondary number can give the same infinite plane and still miss its finite span by at least 56 mm. In the four matched cap pairs, selector 0 lies on the sketch plane and selector 1 lies −4 mm along its normal. See [native name tuples](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1129.md) and [finite side spans](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1130.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
