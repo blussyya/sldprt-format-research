@@ -2102,6 +2102,14 @@ The sphere labels disagree with 85 of 220 exact rectangular face matches in [EXP
 
 [EXP-1298](https://github.com/blussyya/sldprt-research-dump/blob/ff7662ec0dc7c7e0ce53aea917dfeee32532d068/knowledge/evidence/2026-12-19_v0.5-EXP1298.md) finds known display settings between 105 checked short boxes and the following named parameter. The shorter box remains a distinct independent boundary; the region directly after that box is still not decoded.
 
+### Older contour and dimension ownership checks
+
+The six exact native rectangles with zero coplanar STL coverage in [EXP-1300](https://github.com/blussyya/sldprt-research-dump/blob/7f233490c650857fee5467a2c5eaf42ee6076c86/knowledge/evidence/2026-12-19_v0.5-EXP1300.md) share their solid body and ordinary shell chain with present faces. Each body has `BODY_IN_LIGHTWEIGHT_PERM=1`. These checks rule out omitting a whole body or shell in those cases; they do not find a marker for omitting the six faces.
+
+For older [dimension display frames](https://github.com/blussyya/sldprt-research-dump/blob/9bb7e59995b9c81860fb371ea16e03edb610abba/knowledge/evidence/2026-12-19_v0.5-EXP1301.md), read the point triples at F−125 and F−101 and the translation at F+72. The local calculation `Rᵀp+t` maps both points onto XY and the first to zero in 169 original and 2,783 independent records. Reading the translation with opposite sign, as zero or shifted by two or four bytes fails where the checked translation is nonzero. Some row-order transforms also give zero and cannot distinguish the convention alone.
+
+[EXP-1299](https://github.com/blussyya/sldprt-research-dump/blob/ed0ae951b09c5e6593a764ede779af1acf5d0418/knowledge/evidence/2026-12-19_v0.5-EXP1299.md) finds 36 dimension point pairs in earlier verified main-chain states that do not appear as a pair in the first Partition. [EXP-1302](https://github.com/blussyya/sldprt-research-dump/blob/bf87e83c99ba1bc799e7e27dff69c9f597a9c0f3/knowledge/evidence/2026-12-19_v0.5-EXP1302.md) shows how to select one earlier state for each: the points are the unique ends of an edge and that edge's body's last-modifying feature ID matches the indexed archive feature that precedes the dimension. This narrows 124 states to 36. One other record retains 21 states. None of the 404 earlier held-out dimensions gives the required two-vertex edge. The rule does not give the final body or an export state.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
