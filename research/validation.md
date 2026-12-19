@@ -1882,6 +1882,8 @@ The stored cache writer version predicts the two bore strip starts in 613 of 613
 
 All 74 tested bodies with mixed bore sector counts admit one chord tolerance per body with a 12- or 24-sector floor. One common absolute tolerance fits at most six, and one common factor of the saved configuration diagonal at most 36 of 73. These are feasible intervals derived from measured counts, not a stored selector. A sweep of 648 fixed arithmetic forms improves the measured-grid result from 3,195 to 3,197 ordered exact triangles but leaves 62 of 76 complete faces; the native-rim alternative gives no additional complete faces on the independent code-5000 holdout. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1185.md).
 
+The [native-body controls](https://github.com/blussyya/sldprt-research-dump/blob/a2ab5729480f5dae0f0844ab8a20aa09845a62c2/knowledge/evidence/2026-12-19_v0.5-EXP1186.md) matched the native body graph and 26 corresponding bore faces in `82981f2a` and `316fc38a`. Both copies use 24 sectors. All 26 cached starts move from sectors 23 and 0 to sectors 0 and 0 between writers 6000 and 19000 without changing the checked native geometry. This rules out ordering from the native body graph alone, not from the full archive. Measured analytic native body and union bounds did not improve the best common scaled chord tolerance in the matched 38- and 37-group subsets. Apparent quality words at two header locations were characters in counted UTF-16 strings.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
