@@ -2040,6 +2040,10 @@ VisualStates short continuations close 471 of 503 selected original gaps and tra
 
 The MahsaScript native-only sphere predictor gives 4,998 of 5,004 exact signed Float32 normals with the already verified position and triangle order. Six pole components differ by at most 9.790 × 10⁻³⁰. PracticalStudent has exact normals only when the measured strip neighbours and 129 × 65 grid are supplied. An always-minimum degree rule does not select the saved seeds in any of the four checked schedules. See [EXP-1272](https://github.com/blussyya/sldprt-research-dump/blob/dc0437a4c999af69d4699d0e78891c7f4d3a7c39/knowledge/evidence/2026-12-19_v0.5-EXP1272.md).
 
+A counted DisplayLists table between the line fonts and the later root frame copies 276 original and 1,178 independent same-named annotation view IDs and frames. A second pass recovers all 14 previously excluded Net tables. Nine nonzero translations copy the separate annotation view by bits. The leading transform's role and the active view are not established. See [EXP-1273](https://github.com/blussyya/sldprt-research-dump/blob/2718dcac9f6b1d5fff132b4342680da751ec4107/knowledge/evidence/2026-12-19_v0.5-EXP1273.md) and [EXP-1274](https://github.com/blussyya/sldprt-research-dump/blob/2718dcac9f6b1d5fff132b4342680da751ec4107/knowledge/evidence/2026-12-19_v0.5-EXP1274.md).
+
+For the code-4100 PracticalStudent whole sphere, the maximum extent and outer tangent deviation predict 129 × 65 intervals without an added count. That branch was chosen after seeing this miss. A same-writer short-header cylinder requires the diagonal instead, and the older native census found no second whole sphere from writer 4100 to test a sphere-specific branch. The source sizes remain unverified as a general selector. See [EXP-1275](https://github.com/blussyya/sldprt-research-dump/blob/2718dcac9f6b1d5fff132b4342680da751ec4107/knowledge/evidence/2026-12-19_v0.5-EXP1275.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
