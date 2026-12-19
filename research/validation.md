@@ -1828,6 +1828,8 @@ The fourth compound edge name can carry one or two additional native integer wor
 
 A fixed 15° grid and the earlier FIN turn and face senses reproduce bit-exact ordered Float32 triangle positions for 167 cylindrical fillet faces without using the display mesh as input. The fixed count matches 1,994 of 2,132 ordered triangles in the regular two-row subset. Supplying each measured count reconstructs the order and positions on 176 of 178 faces; both remaining failures are positions. Some 3 mm radius, 90° faces use six sectors and others use seven. These results do not give a general sector count, normal order or whole-part export. [EXP-1158](https://github.com/blussyya/sldprt-research-dump/blob/29f6792f1c9303a74b5837d8b42c3403f7c48fbd/knowledge/evidence/2026-12-19_v0.5-EXP1158.md)
 
+For fillet grids, a fixed chord deviation tied to the native body diagonal raises the best count fit from 56 to 58 of 62 bounded faces. With the reconstructed face's own diagonal, the best original-fit rule does no better than the fixed 15° rule when checked on Net. Two 2 mm, 90° Net fillets measure seven sectors, while both tested body formulas predict six for every quality from 1 to 105. A source count selector is still unknown. [EXP-1159](https://github.com/blussyya/sldprt-research-dump/blob/5745ed95d1dbd6c39ec5482477020e5ee4744cbf/knowledge/evidence/2026-12-19_v0.5-EXP1159.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
