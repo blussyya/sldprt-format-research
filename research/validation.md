@@ -1772,6 +1772,8 @@ Before the detailed CMgr atom graph, [EXP-1109](https://github.com/blussyya/sldp
 
 Three rotated `CMgr` records store their principal moments at +152, +160 and +168 and the corresponding axis rows at +176. QIQᵀ matches the saved diagonal within 3.19 × 10⁻¹⁵ of the largest original tensor term. Transposed axes fail. No owning native state was checked for those three. In one code-9000 part, the later revolution cache gives the correct axis direction, up to sign, in all 150 checked records. Five points in that cache belong to a different profile position and are up to 28.74 mm off their own axis line. Read the sketch for placement. See [principal moments](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1123.md) and [cached axes](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1122.md).
 
+For checked named sketch axes, read a little-endian f64 scalar at −57 from the `moRevEndSpec_c` tag, a point at −49 and a unit vector at −25. In 83 original and independent configurations the point is the named line’s first endpoint and the vector points to its second. The scalar gives the length in 82; one code-13000 cache stores 1 for an 18.55 mm segment. Use the line for geometry when the cache disagrees. See [paired axis checks](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1124.md) and [corpus checks](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1125.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
