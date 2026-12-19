@@ -2078,6 +2078,18 @@ Earlier named Definition environment transforms and settings transfer across bot
 
 [EXP-1288](https://github.com/blussyya/sldprt-research-dump/blob/a347744beaf348fb0825605f4fefc1135dda5cc5/knowledge/evidence/2026-12-19_v0.5-EXP1288.md) finds 1,378 explicitly in-part solids in 1,255 independent files. The selected current heads agree with 558 checked atom-owner tuples and 978 saved STEP solid counts. This pass does not recheck STEP geometry. The independent series has no LocalBodies, so the three additional import checks are withheld files from the original collection. Their separately checked saved displays agree with the archived owner rule.
 
+### Counted sketch-name tables
+
+[EXP-1290](https://github.com/blussyya/sldprt-research-dump/blob/51819aefd41bc6ebdafb88f2210b549c084b5b8d/knowledge/evidence/2026-12-19_v0.5-EXP1290.md) reads a 22-byte header and counted 24-byte leaves that copy the preceding sketch ID and saved second. The inner table transfers to earlier fixtures and seven Net tables at save codes 8000, 10000 and 11000. Point and segment number tests do not identify one key namespace. [EXP-1293](https://github.com/blussyya/sldprt-research-dump/blob/55e52a2475a0caa7860d0ea2602a1232d59dd6cb/knowledge/evidence/2026-12-19_v0.5-EXP1293.md) verifies 125 shorter tables against independently read Rotation tags and wrapped contours. The one separate Net literal Rotation case has a typed same-sketch chooser, but its repeated keys still do not identify one edge.
+
+### Archived dimension directions
+
+[EXP-1291](https://github.com/blussyya/sldprt-research-dump/blob/06a5ff865923df62e9121eb64222faa57fb779ea/knowledge/evidence/2026-12-19_v0.5-EXP1291.md) reads the two unit directions immediately before the display frame. The first recovers both earlier projected lengths in the measured 148-byte form. [EXP-1295](https://github.com/blussyya/sldprt-research-dump/blob/b7f0903b0581423a96fb5dcad7e4c58ade905512/knowledge/evidence/2026-12-19_v0.5-EXP1295.md) finds the older 150-byte form's scalar at a different offset. Its two projected cases match both axes, rather than selecting one. One positive scalar still fails the distance and both projections.
+
+### Sphere diagonal and verified STL provenance
+
+[EXP-1292](https://github.com/blussyya/sldprt-research-dump/blob/44715baec3de670eddbc97be77bb68d33d9bd23b/knowledge/evidence/2026-12-19_v0.5-EXP1292.md) freezes 62 documented source/export pairs. None repeats the same source with a second verified STL, and none belongs to the 19 parts without readable display faces. In [EXP-1294](https://github.com/blussyya/sldprt-research-dump/blob/a92f5cba99cb1601974dde9f9f681b1bbd8b7dec/knowledge/evidence/2026-12-19_v0.5-EXP1294.md), two C14 exports have identical native sphere fields and a common 77 × 39 chart grid, but choose opposite diagonals in every interior cell. Each agrees with its own coarser saved display. An independent code-15000 cache also uses the observed falling diagonal. There is no third verified sphere STL and no rule here for choosing the exact diagonal from a meshless source.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
