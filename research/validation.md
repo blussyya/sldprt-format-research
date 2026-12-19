@@ -2110,6 +2110,14 @@ For older [dimension display frames](https://github.com/blussyya/sldprt-research
 
 [EXP-1299](https://github.com/blussyya/sldprt-research-dump/blob/ed0ae951b09c5e6593a764ede779af1acf5d0418/knowledge/evidence/2026-12-19_v0.5-EXP1299.md) finds 36 dimension point pairs in earlier verified main-chain states that do not appear as a pair in the first Partition. [EXP-1302](https://github.com/blussyya/sldprt-research-dump/blob/bf87e83c99ba1bc799e7e27dff69c9f597a9c0f3/knowledge/evidence/2026-12-19_v0.5-EXP1302.md) shows how to select one earlier state for each: the points are the unique ends of an edge and that edge's body's last-modifying feature ID matches the indexed archive feature that precedes the dimension. This narrows 124 states to 36. One other record retains 21 states. None of the 404 earlier held-out dimensions gives the required two-vertex edge. The rule does not give the final body or an export state.
 
+### Convex STL order, saved lights and contour planes
+
+The [six C09 pentagons](https://github.com/blussyya/sldprt-research-dump/blob/d975c201bc752da154e43737d2ef612cbf3b7fb9/knowledge/evidence/2026-12-19_v0.5-EXP1303.md) all match the source loop's exact signed float32-mm corner bits and outward winding in the existing STLs. The fixed alternating FIN start gives the written triangles in three; the other three use different diagonals. Picking a start from the STL matches all six but cannot predict a new export. The 62 verified pairs give no eligible triangles or six- to eight-corner faces for this test.
+
+The [code-15000 directional light](https://github.com/blussyya/sldprt-research-dump/blob/7a8036ee7f38977f9996566f2ec2a6c5fb209116/knowledge/evidence/2026-12-19_v0.5-EXP1304.md) copies the same f64 at Config-N name end +52 and DisplayLists second-name end +56. It follows the previously measured pair and precedes a zero f64. Both ends agree by bits in 164 original and 44 independent records; shifted reads and wrong lights do not match. Its units and the following zero's role stay unknown.
+
+In the [older contour record](https://github.com/blussyya/sldprt-research-dump/blob/3655ffb5ef4e340f1416608f4230c4af6f4f0ec8/knowledge/evidence/2026-12-19_v0.5-EXP1305.md), read little-endian f64 triples at +56 and +80 from the double −12345 sentinel. The first is on the checked matrix's XY plane and the second is its unit normal, up to sign, in 151 original and 338 independent records. Eight independent normals point opposite the frame column. The first point need not be the frame origin. Neither field selects the owner or consumes the contour.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
