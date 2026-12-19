@@ -1878,6 +1878,8 @@ The finite earlier stock predicts both saved cylindrical bore limits in 186 of 1
 
 The earlier-stock check also handles closed circular loops and cylinders whose supports cannot cross the archived axis. It adds 68 tests to the 186 planar cases. All 254 cases across 49 independent parts match the cylinder support and both complete circular boundary loops from the named radius and source-clipped ends, without reading a display mesh. In `37d69d3a` the local stock gives the 22 mm bore where both the nominal depth and saved box miss by 38 mm. This verifies the analytic boundary, not the saved triangles or active state. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1183.md).
 
+The stored cache writer version predicts the two bore strip starts in 613 of 613 original holdout faces and 4,233 of 4,235 Net holdout faces. Below 8000 the lower rail starts one sector before the native X direction and the upper rail starts at zero; the newer form starts both at zero. Both exceptions are in `8579d521`, which stores writer 8000. Using the rule and a fixed 24 sectors gives 57 of 76 complete ordered Float32 sequences. With measured counts it gives 62 exactly and all 76 within 1 pm, matching the measured-start control. Sector counts and the remaining near-zero bits are still open. A retained writer tag can differ from the last save version. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1184.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
