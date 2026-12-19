@@ -1916,6 +1916,8 @@ The [fillet radius copy check](https://github.com/blussyya/sldprt-research-dump/
 
 The [signed end-spec check](https://github.com/blussyya/sldprt-research-dump/blob/9df2d563dc67db2c13f18b8b069516b1cd10aba6/knowledge/evidence/2026-12-19_v0.5-EXP1202.md) joins 172 original and 755 Net end headers with typed parallel lengths. Using one archived profile frame and an explicit zero start, the blind or centered source cap levels match all four original and 161 eligible Net native pairs within 1 nm; 164 pairs are numerically exact. Six Net predictions have no eligible native cap pair. Wrong-direction, off-center and 1 µm translation controls fail in their checked scopes. This establishes signed levels for the isolated cases, not the exported triangles.
 
+The [isolated profile check](https://github.com/blussyya/sldprt-research-dump/blob/7697fb5efc05b43081b7c91a51490c2c82701ca0/knowledge/evidence/2026-12-19_v0.5-EXP1203.md) predicts side quads from the archived straight contour, frame and signed depth without reading a native body or mesh. All 326 eligible native side corner sets agree after Float32 rounding. Saved position words match in order on every side of one original and 16 independent parts. Twelve further Net saved faces have the same finite footprint but more than two triangles. This predicts the exact sides in the matched scope, not cap triangles, whole-model order or a separate STL export.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
