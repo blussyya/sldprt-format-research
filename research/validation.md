@@ -1914,6 +1914,8 @@ The [parallel length check](https://github.com/blussyya/sldprt-research-dump/blo
 
 The [fillet radius copy check](https://github.com/blussyya/sldprt-research-dump/blob/34bb091b4c51aeba76091bcc83f5a9308443f0df/knowledge/evidence/2026-12-19_v0.5-EXP1201.md) finds a unique three-copy group in 56 original and 160 Net radius wrappers. The later copies start 234 and 258 bytes after the first, even when the first copy moves between layouts. The saved radius agrees by f64 bits with a same-feature native surface in all 56 original and 159 Net records. Three Net matches appear only in verified replays. This does not identify a selected edge or the exact finite blend.
 
+The [signed end-spec check](https://github.com/blussyya/sldprt-research-dump/blob/9df2d563dc67db2c13f18b8b069516b1cd10aba6/knowledge/evidence/2026-12-19_v0.5-EXP1202.md) joins 172 original and 755 Net end headers with typed parallel lengths. Using one archived profile frame and an explicit zero start, the blind or centered source cap levels match all four original and 161 eligible Net native pairs within 1 nm; 164 pairs are numerically exact. Six Net predictions have no eligible native cap pair. Wrong-direction, off-center and 1 µm translation controls fail in their checked scopes. This establishes signed levels for the isolated cases, not the exported triangles.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
