@@ -1832,6 +1832,8 @@ For fillet grids, a fixed chord deviation tied to the native body diagonal raise
 
 Copied short links can carry the complete native face-name tuple immediately after their owner and saved second. Exact comparisons to the same numeric configuration select one native integer layout without a shifted alternative for 7,809 original and 6,646 independent records. The original atlas locates 73,768 more bytes. More than one earlier face can still have the same tuple; neither the short class number nor the active state follows from this match. [EXP-1160](https://github.com/blussyya/sldprt-research-dump/blob/2650c86fe484da2ffad14ffc8c26a3f45296790a/knowledge/evidence/2026-12-19_v0.5-EXP1160.md)
 
+The literal curvature record before the plane settings carries a high-word-first FILETIME after five little-endian f64 values. The 48-byte layout holds in 1,269 configurations; one code-1950 record adds a four-byte word after the clock. The planes keep their checked centre, limits and half-diagonal; the clock's event and the variable settings remain open. This locates 38,240 more Config-N bytes, of which 21,172 remain explicitly unknown. [EXP-1161](https://github.com/blussyya/sldprt-research-dump/blob/56a7aa85d2a79c8b9729a42a2c71803112c98892/knowledge/evidence/2026-12-19_v0.5-EXP1161.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
