@@ -1944,6 +1944,8 @@ In Config-N, [EXP-1215](https://github.com/blussyya/sldprt-research-dump/blob/c7
 
 [EXP-1219](https://github.com/blussyya/sldprt-research-dump/blob/40131210d34b9e0bb795ee7f349d016a7aae8698/knowledge/evidence/2026-12-19_v0.5-EXP1219.md) reads 66 compiled dimension and 42 file-property operands at fixed positions. It closes 71 more right-hand sides. Dimension values agree with 58 rounded keyword labels and all 13 bit-comparable active PMI values. The 13 unassigned reference opportunities and the property prefix fields stay open; this does not solve feature dependencies. The extracted atlas now has 9,055,520 outside and 15,463,592 explicitly unknown bytes.
 
+[EXP-1220](https://github.com/blussyya/sldprt-research-dump/blob/9c0c71dd9b98cf23ab8af21198a3e4fa02a12112/knowledge/evidence/2026-12-19_v0.5-EXP1220.md) reads a release u32 95 bytes before the older parameter block's first f64. It agrees with counted History in 255 original and 4,549 Net records, including 2,566 earlier releases. Another 131 original blocks follow copied topology names. None of their 100 comparable triples is a native vertex within 1 nm. The atlas locates 59,607 ResolvedFeatures bytes, 58,063 still explicitly unknown. Across extracted streams, 8,995,913 bytes remain outside located fields and 15,521,655 have explicitly unknown meanings.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
