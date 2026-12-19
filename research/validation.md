@@ -1870,6 +1870,8 @@ The configuration's literal hatch, material and model-data declarations close 25
 
 The 22 bytes before a checked named parameter repeat in 1,456 original and 5,846 independent records. Read the zero and −1 words, six zeros, short parent tag, u32 mode, and short parameter tag in order. An earlier literal dimension in the same archive gives a length or angle witness for 5,670 tags; all 416 independently typed PMI comparisons agree. Radial, linear and diameter dimensions can share the same length tag. The tag before the mode and the mode's role remain open. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1179.md).
 
+Modern ResolvedFeatures can store a 425- or 429-byte block before a named parameter lead-in. Two zero/−1 word pairs and a counted empty CString locate it in 662 original and 202 independent records. The four repeated 1.0 values and the following varied triple do not establish the standard favourite layout or a native point: only three of 263 native comparisons give a vertex within 1 nm. The atlas locates 267,928 more outside bytes and keeps 265,416 of them explicitly unknown in meaning. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1180.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
