@@ -2052,6 +2052,12 @@ Definition +0 and the native body diagonal predict 43 of 46 larger cone-band sec
 
 Earlier named Definition environment transforms and settings transfer across both independent cohorts. Four original code-9000 configuration tables copy all 87 ordered configuration names and 34 feature-name/ID pairs. The final workbook row accounts for 18 of 20 tested numeric entries in one part; the two other values and status fields remain unknown. See [EXP-1279](https://github.com/blussyya/sldprt-research-dump/blob/78a1bf7a9107912328f11aa8a280889b1de5e4d4/knowledge/evidence/2026-12-19_v0.5-EXP1279.md).
 
+### Fixed-plane frames and light lists in Config-N
+
+[EXP-1280](https://github.com/blussyya/sldprt-research-dump/blob/6844182c344bcbdda3267f6a04319db594834043/knowledge/evidence/2026-12-19_v0.5-EXP1280.md) uses an archived setup frame and a saved `D1` value to find the level of both newly named caps in 13 original and two Net records. Eight of those original frames belong to one part and also reproduce at least three noncollinear sketch endpoints on each cap. The remaining cap pairs check the normal and signed depth, without proving the full in-plane pose.
+
+[EXP-1281](https://github.com/blussyya/sldprt-research-dump/blob/af662d45462ed6bca35cd150a733e0718f133944/knowledge/evidence/2026-12-19_v0.5-EXP1281.md) verifies that the counted Config-N light list reaches the environment tail in 247 original, 248 earlier holdout, and 943 Net streams. Most comparable directional light records duplicate a 16-byte pair from DisplayLists; the units are unknown. The same check reads the right-handed frame of two original and twelve independent `moFixedRefPlnData_c` records and verifies a subsequent duplicate frame. No same-configuration LWDATA owner was found.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
