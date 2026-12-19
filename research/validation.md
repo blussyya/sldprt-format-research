@@ -1924,6 +1924,8 @@ The [primary-state comparison](https://github.com/blussyya/sldprt-research-dump/
 
 For a native planar face with a single closed loop of three straight FINs, [EXP-1206](https://github.com/blussyya/sldprt-research-dump/blob/dbba02085ac71512449b8ab34d1443b86cdcbb56/knowledge/evidence/2026-12-19_v0.5-EXP1206.md) takes the directed FIN starts in order `[1,2,0]`, with zero at the first stored FIN. All 1,575 uniquely matched Float32 corner sets use that order and agree in position bits. Another 78 match the order within 20 nm with differing near-zero bits. Three complete code-18000 triangle shells also match the native linked face order; each still differs in 12 near-zero components. The comparison does not assign those rounding differences or check separate STL exports.
 
+For strictly convex faces with five or more straight FINs, [EXP-1207](https://github.com/blussyya/sldprt-research-dump/blob/d3fd5acd372bc8a5e554fdefabb49ce94183f057/knowledge/evidence/2026-12-19_v0.5-EXP1207.md) found 190 single alternating strips and 37 multi-strip faces in 227 matches. A convenient extension of the three- and four-corner tuples yields only 46 correct index sequences. Searching start and direction against the saved positions explains the 190 single strips, but does not give a native start selector. Ten of those strips cannot result from sorting the corners along any in-plane direction, even with ties.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
