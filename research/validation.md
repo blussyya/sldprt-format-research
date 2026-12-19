@@ -2058,6 +2058,16 @@ Earlier named Definition environment transforms and settings transfer across bot
 
 [EXP-1281](https://github.com/blussyya/sldprt-research-dump/blob/af662d45462ed6bca35cd150a733e0718f133944/knowledge/evidence/2026-12-19_v0.5-EXP1281.md) verifies that the counted Config-N light list reaches the environment tail in 247 original, 248 earlier holdout, and 943 Net streams. Most comparable directional light records duplicate a 16-byte pair from DisplayLists; the units are unknown. The same check reads the right-handed frame of two original and twelve independent `moFixedRefPlnData_c` records and verifies a subsequent duplicate frame. No same-configuration LWDATA owner was found.
 
+### Older expanded appearance archives
+
+[EXP-1282](https://github.com/blussyya/sldprt-research-dump/blob/df89f477cee0f2d56b42d5945d0ecfc8770aa18b/knowledge/evidence/2026-12-19_v0.5-EXP1282.md) checks the literal visual-properties header and the records on either side of the copied appearance. The same nonzero word occurs at both required offsets in 33 original and 209 independent sections. Its purpose is unknown.
+
+[EXP-1283](https://github.com/blussyya/sldprt-research-dump/blob/bef70590bd2c82140460fb259275c8d7fb99ca5d/knowledge/evidence/2026-12-19_v0.5-EXP1283.md) replays the short class and object references in 31 original and 106 independent expanded VisualStates lists. Each checked feature ID is indexed. In the one 30-row code-7000 archive, two final state references point to the root state object rather than the newer state used earlier in each row.
+
+### Native head and LocalBodies
+
+[EXP-1284](https://github.com/blussyya/sldprt-research-dump/blob/93581ab6afb9658d682c3100451785059e06f12e/knowledge/evidence/2026-12-19_v0.5-EXP1284.md) builds 95 body candidates and 1,901 faces in 17 of 19 parts without readable display faces. The head read excludes ghost partitions. Two unmarked imported solids have independent archived owner evidence. In a separate group with complete saved face tags, 16 of 20 selected configurations agree with the checked display face set and sampled analytic supports. An alternate configuration does not recover the other four. This evidence does not establish the intended exported body set or triangle parity.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
