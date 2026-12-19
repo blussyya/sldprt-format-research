@@ -1834,6 +1834,8 @@ Copied short links can carry the complete native face-name tuple immediately aft
 
 The literal curvature record before the plane settings carries a high-word-first FILETIME after five little-endian f64 values. The 48-byte layout holds in 1,269 configurations; one code-1950 record adds a four-byte word after the clock. The planes keep their checked centre, limits and half-diagonal; the clock's event and the variable settings remain open. This locates 38,240 more Config-N bytes, of which 21,172 remain explicitly unknown. [EXP-1161](https://github.com/blussyya/sldprt-research-dump/blob/56a7aa85d2a79c8b9729a42a2c71803112c98892/knowledge/evidence/2026-12-19_v0.5-EXP1161.md)
 
+Using the checked part diagonal stored in Config-N adds five exact fillet triangle sequences, for 172 of 178 checked regular faces. The chord quality was fixed from the original bounded tests and applied without refitting to Net; it is not a recovered setting. The neighbouring u32 is 95 on every checked face and does not explain their different sector counts. Four faces still have a count mismatch and two have position-word mismatches. [EXP-1162](https://github.com/blussyya/sldprt-research-dump/blob/0e75b9d33844ce2b22b95dd6cf78147492542239/knowledge/evidence/2026-12-19_v0.5-EXP1162.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
