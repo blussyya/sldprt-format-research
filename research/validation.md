@@ -1836,6 +1836,8 @@ The literal curvature record before the plane settings carries a high-word-first
 
 Using the checked part diagonal stored in Config-N adds five exact fillet triangle sequences, for 172 of 178 checked regular faces. The chord quality was fixed from the original bounded tests and applied without refitting to Net; it is not a recovered setting. The neighbouring u32 is 95 on every checked face and does not explain their different sector counts. Four faces still have a count mismatch and two have position-word mismatches. [EXP-1162](https://github.com/blussyya/sldprt-research-dump/blob/0e75b9d33844ce2b22b95dd6cf78147492542239/knowledge/evidence/2026-12-19_v0.5-EXP1162.md)
 
+The favourite display record contains three fixed subranges totalling 174 bytes, checked in 3,363 original and 14,583 independent records. The original atlas locates 280,238 previously outside bytes. The ranges contain fixed values and a binary word whose role remains open; it is not the count of annotation views. Zero runs are recorded as observed values, not padding. [EXP-1163](https://github.com/blussyya/sldprt-research-dump/blob/7cd849dd49d990a787eeac55c7bd76afd4710646/knowledge/evidence/2026-12-19_v0.5-EXP1163.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
