@@ -1884,6 +1884,8 @@ All 74 tested bodies with mixed bore sector counts admit one chord tolerance per
 
 The [native-body controls](https://github.com/blussyya/sldprt-research-dump/blob/a2ab5729480f5dae0f0844ab8a20aa09845a62c2/knowledge/evidence/2026-12-19_v0.5-EXP1186.md) matched the native body graph and 26 corresponding bore faces in `82981f2a` and `316fc38a`. Both copies use 24 sectors. All 26 cached starts move from sectors 23 and 0 to sectors 0 and 0 between writers 6000 and 19000 without changing the checked native geometry. This rules out ordering from the native body graph alone, not from the full archive. Measured analytic native body and union bounds did not improve the best common scaled chord tolerance in the matched 38- and 37-group subsets. Apparent quality words at two header locations were characters in counted UTF-16 strings.
 
+Compact sweep-side names can copy two i32 words from the same configuration's native `FACE_ID_2001` type-46 suffix at +16 after the short tag. The [original gaps and independent sweep check](https://github.com/blussyya/sldprt-research-dump/blob/237480f7d5b3c3c4b772b4cfbfea9fcd998b7b5c/knowledge/evidence/2026-12-19_v0.5-EXP1187.md) verify 52 original gap rows and 848 rows in four public parts; a literal `moSweepSideSurfIdRep_c` corroborates the width. The second word narrows 253 independent ambiguous first-word matches to one native body/face pair. It does not yet identify the profile or path role, and the full pair can still occur on several saved faces. The 452-byte original atlas delta also locates corroborated compact suffix words of types 44, 78 and 100.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
