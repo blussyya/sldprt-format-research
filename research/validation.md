@@ -1763,6 +1763,11 @@ Before the detailed CMgr atom graph, [EXP-1109](https://github.com/blussyya/sldp
 
 [EXP-1113](https://github.com/blussyya/sldprt-research-dump/blob/698b04a41bf50f7a27d0746297db37764f762783/knowledge/evidence/2026-12-19_v0.5-EXP1113.md) verifies the unaligned CMgr release and build-day words after the appearance record. They do not necessarily date the file's creation. [EXP-1115](https://github.com/blussyya/sldprt-research-dump/blob/df989d85911e8a8677494c6fa3bc9909fae14e9e/knowledge/evidence/2026-12-19_v0.5-EXP1115.md) checks their use as tessellation selectors: files with the same save code, exact CMgr build pair and native schema still use different cylinder strip orders and different minimum sector counts.
 
+
+### Density in counted configuration slots
+
+[EXP-1120](https://github.com/blussyya/sldprt-research-dump/blob/c7423996e62cc8392b71963957117f1d9694ab19/knowledge/evidence/2026-12-19_v0.5-EXP1120.md) verifies mass properties inside counted Config-N slots after the thread-reference manager. A little-endian f64 eight bytes before the centroid supplies the density factor. Thirty-four checked slots match their native head with that factor, including twenty with factor 1 and fourteen with their typed material density. Four configurations store both factors for the same native geometry. Six other analytically comparable slots match a different saved state instead. The factor is not at that relative byte in the CMgr copies.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
