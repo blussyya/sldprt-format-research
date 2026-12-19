@@ -1932,6 +1932,8 @@ Before the four parameter display CStrings, [EXP-1209](https://github.com/blussy
 
 The three code-18000 shells that fail direct native position reads in EXP-1206 pass [EXP-1210](https://github.com/blussyya/sldprt-research-dump/blob/9f6bedbc21b2c72674b7bb80bf793e5198bec004/knowledge/evidence/2026-12-19_v0.5-EXP1210.md) in full. Start at the native plane origin `o`, use its `x` axis and `y = unit(n × x)`, and for each directed FIN start `p` compute `(o + x * dot(p-o,x)) + y * dot(p-o,y)` before Float32 rounding. The native linked face order and `[1,2,0]` within each face reproduce all 1,452 positions-by-triangle; repeat the sense-adjusted plane normal with positive zeros to reproduce all three saved normal arrays as well. The independent Net face check gives 126 of 172 exact positions, compared with 120 for direct reads. Net has no complete shell in this three-straight-FIN class; separate STL parity is untested.
 
+The component release word can start 16 or 88 bytes before the inner tag in [EXP-1211](https://github.com/blussyya/sldprt-research-dump/blob/fb34de03509d60234a7d5814e711bc87fe0d2477/knowledge/evidence/2026-12-19_v0.5-EXP1211.md), in addition to the earlier 72-byte layout. Compare the little-endian u32 with the current or an earlier release from the counted History bytes. The short form has ten intervening zero bytes; the long form has 66 zero bytes, two words and a positive f64 at −10 before the outer short tag. The longer scalar does not reliably match a radius or length on either neighboring named native feature.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
