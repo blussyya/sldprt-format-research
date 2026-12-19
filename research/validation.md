@@ -1844,6 +1844,8 @@ For 1,560 favourites, an independently located next display dimension confirms t
 
 In CMgr, the nonempty CString at configuration appearance-end +43 matches the CMgrHdr2 alias in all 110 checked rows. Move 46 bytes past the end of that string to read a FILETIME, with its high u32 first. The word pair repeats immediately before the corresponding named node in 1,061 rows, at versioned offsets. It survives the controlled 2011-to-2022 save without rebuild. The clock and nearby release-and-build pair do not identify the same checked History entry. An empty CString here also does not mean an empty header alias. See the [alias and clock check](https://github.com/blussyya/sldprt-research-dump/blob/4e23d2ddeed7adaa6131fc3cc8e472c3c9fdd871/knowledge/evidence/2026-12-19_v0.5-EXP1166.md) for the field markers and counterexamples.
 
+Under one topology prefix, two independently checked naming rows 20 bytes apart bound a little-endian i32 at +16 in the first row. The word matches a complete stamped native face name in 171 original and 3,714 independent rows. Other bounded words stay unassigned, including 19,852 original rows without a complete native one-word face name at that owner and second. A match does not select an active configuration or resolve the last row of the group. The [cross-archive word check](https://github.com/blussyya/sldprt-research-dump/blob/e763a9fc213ea2cbca1375842c1060991fe35b27/knowledge/evidence/2026-12-19_v0.5-EXP1167.md) gives the per-archive counts and shift controls.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
