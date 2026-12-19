@@ -1912,6 +1912,8 @@ The [planar chart-ray check](https://github.com/blussyya/sldprt-research-dump/bl
 
 The [parallel length check](https://github.com/blussyya/sldprt-research-dump/blob/40f96ea5e3821a72cff66962793da937316d5d9e/knowledge/evidence/2026-12-19_v0.5-EXP1200.md) locates the f64 14, 18 or 22 bytes after the counted parameter name in 182 original and 841 Net records. All 110 exact PMI witnesses identify Linear values. Native states selected without comparing the stored value give the same plane separation within 1 nm in 71 of 76 original and 125 of 151 Net cases. An earlier four-byte error in the code-6000 to code-9000 layout could turn positive depths into negative or subnormal reads. These lengths do not determine an extrusion direction or tessellation.
 
+The [fillet radius copy check](https://github.com/blussyya/sldprt-research-dump/blob/34bb091b4c51aeba76091bcc83f5a9308443f0df/knowledge/evidence/2026-12-19_v0.5-EXP1201.md) finds a unique three-copy group in 56 original and 160 Net radius wrappers. The later copies start 234 and 258 bytes after the first, even when the first copy moves between layouts. The saved radius agrees by f64 bits with a same-feature native surface in all 56 original and 159 Net records. Three Net matches appear only in verified replays. This does not identify a selected edge or the exact finite blend.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
