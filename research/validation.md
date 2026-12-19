@@ -1972,6 +1972,10 @@ Two counted lists of four-byte entries precede a release-dependent body and a ch
 
 The counted prelude's +4 body word selects a native atom modified by the indexed feature in 488 original and 1,030 Net records. Its +29 word selects an atom recorded with a different feature modifier in history in 487 original and 1,017 Net cases. The +33 word sometimes repeats that second ID, but it remains open where it differs. Nine code-15000 list pairs also replay to the same two configuration atom IDs. An atom can survive with different modifiers, so these joins do not select a unique saved body state. [EXP-1229](https://github.com/blussyya/sldprt-research-dump/blob/55b8b565dd9781c55422520373e7d1b7bdf4945c/knowledge/evidence/2026-12-19_v0.5-EXP1229.md) moves 5,664 previously located bytes out of explicit unknown.
 
+
+
+A code-9000 copied-name packet repeats four f64s around two packed u16 lists. The list counts and duplicate bytes bound 49 original packets. Four copies match the centre and diagonal of native bounds, but 20 other configurations carry the exact same 401-byte layout and numeric values without matching their saved native states. The nonzero list values remain unassigned. [EXP-1230](https://github.com/blussyya/sldprt-research-dump/blob/73166bfdcd5285066d51d590219b03660e1cd9b1/knowledge/evidence/2026-12-19_v0.5-EXP1230.md) adds 19,393 ResolvedFeatures bytes, 15,070 of them explicitly unknown. Use the box as a saved copy, not as an active-body selector.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
