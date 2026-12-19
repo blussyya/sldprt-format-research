@@ -1800,6 +1800,10 @@ In the checked code-18000 part, the live preloaded side and cap classes give exa
 
 [EXP-1143](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1143.md) constructs three-way corner cuts from the archived edge selections and earlier native walls. All 42 predicted triangular corner faces match distinct native faces. Clipping the selected bevels against those corner planes and their neighbors reproduces 100 of 108 finite native bevel loops, including 29 of the 33 from the reversed-extrusion examples. With corners clipped first, 96 bevel loops also match float32 positions after alignment. Start, winding and saved triangle order are not established by this test.
 
+[EXP-1144](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1144.md) verifies that all 20 marker records beyond the first counts in three parts repeat earlier name sequences. All 80 name frames are byte-identical. A separate 18-record group reaches its counted end, but none of its FIN name pairs resolves in the checked earlier state.
+
+[EXP-1145](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1145.md) applies the archived chamfer and earlier-body rules before opening the display witness. The predictions match the saved float32 corner sets of 61 bevel quads and 22 triangular corners, all with outward winding. The source-computed start gives 62 exact ordered triangles. The other 82 require a cyclic start chosen during the comparison, so these checks do not give full saved ordering.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
