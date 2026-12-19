@@ -1840,6 +1840,8 @@ The favourite display record contains three fixed subranges totalling 174 bytes,
 
 Evaluating the angular samples in the stored native cylinder frame recovers another exact fillet face, with no lost matches. The stored-box count now gives 173 of 178 whole faces and 2,068 of 2,132 ordered triangles. With measured counts, 177 faces agree. The remaining row differs by at most 5.527 nm, and none of the three readable saved states containing that face reproduces its position words. Normal words and general count selection stay open. [EXP-1164](https://github.com/blussyya/sldprt-research-dump/blob/cbd950251210daf138b255069585e8c37458a363/knowledge/evidence/2026-12-19_v0.5-EXP1164.md)
 
+For 1,560 favourites, an independently located next display dimension confirms the fixed suffix end. In the last 16 bytes, an isolated little-endian u32 starts six bytes before that end in codes below 15000 and ten bytes before it in later codes. The other 12 bytes are zero in these records. In 188 of 207 nonzero examples, every two- or four-byte shift fails. The word does not copy the checked part color and its role remains open. The [suffix check](https://github.com/blussyya/sldprt-research-dump/blob/88e495fcf7ece4c7f1248610d9a27e0b1f6804c6/knowledge/evidence/2026-12-19_v0.5-EXP1165.md) separates confirmed boundaries from versions and records that still lack a typed end.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
