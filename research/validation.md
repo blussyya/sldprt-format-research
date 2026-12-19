@@ -1770,6 +1770,8 @@ Before the detailed CMgr atom graph, [EXP-1109](https://github.com/blussyya/sldp
 
 [EXP-1121](https://github.com/blussyya/sldprt-research-dump/blob/6ec15a1fc40a65da93fbb0cc7cd1c2a7e9b3fca5/knowledge/evidence/2026-12-19_v0.5-EXP1121.md) assigns the factor and twelve doubles across thirty original native-head slot matches. The audit reconstructs all twenty-six changed Config-N streams against the earlier closed atlas. It resolves 3,120 previously anonymous bytes and does not change their existing bounds.
 
+Three rotated `CMgr` records store their principal moments at +152, +160 and +168 and the corresponding axis rows at +176. QIQᵀ matches the saved diagonal within 3.19 × 10⁻¹⁵ of the largest original tensor term. Transposed axes fail. No owning native state was checked for those three. In one code-9000 part, the later revolution cache gives the correct axis direction, up to sign, in all 150 checked records. Five points in that cache belong to a different profile position and are up to 28.74 mm off their own axis line. Read the sketch for placement. See [principal moments](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1123.md) and [cached axes](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1122.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
