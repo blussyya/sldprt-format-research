@@ -1852,6 +1852,8 @@ A single rounding tolerance for the angular sector rule cannot fit all 178 check
 
 The two-word native type-49 form is confirmed in 1,650 copied names whose indexed owner is a Hole Wizard feature. The second word resolves a previously ambiguous face name in 1,477 rows. In the checked native states, 419 of 429 same-second-word axial pairs are coaxial. The other ten connect through parallel tangent slot walls, directly or through a coaxial step. A different second word never gives a coaxial pair in these checks. The [type-49 study](https://github.com/blussyya/sldprt-research-dump/blob/e253ba0a2a91c68c56c016b0fb79c82aa165fbed/knowledge/evidence/2026-12-19_v0.5-EXP1170.md) gives the limits: this is not a universal axis ID or a placement-sketch index.
 
+The second type-49 Hole Wizard name word acts as a zero-based child-sketch point slot in 526 checked names using the stored pose. Reversing only U recovers 15 additional Net names, but forcing that reflection loses 487 existing matches. The [placement comparison](https://github.com/blussyya/sldprt-research-dump/blob/d335c0232c46dba1e848cbbdd2e512033d257899/knowledge/evidence/2026-12-19_v0.5-EXP1171.md) uses the named native axis as an independent check and keeps 14 aligned names without a confirmed slot. It does not decode a general orientation flag or recover the mesh.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
