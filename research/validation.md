@@ -1794,6 +1794,8 @@ In the checked code-18000 part, the live preloaded side and cap classes give exa
 
 [EXP-1140](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1140.md) compares the saved display in 54 parts where at least one source side misses. The tested Net extrusion states match 27 of 291 eligible saved quads; the same configurations' primary native shapes match 201 with exact ordered position bits. Twenty Net parts match every eligible quad only in the primary shape. For the three reversed profiles, the extrusion states match none of 37 eligible saved quads, while primary bodies with different last modifying feature IDs match 31. The original counterexample still has six unmatched saved quads. This distinguishes the body state in some display comparisons without decoding the modifying features or recovering a whole mesh.
 
+[EXP-1141](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1141.md) projects the archived distance and angle from the earlier body's edge and directed FIN turn. Among 153 added planes in the tested primary shapes, every one of the 108 with comparable retained walls matches one predicted bevel plane. This includes 33 planes in the three reversed-extrusion examples. Simple endpoint setbacks also reproduce 29 complete four-corner trims, none from those three examples. The other 79 trims and the archive's edge-selection list remain open.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
