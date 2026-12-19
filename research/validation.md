@@ -1850,6 +1850,8 @@ In 1,957 original and 28 held-out VisualStates trailers, the checked inner tripl
 
 A single rounding tolerance for the angular sector rule cannot fit all 178 checked fillet faces. Seven angular reads, including the stored native circle end intervals, fail with both the fixed 15-degree and stored-box chord steps. Choosing one tolerance per save code for each tested angular read still fails. In one fillet feature the two 3 mm faces have the same earlier angular ratio, stored box and FIN traversal rule, yet save with six and seven sectors. See the [rounding bounds](https://github.com/blussyya/sldprt-research-dump/blob/ad1bd8ae5a4740fe2c06edfe4ac4082252136a76/knowledge/evidence/2026-12-19_v0.5-EXP1169.md) for the counterexample and the failed absolute-phase control.
 
+The two-word native type-49 form is confirmed in 1,650 copied names whose indexed owner is a Hole Wizard feature. The second word resolves a previously ambiguous face name in 1,477 rows. In the checked native states, 419 of 429 same-second-word axial pairs are coaxial. The other ten connect through parallel tangent slot walls, directly or through a coaxial step. A different second word never gives a coaxial pair in these checks. The [type-49 study](https://github.com/blussyya/sldprt-research-dump/blob/e253ba0a2a91c68c56c016b0fb79c82aa165fbed/knowledge/evidence/2026-12-19_v0.5-EXP1170.md) gives the limits: this is not a universal axis ID or a placement-sketch index.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
