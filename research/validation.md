@@ -1876,6 +1876,8 @@ For axis-aligned holes with one checked source placement and box, clipping the n
 
 The finite earlier stock predicts both saved cylindrical bore limits in 186 of 186 distinct comparisons across 38 Net parts. Follow the verified main replay to the adjacent state without the stamped owner. Require persistent body geometry, intersect the archived axis with finite planar face loops, and clip the named interval to the one stock interval. The nominal depth matches 176 and the axial-only saved box 173. Three comparisons in two parts need the local stock to recover the shortened limits. This does not establish side trims, triangle order or active-state selection. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1182.md).
 
+The earlier-stock check also handles closed circular loops and cylinders whose supports cannot cross the archived axis. It adds 68 tests to the 186 planar cases. All 254 cases across 49 independent parts match the cylinder support and both complete circular boundary loops from the named radius and source-clipped ends, without reading a display mesh. In `37d69d3a` the local stock gives the 22 mm bore where both the nominal depth and saved box miss by 38 mm. This verifies the analytic boundary, not the saved triangles or active state. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1183.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
