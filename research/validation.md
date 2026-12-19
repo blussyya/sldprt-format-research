@@ -1948,6 +1948,8 @@ In Config-N, [EXP-1215](https://github.com/blussyya/sldprt-research-dump/blob/c7
 
 [EXP-1221](https://github.com/blussyya/sldprt-research-dump/blob/7947d6f4f3e052233e642300615fbde59a2fcc64/knowledge/evidence/2026-12-19_v0.5-EXP1221.md) verifies the f64 at body +6 in 12 longer dimension operands. Eight match rounded keyword labels and four match active PMI bits. Two Net parallel dimensions repeat those value bits in a nested parameter. The end of each long operand and the next token's address remain open. The atlas adds 244 Config-N bytes and leaves 8,995,669 extracted bytes outside located fields and 15,521,763 explicitly unknown.
 
+[EXP-1222](https://github.com/blussyya/sldprt-research-dump/blob/bc5d9fede2b226b8b6df256d57faa3aeabdb506d/knowledge/evidence/2026-12-19_v0.5-EXP1222.md) resolves two legacy sketch keys against same-owner native trim lines in 24 configurations of one file. The opening key uses the second segment-number column; the closing key uses P. Only that column combination passes, with two congruent pairs per configuration. Another 25 blocks select an arc by P; the 11 configurations with an owning native state match the arc radius and miss its finite chord by at least 4.24 mm. No matching layout appeared in 182 independent code-9000 parts. The new atlas leaves 8,994,599 extracted bytes outside and 15,522,057 explicitly unknown.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
