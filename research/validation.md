@@ -1872,6 +1872,8 @@ The 22 bytes before a checked named parameter repeat in 1,456 original and 5,846
 
 Modern ResolvedFeatures can store a 425- or 429-byte block before a named parameter lead-in. Two zero/−1 word pairs and a counted empty CString locate it in 662 original and 202 independent records. The four repeated 1.0 values and the following varied triple do not establish the standard favourite layout or a native point: only three of 263 native comparisons give a vertex within 1 nm. The atlas locates 267,928 more outside bytes and keeps 265,416 of them explicitly unknown in meaning. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1180.md).
 
+For axis-aligned holes with one checked source placement and box, clipping the named depth to the configuration box recovers 11 comparisons in five independent parts that fail the nominal limits. An axial-only clip recovers 11 more tap drills whose axes miss the box at the declared radius, so a matching axial range does not prove the box describes their stock. In `f1946d7b`, the same stamped bore reaches 5.0 mm in the primary state and 6.5 mm in earlier replays; the box matches the former and the nominal depth matches the latter. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1181.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
