@@ -1890,6 +1890,8 @@ Checked form-2 wire contacts can lead to an indexed sketch or curve. The [wire-c
 
 The [linked code-18000 helix check](https://github.com/blussyya/sldprt-research-dump/blob/2bfb43ea27a2713dcc67524741106b55825528f0/knowledge/evidence/2026-12-19_v0.5-EXP1189.md) reads 5.8 mm, 0.45 mm and 12.888888888888888 turns, with exact typed copies. Three native sweep-side charts named by the linked feature run about one extra turn on the same body cylinder axis. The stored pitch gives at most 0.678 µm axial residual on nine full-chart paths and 1.332 µm on four long trimmed edges. The finite edges have different turn spans from the full charts and from the nominal helix. This verifies the linked pitch in one additional part, not the chart extension rule or exact spline generation.
 
+A scoped [display lead-in family](https://github.com/blussyya/sldprt-research-dump/blob/81ee873994db34c51641cd6124f91c701e264db8/knowledge/evidence/2026-12-19_v0.5-EXP1190.md) ends before the four counted strings with an f64 1.0 at −17 and an integer duplicated as u16 at −6 and u32 at −4. The layout holds in 286 original and 5,070 independent intervals. Values 0 and 1 occur with linear, radial and diameter PMI types and do not identify the annotation record. A subset of 28 original and 104 independent intervals also copies the first named f64 at +63. Other lead-in fields and the duplicated integer's purpose are not yet assigned.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
