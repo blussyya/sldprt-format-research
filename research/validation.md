@@ -1798,6 +1798,8 @@ In the checked code-18000 part, the live preloaded side and cap classes give exa
 
 [EXP-1142](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1142.md) reads the first counted chamfer list in 16 independent parts. Each of its 109 four-name records selects one earlier edge by the ordered FIN faces and the faces incident to the two directed endpoints. The FIN names alone leave 20 ambiguous. The full names identify the same 108 edges that supplied all comparable bevel planes in EXP-1141, without using those planes to choose an edge. Twenty further marker records lie outside the first counts and stay open.
 
+[EXP-1143](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1143.md) constructs three-way corner cuts from the archived edge selections and earlier native walls. All 42 predicted triangular corner faces match distinct native faces. Clipping the selected bevels against those corner planes and their neighbors reproduces 100 of 108 finite native bevel loops, including 29 of the 33 from the reversed-extrusion examples. With corners clipped first, 96 bevel loops also match float32 positions after alignment. Start, winding and saved triangle order are not established by this test.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
