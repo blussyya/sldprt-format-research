@@ -1854,6 +1854,8 @@ The two-word native type-49 form is confirmed in 1,650 copied names whose indexe
 
 The second type-49 Hole Wizard name word acts as a zero-based child-sketch point slot in 526 checked names using the stored pose. Reversing only U recovers 15 additional Net names, but forcing that reflection loses 487 existing matches. The [placement comparison](https://github.com/blussyya/sldprt-research-dump/blob/d335c0232c46dba1e848cbbdd2e512033d257899/knowledge/evidence/2026-12-19_v0.5-EXP1171.md) uses the named native axis as an independent check and keeps 14 aligned names without a confirmed slot. It does not decode a general orientation flag or recover the mesh.
 
+For the checked placed Hole Wizard families, a uniquely named source dimension predicts all 554 compared cylindrical bore diameters and all ten near-countersink diameters and included angles. Read those f64 values four bytes past the generic offset at codes 6000 through 9000 and at the generic offset in the other tested codes. The [dimension check](https://github.com/blussyya/sldprt-research-dump/blob/3c7d8f1ea0856d6f29687827bf68f5848cc60382/knowledge/evidence/2026-12-19_v0.5-EXP1172.md) separates those quantities from the hole's axial limits and saved tessellation.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
