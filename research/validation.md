@@ -1862,6 +1862,8 @@ The archived Hole Wizard placement, counterbore depth and two named diameters pr
 
 With a fixed 24-sector grid and no saved count or start, the source shoulder geometry reproduces the complete Float32 oriented triangle set for 54 of 59 distinct checked annular display faces. It reproduces the original sequence for only two. Supplying the measured count and starting sector gives 57 of 59 in original order. The [annular triangle comparison](https://github.com/blussyya/sldprt-research-dump/blob/c6d7851c5ddf94e585a8c031b1f2f1f4d9b3dad8/knowledge/evidence/2026-12-19_v0.5-EXP1175.md) separates exact oriented sets from sequence matches and excludes unequal-ring grids from those counts.
 
+For the four checked 24-inner/25-outer shoulder meshes, the two native circle bases and the measured inner starting sector determine the outer start. With both counts supplied, the resulting single strip matches all 196 ordered Float32 triangles. The [unequal ring check](https://github.com/blussyya/sldprt-research-dump/blob/53ecdc9e378ab71581340299cb1c1e32f1b44a02/knowledge/evidence/2026-12-19_v0.5-EXP1176.md) also rules out one shared stored-box preset over the checked counts. Neither the inner start nor a general source count is known.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
