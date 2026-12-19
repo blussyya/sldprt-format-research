@@ -1976,6 +1976,10 @@ The counted prelude's +4 body word selects a native atom modified by the indexed
 
 A code-9000 copied-name packet repeats four f64s around two packed u16 lists. The list counts and duplicate bytes bound 49 original packets. Four copies match the centre and diagonal of native bounds, but 20 other configurations carry the exact same 401-byte layout and numeric values without matching their saved native states. The nonzero list values remain unassigned. [EXP-1230](https://github.com/blussyya/sldprt-research-dump/blob/73166bfdcd5285066d51d590219b03660e1cd9b1/knowledge/evidence/2026-12-19_v0.5-EXP1230.md) adds 19,393 ResolvedFeatures bytes, 15,070 of them explicitly unknown. Use the box as a saved copy, not as an active-body selector.
 
+
+
+Code 10000 starts the two lists eight bytes after the checked feature body, four bytes earlier than the code-11000-and-later form. After the list trailer, its 65-byte body matches the older layout. The native +4 result word passes all four original and 202 of 208 independent checks; the paired +29 word has a different modifier in a saved state in four and 200 cases. The list entry targets remain unassigned. [EXP-1231](https://github.com/blussyya/sldprt-research-dump/blob/3be0961a337c458ae2b787b1e2c10fcca9529504/knowledge/evidence/2026-12-19_v0.5-EXP1231.md) adds 356 original ResolvedFeatures bytes, including 224 explicitly unknown bytes.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
