@@ -1926,6 +1926,8 @@ For a native planar face with a single closed loop of three straight FINs, [EXP-
 
 For strictly convex faces with five or more straight FINs, [EXP-1207](https://github.com/blussyya/sldprt-research-dump/blob/d3fd5acd372bc8a5e554fdefabb49ce94183f057/knowledge/evidence/2026-12-19_v0.5-EXP1207.md) found 190 single alternating strips and 37 multi-strip faces in 227 matches. A convenient extension of the three- and four-corner tuples yields only 46 correct index sequences. Searching start and direction against the saved positions explains the 190 single strips, but does not give a native start selector. Ten of those strips cannot result from sorting the corners along any in-plane direction, even with ties.
 
+The angular dimension tail in [EXP-1208](https://github.com/blussyya/sldprt-research-dump/blob/481b94a17002bd49cb75122abb9d81ed2e56fe47/knowledge/evidence/2026-12-19_v0.5-EXP1208.md) has four little-endian f64 triples at offsets +56, +80, +104 and +128 from the end of its four strings. The second and fourth share centre bits; the others are the two ray endpoints. The f64 at +274 matches their chord in metres in 329 records and copies the angle in radians in 338. The smaller ray angle agrees with the stored angle modulo a turn in 663 of 667 tails. Keep the stored parameter in the remaining cases; the cached rays are not a universal substitute. The fixture does not establish the transformation into model space.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
