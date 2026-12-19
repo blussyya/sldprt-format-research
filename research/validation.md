@@ -1892,6 +1892,8 @@ The [linked code-18000 helix check](https://github.com/blussyya/sldprt-research-
 
 A scoped [display lead-in family](https://github.com/blussyya/sldprt-research-dump/blob/81ee873994db34c51641cd6124f91c701e264db8/knowledge/evidence/2026-12-19_v0.5-EXP1190.md) ends before the four counted strings with an f64 1.0 at −17 and an integer duplicated as u16 at −6 and u32 at −4. The layout holds in 286 original and 5,070 independent intervals. Values 0 and 1 occur with linear, radial and diameter PMI types and do not identify the annotation record. A subset of 28 original and 104 independent intervals also copies the first named f64 at +63. Other lead-in fields and the duplicated integer's purpose are not yet assigned.
 
+The [display-prefix frame check](https://github.com/blussyya/sldprt-research-dump/blob/d7190e676cf08864b62d6187dfa284683669d85c/knowledge/evidence/2026-12-19_v0.5-EXP1191.md) verifies a proper 3×3 binary64 rotation at −113 before the four strings in 221 original and 4,680 independent records. All shifted matrix reads fail. The following three words are finite but do not give a universal plane origin or attachment point. Only five of 58 oblique independent rotations match stored reference-plane rotations, and no nonzero triple furnishes the same plane's origin or inverse offset. The original map adds 15,912 matrix bytes and 5,304 explicitly unknown following bytes.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
