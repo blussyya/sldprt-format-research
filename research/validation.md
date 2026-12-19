@@ -1808,6 +1808,10 @@ In the checked code-18000 part, the live preloaded side and cap classes give exa
 
 [EXP-1147](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1147.md) maps 344 more original ResolvedFeatures bytes and assigns 356 previously unknown bytes from the counted chamfer checks. [EXP-1148](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1148.md) compares the two extra words in the 28-byte frame after selecting the earlier edge. Both match the native suffix in 529 frames; 12 retain multiple possible suffixes. The checks assign another 224 original bytes without increasing coverage. The physical and expanded layers are unchanged.
 
+[EXP-1149](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1149.md) verifies literal face-name widths against stamped native attributes: 409 original and 1,362 Net matches. It maps 1,376 more original bytes and assigns 1,208 prior unknown bytes. Short fields can have type and offset aliases, so the atlas uses only exact unshifted checks with a single corroborated native type.
+
+[EXP-1150](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1150.md) checks inline document tails before the feature ID. The word 12 bytes after the configuration string is either the feature ID or zero followed by the ID four bytes later. That rule agrees with all 599 matched native name frames. The audit adds 13,543 original bytes and leaves 3,195 of them explicitly unknown; 174 earlier unknown bytes are assigned. Other inline links without an exact native match remain open.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
