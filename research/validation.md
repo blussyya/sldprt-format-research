@@ -1954,6 +1954,8 @@ In Config-N, [EXP-1215](https://github.com/blussyya/sldprt-research-dump/blob/c7
 
 [EXP-1224](https://github.com/blussyya/sldprt-research-dump/blob/7b92de4f9321d584df3d98b52a1e8931a219b66b/knowledge/evidence/2026-12-19_v0.5-EXP1224.md) locates CMgr mass fields after two counted strings. The layout matches same-configuration native centroid, volume, area and normalized inertia in 26 original and 173 Net records. Fourteen original and 33 Net matches lack the later identity matrix. Four Net head failures agree with a different saved state, so the cache does not always describe current geometry. The atlas adds 2,072 CMgr bytes: 8,992,527 extracted bytes remain outside located fields and 15,522,577 remain explicitly unknown.
 
+[EXP-1225](https://github.com/blussyya/sldprt-research-dump/blob/da7a06c2c4ad47a2756fd790cda61e7f0f92a1b4/knowledge/evidence/2026-12-19_v0.5-EXP1225.md) closes 49 additional compiled equations, including all 12 long dimension references checked in EXP-1221. It locates each end from a unique typed continuation and saved right-side copy before checking the reference name. All 235 measured span widths match their token's UTF-16 length; 69 do not index the matching token in either saved spelling. The atlas adds 63,492 Config-N bytes, 60,784 still explicitly unknown. Across extracted streams, 8,929,035 bytes remain outside located ranges and 15,583,361 explicitly unknown.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
