@@ -1722,6 +1722,10 @@ The [short bounding-box check](https://github.com/blussyya/sldprt-research-dump/
 
 A [feature-stream appearance check](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1077.md) reproduces a 1,001-byte payload in four configurations and the same bytes in the configuration manager. The match identifies appearance fields, not the face or feature to which they apply.
 
+The [short-box GUID check](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1080.md) resolves 66 extensions to one native body ID per configuration. In 14 records the GUID and numeric box identify the same body in at least one saved state. Eight records pass both checks separately but identify different bodies or states. The GUID alone does not choose the cached box's source state.
+
+The [cylinder count check](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1082.md) fits 676 of 677 bounded bodies with a chord deviation and a minimum of 12 or 24 sectors. The remaining body fits a minimum of 315. These fits use measured counts, and the metadata search did not identify the selector. The [literal 0.02 check](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1083.md) finds the same word in 13 other checked parts with lower counts, so that word alone cannot select 315.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
