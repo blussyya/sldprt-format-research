@@ -1874,6 +1874,8 @@ Modern ResolvedFeatures can store a 425- or 429-byte block before a named parame
 
 For axis-aligned holes with one checked source placement and box, clipping the named depth to the configuration box recovers 11 comparisons in five independent parts that fail the nominal limits. An axial-only clip recovers 11 more tap drills whose axes miss the box at the declared radius, so a matching axial range does not prove the box describes their stock. In `f1946d7b`, the same stamped bore reaches 5.0 mm in the primary state and 6.5 mm in earlier replays; the box matches the former and the nominal depth matches the latter. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1181.md).
 
+The finite earlier stock predicts both saved cylindrical bore limits in 186 of 186 distinct comparisons across 38 Net parts. Follow the verified main replay to the adjacent state without the stamped owner. Require persistent body geometry, intersect the archived axis with finite planar face loops, and clip the named interval to the one stock interval. The nominal depth matches 176 and the axial-only saved box 173. Three comparisons in two parts need the local stock to recover the shortened limits. This does not establish side trims, triangle order or active-state selection. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1182.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
