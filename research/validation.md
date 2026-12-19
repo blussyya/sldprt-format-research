@@ -1964,6 +1964,10 @@ Five long compiled dimension operands have a bit-identical nested f64 and a leng
 
 A checked copied-circle envelope selects the source arc by its P number and stores its world centre at +32 and the full-circle bounding-box diagonal at +56. The diagonal is 2√2 times the radius. Across 21 original and three held-out code-16000 records, these values and the saved sketch axis identify one primary native circle per record without display data. Two other structurally valid, closed-arc candidates disagree, so the bytes and P number alone do not decide the geometric role. [EXP-1227](https://github.com/blussyya/sldprt-research-dump/blob/72267ba964fb8f260c3fb4e7aa2e49face652d24/knowledge/evidence/2026-12-19_v0.5-EXP1227.md) adds 2,034 ResolvedFeatures bytes, including 942 explicitly unknown bytes. The recovered circle support does not tell us its tessellation count.
 
+
+
+Two counted lists of four-byte entries precede a release-dependent body and a checked topology reference in 643 original and 1,137 independent records. The original sample includes both empty lists, two populated lists and a first list with an empty second list. The eight earlier checked configuration atom references sit in the second words of these entries. Most other words do not identify indexed sketch numbers, so their role remains open. [EXP-1228](https://github.com/blussyya/sldprt-research-dump/blob/336193a15c2018c573f6a0ca2a7f6f4555f7b7f4/knowledge/evidence/2026-12-19_v0.5-EXP1228.md) adds 68,095 ResolvedFeatures bytes and keeps 48,117 explicitly unknown.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
