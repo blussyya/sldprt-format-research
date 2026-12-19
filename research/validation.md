@@ -1928,6 +1928,8 @@ For strictly convex faces with five or more straight FINs, [EXP-1207](https://gi
 
 The angular dimension tail in [EXP-1208](https://github.com/blussyya/sldprt-research-dump/blob/481b94a17002bd49cb75122abb9d81ed2e56fe47/knowledge/evidence/2026-12-19_v0.5-EXP1208.md) has four little-endian f64 triples at offsets +56, +80, +104 and +128 from the end of its four strings. The second and fourth share centre bits; the others are the two ray endpoints. The f64 at +274 matches their chord in metres in 329 records and copies the angle in radians in 338. The smaller ray angle agrees with the stored angle modulo a turn in 663 of 667 tails. Keep the stored parameter in the remaining cases; the cached rays are not a universal substitute. The fixture does not establish the transformation into model space.
 
+Before the four parameter display CStrings, [EXP-1209](https://github.com/blussyya/sldprt-research-dump/blob/3595db279d593344359b6d1791a897f7fb2b06b9/knowledge/evidence/2026-12-19_v0.5-EXP1209.md) found a 104-byte packet at −113 or −115 bytes in 5,537 validated records. The first nine little-endian f64s form orthonormal axes, three values follow at +72, and +96 is 1.0. The arrangement matches the first 13 values of the public MathTransform layout. Native-vertex matches from inverse transforms were limited. Do not infer a coordinate-space direction from the frame alone.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
