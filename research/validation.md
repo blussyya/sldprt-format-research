@@ -1838,6 +1838,8 @@ Using the checked part diagonal stored in Config-N adds five exact fillet triang
 
 The favourite display record contains three fixed subranges totalling 174 bytes, checked in 3,363 original and 14,583 independent records. The original atlas locates 280,238 previously outside bytes. The ranges contain fixed values and a binary word whose role remains open; it is not the count of annotation views. Zero runs are recorded as observed values, not padding. [EXP-1163](https://github.com/blussyya/sldprt-research-dump/blob/7cd849dd49d990a787eeac55c7bd76afd4710646/knowledge/evidence/2026-12-19_v0.5-EXP1163.md)
 
+Evaluating the angular samples in the stored native cylinder frame recovers another exact fillet face, with no lost matches. The stored-box count now gives 173 of 178 whole faces and 2,068 of 2,132 ordered triangles. With measured counts, 177 faces agree. The remaining row differs by at most 5.527 nm, and none of the three readable saved states containing that face reproduces its position words. Normal words and general count selection stay open. [EXP-1164](https://github.com/blussyya/sldprt-research-dump/blob/cbd950251210daf138b255069585e8c37458a363/knowledge/evidence/2026-12-19_v0.5-EXP1164.md)
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
