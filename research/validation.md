@@ -1900,6 +1900,8 @@ The [coaxial display-axis check](https://github.com/blussyya/sldprt-research-dum
 
 Six named surface axes in each of 25 code-9000 configurations have a [checked trailing cache](https://github.com/blussyya/sldprt-research-dump/blob/5f4a03e98729f105dd69b40590f58f8b50a2b234/knowledge/evidence/2026-12-19_v0.5-EXP1194.md): span at +80, start at +104 and unit direction at +128 relative to the checked naming prefix's end. Twenty caches describe another parallel line. The source line matches a native cylinder in every changed case; the cache line never does. One independent code-7000 case instead moves the cached start along the same line and preserves the endpoint. The final scalar equals a cylinder radius in two independent parts but fails that interpretation in all 52 comparable original rows.
 
+In the [checked code-9000 forward references](https://github.com/blussyya/sldprt-research-dump/blob/6cb542b9122da090459e35951d48f535bb91b4eb/knowledge/evidence/2026-12-19_v0.5-EXP1195.md), a 126-byte interval following a stamped topology prefix stores a later feature ID at +78, the containing numeric configuration ID at +86, and save code at +106. All 100 original rows resolve these fields. Only 28 target IDs have a named face in the checked native configuration; the reference alone is not a body-state selector. Nine independent older prefixes with configuration zero fail the original ending guard and do not establish the full layout.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
