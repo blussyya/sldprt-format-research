@@ -1988,6 +1988,10 @@ Code 4700 and 5000 place the lists four bytes after the verified feature body. A
 
 Across 16 save codes, the independent main-chain face test selects 2,126 unique adjacent body-state transitions. The result word matches all of them, and the earlier word matches 2,125. In the remaining code-16000 sweep, atom 108 exists in the counted configuration table but not as a saved native body; the adjacent rollback body is atom 123. The third word differs in 175 qualifying cases and never identifies a separate body consumed at the step. [EXP-1233](https://github.com/blussyya/sldprt-research-dump/blob/570117e6e6405a5f13876845b626661214c41e00/knowledge/evidence/2026-12-19_v0.5-EXP1233.md) moves another 80 original bytes out of explicit unknown without treating either unmatched role as solved.
 
+
+
+The exact historical feature boundary does not supply a common bore-count scale. Using the output body’s analytic bounding diagonal at that boundary fits 11 of 24 held-out mixed-count bodies, tying the saved configuration diagonal on those same bodies. Using only the feature’s own face bounds fits none of 27. [EXP-1234](https://github.com/blussyya/sldprt-research-dump/blob/fa3f93a92351cf7e62bcfdae85f80f7ad59bec76/knowledge/evidence/2026-12-19_v0.5-EXP1234.md) leaves the source-only count selector and the atlas unchanged.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
