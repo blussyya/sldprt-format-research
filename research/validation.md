@@ -1984,6 +1984,10 @@ Code 10000 starts the two lists eight bytes after the checked feature body, four
 
 Code 4700 and 5000 place the lists four bytes after the verified feature body. A stricter check identifies the main-chain step where the indexed feature’s faces disappear during rollback, while its body slot survives and changes atom ID. The result and earlier atom words reproduce that pair in all four original and 346 independent qualifying cases, with no swapped or neighboring matches. Checking mere face membership instead accepts a later atom in 242 independent records, so it cannot choose the state. [EXP-1232](https://github.com/blussyya/sldprt-research-dump/blob/b53bbbbc878dab8bdd8da968826744eb1c791266/knowledge/evidence/2026-12-19_v0.5-EXP1232.md) adds 356 original bytes and keeps 220 explicitly unknown.
 
+
+
+Across 16 save codes, the independent main-chain face test selects 2,126 unique adjacent body-state transitions. The result word matches all of them, and the earlier word matches 2,125. In the remaining code-16000 sweep, atom 108 exists in the counted configuration table but not as a saved native body; the adjacent rollback body is atom 123. The third word differs in 175 qualifying cases and never identifies a separate body consumed at the step. [EXP-1233](https://github.com/blussyya/sldprt-research-dump/blob/570117e6e6405a5f13876845b626661214c41e00/knowledge/evidence/2026-12-19_v0.5-EXP1233.md) moves another 80 original bytes out of explicit unknown without treating either unmatched role as solved.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
