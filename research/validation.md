@@ -1806,6 +1806,8 @@ In the checked code-18000 part, the live preloaded side and cap classes give exa
 
 [EXP-1146](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1146.md) widens the allowed interval between counted chamfer name frames to 20, 24 or 28 bytes. Earlier native body atoms and directed FIN and endpoint names verify 37 original and 1,007 Net edges, including 354 records with a 28-byte step. The larger interval does not itself assign the added words. Some endpoint names alias the same edge in either order, and shifting all four keys finds a different valid edge in two cases.
 
+[EXP-1147](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1147.md) maps 344 more original ResolvedFeatures bytes and assigns 356 previously unknown bytes from the counted chamfer checks. [EXP-1148](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1148.md) compares the two extra words in the 28-byte frame after selecting the earlier edge. Both match the native suffix in 529 frames; 12 retain multiple possible suffixes. The checks assign another 224 original bytes without increasing coverage. The physical and expanded layers are unchanged.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
