@@ -1804,6 +1804,8 @@ In the checked code-18000 part, the live preloaded side and cap classes give exa
 
 [EXP-1145](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1145.md) applies the archived chamfer and earlier-body rules before opening the display witness. The predictions match the saved float32 corner sets of 61 bevel quads and 22 triangular corners, all with outward winding. The source-computed start gives 62 exact ordered triangles. The other 82 require a cyclic start chosen during the comparison, so these checks do not give full saved ordering.
 
+[EXP-1146](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1146.md) widens the allowed interval between counted chamfer name frames to 20, 24 or 28 bytes. Earlier native body atoms and directed FIN and endpoint names verify 37 original and 1,007 Net edges, including 354 records with a 28-byte step. The larger interval does not itself assign the added words. Some endpoint names alias the same edge in either order, and shifting all four keys finds a different valid edge in two cases.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
