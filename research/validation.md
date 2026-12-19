@@ -1776,6 +1776,8 @@ For checked named sketch axes, read a little-endian f64 scalar at −57 from the
 
 For the checked older revolve wrappers, the u32 at +45 from the short unit-component tag names the earlier axis or sketch. In the sketch form, the line P number follows 20 bytes after that ID. All 125 checked sketch references select their own axial segment. All 25 other references name axis 77; use its live stored geometry. In five configurations the geometric cache agrees with axis 178 instead, although the actual link still names 77. See [legacy axis links](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1126.md).
 
+The same axis cache also checks out in seven Net parts/configurations that use short wrappers, and in one literal reference-axis case, code 10000. In the latter, use the named earlier axis payload; no sketch line is needed. Separately, exact style-template copies locate another 396,237 original Config-N bytes between checked fonts. Those bytes have checked extents and unknown meanings. See [short axis wrappers](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1128.md) and [style template bounds](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1127.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
