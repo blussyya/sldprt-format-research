@@ -1992,6 +1992,8 @@ Across 16 save codes, the independent main-chain face test selects 2,126 unique 
 
 The exact historical feature boundary does not supply a common bore-count scale. Using the output body’s analytic bounding diagonal at that boundary fits 11 of 24 held-out mixed-count bodies, tying the saved configuration diagonal on those same bodies. Using only the feature’s own face bounds fits none of 27. [EXP-1234](https://github.com/blussyya/sldprt-research-dump/blob/fa3f93a92351cf7e62bcfdae85f80f7ad59bec76/knowledge/evidence/2026-12-19_v0.5-EXP1234.md) leaves the source-only count selector and the atlas unchanged.
 
+[EXP-1235](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1235.md) follows 4,019 direct naming continuations from checked topology prefixes. The runs add 80,380 bytes to the original ResolvedFeatures map. [EXP-1236](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1236.md) verifies that the word before the new name completes the preceding native face name in 3,808 original rows and 1,158 of 1,253 independent rows. The same word reaches several native face IDs in 1,192 original rows, so it does not select an active face or a triangle grid.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
