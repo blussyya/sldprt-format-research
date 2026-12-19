@@ -1786,6 +1786,10 @@ In the checked code-18000 part, the live preloaded side and cap classes give exa
 
 [EXP-1136](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1136.md) applies the archived profile and depth rule without native geometry to 46 parts with one indexed blind extrusion and a checked closed line contour. It matches 74 of 192 predicted quads (148 ordered triangles with exact float32 positions) in 21 parts across seven save codes. All predicted sides match in 14 parts. Neither the reversed nor the 1 µm shifted control matches any saved quad. All three reversed profiles fail to match, and three other parts have no eligible two-triangle faces. A miss does not identify whether the placement, trim or saved state differs.
 
+[EXP-1137](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1137.md) maps 266 more short blind-header bytes; 171 stay explicitly unknown. In the nine cap-checked extrusions, the repeated vector always has the depth's magnitude, but only six vectors give the actual displacement. Two point the other way. The oblique case is perpendicular to the sketch normal.
+
+[EXP-1138](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1138.md) verifies the blind depth and direction against 109 native cap pairs. In all 36 tested code-6000 through code-9000 cases, D1 lies four bytes after the generic value offset. The regular offset matches the other 73. The direction flag agrees with six reversed parts, including the three whose source profiles still miss the saved display. The width correction adds 28 exact ordered saved triangles. Combined with EXP-1136, the archive-only comparison matches 88 quads in 28 parts across nine save codes, with all predicted sides matching in 15 parts.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
