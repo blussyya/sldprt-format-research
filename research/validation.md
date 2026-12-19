@@ -1796,6 +1796,8 @@ In the checked code-18000 part, the live preloaded side and cap classes give exa
 
 [EXP-1141](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1141.md) projects the archived distance and angle from the earlier body's edge and directed FIN turn. Among 153 added planes in the tested primary shapes, every one of the 108 with comparable retained walls matches one predicted bevel plane. This includes 33 planes in the three reversed-extrusion examples. Simple endpoint setbacks also reproduce 29 complete four-corner trims, none from those three examples. The other 79 trims and the archive's edge-selection list remain open.
 
+[EXP-1142](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1142.md) reads the first counted chamfer list in 16 independent parts. Each of its 109 four-name records selects one earlier edge by the ordered FIN faces and the faces incident to the two directed endpoints. The FIN names alone leave 20 ambiguous. The full names identify the same 108 edges that supplied all comparable bevel planes in EXP-1141, without using those planes to choose an edge. Twenty further marker records lie outside the first counts and stay open.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
