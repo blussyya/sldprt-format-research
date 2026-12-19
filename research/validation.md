@@ -1768,6 +1768,8 @@ Before the detailed CMgr atom graph, [EXP-1109](https://github.com/blussyya/sldp
 
 [EXP-1120](https://github.com/blussyya/sldprt-research-dump/blob/c7423996e62cc8392b71963957117f1d9694ab19/knowledge/evidence/2026-12-19_v0.5-EXP1120.md) verifies mass properties inside counted Config-N slots after the thread-reference manager. A little-endian f64 eight bytes before the centroid supplies the density factor. Thirty-four checked slots match their native head with that factor, including twenty with factor 1 and fourteen with their typed material density. Four configurations store both factors for the same native geometry. Six other analytically comparable slots match a different saved state instead. The factor is not at that relative byte in the CMgr copies.
 
+[EXP-1121](https://github.com/blussyya/sldprt-research-dump/blob/6ec15a1fc40a65da93fbb0cc7cd1c2a7e9b3fca5/knowledge/evidence/2026-12-19_v0.5-EXP1121.md) assigns the factor and twelve doubles across thirty original native-head slot matches. The audit reconstructs all twenty-six changed Config-N streams against the earlier closed atlas. It resolves 3,120 previously anonymous bytes and does not change their existing bounds.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
