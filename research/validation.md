@@ -1880,6 +1880,8 @@ The earlier-stock check also handles closed circular loops and cylinders whose s
 
 The stored cache writer version predicts the two bore strip starts in 613 of 613 original holdout faces and 4,233 of 4,235 Net holdout faces. Below 8000 the lower rail starts one sector before the native X direction and the upper rail starts at zero; the newer form starts both at zero. Both exceptions are in `8579d521`, which stores writer 8000. Using the rule and a fixed 24 sectors gives 57 of 76 complete ordered Float32 sequences. With measured counts it gives 62 exactly and all 76 within 1 pm, matching the measured-start control. Sector counts and the remaining near-zero bits are still open. A retained writer tag can differ from the last save version. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1184.md).
 
+All 74 tested bodies with mixed bore sector counts admit one chord tolerance per body with a 12- or 24-sector floor. One common absolute tolerance fits at most six, and one common factor of the saved configuration diagonal at most 36 of 73. These are feasible intervals derived from measured counts, not a stored selector. A sweep of 648 fixed arithmetic forms improves the measured-grid result from 3,195 to 3,197 ordered exact triangles but leaves 62 of 76 complete faces; the native-rim alternative gives no additional complete faces on the independent code-5000 holdout. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1185.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
