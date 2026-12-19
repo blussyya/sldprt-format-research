@@ -2004,6 +2004,10 @@ The exact historical feature boundary does not supply a common bore-count scale.
 
 [EXP-1246](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1246.md) replaces the transferred sphere seed list with a schedule fitted to the SW2011 example. Given the explicit 68 × 34 grid, the Net holdout's Float32 positions and u32 triangle indices match by bytes; 4,883 of 4,884 normal triples match. The same schedule produces zero ordered triangle matches on the SW2022 control with the same native sphere frame. No different-sized real sphere has validated the fitted schedule.
 
+[EXP-1247](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1247.md) separates 23 local global references from file properties by independently checked class tags. The global value field is still open. [EXP-1248](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1248.md) shows that neither of the tested CMgr value-side words reliably assigns a typed property ID and that neither string is a universal XML copy.
+
+[EXP-1249](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1249.md) matches 69 original and 1,120 independent indexed reference-plane poses bit for bit against their same-configuration lightweight records. It verifies the identity branch when the rotation is omitted and the translation relation `−Rᵀ origin`. Two different plane IDs can still have the same pose; the owner comes from the indexed feature.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
