@@ -1774,6 +1774,8 @@ Three rotated `CMgr` records store their principal moments at +152, +160 and +16
 
 For checked named sketch axes, read a little-endian f64 scalar at −57 from the `moRevEndSpec_c` tag, a point at −49 and a unit vector at −25. In 83 original and independent configurations the point is the named line’s first endpoint and the vector points to its second. The scalar gives the length in 82; one code-13000 cache stores 1 for an 18.55 mm segment. Use the line for geometry when the cache disagrees. See [paired axis checks](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1124.md) and [corpus checks](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1125.md).
 
+For the checked older revolve wrappers, the u32 at +45 from the short unit-component tag names the earlier axis or sketch. In the sketch form, the line P number follows 20 bytes after that ID. All 125 checked sketch references select their own axial segment. All 25 other references name axis 77; use its live stored geometry. In five configurations the geometric cache agrees with axis 178 instead, although the actual link still names 77. See [legacy axis links](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1126.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
