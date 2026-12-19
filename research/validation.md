@@ -1910,6 +1910,8 @@ The [shared rectangle edge check](https://github.com/blussyya/sldprt-research-du
 
 The [planar chart-ray check](https://github.com/blussyya/sldprt-research-dump/blob/aadcf5fe9bdc0d5457e05da954706825cb496324/knowledge/evidence/2026-12-19_v0.5-EXP1199.md) matches all 84 shared rectangle positions to chart-axis rays through the adjacent face’s saved samples, including 78 exact Float32 positions. Native chart candidates cover 18; a further test with measured same-radius bore counts covers six and still uses display-derived inputs. Fractions of the full neighboring plane’s extent fit 43 of 80 eligible positions but do not supply a grid selector.
 
+The [parallel length check](https://github.com/blussyya/sldprt-research-dump/blob/40f96ea5e3821a72cff66962793da937316d5d9e/knowledge/evidence/2026-12-19_v0.5-EXP1200.md) locates the f64 14, 18 or 22 bytes after the counted parameter name in 182 original and 841 Net records. All 110 exact PMI witnesses identify Linear values. Native states selected without comparing the stored value give the same plane separation within 1 nm in 71 of 76 original and 125 of 151 Net cases. An earlier four-byte error in the code-6000 to code-9000 layout could turn positive depths into negative or subnormal reads. These lengths do not determine an extrusion direction or tessellation.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
