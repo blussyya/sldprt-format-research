@@ -1864,6 +1864,8 @@ With a fixed 24-sector grid and no saved count or start, the source shoulder geo
 
 For the four checked 24-inner/25-outer shoulder meshes, the two native circle bases and the measured inner starting sector determine the outer start. With both counts supplied, the resulting single strip matches all 196 ordered Float32 triangles. The [unequal ring check](https://github.com/blussyya/sldprt-research-dump/blob/53ecdc9e378ab71581340299cb1c1e32f1b44a02/knowledge/evidence/2026-12-19_v0.5-EXP1176.md) also rules out one shared stored-box preset over the checked counts. Neither the inner start nor a general source count is known.
 
+A measured grid does not determine the starting sector of a cached annular shoulder. The best tested geometric start rule matched 15 of 59 distinct cached faces. Nine groups in the same feature and configuration, with equal ring radii, directions and counts, still use different starts; their centres differ, so this does not rule out a centre-dependent or another archived selector. Given the measured grids and starts, 192 numerical forms raise the best ordered match from 2,745 to 2,749 of 2,760 triangles without adding to the 57 complete faces. The two remaining faces disagree in near-zero position components. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1177.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
