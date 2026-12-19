@@ -1942,6 +1942,8 @@ In Config-N, [EXP-1215](https://github.com/blussyya/sldprt-research-dump/blob/c7
 
 [EXP-1217](https://github.com/blussyya/sldprt-research-dump/blob/2e7d334333abf1b073f22a77f03f8cf7e1be3e87/knowledge/evidence/2026-12-19_v0.5-EXP1217.md) locates a 12-byte suffix before checked font labels: two little-endian `(u16, f32 -1)` pairs. Separate fixed packets span 17 or 19 bytes. The integer values are not reliable copies of neighboring font flags, so their roles remain unknown. [EXP-1218](https://github.com/blussyya/sldprt-research-dump/blob/2e7d334333abf1b073f22a77f03f8cf7e1be3e87/knowledge/evidence/2026-12-19_v0.5-EXP1218.md) compares normals for 2,570 bore strips using measured sector counts and checked writer order. Native radial normals match numerically within 7.33 × 10⁻¹⁵ but give only 68 complete normal arrays. The rails differ at 58 shared stations; exact bit reconstruction cannot assume a shared tuple per station. None of the tested native typed attribute or geometric tolerance values selects the observed chord intervals.
 
+[EXP-1219](https://github.com/blussyya/sldprt-research-dump/blob/40131210d34b9e0bb795ee7f349d016a7aae8698/knowledge/evidence/2026-12-19_v0.5-EXP1219.md) reads 66 compiled dimension and 42 file-property operands at fixed positions. It closes 71 more right-hand sides. Dimension values agree with 58 rounded keyword labels and all 13 bit-comparable active PMI values. The 13 unassigned reference opportunities and the property prefix fields stay open; this does not solve feature dependencies. The extracted atlas now has 9,055,520 outside and 15,463,592 explicitly unknown bytes.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
