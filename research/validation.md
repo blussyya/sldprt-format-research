@@ -2090,6 +2090,18 @@ Earlier named Definition environment transforms and settings transfer across bot
 
 [EXP-1292](https://github.com/blussyya/sldprt-research-dump/blob/44715baec3de670eddbc97be77bb68d33d9bd23b/knowledge/evidence/2026-12-19_v0.5-EXP1292.md) freezes 62 documented source/export pairs. None repeats the same source with a second verified STL, and none belongs to the 19 parts without readable display faces. In [EXP-1294](https://github.com/blussyya/sldprt-research-dump/blob/a92f5cba99cb1601974dde9f9f681b1bbd8b7dec/knowledge/evidence/2026-12-19_v0.5-EXP1294.md), two C14 exports have identical native sphere fields and a common 77 × 39 chart grid, but choose opposite diagonals in every interior cell. Each agrees with its own coarser saved display. An independent code-15000 cache also uses the observed falling diagonal. There is no third verified sphere STL and no rule here for choosing the exact diagonal from a meshless source.
 
+### Older dimension frames and exact local STL corners
+
+[EXP-1293](https://github.com/blussyya/sldprt-research-dump/blob/55e52a2475a0caa7860d0ea2602a1232d59dd6cb/knowledge/evidence/2026-12-19_v0.5-EXP1293.md) verifies a short Rotation table in 125 of 134 original archive transitions. Its copied sketch keys do not select one earlier edge. The independent corpus instead contains a literal form without the same short closure.
+
+[EXP-1295](https://github.com/blussyya/sldprt-research-dump/blob/b7f0903b0581423a96fb5dcad7e4c58ade905512/knowledge/evidence/2026-12-19_v0.5-EXP1295.md) and [EXP-1296](https://github.com/blussyya/sldprt-research-dump/blob/67f7cbce8132e8fe05157f9f17fe7d66e9e5ab66/knowledge/evidence/2026-12-19_v0.5-EXP1296.md) verify 150-byte linear-dimension frames on save codes 7000, 8000 and 9000. Read the named little-endian f64 154 bytes before the frame and the two three-component points 125 and 101 bytes before it. The check finds unique pairs on both distinct current native vertices in 23 of 134 original records with a readable native body, with no pairs in the 404 earlier holdouts. The saved points do not establish a general native vertex reference.
+
+The two existing [C14 sphere exports](https://github.com/blussyya/sldprt-research-dump/blob/a92f5cba99cb1601974dde9f9f681b1bbd8b7dec/knowledge/evidence/2026-12-19_v0.5-EXP1294.md) use the same native sphere and angular grid. All 2,849 interior cells use opposite diagonals. Each export agrees with the diagonal of its separately saved display mesh, whose grid is smaller. The writer and save code vary together, and no third verified sphere export checks those labels.
+
+The sphere labels disagree with 85 of 220 exact rectangular face matches in [EXP-1297](https://github.com/blussyya/sldprt-research-dump/blob/f49e37cf94cf0cbb854fb440c5ba988ff8e5fab9/knowledge/evidence/2026-12-19_v0.5-EXP1297.md). Native FIN indices `(2,3,1)` and `(1,3,0)` give the signed float32-mm corner bits in written local order for all 220. They do not give STL file order, normals or wholly absent faces.
+
+[EXP-1298](https://github.com/blussyya/sldprt-research-dump/blob/ff7662ec0dc7c7e0ce53aea917dfeee32532d068/knowledge/evidence/2026-12-19_v0.5-EXP1298.md) finds known display settings between 105 checked short boxes and the following named parameter. The shorter box remains a distinct independent boundary; the region directly after that box is still not decoded.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
