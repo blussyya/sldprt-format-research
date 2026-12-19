@@ -1868,6 +1868,8 @@ A measured grid does not determine the starting sector of a cached annular shoul
 
 The configuration's literal hatch, material and model-data declarations close 252 original and 1,003 independent material records. Read the versioned hatch width, the counted density comment when present, and the density f64 before the model-data declaration. The first Config-N size boundary confirms model-data bodies of 18, 22, 30 or 34 bytes in 1,214 records; 41 wider intervals are not assigned. The hatch name copies the same configuration's lightweight name in all 1,254 comparisons, but 24 numeric settings blocks differ. The atlas maps 79,870 additional bytes and retains 43,798 of those as unknown in meaning. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1178.md).
 
+The 22 bytes before a checked named parameter repeat in 1,456 original and 5,846 independent records. Read the zero and −1 words, six zeros, short parent tag, u32 mode, and short parameter tag in order. An earlier literal dimension in the same archive gives a length or angle witness for 5,670 tags; all 416 independently typed PMI comparisons agree. Radial, linear and diameter dimensions can share the same length tag. The tag before the mode and the mode's role remain open. [Evidence](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-19_v0.5-EXP1179.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
