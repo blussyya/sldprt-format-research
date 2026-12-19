@@ -1896,6 +1896,8 @@ The [display-prefix frame check](https://github.com/blussyya/sldprt-research-dum
 
 For the [checked radius records](https://github.com/blussyya/sldprt-research-dump/blob/d167760a1713c81edf900889e23d476b77f98bec/knowledge/evidence/2026-12-19_v0.5-EXP1192.md), the three words after the proper rotation can be used as `t` in `local = Rᵀ·world + t`. Computing the origin `−Rt` finds a native circle of the named radius, with its normal parallel to column three of `R`, in 15 original and 73 independent rows. The original map refines only those 15 witnessed triples. Diameter-marked rows do not share this exact circle-center rule, and an exact match in one saved state need not identify an active edge.
 
+The [coaxial display-axis check](https://github.com/blussyya/sldprt-research-dump/blob/41d36a643e26733c42ede5ee97c7f5eccb22aca2/knowledge/evidence/2026-12-19_v0.5-EXP1193.md) finds 67 independent diameter rows whose frame origin and third column give the native circle's axis at the named diameter. In all 67 the nearest qualifying circle center is at another axial level (0.2455 to 22.3235 mm away), and the match exists in the primary partition. Four additional original radius frames satisfy the axis and size test without a center witness. The frame selects an axis in these cases, not a finite station or a uniquely active edge.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
