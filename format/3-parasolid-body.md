@@ -243,6 +243,21 @@ excludes it. Ignoring that configuration's excluded bodies
 would raise the native face count from 544 to 632.
 Unmarked bodies are distinct from explicit zero.
 
+In the checked component property rows, read the native
+body atom and `FACE.node_id` at eight and four bytes
+before the next counted row. Match both in the same
+numeric configuration, including the complete LocalBodies
+sections. The face node ID is not a transmit pointer.
+[EXP-1645](https://github.com/blussyya/sldprt-research-dump/blob/30d545934d7d22b1a8c9238a0650310787624285/knowledge/evidence/scripts/EXP1645/EXP1645.md) verifies
+both fields and rejects shifted alternatives. The earlier
+naming link can name a different FACE on the same BODY.
+A matching sibling payload does not select it as current.
+
+[EXP-1640](https://github.com/blussyya/sldprt-research-dump/blob/f7061567906186300e0d916f9de43e437e82c4bb/knowledge/evidence/scripts/EXP1640/EXP1640.md)
+refuses interpreting the word immediately before the
+checked ModelHeader bounds as a body count. It is 1
+even in an empty head and a head with 114 retained bodies.
+
 #### Empty native heads and missing sources
 
 A verified empty head is distinct from a file with no recognized
@@ -771,6 +786,14 @@ branches and separates all six endpoints from those
 branches. Their nearest-distance intervals are in the
 evidence. The result does not replace a stored endpoint
 or prove an exact finite EDGE at the original vertices.
+
+Do not use the saved chart polyline as the exact curve.
+[EXP-1644](https://github.com/blussyya/sldprt-research-dump/blob/911601bd52f772745c1157a4f302b149b35c493a/knowledge/evidence/scripts/EXP1644/EXP1644.md)
+bounds the worst nearest distance from those three exact
+graphs to their stored chords at 54.62–58.76 µm on EDGE
+1293 and 81.79–87.96 µm on the other two. The equal-y
+distance is larger. This is a separate error from the
+literal endpoint discrepancies.
 
 ### An algebraic trim on parallel axes
 
