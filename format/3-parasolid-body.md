@@ -357,6 +357,20 @@ Check the complete list, ring or pair: an individual binary
 pointer can repeat at a displaced read. Local reciprocity
 does not identify the active body or certify trim closure.
 
+[EXP-1681](https://github.com/blussyya/sldprt-research-dump/blob/e8c260767fe8c621b162b4ba6f27e5421b0322a7/knowledge/evidence/scripts/EXP1681/EXP1681.md)
+also generates a reproducible 1,235,126-byte LocalBodies
+topology index. Its 209 null direct SHELL owners coexist
+with a verified indirect route through REGION to BODY.
+Preserve the explicit null separately from that route.
+The index is optional, like the LocalBodies geometry map.
+[EXP-1683](https://github.com/blussyya/sldprt-research-dump/blob/e8c260767fe8c621b162b4ba6f27e5421b0322a7/knowledge/evidence/scripts/EXP1683/EXP1683.md) adds the matching archived
+BODY member chains and front and back SHELL face links.
+
+In [EXP-1682](https://github.com/blussyya/sldprt-research-dump/blob/22be61c6f4f74da51b96eecca341280d91932a6e/knowledge/evidence/scripts/EXP1682/EXP1682.md), two counted
+VisualStates ranges copy a cut-list atom sequence. Both
+numbered configurations contain the same source sequence,
+so the copied words cannot select either one.
+
 A bare named root does not establish numeric configuration
 0. In code-629 `ab35db15`, the counted Definition
 name binds the physical root stream that holds a complete
