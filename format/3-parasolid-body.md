@@ -845,6 +845,18 @@ to strictly positive endpoint discriminants and verified signs;
 a tangent or ambiguous endpoint still refuses.
 See [EXP-1496](https://github.com/blussyya/sldprt-research-dump/blob/6e652153557c3e1487f8400c6deb1b21a0d81295/knowledge/evidence/2026-12-20_v0.5-EXP1496.md).
 
+
+Near a root merger, compare the exact signs of the algebraic
+discriminant and minor-angle root label. Both can be written
+as a rational term plus a rational multiple of the square
+root of the vertex's transverse squared distance to the torus
+axis. When the terms oppose, compare their squares and keep
+exact zeros. A zero root label can coexist with a negative
+discriminant and does not put the stored point on a tangent.
+This admitted 50 additional directed one-merger cuts without
+moving the native vertices.
+See [EXP-1497](https://github.com/blussyya/sldprt-research-dump/blob/872c861b44394116c6b3896cdb6c02e043312236/knowledge/evidence/2026-12-20_v0.5-EXP1497.md).
+
 ### Rolling-ball sections and nearby blend clips
 
 On 69 checked constant-radius blends, the ellipse spine is
