@@ -1683,6 +1683,14 @@ configuration link still owns the references.
 
 For one code-9000 part, neither of the two measured historical widths is just a stale label. The 23 archives missing from the current manager each differ at two named lengths from their closest current table row. Both lengths agree with the saved sketch corners and with rectangular trim loops in earlier native bodies of the same archive. Substituting the current table width finds no matching loop in all 46 historical cases. A closest row is not a configuration alias; four archives also disagree on two native suppression states. See [the parameter comparison](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1024.md) and [the native trim checks](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1025.md).
 
+
+A different archived scalar agrees with the separation of two
+parallel feature-161 planes in 11 same-configuration native
+heads. Both planes have independent names on the same body.
+The other 14 checked heads have no matching named geometry;
+leave their scalar role open.
+[Native plane separation](https://github.com/blussyya/sldprt-research-dump/blob/5dc161cb6919fc0d7b27febc434a656b0afb866d/knowledge/evidence/2026-12-20_v0.5-EXP1495.md).
+
 ### Two grids on one circle
 
 The remaining irregular cylinder ring in the base-grid check is shared with a torus. The two unshared rings give 53 cylinder stations and 75 torus stations in their native charts. The shared edge retains all 75 torus stations and 51 cylinder stations. The two omitted cylinder stations lie 61.70 µm from a torus station, versus at least 185.10 µm for a retained cylinder station. Each face stores all 126 shared stations; 125 match their coordinate bits. [The same-edge comparison](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1029.md) explains the irregular ring with measured counts. It does not give a source-only density rule or a general merge threshold.
