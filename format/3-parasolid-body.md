@@ -812,6 +812,45 @@ actual native EDGE vertices and the FIN sense to retain the
 clipped arc. This does not reconstruct the whole blend patch.
 See [EXP-1471](https://github.com/blussyya/sldprt-research-dump/blob/8fd7349e86105243de033976cf0fb955b9bc615b/knowledge/evidence/2026-12-20_v0.5-EXP1471.md).
 
+### Cone and cylinder cuts
+
+Intersect either analytic generator with the other support.
+Choose the root from the native EDGE vertices and preserve the
+positive-radius cone sheet throughout. When the axes are exactly
+parallel, radial distance to the cone axis is constant along the
+cylinder generator. The axial cone position follows directly.
+The scoped test admits 123 of 125 edges.
+See [EXP-1476](https://github.com/blussyya/sldprt-research-dump/blob/460ee6ca06ff9d2557ad5d73c438567bf11820b2/knowledge/evidence/2026-12-20_v0.5-EXP1476.md).
+
+### B-spline offsets and nested boundaries
+
+The checked B-spline offset multiplies the stored distance by
+the basis sense and the normalized derivative cross product.
+Source support agreement does not identify a finite EDGE.
+The finite continuation is sampled; it does not certify
+uniqueness between samples. Two duplicate saves share a contrary
+chart witness.
+See [EXP-1477](https://github.com/blussyya/sldprt-research-dump/blob/d75e094b27f29a240f754c2befe9663df460fc38/knowledge/evidence/2026-12-20_v0.5-EXP1477.md).
+
+On 348 checked BLEND_BOUND/offset edges, the boundary selector
+is the other operand index from the matching offset support.
+Eight distinct node pairs have identical native parameters,
+rather than the same pointer. The opposing FINs and exact
+support joins do not prove the entire blend patch.
+See [EXP-1478](https://github.com/blussyya/sldprt-research-dump/blob/ba5383506b9c403af6e880aa877d9ccf86061848/knowledge/evidence/2026-12-20_v0.5-EXP1478.md).
+
+### Raw rational spline controls
+
+Keep the original homogeneous coordinates and weights. Derive
+Euclidean controls as a separate numerical representation.
+Dividing by the weight and recombining changes 448 binary64
+words in the checked records. With positive weights and
+unchanged knots, the whole spline's mathematical displacement
+from that normalization is bounded by the largest control
+displacement; the checked maximum is 3.0943e-17 m. This is
+not a bound on export or floating evaluation error.
+See [EXP-1479](https://github.com/blussyya/sldprt-research-dump/blob/8d7f076cf7d0955c74e190448305380c7d189e0f/knowledge/evidence/2026-12-20_v0.5-EXP1479.md).
+
 ### Native and display geometry
 
 A usable saved DisplayList supplies a mesh. Native reconstruction

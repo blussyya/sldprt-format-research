@@ -1,13 +1,13 @@
 # The format, start here
 
-This is the whole `.SLDPRT` file on one page, from the outside in. Each layer has its own page,
-and they're numbered in the order you'd read them.
+This is a map of the decoded parts of `.SLDPRT`. Read the pages from the container inwards.
+For incomplete fields and native geometry limits, see [Open questions](../research/open-questions.md).
 
 | page | what's in it |
 |---|---|
 | [1. Container](1-container.md) | How the file is packed: modern and 2011 containers, stream headers, names, CRC, versions |
 | [2. Display mesh](2-display-mesh.md) | The triangles SolidWorks draws: face records, strips, edge IDs, bounding box, surface record |
-| [3. Parasolid body](3-parasolid-body.md) | The exact solid: partition sections, the XT transmit encoding, node types, where every curve lives |
+| [3. Parasolid body](3-parasolid-body.md) | Partition sections, the native XT encoding, and checked geometry and topology records |
 | [4. Mesh and body together](4-mesh-and-body.md) | How the mesh and the body point at each other by ID, and how closely they agree |
 | [5. Files older than 2011](5-pre-2011.md) | PKWARE implode, Parasolid 13 and Parasolid 9 bodies, the older mesh layouts |
 | [6. Which SolidWorks saved the file](6-version-history.md) | `_MO_VERSION_` stream name, release codes 1995–2026, the History stream and build dates |
@@ -43,14 +43,15 @@ and they're numbered in the order you'd read them.
 
 ## Two ways to get the geometry
 
-A part file stores the same shape twice, and the two copies are linked.
+A part may have both a saved DisplayList mesh and a native body. They serve different outputs.
+The mesh can be stale or absent and is not a ground truth for the native geometry.
 
 | | display mesh | Parasolid body |
 |---|---|---|
-| stream | DisplayLists | Config-N-Partition (or LocalBodies) |
+| stream | DisplayLists | selected native Partition and applicable LocalBodies |
 | what you get | triangles, normals, boundary edges, surface type | exact surfaces, curves, topology |
 | curved faces | facets, with boundary points on chords | exact |
-| good for | STL, viewing | exact STEP, measuring, STL when there's no mesh |
+| good for | saved-mesh extraction, viewing | native geometry and optional tessellation where supported |
 | SolidWorks 2011 | mesh and bounding boxes, no surface record | the full body |
 | before 2011 | mesh and bounding boxes | the full body |
 | link | face and edge IDs are the same numbers in both | |

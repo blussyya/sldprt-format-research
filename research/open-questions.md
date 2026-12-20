@@ -5,14 +5,14 @@ it. The research queue, with its full history, is [NEXT_QUESTIONS.md][next] in t
 
 ## Exact geometry
 
-**Answered: the decoded body matches SolidWorks' STEP export.** It agrees on all 49 controlled
-models to 9e-18 m ([page 3](../format/3-parasolid-body.md#how-well-it-reads)), and the exact STEP
-export built on it is validated ([validation](validation.md#exact-step)).
+**Checked on the control set.** The decoded body agreed with paired SolidWorks STEP exports
+on 49 controlled models to 9e-18 m ([page 3](../format/3-parasolid-body.md#how-well-it-reads)).
+Those exports are comparison fixtures. They do not define the native format or validate every part.
 
-**Answered: the geometry that only real parts use.** Intersection curves, SP_CURVE edges, swept
-surfaces and constant-radius rolling-ball blends can all be evaluated from their own data. STEP
-gets exact entities where it has them, and B-splines fitted to 1e-5 mm where it doesn't
-([exact STEP](../export/exact-step.md)).
+**Bounded native results.** Tested intersection families, SP_CURVE edges, swept surfaces and
+rolling-ball sections can be read from native records. Coverage is not complete. Exact
+analytic geometry is separate from a selected EDGE cut, unchanged vertex coordinates and
+any approximation made for export. See [native geometry](../format/3-parasolid-body.md#native-and-display-geometry).
 
 Still open:
 
@@ -69,10 +69,10 @@ Still open:
 - The [LocalBodies flag](../format/3-parasolid-body.md#localbodies-entries) now checks out
   on all sections, including the two multi-section entries. How does a feature distinguish
   separate sections of the same named import?
-- Which configuration was active, in files without `Config-N-ModelHeader` (before about
-  SolidWorks 2020). From 2020 on, `Header2` says so. Before that, the display's face count and
-  box pick the geometry, not the configuration, and no part has a known answer to check against
-  ([page 3](../format/3-parasolid-body.md#which-body-is-the-part)).
+- Which configuration was active when independent flags, header copies, stamps and CMgr
+  evidence do not agree. The [native membership checks](../format/3-parasolid-body.md#native-only-membership-controls)
+  include same-face-count controls with different vertices. An equal display count or copied
+  stamp does not establish configuration identity.
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
