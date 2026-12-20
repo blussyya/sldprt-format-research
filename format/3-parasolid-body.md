@@ -457,10 +457,11 @@ circular GEOMETRIC_OWNER rings. A self-ring is not an
 unterminated list. Stored owner hooks do not establish
 a finite interval or authorize replacing an EDGE carrier.
 
-The latest [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/ce96c3f89a5d601540376c9cd4ed239079756251/knowledge/evidence/scripts/EXP1760/EXP1760.md)
-leaves 418,972 coarse bytes within declared fields in
-the same 289 ordinary frames. The native curve array
-pointers do not establish a spline's finite trim. This
+The latest [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/7d6298f16a9c25e5b01110ef441aba52c162c0d8/knowledge/evidence/scripts/EXP1766/EXP1766.md)
+leaves 379,072 coarse bytes within declared fields in
+the same 289 ordinary frames. The checked SP_CURVE
+dependencies do not select a finite trim, and the
+compact CHART header does not select a tolerance. This
 is storage coverage, not a count of supported shapes.
 
 [EXP-1753](https://github.com/blussyya/sldprt-research-dump/blob/6c619e086e4768ff3163ce5d002644f1bf771dde/knowledge/evidence/scripts/EXP1753/EXP1753.md) checks the BODY-owned
@@ -468,6 +469,14 @@ attribute LIST and its single pointer block. The occupied
 prefix gives all local definition-chain heads, and the
 spare entries are literal nulls. The check does not assign
 meanings or precedence to the attributes.
+
+The [exact native body inventory](https://github.com/blussyya/sldprt-research-dump/blob/b5e50c948dc9563b4f70f2fe8b3cdda6ead9aac0/knowledge/evidence/scripts/EXP1769/EXP1769.md)
+joins the separate selected certificates without opening
+model files. It contains 114 solid BODYs and 15 open sheet
+BODYs, keyed to their controlling scope. A source proof
+with a sole selected BODY can establish its identity
+without a persisted native node index. The inventory
+does not test a converter or all files.
 
 ### LocalBodies entries
 
