@@ -1837,6 +1837,27 @@ Nine have nonempty native bodies; one has a genuinely empty
 selected partition. Missing header or body evidence is a
 different outcome. See [EXP-1521](https://github.com/blussyya/sldprt-research-dump/blob/822ca466d65dc5debbb3fd57111d90e7489bc039/knowledge/evidence/EXP1521.md).
 
+The schema starts with the saved code and typed SWIFT schema
+and node-name classes. Its counted name matches the exact
+numeric configuration's manager copy. A typed detail-folder
+frame follows the name in all 11 original streams and 10 of
+14 independent streams. Read only fields in the guarded frame.
+See [EXP-1524](https://github.com/blussyya/sldprt-research-dump/blob/f6ce3c0c7e8020cc6dbfd0ead2a4785031ddc9f2/knowledge/evidence/EXP1524.md).
+
+A SWIFT face reference can match two native name records in
+the same configuration. In [EXP-1527](https://github.com/blussyya/sldprt-research-dump/blob/c492986e61c78f06a283fe068e76e106e88ec410/knowledge/evidence/EXP1527.md), the two original
+faces have distinct parallel plane supports. Do not select a
+face by the last name word alone.
+
+A copied archive placement can preserve the geometry without
+uniquely naming its owner. [EXP-1519](https://github.com/blussyya/sldprt-research-dump/blob/e861e1bfd3499af9ee89b725061a02d1fc4601e6/knowledge/evidence/EXP1519.md) locates four exact
+point/direction copies on named original native planes; the
+independent near match does not pass exact source predicates.
+[EXP-1525](https://github.com/blussyya/sldprt-research-dump/blob/0d59e073cf0a82a2baff0213aee5c29dd26a1b2f/knowledge/evidence/EXP1525.md) finds a line backup whose two saved points join a
+native edge in five replay states. One endpoint differs from
+the native vertex, and the preceding named face does not own
+that line.
+
 ### Cached mass properties and build metadata
 
 [EXP-1116](https://github.com/blussyya/sldprt-research-dump/blob/acc86bd4d666edcf120038c1de176772f7d791c5/knowledge/evidence/2026-12-19_v0.5-EXP1116.md) verifies centroid, volume, area and the centroid-relative inertia layout against independent native boundary integrals in 176 configurations. The CMgr core agrees with the owning native head in all 161 analytically checked cases with an exact Config-N copy. [EXP-1119](https://github.com/blussyya/sldprt-research-dump/blob/b6e0f0f584f6f05123d2f753420c7f7257cbc093/knowledge/evidence/2026-12-19_v0.5-EXP1119.md) uses separately decoded material density to verify the mass in kilograms and all six inertia terms. No display triangles enter the calculation.

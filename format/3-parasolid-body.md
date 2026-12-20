@@ -1077,6 +1077,28 @@ under these rules. Swapping levels or reversing the face sense
 fails on every passing case. The test gives no longitudinal seam
 parameter copies and does not convert mismatched radii.
 
+### Native ring radius disagreements
+
+For coaxial literal circles on the same body, a different
+saved radius gives an exact point-to-cylinder distance equal
+to the absolute difference in radii. [EXP-1523](https://github.com/blussyya/sldprt-research-dump/blob/9f6607722c8b500b535752ddf4542f1d7326a8ca/knowledge/evidence/EXP1523.md) isolates
+this disagreement on 2,032 otherwise qualifying two-ring
+faces. On 377 rings an opposing cone has the ring's exact
+centre and radius; the cylinder face still names its own
+support. Preserve both source values. The saved body resolution
+does not authorize choosing one or moving either edge.
+
+### Native partial arcs on plane faces
+
+Exact loop closure and supported endpoints do not determine
+an arc's full wrap. [EXP-1526](https://github.com/blussyya/sldprt-research-dump/blob/b9c20c263be6e160d2882c90a074c2039adfc6c3/knowledge/evidence/EXP1526.md) verifies 38 refused plane
+faces for raw ownership and exact finite line/circle support.
+The signed cross and dot tests distinguish complementary arcs
+under a single-sweep interpretation. [EXP-1528](https://github.com/blussyya/sldprt-research-dump/blob/1d90c83d973b8a1ca3810ca9d087998b8b34122d/knowledge/evidence/EXP1528.md) finds no
+independent turn marker in its checked native attribute and
+archive tuple scopes. A matching endpoint pair does not
+identify the branch or exclude an extra revolution.
+
 ### Native and display geometry
 
 A usable saved DisplayList supplies a mesh. Native reconstruction
