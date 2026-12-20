@@ -166,6 +166,23 @@ checked parts. Two more have the same face counts but disjoint vertex
 sets at 1 nm. The tests select and compare native graphs, not their
 exported triangles.
 
+#### Authority for LocalBodies-only configurations
+
+A LocalBodies graph can be complete even when evidence for the
+selected configuration is weak. The strongest checked selection
+joins the singleton active flag, exact Header2 copy, model stamp and
+CMgr first configuration with its roster. Three checked files have
+only a Header2 match; one has a single native configuration and an
+agreeing CMgr first ID. Keep these fallback reasons separate. Two
+wrong-configuration controls have the same atom, modifier, type and
+face count as the active head, with no shared vertices at 1 nm.
+
+The owner check uses the local section ordinal and body pointer to
+match the archived import feature to the body's modifying feature.
+It identified all 16 unmarked solids in the scoped LocalBodies-only
+group. It does not select the active configuration.
+See [EXP-1455](https://github.com/blussyya/sldprt-research-dump/blob/17a39981e85d388ceb457f5961bfe13f913b232e/knowledge/evidence/2026-12-20_v0.5-EXP1455.md).
+
 ### LocalBodies entries
 
 A `LocalBodies` stream is a `u32le` entry count, then that many entries. All 41 streams (in 40
@@ -624,6 +641,40 @@ chart points lie within 1 nm of both analytic supports. The one larger
 miss is 1.164 nm on a cylinder–torus pair. This validates the stored
 points in the checked analytic pairs. It does not specify sample
 placement for other support types or recover SolidWorks export triangles.
+
+### Swept section and cylinder trims
+
+For an orthogonal cylinder axis and sweep, invert each LIMIT on the
+swept support to get its section parameter. The first LIMIT fixes the
+sign of the quadratic in the sweep displacement. Check the second
+LIMIT and native EDGE sense before tracing. A strictly positive
+control-hull margin with positive B-spline weights rules out a branch
+crossing on the section domain. Two Net parts give 158 of 160 trims
+within 1 nm; the two refusals show why both reconstructed limits and
+native vertices need checks.
+See [EXP-1453](https://github.com/blussyya/sldprt-research-dump/blob/b347bb118072bbb1d14feaf16c435a2e60390075/knowledge/evidence/2026-12-20_v0.5-EXP1453.md).
+
+### Torus and cylinder trims at tangency
+
+The ordered gradient cross product and stored support senses select
+the tested branch for 226 direct edges across ten original and Net
+parts. For a transverse and a tangent LIMIT, trace from the
+transverse endpoint; negate the orientation if this reverses the
+saved direction. Approach and retain the exact tangent LIMIT.
+Both branches reach T in the checked mixed cases, so endpoint
+agreement alone does not distinguish them. Two tangent LIMITs and
+wrapped curves are untested in this check.
+See [EXP-1454](https://github.com/blussyya/sldprt-research-dump/blob/b90be62d525abe5df29ccc549f00ec919af78361/knowledge/evidence/2026-12-20_v0.5-EXP1454.md).
+
+### Native and display geometry
+
+A usable saved DisplayList supplies a mesh. Native reconstruction
+starts from the selected Parasolid bodies and the stored curve,
+surface, trim and incidence records. The native checks above treat
+saved chart coordinates as holdouts where available. A native reader
+can approximate supported geometry to a chosen mesh tolerance
+without reproducing the writer's triangle order. Equal display
+meshes do not establish equal native trims or active body membership.
 
 ## Native-only STEP holdout
 
