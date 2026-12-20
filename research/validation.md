@@ -2118,6 +2118,19 @@ The [code-15000 directional light](https://github.com/blussyya/sldprt-research-d
 
 In the [older contour record](https://github.com/blussyya/sldprt-research-dump/blob/3655ffb5ef4e340f1416608f4230c4af6f4f0ec8/knowledge/evidence/2026-12-19_v0.5-EXP1305.md), read little-endian f64 triples at +56 and +80 from the double −12345 sentinel. The first is on the checked matrix's XY plane and the second is its unit normal, up to sign, in 151 original and 338 independent records. Eight independent normals point opposite the frame column. The first point need not be the frame origin. Neither field selects the owner or consumes the contour.
 
+
+## Native finite EDGE evidence
+
+The selected native census contains 5,643 implicit intersection
+edges. Through EXP-1485, the published finite-cut checks join
+3,034 different edges at a 1 nm endpoint comparison, with 203
+complete closed edges counted separately. That comparison is a
+research reporting bar, not a native geometry or export default.
+The underlying 1,214 admitted face graphs cover one selected
+configuration per file. The join does not establish all branches,
+whole-file conversion, usable display extraction or mesh parity.
+[Replay and exact keys](https://github.com/blussyya/sldprt-research-dump/blob/04ac5e0b9688d41b02b7fdfa6c9b2cd42b56dc28/knowledge/evidence/2026-12-20_v0.5-EXP1488.md).
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
