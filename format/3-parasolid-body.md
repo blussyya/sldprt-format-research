@@ -348,6 +348,15 @@ on demand and is not counted in the static atlas. Neither
 map changes the outside-byte count or verifies new active
 closed bodies.
 
+[EXP-1671](https://github.com/blussyya/sldprt-research-dump/blob/429e43dbeff05ab75f29f62d43cdbc44b7e4ce20/knowledge/evidence/scripts/EXP1671/EXP1671.md)
+checks fields in ten other ordinary expanded native
+frames, including the code-1950 implode and code-629 bare
+transmits. [EXP-1674](https://github.com/blussyya/sldprt-research-dump/blob/e65d09b9bb114df4cf6fdf18a30d33a80bc0a56f/knowledge/evidence/scripts/EXP1674/EXP1674.md)
+maps local reciprocal topology in the archived frames.
+Check the complete list, ring or pair: an individual binary
+pointer can repeat at a displaced read. Local reciprocity
+does not identify the active body or certify trim closure.
+
 A bare named root does not establish numeric configuration
 0. In code-629 `ab35db15`, the counted Definition
 name binds the physical root stream that holds a complete
@@ -1584,6 +1593,33 @@ separate result from exact geometric closure. Some of
 the carriers agree with the surface and still miss a
 literal vertex. The checks do not predict a kernel's
 tolerance or justify moving a source point.
+
+The 37 checked multiface sheets come from two selected
+Original configurations. Five all-planar bodies fail LINE
+endpoint checks ([EXP-1672](https://github.com/blussyya/sldprt-research-dump/blob/429e43dbeff05ab75f29f62d43cdbc44b7e4ce20/knowledge/evidence/scripts/EXP1672/EXP1672.md)).
+Among the mixed bodies, sixteen fail LINE checks and thirteen
+fail exact circular endpoint incidence
+([EXP-1677](https://github.com/blussyya/sldprt-research-dump/blob/3c6fd5e45e43e049e205e0ae380809fe15328c6a/knowledge/evidence/scripts/EXP1677/EXP1677.md),
+[EXP-1678](https://github.com/blussyya/sldprt-research-dump/blob/9c2d72b89e605c7de748135ba93d18b6602afe95/knowledge/evidence/scripts/EXP1678/EXP1678.md),
+[EXP-1679](https://github.com/blussyya/sldprt-research-dump/blob/3ae7e04a001a979978fcd0fb55ae28a66adcc334/knowledge/evidence/scripts/EXP1679/EXP1679.md)).
+
+The last three have no vertices on their direct CIRCLE FINs.
+[EXP-1680](https://github.com/blussyya/sldprt-research-dump/blob/3ae7e04a001a979978fcd0fb55ae28a66adcc334/knowledge/evidence/scripts/EXP1680/EXP1680.md) checks their remaining source constraints.
+Two cap rings miss their cone sections under both checked
+axis-sign conventions. Two explicit point-only sphere
+boundaries miss their saved centre/radius spheres and the
+alternate affine surfaces made from the literal frames.
+These checks refuse unchanged recovery in the tested models;
+they do not fix the four uncertified circles or choose a
+finite sweep.
+
+In the five all-planar bodies, [EXP-1675](https://github.com/blussyya/sldprt-research-dump/blob/e65d09b9bb114df4cf6fdf18a30d33a80bc0a56f/knowledge/evidence/scripts/EXP1675/EXP1675.md)
+reads null in all 485 local FACE, EDGE and VERTEX tolerance
+fields, although all 646 measured positive gaps are below
+the stored BODY linear-resolution word (about 10 nm).
+Keep those fields distinct. The comparison does not make
+the saved points coincide with their carriers and does not
+choose a repair tolerance.
 
 ### Complete native solids
 
