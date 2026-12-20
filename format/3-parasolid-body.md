@@ -55,9 +55,9 @@ without the size word, wraps the 2011 `DisplayLists__ZLB` stream
 was rebuilt, and they can be quite different: one online part has configurations 0 to 3 with 378,
 318, 777 and 13 faces, and its mesh shows 13. The one to read is the one active at save time.
 `Header2` is a copy of that configuration's `Contents/Config-N-ModelHeader` (only the document
-name can differ, after a rename), so pick the ModelHeader that matches it best. On the two
-online parts where it matters, the match is exact for one configuration and at most 0.874 for
-any other ([EXP-084][exp084]).
+name can differ, after a rename). Compare exact Header2 and ModelHeader bytes where
+both exist. Similarity is not a tie-breaker. On two early online parts one header
+match was exact and none of the others was (see [EXP-084][exp084]).
 
 Earlier tests used the saved mesh to choose a configuration when ModelHeader
 was absent. The counted active row in CMgrHdr2 can supply native evidence
@@ -213,6 +213,18 @@ match the archived import feature to the body's modifying feature.
 It identified all 16 unmarked solids in the scoped LocalBodies-only
 group. It does not select the active configuration.
 See [EXP-1455](https://github.com/blussyya/sldprt-research-dump/blob/17a39981e85d388ceb457f5961bfe13f913b232e/knowledge/evidence/2026-12-20_v0.5-EXP1455.md).
+
+#### Counted feature logs
+
+[EXP-1601](https://github.com/blussyya/sldprt-research-dump/blob/9ebad99919cb4c70ff7470fa645b1f6283627c7b/knowledge/evidence/EXP1601.md) checks a separate
+metadata fallback. In independent `48e3b554`,
+all four embedded configuration logs match
+the standalone Header2 log, even though their
+native heads include 98, 139 and 209 faces
+and different exact vertex sets. A unique
+match in `300f9732` only corroborates its
+existing active flag. Do not choose a source
+configuration by log equality.
 
 #### Empty native heads and missing sources
 
@@ -1314,6 +1326,16 @@ native tubes and proves strictly disjoint intervals
 along their shared raw axis. Their conservative
 bounding boxes overlap, so the boxes do not supply
 that proof.
+
+The [stepped hemisphere](https://github.com/blussyya/sldprt-research-dump/blob/f9f500ac3ce355f94da1c0b0a2bfd2a0d0c2f9d5/knowledge/evidence/EXP1600.md)
+has a strictly separate open axial interval for
+its spherical cap. The [bounded torus shell](https://github.com/blussyya/sldprt-research-dump/blob/820c4d4c68bb16e2f4a68582bc3d1c0a35e5cdd0/knowledge/evidence/EXP1605.md)
+uses exact quarter-meridian arcs with checked
+FIN direction and tangency to the adjacent
+surfaces. Chords certify the topology only;
+the source curves are not replaced. Similar
+parts with a positive literal ring discrepancy
+are excluded, however small the discrepancy.
 
 For a straight-sided prism, match both exact planar
 profiles by a source translation. The source side

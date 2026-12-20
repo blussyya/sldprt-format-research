@@ -2308,27 +2308,19 @@ of converted parts.
 
 ## Whole selected native solids
 
-[EXP-1590](https://github.com/blussyya/sldprt-research-dump/blob/af81ce64dc8939303a95f9185e0e9960cee97818/knowledge/evidence/EXP1590.md) joins 109 exact whole-solid
-certificates across 19 save codes: 49 original
-and 60 independent Net. It retains the 106
-previously listed fixtures and adds three embedded
-planar boundaries without a prism or convexity
-assumption. The 109 refer to distinct file hashes
-and their verified selected configurations. The
-certificates do not test an output converter,
-STEP or STL.
+The [EXP-1602 manifest](https://github.com/blussyya/sldprt-research-dump/blob/b8be2af8fe16111ec30bdbfe3cf35bde8399ed41/knowledge/evidence/EXP1602.md) lists 111 distinct
+selected native files with 113 whole solid BODYs
+across 19 save codes. Three bodies belong to
+one strictly separated multibody file. One
+additional [stepped hemisphere proof](https://github.com/blussyya/sldprt-research-dump/blob/f9f500ac3ce355f94da1c0b0a2bfd2a0d0c2f9d5/knowledge/evidence/EXP1600.md)
+retains its literal sphere.
 
-[EXP-1595](https://github.com/blussyya/sldprt-research-dump/blob/a7ba33e98e6771bd96325af9dc07340dd8daacba/knowledge/evidence/EXP1595.md) adds an independent selected part
-with three exact tube BODYs. It checks all twelve
-faces and twelve rings, and exact separation on
-their common axis. That makes 110 distinct files
-and 112 whole native bodies. The all-plane
-multibody screen found no additional whole files.
-
-The [spherical-cap and capsule screen](https://github.com/blussyya/sldprt-research-dump/blob/bfb6b8eb6428276fc278a3b9f08c2f8a85d4f171/knowledge/evidence/EXP1583.md)
-has no selected files with the simple corresponding
-face inventories. This is not a negative geometry
-test of that shape class.
+[EXP-1605](https://github.com/blussyya/sldprt-research-dump/blob/820c4d4c68bb16e2f4a68582bc3d1c0a35e5cdd0/knowledge/evidence/EXP1605.md) adds a new file
+with two bounded torus faces, bringing the
+combined count to 112 files and 114 solid BODYs.
+The other torus candidates retain exact refusal
+records. These source certificates do not test
+an output converter, STEP or STL.
 
 ## What isn't validated
 
