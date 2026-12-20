@@ -1,10 +1,11 @@
 # 3. The Parasolid body
 
-SolidWorks runs on the Parasolid kernel, and every part keeps its solid as a Parasolid transmit
-file inside the SLDPRT. That body is the exact geometry: analytic planes, cylinders, cones, spheres
-and tori, B-spline surfaces and curves with their control points and knots, and the full
-face–loop–edge–vertex topology. It's stored in a framed, zlib-compressed stream called
-`Config-0-Partition`.
+SolidWorks stores native geometry in Parasolid transmits. These carry analytic surfaces,
+B-spline control points and knots, and face–loop–edge–vertex topology. For numbered
+configurations, start with the ordinary `Config-N-Partition` and its checked history.
+Older parts can store a transmit under another name, and some parts have no recognized
+current native body. Reading the stored coordinates preserves the source bits; it does
+not prove that every saved trim closes exactly on its carrier.
 
 The transmit format itself is documented by its owner, in the *Parasolid XT Format Reference*
 (UGS, October 2006). In its own words, it's written for people building translators to and from
@@ -316,6 +317,36 @@ verifies their full open Bézier domains and bit-exact
 endpoint incidence. Their unresolved document links do
 not enter those local curve checks. Keep the curve
 records separate from current selected geometry.
+
+[EXP-1665](https://github.com/blussyya/sldprt-research-dump/blob/9cd5c6f82e37bc7fd5243943e06c7606a9fa8c57/knowledge/evidence/scripts/EXP1665/EXP1665.md) and
+[EXP-1666](https://github.com/blussyya/sldprt-research-dump/blob/9cd5c6f82e37bc7fd5243943e06c7606a9fa8c57/knowledge/evidence/scripts/EXP1666/EXP1666.md)
+verify finite cuts in 17 archived wires: eleven clamped B-curves
+and six LINEs. Two marked CIRCLE cuts establish a seam but no
+turn count. A periodic B-curve agrees in position at its seam
+while the saved tangent directions differ. A mixed chain has
+nonzero saved endpoint distances despite reciprocal local
+topology. Only three archive frames have a checked literal
+helix owner, and those links do not select a current body
+([EXP-1668](https://github.com/blussyya/sldprt-research-dump/blob/899779a6910c166720f91394e7dbd2d574ae8714/knowledge/evidence/scripts/EXP1668/EXP1668.md)).
+
+#### Field ranges inside expanded frames
+
+The archive map separates the logical stream envelope from the
+fields in the decompressed native transmit. Inside a complete
+transmit, apply its edited XT schema before interpreting field
+offsets. Keep numeric words and null sentinels unchanged even
+when a finite-geometry check fails.
+
+[EXP-1669](https://github.com/blussyya/sldprt-research-dump/blob/dce6cb1e176d9bc0b81592bd8e64d22e4065e527/knowledge/evidence/scripts/EXP1669/EXP1669.md)
+assigns 7,427,121 previously coarse expanded bytes to named
+geometry, trim and precision fields in Original ResolvedFeatures.
+The independent Net replay checks fields in 1,566 complete
+frames. [EXP-1670](https://github.com/blussyya/sldprt-research-dump/blob/dce6cb1e176d9bc0b81592bd8e64d22e4065e527/knowledge/evidence/scripts/EXP1670/EXP1670.md)
+can also generate a 6,030,638-byte typed geometry overlay for
+289 ordinary LocalBodies frames. The latter is reproduced
+on demand and is not counted in the static atlas. Neither
+map changes the outside-byte count or verifies new active
+closed bodies.
 
 A bare named root does not establish numeric configuration
 0. In code-629 `ab35db15`, the counted Definition
