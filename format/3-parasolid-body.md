@@ -732,6 +732,15 @@ in-range chart points only as independent checks.
 [EXP-1490](https://github.com/blussyya/sldprt-research-dump/blob/38fd498f5a26f46f7b91f3db8052d2baa0539f39/knowledge/evidence/2026-12-20_v0.5-EXP1490.md)
 adds 21 scoped finite cuts to the parallel and perpendicular results.
 
+
+The all-edge sweep binds 303 selected torus/cylinder intersections
+to their source supports. Two lack a native vertex pair. On the
+newly bound subset, 16 more cuts pass the parallel analytic
+check and two more pass the nonparallel meridian chain with
+separate vertex bounds. The new prefix-only checks do not
+complete their edges.
+See [EXP-1493](https://github.com/blussyya/sldprt-research-dump/blob/ee9534d3766934891b6a9f408734500cf6705a8a/knowledge/evidence/2026-12-20_v0.5-EXP1493.md).
+
 ### Plane and B-spline trims
 
 With positive rational weights, the signed plane-distance numerator
@@ -868,6 +877,25 @@ The first branch reaches the merger; the second vertex does
 not establish a second wing. Retain the saved vertex and use
 the analytic terminal bound only where it is certified.
 See [EXP-1487](https://github.com/blussyya/sldprt-research-dump/blob/666a2910da9a3beecf5953b7e4cc6f7284ef81af/knowledge/evidence/2026-12-20_v0.5-EXP1487.md).
+
+
+### Literal plane and cylinder supports of a blend spine
+
+The analytic co-support is normally the owning blend operand
+opposite the stored boundary selector. The pointer check keeps
+six cylinder exceptions and six separate FIN-incidence exceptions.
+For a checked constant-radius subset, the native spine has a
+literal plane or cylinder at the signed normal offset from the
+boundary co-support. Read its own support pointers rather than
+assuming the spine operand slot equals the face operand slot.
+
+Use the original signed radius word with the analytic support
+sense. The checked cylinder axes are exactly coaxial and the
+plane normals exactly parallel. Most literal shift differences
+are nonzero at the stored binary64 values; keep both definitions.
+This identifies a full support relation, not finite blend cuts.
+See [EXP-1491](https://github.com/blussyya/sldprt-research-dump/blob/07bcb64b2dde26b5a56dbca0ddaeb2df7ebdca07/knowledge/evidence/2026-12-20_v0.5-EXP1491.md)
+and [EXP-1492](https://github.com/blussyya/sldprt-research-dump/blob/8a38d3162b168a8c50821c061ec6f07e4ed0b345/knowledge/evidence/2026-12-20_v0.5-EXP1492.md).
 
 ### B-spline offsets and nested boundaries
 
