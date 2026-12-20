@@ -276,6 +276,24 @@ ordinary history. Sixteen Original backups only find their
 atom in other configurations, which retain different face
 counts. Leave those joins unresolved.
 
+[EXP-1656](https://github.com/blussyya/sldprt-research-dump/blob/6e05bf14e920f1d0cf2048045bfd1aa85b224511/knowledge/evidence/scripts/EXP1656/EXP1656.md)
+also checks the release list's changing u16 at 64 bytes
+before each row end. Reverse the four rows to follow the
+earlier wrappers. Each increment counts one wrapper and
+two slots per short name. The checked literal name adds
+its two slots and one class slot. This gives relative
+object-table positions, not native edge IDs.
+
+[EXP-1657](https://github.com/blussyya/sldprt-research-dump/blob/6e05bf14e920f1d0cf2048045bfd1aa85b224511/knowledge/evidence/scripts/EXP1657/EXP1657.md)
+verifies another saved fillet radius form in ResolvedFeatures:
+read the f64 ten bytes before the checked component's
+inner tag and a zero u32 four bytes earlier. Compare the
+containing feature's newly named face in the same ordinary
+native history, with the same BODY atom before the edit.
+The scalar agrees exactly in 221 Original and 31 independent
+Net rows. The zero field and nearby short tag have no
+assigned meaning, and the radius alone cannot select a face.
+
 [EXP-1640](https://github.com/blussyya/sldprt-research-dump/blob/f7061567906186300e0d916f9de43e437e82c4bb/knowledge/evidence/scripts/EXP1640/EXP1640.md)
 refuses interpreting the word immediately before the
 checked ModelHeader bounds as a body count. It is 1
