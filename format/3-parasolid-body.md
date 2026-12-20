@@ -68,7 +68,12 @@ graph for active membership. [EXP-1564](https://github.com/blussyya/sldprt-resea
 finds ten all-short tables that match the same
 configuration's current-plus-earlier native atom
 set. None matches the current set alone, and five
-also tie all readable siblings.
+also tie all readable siblings. A [checked Header2
+extent](https://github.com/blussyya/sldprt-research-dump/blob/a26a5745e648721e4f32417cf1c9b2b36d7faf44/knowledge/evidence/EXP1580.md) can corroborate the config when
+its boundary words agree with the same-numbered
+native head and reject a different sibling. Nearly
+equal sibling bounds can still tie, so the extent
+does not replace the active row.
 
 For the earlier mesh comparison, keep native configurations whose face counts
 match DisplayLists. Then compare the box (vertices and edge extremes) with
@@ -1254,6 +1259,11 @@ transposed linear-axis pattern in another part.
 None of their 52 actual EDGE vertices lies exactly
 on its section. Six pairs of exact, ordered LIMIT
 points cannot substitute for those source vertices.
+[EXP-1571](https://github.com/blussyya/sldprt-research-dump/blob/93a70f3e7dffcad0eec49d2f75d4136fd1745d14/knowledge/evidence/EXP1571.md) checks the earlier whole-domain
+refusals. Seventeen have no intersection anywhere
+in the stored spline domain. Ten have a total of
+eleven local exact components, none with an exact
+stored endpoint pair.
 
 Read precision words from their own raw fields.
 [EXP-1562](https://github.com/blussyya/sldprt-research-dump/blob/f5380fbd007905d982ccaa420275cb166c4e49d5/knowledge/evidence/EXP1562.md) distinguishes null EDGE
@@ -1265,6 +1275,30 @@ but not its own 500 nm VERTEX word.
 independent binary64 rounding for 95 of 103 discrepant
 LINE edges. Neither comparison authorizes a point
 correction or an effective tolerance rule.
+
+### Complete native solids
+
+A complete source certificate checks the selected raw
+BODY, reciprocal solid and exterior shell, and every
+finite boundary. The [whole-solid fixture manifest](https://github.com/blussyya/sldprt-research-dump/blob/c162b09bdc4ee951a3f6f68e887f14d5b2505afa/knowledge/evidence/EXP1584.md)
+separates these proofs from output tests.
+
+For a straight-sided prism, match both exact planar
+profiles by a source translation. The source side
+planes must join every paired boundary edge.
+[EXP-1579](https://github.com/blussyya/sldprt-research-dump/blob/373b642cea2e81a06cbdbc50c6ef08be6b62954e/knowledge/evidence/EXP1579.md) proves that straight-sided
+case. [EXP-1582](https://github.com/blussyya/sldprt-research-dump/blob/cbe410eea2bf843a1d040068f86d69bcf1359a05/knowledge/evidence/EXP1582.md) also matches the
+vertexless circular cap holes to their inward native
+cylinder walls and checks the entire translated profile.
+
+For coaxial walls, exact shared rings give a meridian
+made of finite plane, cylinder or cone sections.
+[EXP-1581](https://github.com/blussyya/sldprt-research-dump/blob/3df8c5125d5bf8c4a523b5e1638a7fa11d30ad87/knowledge/evidence/EXP1581.md) checks that the complete
+clockwise meridian is a simple cycle. An axis closure
+is used only between the two planar disk caps.
+[EXP-1576](https://github.com/blussyya/sldprt-research-dump/blob/768aff4178a077f0a12f0eb55429cc1de4196a31/knowledge/evidence/EXP1576.md) keeps a whole untrimmed
+sphere or ring torus as a separate exact analytic case,
+without invented seam records.
 
 ### Native and display geometry
 

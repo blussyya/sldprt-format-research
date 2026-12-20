@@ -2306,6 +2306,24 @@ certify the whole face. The [503 unique open B-curve
 cuts](https://github.com/blussyya/sldprt-research-dump/blob/92e792d790e9efc9cd58be6080356529e51961d6/knowledge/evidence/EXP1561.md) are edge-level results, not a count
 of converted parts.
 
+## Whole selected native solids
+
+[EXP-1584](https://github.com/blussyya/sldprt-research-dump/blob/c162b09bdc4ee951a3f6f68e887f14d5b2505afa/knowledge/evidence/EXP1584.md) joins 106 exact whole-solid
+certificates across 18 save codes: 47 original
+and 59 independent Net. Twenty-nine are straight
+prisms including the 24 convex hulls, 46 are
+coaxial shells, 26 are straight-sided solids with
+circular holes, and five are untrimmed spheres
+or ring tori. These counts refer to distinct
+file hashes and their verified selected configurations.
+No STEP, STL or output converter test ran as
+part of these certificates.
+
+The [spherical-cap and capsule screen](https://github.com/blussyya/sldprt-research-dump/blob/bfb6b8eb6428276fc278a3b9f08c2f8a85d4f171/knowledge/evidence/EXP1583.md)
+has no selected files with the simple corresponding
+face inventories. This is not a negative geometry
+test of that shape class.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the
