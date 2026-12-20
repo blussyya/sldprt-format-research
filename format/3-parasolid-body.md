@@ -450,6 +450,19 @@ declared fields without finer labels in those 289
 ordinary frames. This count includes no new active
 geometric proof.
 
+The archive has two distinct LINE structures.
+[EXP-1714](https://github.com/blussyya/sldprt-research-dump/blob/ec8f2268652ee3ee1c23e315deecd8fe882d5b1b/knowledge/evidence/scripts/EXP1714/EXP1714.md)
+checks the linear mixed-curve list and the separate
+circular GEOMETRIC_OWNER rings. A self-ring is not an
+unterminated list. Stored owner hooks do not establish
+a finite interval or authorize replacing an EDGE carrier.
+
+The latest [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/0f63d6b6a9b4a3a1c249f5dc28f9387672f2ac3c/knowledge/evidence/scripts/EXP1722/EXP1722.md)
+includes the checked FACE and LOOP fields, mixed
+curve rosters and additional sample angles. It leaves
+1,030,314 bytes within declared, coarsely classified
+native fields in the same 289 ordinary frames.
+
 ### LocalBodies entries
 
 A `LocalBodies` stream is a `u32le` entry count, then that many entries. All 41 streams (in 40
@@ -928,6 +941,22 @@ chart points lie within 1 nm of both analytic supports. The one larger
 miss is 1.164 nm on a cylinder–torus pair. This validates the stored
 points in the checked analytic pairs. It does not specify sample
 placement for other support types or recover SolidWorks export triangles.
+
+[EXP-1715](https://github.com/blussyya/sldprt-research-dump/blob/68ea3be5d55fa9eb7fdb42c015a6589fb60972bb/knowledge/evidence/scripts/EXP1715/EXP1715.md)
+checks 334 stored cone and cylinder angular words against
+exact binary64 rounding bins. Each passing word is the
+stored point's angle in its literal transverse frame,
+with either no turn offset or one added turn. This
+measures the sample field. It does not certify an entire
+curve, support incidence or an unwrap between samples.
+
+[EXP-1720](https://github.com/blussyya/sldprt-research-dump/blob/6c65e12a73e2ca63d665f334295893c1c42b1367/knowledge/evidence/scripts/EXP1720/EXP1720.md)
+joins both witnessed angular and axial samples in 40
+two-row charts to both exact ordered L-LIMIT points.
+Each saved endpoint fails its literal cone under both
+tested slope signs. The sample orientation checks a
+short-arc direction, not the intervening turns or
+a continuous finite boundary.
 
 ### Swept section and cylinder trims
 
@@ -1418,6 +1447,18 @@ level and raw winding, not archive order.
 under these rules. Swapping levels or reversing the face sense
 fails on every passing case. The test gives no longitudinal seam
 parameter copies and does not convert mismatched radii.
+
+[EXP-1713](https://github.com/blussyya/sldprt-research-dump/blob/398df817a93aeda1e6d5534b4710ea87a6f01526/knowledge/evidence/scripts/EXP1713/EXP1713.md)
+proves exact two-support inclusion for 78 vertexless
+CIRCLE carriers in ordinary LocalBodies. A rational
+half-angle parameter accounts for the entire circle.
+This is a support check, not an angular interval or
+winding test. In 45 checked counterexamples,
+[EXP-1716](https://github.com/blussyya/sldprt-research-dump/blob/848baa3ed9a7019b18954d8f9aa73566e86211af/knowledge/evidence/scripts/EXP1716/EXP1716.md)
+finds no common open arc under the literal support laws,
+including both tested cone signs. Six cases retain two
+isolated candidate points. Do not force a segment from
+the archived topology.
 
 ### Native ring radius disagreements
 
