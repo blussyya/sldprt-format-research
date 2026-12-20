@@ -801,6 +801,17 @@ on the complementary component path, outside the chosen edges.
 See [EXP-1470](https://github.com/blussyya/sldprt-research-dump/blob/6424316d7fea6bf42a578e117b727a1e060f0512/knowledge/evidence/2026-12-20_v0.5-EXP1470.md)
 and [EXP-1473](https://github.com/blussyya/sldprt-research-dump/blob/1093675f3494899f4db5bf68f2264ac038ae93f8/knowledge/evidence/2026-12-20_v0.5-EXP1473.md).
 
+
+For these cuts, use the major-angle endpoint rays and include
+the extrema of the radial projection onto the plane normal
+unless the orientation rules them out. The minor-angle
+discriminant is concave in that signed projection. Directed
+interval arithmetic on the original words proves both roots
+stay separate throughout the cut, and the endpoints select
+one continuous root. Keep the actual vertex words even where
+they differ from the analytic branch.
+See [EXP-1484](https://github.com/blussyya/sldprt-research-dump/blob/c17a1f0a390b5bc5b81ca3f68237260a010eba4d/knowledge/evidence/2026-12-20_v0.5-EXP1484.md).
+
 ### Rolling-ball sections and nearby blend clips
 
 On 69 checked constant-radius blends, the ellipse spine is
