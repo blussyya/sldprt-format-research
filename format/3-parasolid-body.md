@@ -1041,6 +1041,21 @@ displacement; the checked maximum is 3.0943e-17 m. This is
 not a bound on export or floating evaluation error.
 See [EXP-1479](https://github.com/blussyya/sldprt-research-dump/blob/8d7f076cf7d0955c74e190448305380c7d189e0f/knowledge/evidence/2026-12-20_v0.5-EXP1479.md).
 
+### Counted knot sequences
+
+Read the distinct-knot count in NURBS_SURF or
+NURBS_CURVE before expanding the linked arrays.
+The guarded records have a finite increasing prefix
+whose multiplicities produce a clamped spline.
+Ninety-four knot directions in six parts have an
+extra one or two null/zero pairs after the prefix.
+Retain those words separately; they add no knots.
+[EXP-1617](https://github.com/blussyya/sldprt-research-dump/blob/601e1f0fc65fe01ac4138f8d9103fa9f6a0b6f29/knowledge/evidence/2026-12-20_v0.5-EXP1617.md)
+recovers two rational offset basis domains without
+extrapolation. None of their five source cells can
+contain an open plane or cylinder patch. The finite
+offset faces are not proved by that check.
+
 ### Exact plane-section root rectangles
 
 Build the signed plane-distance numerator from raw homogeneous
@@ -1133,6 +1148,19 @@ faces. On 377 rings an opposing cone has the ring's exact
 centre and radius; the cylinder face still names its own
 support. Preserve both source values. The saved body resolution
 does not authorize choosing one or moving either edge.
+
+### Keep the original revolved profile
+
+A revolved circular profile can give a torus even when
+its exact major radius requires more than 53 significand
+bits. Eighteen code-17000 profiles in
+[EXP-1611](https://github.com/blussyya/sldprt-research-dump/blob/b0124b1184ece540e46e826ac107cc009f64be3d/knowledge/evidence/2026-12-20_v0.5-EXP1611.md)
+cannot use a literal binary64 TORUS radius without a change.
+A nominal spherical support does not prove ring incidence:
+[EXP-1613](https://github.com/blussyya/sldprt-research-dump/blob/9fa14ab1b7ad5b1f15f3579e12064545e7465aa8/knowledge/evidence/2026-12-20_v0.5-EXP1613.md)
+bounds every point of one saved ring strictly outside the
+sphere by 5.5690742e-13 to 5.5690754e-13 m. That bound is
+independent of tracing and does not set an acceptance tolerance.
 
 ### Native cone bands with two whole rings
 
@@ -1353,6 +1381,16 @@ is used only between the two planar disk caps.
 [EXP-1576](https://github.com/blussyya/sldprt-research-dump/blob/768aff4178a077f0a12f0eb55429cc1de4196a31/knowledge/evidence/EXP1576.md) keeps a whole untrimmed
 sphere or ring torus as a separate exact analytic case,
 without invented seam records.
+
+### Open planar sheets
+
+An open native sheet can carry two reciprocal FINs per
+EDGE with only one active loop. A second FIN with null
+loop, forward and backward links does not make the region
+a solid. [EXP-1610](https://github.com/blussyya/sldprt-research-dump/blob/dc49f3f6a2f82eebf5806c79862ca9d234c30509/knowledge/evidence/2026-12-20_v0.5-EXP1610.md)
+checks 13 straight four-edge sheets in four Original graphs.
+No Net sheet passed that narrow check. Sheets do not count
+toward the whole solid manifest.
 
 ### Native and display geometry
 
