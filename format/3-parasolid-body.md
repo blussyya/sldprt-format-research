@@ -833,6 +833,19 @@ cylinder generator. The axial cone position follows directly.
 The scoped test admits 123 of 125 edges.
 See [EXP-1476](https://github.com/blussyya/sldprt-research-dump/blob/460ee6ca06ff9d2557ad5d73c438567bf11820b2/knowledge/evidence/2026-12-20_v0.5-EXP1476.md).
 
+
+### Cylinder and swept-section cuts
+
+For section point Q and stored sweep direction d, solve the
+cylinder equation on the generator Q+td. Keep the native axis
+in the vector equation, including where it is not exactly
+perpendicular to d. The actual vertex chooses the sign of
+the radial projection on the generator. Positive-weight
+homogeneous control words bound the discriminant after exact
+knot insertion on the finite interval. The bound separates
+both roots; it does not make an off-support stored vertex exact.
+See [EXP-1485](https://github.com/blussyya/sldprt-research-dump/blob/3a7f69edf560392d10a4ef6dbbdc658b236f19ae/knowledge/evidence/2026-12-20_v0.5-EXP1485.md).
+
 ### B-spline offsets and nested boundaries
 
 The checked B-spline offset multiplies the stored distance by
