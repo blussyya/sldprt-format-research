@@ -1679,6 +1679,18 @@ That trailing word is not the packet count. The subsequent
 configuration link still owns the references.
 [Further layouts](https://github.com/blussyya/sldprt-research-dump/blob/53178a56f7727783f2ecd218ce7a4590236b1e67/knowledge/evidence/2026-12-20_v0.5-EXP1494.md).
 
+
+Two code-15000 CnfgObjs archives repeat a 192-byte appearance
+body after a locally allocated `moVisualProperties_c` tag.
+The copies identify the class and end boundary, not the
+rendered properties. In a separate three-file sample,
+`moParameterToleranceData_c` rows follow a two-byte count.
+Each row holds a counted name and 30 bytes whose field
+roles remain open. The independent Net checks did not
+reproduce either guarded layout.
+[Appearance](https://github.com/blussyya/sldprt-research-dump/blob/0cebc5c2fd21358b0dc655186eb679add01c532b/knowledge/evidence/2026-12-20_v0.5-EXP1498.md)
+and [tolerance lists](https://github.com/blussyya/sldprt-research-dump/blob/f02391bbdc27253476edfc87660fb514a1df7062/knowledge/evidence/2026-12-20_v0.5-EXP1499.md).
+
 ### Historical parameter differences can change native geometry
 
 For one code-9000 part, neither of the two measured historical widths is just a stale label. The 23 archives missing from the current manager each differ at two named lengths from their closest current table row. Both lengths agree with the saved sketch corners and with rectangular trim loops in earlier native bodies of the same archive. Substituting the current table width finds no matching loop in all 46 historical cases. A closest row is not a configuration alias; four archives also disagree on two native suppression states. See [the parameter comparison](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1024.md) and [the native trim checks](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1025.md).

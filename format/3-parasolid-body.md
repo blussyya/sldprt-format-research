@@ -857,6 +857,16 @@ This admitted 50 additional directed one-merger cuts without
 moving the native vertices.
 See [EXP-1497](https://github.com/blussyya/sldprt-research-dump/blob/872c861b44394116c6b3896cdb6c02e043312236/knowledge/evidence/2026-12-20_v0.5-EXP1497.md).
 
+
+Nine additional exact-sign intervals stay on one root and do
+not reach an angular extremum of the radial projection. Their
+endpoint discriminants bound the full selected interval.
+Seven meet the stated stored-vertex comparison. The other
+two keep a measured 2.773 nm discrepancy to the analytic
+projection at the saved vertex ray; do not move the vertex
+or treat that read as an export tolerance.
+See [EXP-1500](https://github.com/blussyya/sldprt-research-dump/blob/3a0d66439c1452c1434d489abd7be0797870f124/knowledge/evidence/2026-12-20_v0.5-EXP1500.md).
+
 ### Rolling-ball sections and nearby blend clips
 
 On 69 checked constant-radius blends, the ellipse spine is
