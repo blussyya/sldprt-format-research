@@ -2293,6 +2293,17 @@ configuration per file. The join does not establish all branches,
 whole-file conversion, usable display extraction or mesh parity.
 [Replay and exact keys](https://github.com/blussyya/sldprt-research-dump/blob/04ac5e0b9688d41b02b7fdfa6c9b2cd42b56dc28/knowledge/evidence/2026-12-20_v0.5-EXP1488.md).
 
+[EXP-1630](https://github.com/blussyya/sldprt-research-dump/blob/a2d726a8aab5cb5ca29ffd2e568439c623c69b2d/knowledge/evidence/scripts/EXP1630/EXP1630.md) checks the archived
+length, start and direction against both unchanged endpoints
+of ten primary LINEs. Seven have other native EDGE candidates.
+[EXP-1633](https://github.com/blussyya/sldprt-research-dump/blob/303bc68c696c3a09a81672cc1a1e893d8cfe2d6f/knowledge/evidence/scripts/EXP1633/EXP1633.md) verifies eight against both
+literal plane supports and checks the finite clip on one side
+of each. The companion faces have multiple loops and were
+not clipped by that test. [EXP-1632](https://github.com/blussyya/sldprt-research-dump/blob/303bc68c696c3a09a81672cc1a1e893d8cfe2d6f/knowledge/evidence/scripts/EXP1632/EXP1632.md)
+gives three exact curved support branches but proves their
+stored endpoints do not belong to those branches. Neither
+result chooses a numerical tolerance for native conversion.
+
 ## Whole-face checks with exact native curves
 
 [c292e7e2 FACE3548](https://github.com/blussyya/sldprt-research-dump/blob/f40b6be474b6a357c89057558e81551b42300b1b/knowledge/evidence/EXP1556.md) closes all 15 stored

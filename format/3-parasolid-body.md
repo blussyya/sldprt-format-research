@@ -734,15 +734,34 @@ See [EXP-1453](https://github.com/blussyya/sldprt-research-dump/blob/b347bb11807
 
 ### Torus and cylinder trims at tangency
 
-The ordered gradient cross product and stored support senses select
-the tested branch for 226 direct edges across ten original and Net
-parts. For a transverse and a tangent LIMIT, trace from the
-transverse endpoint; negate the orientation if this reverses the
-saved direction. Approach and retain the exact tangent LIMIT.
-Both branches reach T in the checked mixed cases, so endpoint
-agreement alone does not distinguish them. Two tangent LIMITs and
-wrapped curves are untested in this check.
-See [EXP-1454](https://github.com/blussyya/sldprt-research-dump/blob/b90be62d525abe5df29ccc549f00ec919af78361/knowledge/evidence/2026-12-20_v0.5-EXP1454.md).
+The ordered support normals and stored senses selected the
+tested branch for 226 direct edges in ten parts in
+[EXP-1454](https://github.com/blussyya/sldprt-research-dump/blob/b90be62d525abe5df29ccc549f00ec919af78361/knowledge/evidence/2026-12-20_v0.5-EXP1454.md).
+That test does not certify its terminal points. Preserve
+the original T-LIMIT, but check it separately against
+both literal supports.
+
+In Original `678a73af` the measured trace error was about
+4.63 nm. [EXP-1628](https://github.com/blussyya/sldprt-research-dump/blob/11e4fd7d3c0fbdc55e558b4bd616dda8c5974ee5/knowledge/evidence/scripts/EXP1628/EXP1628.md) puts
+all 16 interior chart points within 5.428e-16 m of exact
+generator roots. Exact exclusion and existence checks on
+the unchanged supports place the two stored tangent LIMITs
+and the nearby corresponding vertices about 4.09–4.13 nm
+away. Smaller steps cannot make those stored points lie on
+the support intersection. In a later sample of 70 mixed
+T-LIMITs, [none lies exactly on the literal torus](https://github.com/blussyya/sldprt-research-dump/blob/0c850204a5453c9ff126890ad13b830036ba5859/knowledge/evidence/scripts/EXP1631/EXP1631.md).
+
+In Net `bc6cecd6`, the equal cylinder and torus minor
+radii make the two nearby saddle factors
+`rho - R = ±(y - y0)`. Support order and EDGE sense
+choose a factor. The far vertex, L-LIMIT and chart guide
+resolve the remaining half-ray. The chosen radicals stay
+real across each saved vertex y interval.
+[EXP-1632](https://github.com/blussyya/sldprt-research-dump/blob/303bc68c696c3a09a81672cc1a1e893d8cfe2d6f/knowledge/evidence/scripts/EXP1632/EXP1632.md) proves three continuous
+branches and separates all six endpoints from those
+branches. Their nearest-distance intervals are in the
+evidence. The result does not replace a stored endpoint
+or prove an exact finite EDGE at the original vertices.
 
 ### An algebraic trim on parallel axes
 
