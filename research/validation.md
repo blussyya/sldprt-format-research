@@ -1664,6 +1664,14 @@ In the checked CnfgObjs design-table part, read each feature object under the fi
 
 Read the parameter count 12 bytes after the object flag when the four bytes before the count are zero. Each checked item has a declared or referenced class, a counted Unicode name, an f64 value and a 16-byte tail. The parameter grammar reads in five save codes; the workbook ownership check comes from one code-9000 part. See [the boundary and state comparisons](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1022.md).
 
+
+In the same code-9000 archive, a guarded `CObject` packet names
+an earlier object slot and a target kind. The following link
+owns all 406 checked references; the previous link owns none.
+The ten bytes between slot and kind still have unknown roles,
+and these references do not identify native bodies.
+[Packet boundaries and scope](https://github.com/blussyya/sldprt-research-dump/blob/3f38631a2189f1f16cfda4643ed8682f47918a31/knowledge/evidence/2026-12-20_v0.5-EXP1489.md).
+
 ### Historical parameter differences can change native geometry
 
 For one code-9000 part, neither of the two measured historical widths is just a stale label. The 23 archives missing from the current manager each differ at two named lengths from their closest current table row. Both lengths agree with the saved sketch corners and with rectangular trim loops in earlier native bodies of the same archive. Substituting the current table width finds no matching loop in all 46 historical cases. A closest row is not a configuration alias; four archives also disagree on two native suppression states. See [the parameter comparison](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1024.md) and [the native trim checks](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1025.md).
