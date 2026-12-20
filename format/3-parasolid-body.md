@@ -835,6 +835,16 @@ one continuous root. Keep the actual vertex words even where
 they differ from the analytic branch.
 See [EXP-1484](https://github.com/blussyya/sldprt-research-dump/blob/c17a1f0a390b5bc5b81ca3f68237260a010eba4d/knowledge/evidence/2026-12-20_v0.5-EXP1484.md).
 
+
+Opposite endpoint roots need a different cut. For four checked
+Net edges the stored directions choose one simple discriminant
+zero within a shared angular window. Follow the first branch
+to that merger and return on the other root. The reversed
+direction reaches the other merger. Keep this rule scoped
+to strictly positive endpoint discriminants and verified signs;
+a tangent or ambiguous endpoint still refuses.
+See [EXP-1496](https://github.com/blussyya/sldprt-research-dump/blob/6e652153557c3e1487f8400c6deb1b21a0d81295/knowledge/evidence/2026-12-20_v0.5-EXP1496.md).
+
 ### Rolling-ball sections and nearby blend clips
 
 On 69 checked constant-radius blends, the ellipse spine is
