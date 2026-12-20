@@ -177,6 +177,16 @@ corroborates single-copy selections, but ties competing headers
 in three controls. Do not use the log to break those ties.
 See [EXP-1464](https://github.com/blussyya/sldprt-research-dump/blob/391adbbf2f217f02fca1afd81b69fc9bd934872f/knowledge/evidence/2026-12-20_v0.5-EXP1464.md).
 
+#### Portable header stamps
+
+Two u32le words in the checked headers match ModelStamps +8
+and +0, in that order and 12 bytes apart. Their position after
+the counted file-definition string varies. One independent file
+has the same pair in its active and sibling configurations.
+The copies corroborate saved metadata, not the active choice.
+See [EXP-1468](https://github.com/blussyya/sldprt-research-dump/blob/d1fedb41b6366cfe24ba02150f2a9bdf40436cad/knowledge/evidence/2026-12-20_v0.5-EXP1468.md)
+and the [atlas binding](https://github.com/blussyya/sldprt-research-dump/blob/5d2f592f7e7ff9ce63358a9ce74c194e9d84562e/knowledge/evidence/2026-12-20_v0.5-EXP1469.md).
+
 #### Authority for LocalBodies-only configurations
 
 A LocalBodies graph can be complete even when evidence for the
@@ -764,6 +774,43 @@ two separate occupied axial intervals at some azimuths. Analytic
 FIN height extrema check each open cell. Event grouping and
 on-boundary queries retain separate tolerances.
 See [EXP-1466](https://github.com/blussyya/sldprt-research-dump/blob/a9142a068e43107635657fe14ba3651123c6032a/knowledge/evidence/2026-12-20_v0.5-EXP1466.md).
+
+### Cylinder pairs and turning intersections
+
+A cylinder generator intersects a second nonparallel cylinder
+by a quadratic. On regular intervals, bound the radicand and
+choose the root from the actual EDGE vertices. A stored H point
+can seed an untrimmed closed component. The two roots may join
+at exact azimuth extrema; use the analytic zeroes to join the
+branches and apply both support senses and the EDGE sense to
+the directed phase. The three scoped checks admit 886 of 901
+edges. The rest retain uncertified intervals or discrepancies.
+See [EXP-1467](https://github.com/blussyya/sldprt-research-dump/blob/66fa512e64d8745d69a664d1a3f9df97fcf20986/knowledge/evidence/2026-12-20_v0.5-EXP1467.md),
+[EXP-1472](https://github.com/blussyya/sldprt-research-dump/blob/17691520a8923fb9003c3072635aa439158a6840/knowledge/evidence/2026-12-20_v0.5-EXP1472.md)
+and [EXP-1474](https://github.com/blussyya/sldprt-research-dump/blob/34c5b5dbfdc12953855dfa1143d30b905ce1541b/knowledge/evidence/2026-12-20_v0.5-EXP1474.md).
+
+### Plane and torus EDGE direction
+
+On the checked plane-torus components, the same vertices can
+be connected by a direct arc or through two root mergers.
+Ordered support gradients, support senses and EDGE sense select
+the direct finite interval for 114 edges. Flipping either
+support sense or just the EDGE sense selects the complement.
+A chart belongs to the curve: 521 interior chart points lie
+on the complementary component path, outside the chosen edges.
+See [EXP-1470](https://github.com/blussyya/sldprt-research-dump/blob/6424316d7fea6bf42a578e117b727a1e060f0512/knowledge/evidence/2026-12-20_v0.5-EXP1470.md)
+and [EXP-1473](https://github.com/blussyya/sldprt-research-dump/blob/1093675f3494899f4db5bf68f2264ac038ae93f8/knowledge/evidence/2026-12-20_v0.5-EXP1473.md).
+
+### Rolling-ball sections and nearby blend clips
+
+On 69 checked constant-radius blends, the ellipse spine is
+offset by the stored radius from both supports. Circular
+section FIN centres lie on the spine but need not equal saved
+LIMITs. On ten checked sections, a neighbouring blend boundary
+cuts an endpoint short of its nominal support contact. Use the
+actual native EDGE vertices and the FIN sense to retain the
+clipped arc. This does not reconstruct the whole blend patch.
+See [EXP-1471](https://github.com/blussyya/sldprt-research-dump/blob/8fd7349e86105243de033976cf0fb955b9bc615b/knowledge/evidence/2026-12-20_v0.5-EXP1471.md).
 
 ### Native and display geometry
 
