@@ -2293,6 +2293,19 @@ configuration per file. The join does not establish all branches,
 whole-file conversion, usable display extraction or mesh parity.
 [Replay and exact keys](https://github.com/blussyya/sldprt-research-dump/blob/04ac5e0b9688d41b02b7fdfa6c9b2cd42b56dc28/knowledge/evidence/2026-12-20_v0.5-EXP1488.md).
 
+## Whole-face checks with exact native curves
+
+[c292e7e2 FACE3548](https://github.com/blussyya/sldprt-research-dump/blob/f40b6be474b6a357c89057558e81551b42300b1b/knowledge/evidence/EXP1556.md) closes all 15 stored
+loops by raw vertex IDs. The exact finite B-curves and
+two isolated nested circles pass their local checks.
+[Eleven spline boundary supports](https://github.com/blussyya/sldprt-research-dump/blob/db59da3e6f391e7b338d150223e3fca4ac5b8bac/knowledge/evidence/EXP1565.md) also
+pass whole-curve predicates, but their saved endpoints
+do not lie exactly on those supports. Neither those
+support proofs nor the [LINE rounding exclusions](https://github.com/blussyya/sldprt-research-dump/blob/ae6e70f5c942618de72ec9f53d79ec673f876bfd/knowledge/evidence/EXP1559.md)
+certify the whole face. The [503 unique open B-curve
+cuts](https://github.com/blussyya/sldprt-research-dump/blob/92e792d790e9efc9cd58be6080356529e51961d6/knowledge/evidence/EXP1561.md) are edge-level results, not a count
+of converted parts.
+
 ## What isn't validated
 
 - Real-browser use of the viewer. The worker and the server are tested, but no browser runs in the

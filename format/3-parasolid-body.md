@@ -1187,7 +1187,13 @@ archived ellipse, and every major radius differs.
 The full-curve upper bound is 1.176 × 10⁻¹⁴ m in
 the originals and 2.103 × 10⁻¹⁷ m in the independent
 set. A supported section does not replace the stored
-curve or identify an unwritten trim.
+curve or identify an unwritten trim. [EXP-1558](https://github.com/blussyya/sldprt-research-dump/blob/13f7305bf572a227c908625c920e3938ef0df64e/knowledge/evidence/EXP1558.md) checks
+binary64 rounding separately. Thirteen of the 29 radius
+and centre comparisons have a rounding witness from
+the exact adjacent surfaces. Four disagree even when
+every stored surface word allows its full independent
+rounding bin; twelve remain unresolved. This does not
+name a writer rule for the ellipse.
 
 ### Exact finite B-curves and separate FIN carriers
 
@@ -1196,9 +1202,14 @@ TRIMMED_CURVE parameters. Check the homogeneous
 support equation in every occupied Bernstein piece.
 [EXP-1552](https://github.com/blussyya/sldprt-research-dump/blob/138d6aed03d133e68752248d64ce6c53ee8c6090/knowledge/evidence/EXP1552.md) finds two exact finite plane-supported
 curves whose wrapper points and actual EDGE vertices
-all match. Another 503 unwrapped basis domains match
-a plane and both ordered EDGE vertices. A whole
-basis-domain check does not recover an explicit trim.
+all match. [EXP-1561](https://github.com/blussyya/sldprt-research-dump/blob/92e792d790e9efc9cd58be6080356529e51961d6/knowledge/evidence/EXP1561.md) proves the full stored open basis
+is the unique cut through the ordered EDGE vertices
+on a further 503 curves, spanning 15 parts. Each also
+lies exactly on an owned incident plane. Use exact
+Bernstein signs for a strict chord projection, or
+isolate the common roots of all three homogeneous
+coordinate equations. The cut is inferred within that
+basis domain; the file does not store trim words for it.
 
 A FIN may retain a separate nonrational polynomial
 curve in the plane of an exact primary circle.
@@ -1208,6 +1219,29 @@ the circle. Four additional carriers reverse under
 the tested sense rule. Retain both records; neither
 close points nor LOOP incidence makes the two
 geometric carriers identical.
+
+### Spline boundary sections and stored precision roles
+
+On one planar face in `c292e7e2`, all eleven
+PLANE/B_SURFACE intersections are exact spline
+boundaries. [EXP-1565](https://github.com/blussyya/sldprt-research-dump/blob/db59da3e6f391e7b338d150223e3fca4ac5b8bac/knowledge/evidence/EXP1565.md) proves the plane
+predicate and its linear dependence on the root
+parameter over every span. The root is seven times
+at `v=0` and four times at `v=1`. The earlier strict
+interior bracket cannot select a boundary root.
+None of the 22 stored EDGE vertices or 22 saved LIMIT
+points lies exactly on its literal support.
+
+Read precision words from their own raw fields.
+[EXP-1562](https://github.com/blussyya/sldprt-research-dump/blob/f5380fbd007905d982ccaa420275cb166c4e49d5/knowledge/evidence/EXP1562.md) distinguishes null EDGE
+and FACE tolerance slots from the 10 nm BODY resolution
+word and positive VERTEX words on this face. The
+12.443 nm LINE end error exceeds that BODY word
+but not its own 500 nm VERTEX word.
+[EXP-1559](https://github.com/blussyya/sldprt-research-dump/blob/ae6e70f5c942618de72ec9f53d79ec673f876bfd/knowledge/evidence/EXP1559.md) separately excludes single
+independent binary64 rounding for 95 of 103 discrepant
+LINE edges. Neither comparison authorizes a point
+correction or an effective tolerance rule.
 
 ### Native and display geometry
 
