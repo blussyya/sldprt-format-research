@@ -666,6 +666,27 @@ agreement alone does not distinguish them. Two tangent LIMITs and
 wrapped curves are untested in this check.
 See [EXP-1454](https://github.com/blussyya/sldprt-research-dump/blob/b90be62d525abe5df29ccc549f00ec919af78361/knowledge/evidence/2026-12-20_v0.5-EXP1454.md).
 
+### An algebraic trim on parallel axes
+
+Use the torus meridian equation on a cylinder generator. For
+exactly parallel axes, the two axial solutions differ by the
+sign of a square root. The saved EDGE vertices select the sign;
+the ordered surface gradients and EDGE sense select the
+azimuth interval. In 122 checked edges the radicand has a
+strictly positive interval bound along the entire finite arc.
+The analytic endpoint-to-saved-vertex discrepancy is at most
+2.42e-17 m in those checks. An exact analytic branch does not
+require producing a polyline.
+
+A curve LIMIT can lie well beyond the corresponding EDGE
+vertex. Trim the selected branch at the actual EDGE vertices,
+and keep any reported projection discrepancy separate from the
+stored vertex. The general quartic check certifies sampled
+positions, not the whole nonparallel edge. Neither method needs
+writer triangle order, and float32 output quantization is a
+separate operation.
+See [EXP-1456](https://github.com/blussyya/sldprt-research-dump/blob/97061c1755e86523bc645c92c0d10946b03b845f/knowledge/evidence/2026-12-20_v0.5-EXP1456.md).
+
 ### Native and display geometry
 
 A usable saved DisplayList supplies a mesh. Native reconstruction
