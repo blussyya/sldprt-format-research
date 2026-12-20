@@ -1519,6 +1519,26 @@ Four original attachments match native straight edges, but that
 does not establish a general coordinate frame.
 See [EXP-1459](https://github.com/blussyya/sldprt-research-dump/blob/770adf3275e0140add82d429cc3ca75038d48d19/knowledge/evidence/2026-12-20_v0.5-EXP1459.md).
 
+#### Scoped transition coordinates and box copies
+
+A pair of coordinates after a copied face name can match a
+native straight edge without belonging to the named face.
+Eight checked midpoint records in another family match four
+straight edges in one configuration; four independent shape
+matches do not reproduce the midpoint relation. Compare the
+physical stream to its actual configuration before assigning
+coordinates.
+See [EXP-1465](https://github.com/blussyya/sldprt-research-dump/blob/bbccc1f4f3d5947fb7d9aa23353f9e48ec20bb95/knowledge/evidence/2026-12-20_v0.5-EXP1465.md)
+and [EXP-1480](https://github.com/blussyya/sldprt-research-dump/blob/22f332cbd5f5857f0ed743fe5c18363a4dd04c9f/knowledge/evidence/2026-12-20_v0.5-EXP1480.md).
+
+For a repeated box tuple, an exact same-stream literal centre
+and diagonal can verify the copy. A repeated tuple alone says
+nothing about which feature owns it. A separate short-box
+transition has a 28-byte bounded lead with two copied words;
+their roles and the rest of the record remain unknown.
+See [EXP-1481](https://github.com/blussyya/sldprt-research-dump/blob/e45ae284a99c0dbbac7a010a9b60cb62506b221e/knowledge/evidence/2026-12-20_v0.5-EXP1481.md)
+and [EXP-1482](https://github.com/blussyya/sldprt-research-dump/blob/26695f72ea15e3b000472b7a182ddbcc7d372301/knowledge/evidence/2026-12-20_v0.5-EXP1482.md).
+
 #### From-end records before a named feature
 
 In the scoped original gaps, `moFromEndSpec_c` takes 21 bytes, then

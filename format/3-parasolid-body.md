@@ -851,6 +851,20 @@ displacement; the checked maximum is 3.0943e-17 m. This is
 not a bound on export or floating evaluation error.
 See [EXP-1479](https://github.com/blussyya/sldprt-research-dump/blob/8d7f076cf7d0955c74e190448305380c7d189e0f/knowledge/evidence/2026-12-20_v0.5-EXP1479.md).
 
+### Exact plane-section root rectangles
+
+Build the signed plane-distance numerator from raw homogeneous
+B-spline controls. Restrict the native knot data to the
+rectangle proposed from the two EDGE vertices. Positive
+weights, strict monotonicity in one coordinate and opposite
+signs at the bracket ends certify one root over the entire
+other-coordinate interval. Zero-multiplicity slots add no
+occupied knot. The exact certificate is separate from the
+measured projection of each saved vertex. In the checked
+plane/B-spline family, 356 boxes certify and 351 also pass
+the measured finite-edge checks.
+See [EXP-1483](https://github.com/blussyya/sldprt-research-dump/blob/6de83926b4cce7664b6e665962d8a15b9f0c4f3e/knowledge/evidence/2026-12-20_v0.5-EXP1483.md).
+
 ### Native and display geometry
 
 A usable saved DisplayList supplies a mesh. Native reconstruction
