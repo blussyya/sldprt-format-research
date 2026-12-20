@@ -603,19 +603,18 @@ have two kinds of edge that don't ([EXP-077][exp077]).
   the curve, and the errors they were made to: `chordal_error`, `angular_error`, `parameter_error[2]`;
 - `start`, `end`: LIMIT nodes (type 41) that set where the curve stops.
 
-The seven parts that have them hold 394 intersection curves. On the 392 whose two surfaces we can
-evaluate (the other two touch a blend), all 2,170 chart points lie on **both** surfaces to 3e-15 m.
-So the chart is a list of 2 to 20 exact points on the true curve, and `chordal_error` says how far
-the straight lines between them stray from it (up to 2.5 mm, in Helical Bevel Gear). The exact
-curve is the intersection of the two surfaces, and the chart is where to start tracing it. Charts
-alone aren't accurate enough to write out.
+The first test measured 2,170 CHART samples within 3e-15 m of both supported
+surfaces. This section previously called the samples exact and said the chart ran
+a little past each edge. Both were wrong: a surface residual is a measurement,
+and later comparisons find samples outside the finite edge or on the other root.
+Use the actual EDGE and FIN vertices, support senses and directed root tests to
+select a finite edge. Use CHART as independent evidence where it lies in the cut.
+Equal H limits can mark a closed curve ([EXP-078][exp078]); do not collapse it to
+a zero-length edge.
 
-Each INTERSECTION belongs to exactly one edge, and its chart runs a little past the edge's
-vertices. A LIMIT of type `H` with start equal to end marks a closed curve ([EXP-078][exp078]).
-
-**Tolerant edges** (20 in Dekor, 7 in USB hub TOP) have `curve` set to null and a nonzero
-`tolerance` (5e-7 m in Dekor, 1e-5 m in USB TOP). Each of the edge's two FINs carries its own
-curve instead:
+**Tolerant edges** may have a null EDGE curve and their own surface-parameter
+curves on the FINs. [EXP-1506](https://github.com/blussyya/sldprt-research-dump/blob/e6379156e62c92e993cfe164335146265b5bd75b/knowledge/evidence/2026-12-20_v0.5-EXP1506.md) found 2,179 such edges: 2,139
+have two saved curves and 40 have one.
 
 ```
 FIN.curve → TRIMMED_CURVE (point_1, point_2, parm_1, parm_2)
@@ -623,10 +622,19 @@ FIN.curve → TRIMMED_CURVE (point_1, point_2, parm_1, parm_2)
           → B_CURVE → NURBS_CURVE, with 2D (u,v) control points in that surface's parameters
 ```
 
-So the edge is stored twice, once drawn on each face it separates. Evaluated through its surface,
-each fin curve hits the stored trim points to 1e-16 m (54 of 54). The two copies stay within the
-edge's tolerance of each other (27 of 27 edges, at worst 0.21 µm apart in Dekor and 1.76 µm in USB
-TOP).
+All 4,318 carriers in that test had a positive wrapper sense; the underlying
+SP_CURVE can have either sense. Verify the surface pointer against the owning face:
+two carriers point elsewhere. Keep both stored traces and their tolerances.
+The trace comparison does not turn the two curves into one exact edge.
+
+For guarded one-span degree-one pairs, use each FIN's oriented trim to map both
+curves to the unit interval. Full-interval bounds apply to 17 plane pairs
+([EXP-1508](https://github.com/blussyya/sldprt-research-dump/blob/7bf979faa3588db6a1c49376db2a7d61f42d7de8/knowledge/evidence/2026-12-20_v0.5-EXP1508.md)), 18 pairs with constant cylindrical azimuth ([EXP-1510](https://github.com/blussyya/sldprt-research-dump/blob/f8bee3f49c5236b66c4ce7c734a16e8d344c8c89/knowledge/evidence/EXP1510.md))
+and 32 pairs with varying azimuth ([EXP-1511](https://github.com/blussyya/sldprt-research-dump/blob/9353cb819fed546260489e579bc423bdd8e3b2bb/knowledge/evidence/EXP1511.md)). Each bound is within that
+EDGE's saved tolerance. Four held-out varying pairs fail at a checked point under
+this correspondence; a different parameterization was not ruled out. The saved
+tolerance is not an export default or proof that two incident face trims can be
+stitched without changing them.
 
 **Which way round (u, v) is.** An SP_CURVE's control points are in its surface's own parameters,
 so they're only right if you evaluate the surface the way Parasolid does. Plane, cylinder, torus
@@ -878,6 +886,12 @@ LIMIT to independently identify the merger with the stored EDGE
 end. Keep the vertex and analytic wing separate.
 See [EXP-1502](https://github.com/blussyya/sldprt-research-dump/blob/fc73975c2bcd8a936876ea740ed1975618bcabca/knowledge/evidence/2026-12-20_v0.5-EXP1502.md).
 
+Two distinct plane/torus roots can be equally close to an archived vertex.
+[EXP-1504](https://github.com/blussyya/sldprt-research-dump/blob/50f3876c780d9abc0c9bdca2ed0d80c5ddc54828/knowledge/evidence/2026-12-20_v0.5-EXP1504.md) proves that tie at 121 endpoints of 113 edges.
+The two roots are 0.0173 to 0.6304 nm apart. None of the checked
+FINs or T limits selects a side. Do not pick a root by distance
+alone.
+
 ### Rolling-ball sections and nearby blend clips
 
 On 69 checked constant-radius blends, the ellipse spine is
@@ -970,6 +984,29 @@ rather than the same pointer. The opposing FINs and exact
 support joins do not prove the entire blend patch.
 See [EXP-1478](https://github.com/blussyya/sldprt-research-dump/blob/ba5383506b9c403af6e880aa877d9ccf86061848/knowledge/evidence/2026-12-20_v0.5-EXP1478.md).
 
+### Offset cuts at interior knots
+
+[EXP-1507](https://github.com/blussyya/sldprt-research-dump/blob/6f4c2d25863088c850fa5e267cc69b0983272544/knowledge/evidence/2026-12-20_v0.5-EXP1507.md) proves unique local root chains for 37 of 38 selected
+original Config-0 edges with in-cut chart corroboration. Keep the
+source vertex unchanged: its measured displacement from the
+certified root reaches 0.1854 nm. The boxes certify the selected
+cut, not all intersections of those surfaces.
+
+On the refusal, f666f342 edge 11249, the one-sided base derivatives
+and normals differ. Both plane residuals are strictly positive
+through the checked near-knot range. There is no root to join in
+that range; this does not exclude another branch elsewhere.
+See [EXP-1509](https://github.com/blussyya/sldprt-research-dump/blob/727aef4927000cacc4838517a2199ca331f87423/knowledge/evidence/2026-12-20_v0.5-EXP1509.md).
+
+A separate cohort has no CHART point inside the selected cut.
+[EXP-1512](https://github.com/blussyya/sldprt-research-dump/blob/551f6b1944126c136bbed43f04f29d7c5d5f54fb/knowledge/evidence/EXP1512.md) proves 145 more oriented local root chains with two
+matching ordered root signs each. The source-vertex displacement
+is bounded separately; nearby out-of-cut samples are not in-cut
+corroboration. At the two remaining knots, f666f342 edges 1682 and
+11522, both one-sided roots exist but differ by at least
+5.8293396e-17 m. A common base boundary does not establish a common
+offset root. See [EXP-1514](https://github.com/blussyya/sldprt-research-dump/blob/69056f90bc2657d188fd8e9979f6997c3c469710/knowledge/evidence/EXP1514.md).
+
 ### Raw rational spline controls
 
 Keep the original homogeneous coordinates and weights. Derive
@@ -995,6 +1032,17 @@ measured projection of each saved vertex. In the checked
 plane/B-spline family, 356 boxes certify and 351 also pass
 the measured finite-edge checks.
 See [EXP-1483](https://github.com/blussyya/sldprt-research-dump/blob/6de83926b4cce7664b6e665962d8a15b9f0c4f3e/knowledge/evidence/2026-12-20_v0.5-EXP1483.md).
+
+### B-spline and cylinder cut boxes
+
+Use raw homogeneous spline controls for the cylinder equation.
+Check a strict derivative sign and opposite face signs in the
+finite root box. When a free-coordinate span crosses a knot,
+use the same bracket in both adjacent cells and check spline
+continuity. Their unique roots then coincide. [EXP-1513](https://github.com/blussyya/sldprt-research-dump/blob/794ae735956330ab25f23181ca6b0592a66e9f3c/knowledge/evidence/EXP1513.md)
+certifies 21 of 53 selected edges, 12 across multiple cells.
+The nine single-cell and 12 shared-cell proofs do not select
+every branch or validate unsupported closed or periodic cuts.
 
 ### Native and display geometry
 
