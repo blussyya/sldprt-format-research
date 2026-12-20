@@ -590,6 +590,17 @@ The [child-list variants](https://github.com/blussyya/sldprt-research-dump/blob/
 give the transition and short-node count positions. For an escaped reference,
 read u16 `7fff` and a u32 below `80000000`. An inline object is a separate case.
 
+
+Some archived Notes-end tails copy the file's latest History
+release and build date before a typed surface body or ink
+markup folder. The checked word pairs are at offsets +69/+81
+or +61/+65 from the guarded tail start. Compare both
+little-endian u32 values to History before accepting either
+layout. The date uses year and ordinal day as YYYYDDD.
+See [EXP-1486](https://github.com/blussyya/sldprt-research-dump/blob/256b58c0cf995b37373974e31fa0fc3fef698214/knowledge/evidence/2026-12-20_v0.5-EXP1486.md)
+for the name, width and lead guards. The copies do not resolve
+the native feature owner.
+
 ### Feature folder endings
 
 After the named node's terminal u16 `2`, the shared ending occupies 4 bytes through sampled save
