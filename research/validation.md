@@ -1672,6 +1672,13 @@ The ten bytes between slot and kind still have unknown roles,
 and these references do not identify native bodies.
 [Packet boundaries and scope](https://github.com/blussyya/sldprt-research-dump/blob/3f38631a2189f1f16cfda4643ed8682f47918a31/knowledge/evidence/2026-12-20_v0.5-EXP1489.md).
 
+
+Three additional code-9000 files recover 154 parameter
+references with different words after the `CObject` string.
+That trailing word is not the packet count. The subsequent
+configuration link still owns the references.
+[Further layouts](https://github.com/blussyya/sldprt-research-dump/blob/53178a56f7727783f2ecd218ce7a4590236b1e67/knowledge/evidence/2026-12-20_v0.5-EXP1494.md).
+
 ### Historical parameter differences can change native geometry
 
 For one code-9000 part, neither of the two measured historical widths is just a stale label. The 23 archives missing from the current manager each differ at two named lengths from their closest current table row. Both lengths agree with the saved sketch corners and with rectangular trim loops in earlier native bodies of the same archive. Substituting the current table width finds no matching loop in all 46 historical cases. A closest row is not a configuration alias; four archives also disagree on two native suppression states. See [the parameter comparison](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1024.md) and [the native trim checks](https://github.com/blussyya/sldprt-research-dump/blob/main/knowledge/evidence/2026-12-18_v0.5-EXP1025.md).
