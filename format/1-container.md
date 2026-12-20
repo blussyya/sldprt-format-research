@@ -1487,6 +1487,28 @@ u32 zero. Use the enclosing list and the archive-local tag to
 check the width; it cannot be read from the context alone.
 [EXP-562](https://github.com/blussyya/sldprt-research-dump/blob/d3a8cfade0e9904700b7b3a8dbead55cd3113977/knowledge/evidence/2026-12-17_v0.5-EXP562.md) gives the original and held-out checks.
 
+
+#### Release before a topology reference
+
+At some checked reference boundaries, the low word 12 bytes before the
+short tag matches the archive's counted History. [EXP-1446](https://github.com/blussyya/sldprt-research-dump/blob/a0b6d88b852f14552edbc8baa5e3de7f3f2a0b12/knowledge/evidence/2026-12-20_v0.5-EXP1446.md)
+verified 554 original and 252 independent occurrences. The value was
+older than the file save code in 267. The field's upper bytes and the
+owning class are unassigned; do not use the value as the current file
+release or apply the read at every reference.
+
+#### Short sketch-face and end-face names
+
+A specific earlier literal pair establishes its local class slots. The
+literal end-face class is two allocations before the FR class and the
+literal sketch-face class three after it. For a later short name, check
+zero context and the same local FR and document slots before reading its
+suffix. [EXP-1449](https://github.com/blussyya/sldprt-research-dump/blob/eaae1d739f05d5bb1da5d00f755893cc6aafd00a/knowledge/evidence/2026-12-20_v0.5-EXP1449.md)
+finds one little-endian integer for the verified sketch names and two
+for the verified end-face names. Some values also match under a shifted
+read; the class guard, not numeric coincidence, selects the offset.
+The result does not identify a single active historical state.
+
 ### Saved text outlines
 
 One code-18000 `moDimText_c` record stores 14 closed contours after its font. At 36 bytes past the font tail, read the u32 contour count, the u32 piece counts per contour, then a u32 kind and a u32 point count per piece in separate arrays. The points are f64 triples with a zero third coordinate in this example. A placement table follows with a triple, contour count and unit direction per placement, stored in separate arrays. The 11 placement counts sum to 14. The [checked layout](https://github.com/blussyya/sldprt-research-dump/blob/1a6ae0b1627a29134143230108d88f87a87904ae/knowledge/evidence/2026-12-17_v0.5-EXP444.md) gives the boundaries and the negative tests on other versions.
