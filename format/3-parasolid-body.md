@@ -198,6 +198,15 @@ The copies corroborate saved metadata, not the active choice.
 See [EXP-1468](https://github.com/blussyya/sldprt-research-dump/blob/d1fedb41b6366cfe24ba02150f2a9bdf40436cad/knowledge/evidence/2026-12-20_v0.5-EXP1468.md)
 and the [atlas binding](https://github.com/blussyya/sldprt-research-dump/blob/5d2f592f7e7ff9ce63358a9ce74c194e9d84562e/knowledge/evidence/2026-12-20_v0.5-EXP1469.md).
 
+
+[EXP-1702](https://github.com/blussyya/sldprt-research-dump/blob/f37b14c115f26a90119967eb1e260c0d91155a78/knowledge/evidence/scripts/EXP1702/EXP1702.md) checks
+the complete 12-byte stream. Its middle u32le word matches
+the independently selected CMgrHdr2 row in 210 Original
+and 990 Net files. Three of those stamps also match sibling
+rows. Ten Net headers cannot supply the independent scope
+under the checked parser. Preserve the middle word as
+corroboration, not a selection rule.
+
 #### Authority for LocalBodies-only configurations
 
 A LocalBodies graph can be complete even when evidence for the
@@ -417,6 +426,29 @@ has 38 bytes and a separate native body. Neither
 the material value nor the terminal shape selects
 the native source.
 [EXP-1635](https://github.com/blussyya/sldprt-research-dump/blob/ae1a5ca1773958589396a4d30c3a6c023f1c5ca0/knowledge/evidence/scripts/EXP1635/EXP1635.md).
+
+[EXP-1697](https://github.com/blussyya/sldprt-research-dump/blob/aab71370c6eca3630b170807afa0bb27b51970ff/knowledge/evidence/scripts/EXP1697/EXP1697.md)
+and [EXP-1700](https://github.com/blussyya/sldprt-research-dump/blob/ab745a7156085e9b4e42b1357722224e8c019067/knowledge/evidence/scripts/EXP1700/EXP1700.md) verify
+shared primary carriers through exact reciprocal EDGE lists.
+A null primary carrier can still coexist with a stored FIN
+curve. [EXP-1704](https://github.com/blussyya/sldprt-research-dump/blob/e46d82a7fdef3a76d223b8e54d4e3d1acda355ee/knowledge/evidence/scripts/EXP1704/EXP1704.md)
+reads the distinct FIN sense and attribute-head slots; three
+unpaired question-mark senses stay outside that map. A ring
+or sense byte does not give the finite curve interval.
+
+Use the transport index for pointers. [EXP-1698](https://github.com/blussyya/sldprt-research-dump/blob/aab71370c6eca3630b170807afa0bb27b51970ff/knowledge/evidence/scripts/EXP1698/EXP1698.md) reads
+the separate big-endian stored IDs. [EXP-1707](https://github.com/blussyya/sldprt-research-dump/blob/bbdc4836e8fb893d133d3e56addcfbd0e08a94f9/knowledge/evidence/scripts/EXP1707/EXP1707.md)
+also finds literal zeros in B_CURVE and LIST slots. The same
+positive ID can occur in other frames. [EXP-1703](https://github.com/blussyya/sldprt-research-dump/blob/e46d82a7fdef3a76d223b8e54d4e3d1acda355ee/knowledge/evidence/scripts/EXP1703/EXP1703.md)
+checks the raw widths and types of four linked attribute
+arrays. The declared character and Unicode kinds do not
+prove an encoding on this sample.
+
+The [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/bbdc4836e8fb893d133d3e56addcfbd0e08a94f9/knowledge/evidence/scripts/EXP1705/EXP1705.md)
+and the later ID index leave 2,040,128 bytes inside
+declared fields without finer labels in those 289
+ordinary frames. This count includes no new active
+geometric proof.
 
 ### LocalBodies entries
 
@@ -1540,6 +1572,16 @@ the circle. Four additional carriers reverse under
 the tested sense rule. Retain both records; neither
 close points nor LOOP incidence makes the two
 geometric carriers identical.
+
+[EXP-1699](https://github.com/blussyya/sldprt-research-dump/blob/aab71370c6eca3630b170807afa0bb27b51970ff/knowledge/evidence/scripts/EXP1699/EXP1699.md)
+checks a separate straight-line case. In 36 distinct archived
+segments, the literal unit direction, origin and interval reproduce
+both trim points and both actual FIN vertices in stored order.
+Another 409 unit-direction candidates fail an exact endpoint check.
+[EXP-1701](https://github.com/blussyya/sldprt-research-dump/blob/ab745a7156085e9b4e42b1357722224e8c019067/knowledge/evidence/scripts/EXP1701/EXP1701.md)
+tries the normalized-direction law on 949 nonunit wrappers. None
+matches both ordered endpoint pairs. Do not replace the stored line
+direction or use either check to certify its adjacent faces.
 
 ### Spline boundary sections and stored precision roles
 
