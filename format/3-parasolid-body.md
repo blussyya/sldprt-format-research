@@ -1063,6 +1063,20 @@ nonintersection on 2,320 such faces. Do not infer a finite trim
 for inexact, touching, or otherwise untested loops from link
 closure alone.
 
+### Native cylinder bands with two whole rings
+
+The two rings need direct native circles, reciprocal FINs in
+the same body, exact coaxial centres, parallel normals and the
+same radius as the cylinder. A stored seam vertex on a ring
+must be the same raw vertex on both of its ends and lie on
+its circle. Set the lower and upper boundaries by exact axial
+level and raw winding, not archive order.
+
+[EXP-1522](https://github.com/blussyya/sldprt-research-dump/blob/a93083f8843a0f09be712c049dacb1040558f6a5/knowledge/evidence/EXP1522.md) certifies 5,363 of 21,673 checked cylindrical faces
+under these rules. Swapping levels or reversing the face sense
+fails on every passing case. The test gives no longitudinal seam
+parameter copies and does not convert mismatched radii.
+
 ### Native and display geometry
 
 A usable saved DisplayList supplies a mesh. Native reconstruction
