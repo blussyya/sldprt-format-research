@@ -234,6 +234,14 @@ model and its owning PART file. The link independently agrees
 with 1,146 checked choices, including all 20 multi-native parts.
 It does not replace a missing or contradictory native selector.
 
+In one code-17000 part, the declared model count includes the
+local configuration model but excludes a separate PART model
+reached by a MirrorStock feature. Both models carry local
+number 0 in their own documents. [EXP-1654](https://github.com/blussyya/sldprt-research-dump/blob/b7a881a8deac16f5d3e267adfe8b5be36275c0fa/knowledge/evidence/scripts/EXP1654/EXP1654.md)
+verifies the separate typed references and corroborates the
+already selected local Config-0. A matching numeric value
+alone cannot promote an external model.
+
 Check the typed `BODY_IN_LIGHTWEIGHT_PERM` member
 separately from the LocalBodies wrapper.
 [EXP-1623](https://github.com/blussyya/sldprt-research-dump/blob/7b9543ea5ce87af1a74ee3e7305ca3cd17b7109f/knowledge/evidence/2026-12-20_v0.5-EXP1623.md)
@@ -260,6 +268,13 @@ same numeric configuration and check the saved history.
 in all 14 checked histories but in only four current
 body sets. This field does not select the active body
 or name one exact historical stage.
+
+The shorter 112-byte and later 136/144-byte topology
+backups also carry the atom at +11. [EXP-1655](https://github.com/blussyya/sldprt-research-dump/blob/8582a3b3ecec3515b8acdeaafe3f5fb376cb2fa5/knowledge/evidence/scripts/EXP1655/EXP1655.md)
+requires a nearby name to join to the same body in checked
+ordinary history. Sixteen Original backups only find their
+atom in other configurations, which retain different face
+counts. Leave those joins unresolved.
 
 [EXP-1640](https://github.com/blussyya/sldprt-research-dump/blob/f7061567906186300e0d916f9de43e437e82c4bb/knowledge/evidence/scripts/EXP1640/EXP1640.md)
 refuses interpreting the word immediately before the
@@ -1482,6 +1497,17 @@ literal stored values, not a reconciled solid.
 directions: two planes and both vertices can
 disagree with the saved LINE, or the planes and
 LINE can disagree with a saved vertex.
+
+### Complete native sheets
+
+[EXP-1658](https://github.com/blussyya/sldprt-research-dump/blob/5cde9873c2fd6a129ad6e0aff9b74a0b889ea1d9/knowledge/evidence/scripts/EXP1658/EXP1658.md) verifies two
+open cylindrical sheet BODYs in `47b2b860`, separate from the
+thirteen exact planar sheets in EXP-1610. Each owns one face
+and two exact circumferential CIRCLE boundaries. The saved
+FIN senses choose the finite band. The two raw faces have
+the same section-node alias but different verified owners
+and different literal radii. No cap or material REGION
+follows from either open body.
 
 ### Complete native solids
 
