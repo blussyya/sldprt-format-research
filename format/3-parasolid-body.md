@@ -457,11 +457,11 @@ circular GEOMETRIC_OWNER rings. A self-ring is not an
 unterminated list. Stored owner hooks do not establish
 a finite interval or authorize replacing an EDGE carrier.
 
-The latest [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/0f63d6b6a9b4a3a1c249f5dc28f9387672f2ac3c/knowledge/evidence/scripts/EXP1722/EXP1722.md)
-includes the checked FACE and LOOP fields, mixed
-curve rosters and additional sample angles. It leaves
-1,030,314 bytes within declared, coarsely classified
-native fields in the same 289 ordinary frames.
+The latest [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/0fda9369ceec310325b83535e7b38b2fad1a22fe/knowledge/evidence/scripts/EXP1734/EXP1734.md)
+includes the verified attribute links, native owner links
+and distinct-axis spline knot interval words. It leaves
+707,350 bytes within declared, coarsely classified native
+fields in the same 289 ordinary frames.
 
 ### LocalBodies entries
 
@@ -958,6 +958,16 @@ tested slope signs. The sample orientation checks a
 short-arc direction, not the intervening turns or
 a continuous finite boundary.
 
+[EXP-1723](https://github.com/blussyya/sldprt-research-dump/blob/3faa1dd03bfe066536f0a460493f71a23c0eac09/knowledge/evidence/scripts/EXP1723/EXP1723.md)
+joins 35 of those literal conflicts to selected primary
+EDGEs in a single BODY. [EXP-1728](https://github.com/blussyya/sldprt-research-dump/blob/43510919396a99ade6f8aa649d9e644d660df52f/knowledge/evidence/scripts/EXP1728/EXP1728.md)
+bounds their saved-LIMIT radial gaps at the unchanged axial
+coordinates. With the stored-axis sign the gaps are nonzero
+and no greater than 1.5718 × 10⁻¹¹ m. The actual FIN points
+are distinct from those LIMITs and also miss the literal
+cone. The stored precision words do not make either record
+exact or assign a repair rule.
+
 ### Swept section and cylinder trims
 
 For an orthogonal cylinder axis and sweep, invert each LIMIT on the
@@ -1355,6 +1365,15 @@ recovers two rational offset basis domains without
 extrapolation. None of their five source cells can
 contain an open plane or cylinder patch. The finite
 offset faces are not proved by that check.
+
+[EXP-1733](https://github.com/blussyya/sldprt-research-dump/blob/0fda9369ceec310325b83535e7b38b2fad1a22fe/knowledge/evidence/scripts/EXP1733/EXP1733.md)
+compares the SURFACE_DATA intervals to the effective
+domain from the counted and expanded NURBS knots.
+In 842 native surfaces, 16 saved original U intervals
+lie inside the knot domain and 113 saved extended V
+intervals reach past one endpoint. Keep the declared
+ranges separate from the domain supported by those
+knots. Agreement does not recover the face trim.
 
 ### Exact plane-section root rectangles
 
