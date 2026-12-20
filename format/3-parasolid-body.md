@@ -457,11 +457,12 @@ circular GEOMETRIC_OWNER rings. A self-ring is not an
 unterminated list. Stored owner hooks do not establish
 a finite interval or authorize replacing an EDGE carrier.
 
-The latest [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/0fda9369ceec310325b83535e7b38b2fad1a22fe/knowledge/evidence/scripts/EXP1734/EXP1734.md)
-includes the verified attribute links, native owner links
-and distinct-axis spline knot interval words. It leaves
-707,350 bytes within declared, coarsely classified native
-fields in the same 289 ordinary frames.
+The latest [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/41f5e44969ec57c5a751e07963e7edce962a8cc3/knowledge/evidence/scripts/EXP1748/EXP1748.md)
+includes typed native links, LIMIT triplets and rounded
+chart sample words. It leaves 468,874 bytes within
+declared, coarsely classified native fields in the same
+289 ordinary frames. This is storage coverage, not a
+count of supported shapes.
 
 ### LocalBodies entries
 
@@ -623,6 +624,24 @@ the corresponding CHART. They split evenly between FIN
 signs. Their extra companion-array words remain unassigned.
 The sampled positions do not choose a finite branch or
 establish continuous closure.
+
+[EXP-1744](https://github.com/blussyya/sldprt-research-dump/blob/2d0265162d5d4210aeb3506897ffe79edd76e486/knowledge/evidence/scripts/EXP1744/EXP1744.md) finds 2,517 more
+Original companion words whose literal plane, cylinder or cone
+projection rounds to the stored value. [EXP-1745](https://github.com/blussyya/sldprt-research-dump/blob/2d0265162d5d4210aeb3506897ffe79edd76e486/knowledge/evidence/scripts/EXP1745/EXP1745.md)
+finds 39 saved spline pairs whose rationally evaluated
+positions round to all three recorded coordinates. None of
+those spline point evaluations equals the saved XYZ exactly.
+Use the rounding witnesses to identify the words, not as
+intersection or closure checks.
+
+[EXP-1747](https://github.com/blussyya/sldprt-research-dump/blob/41f5e44969ec57c5a751e07963e7edce962a8cc3/knowledge/evidence/scripts/EXP1747/EXP1747.md) tests the
+interior of 207 archived rational trims against their
+adjacent analytic supports. It finds a nonzero exact
+interior residual on at least one side of 171 trims.
+Forty-six had already matched both stored endpoints
+and both owned FIN points exactly. Two archived plane
+sides pass the whole-cell check; neither opposite
+B_SURFACE has an exact support proof.
 
 ### ResolvedFeatures one-face bodies
 
