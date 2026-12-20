@@ -226,6 +226,23 @@ match in `300f9732` only corroborates its
 existing active flag. Do not choose a source
 configuration by log equality.
 
+#### Typed model and body membership
+
+[EXP-1619](https://github.com/blussyya/sldprt-research-dump/blob/fe3df28d8c7d01661b5d47f6f1a4fb0dc537f3e2/knowledge/evidence/2026-12-20_v0.5-EXP1619.md)
+follows the marked Features configuration to the same numeric
+model and its owning PART file. The link independently agrees
+with 1,146 checked choices, including all 20 multi-native parts.
+It does not replace a missing or contradictory native selector.
+
+Check the typed `BODY_IN_LIGHTWEIGHT_PERM` member
+separately from the LocalBodies wrapper.
+[EXP-1623](https://github.com/blussyya/sldprt-research-dump/blob/7b9543ea5ce87af1a74ee3e7305ca3cd17b7109f/knowledge/evidence/2026-12-20_v0.5-EXP1623.md)
+matches one 84-face sheet across two configurations with the
+same stored geometry. One admits it; the other explicitly
+excludes it. Ignoring that configuration's excluded bodies
+would raise the native face count from 544 to 632.
+Unmarked bodies are distinct from explicit zero.
+
 #### Empty native heads and missing sources
 
 A verified empty head is distinct from a file with no recognized
@@ -1005,6 +1022,24 @@ Eight distinct node pairs have identical native parameters,
 rather than the same pointer. The opposing FINs and exact
 support joins do not prove the entire blend patch.
 See [EXP-1478](https://github.com/blussyya/sldprt-research-dump/blob/ba5383506b9c403af6e880aa877d9ccf86061848/knowledge/evidence/2026-12-20_v0.5-EXP1478.md).
+
+### Literal offset trim disagreement
+
+Keep the 2D chart sense separate from the basis surface sense.
+On two checked rational offset faces, six paired FIN records
+have separate trim charts rather than a primary EDGE curve.
+[EXP-1618](https://github.com/blussyya/sldprt-research-dump/blob/8026465c9984ccbd52909a920d5fc6e47ce9b888/knowledge/evidence/2026-12-20_v0.5-EXP1618.md)
+checks their saved parameter rectangles and four in-domain
+endpoints against literal opposite cylinder supports.
+
+[EXP-1621](https://github.com/blussyya/sldprt-research-dump/blob/c1dfeb34bbee7c20af1e3da2e2ede9dde2c69269/knowledge/evidence/2026-12-20_v0.5-EXP1621.md)
+bounds the whole saved chart of EDGE 7055 rather than only its
+endpoints. The maximum distance to the full opposite cylinder
+is strictly between 3.288 and 3.353 pm. A separate rational
+reader checks the same polynomial construction
+([EXP-1622](https://github.com/blussyya/sldprt-research-dump/blob/77906cb2a32e0ced7b0c33ad3a955959fe7e887d/knowledge/evidence/2026-12-20_v0.5-EXP1622.md)).
+These exact statements do not authorize an approximation, set
+a tolerance, or certify the finite face.
 
 ### Offset cuts at interior knots
 
