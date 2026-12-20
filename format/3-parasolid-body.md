@@ -1051,6 +1051,23 @@ fails the literal cylinder equation. The certified branch
 extends to the proposed spline-domain ends; neither that
 domain nor the nearby points prove the original trim bounds.
 
+[EXP-1537](https://github.com/blussyya/sldprt-research-dump/blob/4bf6993bb7ef6ee656bf13f7a4763f085a3d33e1/knowledge/evidence/EXP1537.md) reads the missing archive relationship: both
+wrapper XYZs match the two basis LIMITs and the endpoint
+CHART rows. The first stored parameter also matches the
+chart base. The final numeric parameter does not match
+the tested exact-support chart recurrence. [EXP-1541](https://github.com/blussyya/sldprt-research-dump/blob/069a4991aa1403c3f541cb6ae832003b6aec0eef/knowledge/evidence/EXP1541.md) bounds
+distinct left and right roots at all 28 interior joins
+under the literal chord-plane construction. Their gaps
+survive a tighter solve.
+
+[EXP-1544](https://github.com/blussyya/sldprt-research-dump/blob/fde2a038726743c7d60a709ccbd14bcb85af3ec8/knowledge/evidence/EXP1544.md) instead uses the free spline coordinate to
+parameterize the exact support branch. Over each certified
+slab, multiply the parameter step by one quarter of the
+norm of the derivative interval widths to bound chord
+error. Add endpoint uncertainty and output rounding. This
+rule covers the curve between samples, but does not
+replace the stored trim or set a tolerance.
+
 ### Native plane faces with holes
 
 Follow the literal FACE, LOOP, FIN, EDGE and vertex pointers.
@@ -1123,6 +1140,10 @@ The saved vertices and limits differ from the selected
 branch by up to 3.301 nm in the originals and 0.2480 nm in
 the independent set. Those are same-azimuth distances. The
 branch test does not recover a finite cut or set a tolerance.
+[EXP-1540](https://github.com/blussyya/sldprt-research-dump/blob/cf1c7f61b55757f73bc0870dc4c24d57ab299f04/knowledge/evidence/EXP1540.md) verifies the direction against 76 held-out chart
+steps. The chart LIMIT sectors and actual EDGE vertex
+sectors differ; the direction says nothing about an
+additional full traversal.
 
 ### Native partial arcs on plane faces
 
@@ -1134,6 +1155,15 @@ under a single-sweep interpretation. [EXP-1528](https://github.com/blussyya/sldp
 independent turn marker in its checked native attribute and
 archive tuple scopes. A matching endpoint pair does not
 identify the branch or exclude an extra revolution.
+
+Where a CIRCLE has a typed TRIMMED_CURVE wrapper, read its
+literal parameters in their stored order. [EXP-1542](https://github.com/blussyya/sldprt-research-dump/blob/2509130df17af6875e169497072ba271c6afd0ad/knowledge/evidence/EXP1542.md) verifies
+that 1,190 distinct-vertex trims span less than one turn.
+On the 942 exact orthogonal frames, the stored parameter
+order fits the endpoint pairs better than swapping them.
+The EDGE vertices can still differ from the positions
+of the evaluated trim. Two of the 39 ring spans exceed one period and 37 fall
+short. Do not force exact closure.
 
 ### Native and display geometry
 

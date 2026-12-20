@@ -1878,6 +1878,25 @@ the same radius bits as 12 result cylinders in three other
 states. Neither join assigns the class's component slot.
 See [EXP-1531](https://github.com/blussyya/sldprt-research-dump/blob/db4fd8f7f850e7161595a82b388f2773d2d4156f/knowledge/evidence/EXP1531.md).
 
+A later ResolvedFeatures frame can copy an earlier typed
+plane placement and its corresponding LWDATA words. In
+[EXP-1535](https://github.com/blussyya/sldprt-research-dump/blob/7c8ccf251a73fb7c4fb4b3946ee47a7fa2f3c09f/knowledge/evidence/EXP1535.md) the exact copy belongs to plane 193, although
+the adjacent feature node names a different plane. The
+copy assigns no ownership across the surrounding gap.
+
+[EXP-1538](https://github.com/blussyya/sldprt-research-dump/blob/ce64b9444a58c8cb61f864c6335b601eb32e3846/knowledge/evidence/EXP1538.md) locates the appearance-end prefix in the same
+numeric SWIFT and CMgr configuration. Ten original and
+two independent schemas copy 93 bytes. The clock-shaped
+field that follows differs from its CMgr counterpart.
+It does not identify a clock event.
+
+[EXP-1539](https://github.com/blussyya/sldprt-research-dump/blob/5fd5a59396bb96a1df85ca95a9dc5420b85be57c/knowledge/evidence/EXP1539.md) verifies four original lists of earlier body
+atoms against same-body state backlinks, deduplicated by
+first occurrence below the anchor atom. Six independent
+lists match, one same-owner list does not, and two match
+only a neighboring owner. A matching list does not
+always name a unique archive owner.
+
 ### Cached mass properties and build metadata
 
 [EXP-1116](https://github.com/blussyya/sldprt-research-dump/blob/acc86bd4d666edcf120038c1de176772f7d791c5/knowledge/evidence/2026-12-19_v0.5-EXP1116.md) verifies centroid, volume, area and the centroid-relative inertia layout against independent native boundary integrals in 176 configurations. The CMgr core agrees with the owning native head in all 161 analytically checked cases with an exact Config-N copy. [EXP-1119](https://github.com/blussyya/sldprt-research-dump/blob/b6e0f0f584f6f05123d2f753420c7f7257cbc093/knowledge/evidence/2026-12-19_v0.5-EXP1119.md) uses separately decoded material density to verify the mass in kilograms and all six inertia terms. No display triangles enter the calculation.
