@@ -867,6 +867,17 @@ projection at the saved vertex ray; do not move the vertex
 or treat that read as an export tolerance.
 See [EXP-1500](https://github.com/blussyya/sldprt-research-dump/blob/3a0d66439c1452c1434d489abd7be0797870f124/knowledge/evidence/2026-12-20_v0.5-EXP1500.md).
 
+
+A strictly negative discriminant at a stored vertex rules out
+a real intersection at that vertex ray. In 129 checked cases
+the other vertex's native direction selects a unique terminal
+merger. The merger and saved vertex differ by a provably nonzero
+distance even when the difference is much smaller than the
+recorded body resolution. None of these cases has a typed T
+LIMIT to independently identify the merger with the stored EDGE
+end. Keep the vertex and analytic wing separate.
+See [EXP-1502](https://github.com/blussyya/sldprt-research-dump/blob/fc73975c2bcd8a936876ea740ed1975618bcabca/knowledge/evidence/2026-12-20_v0.5-EXP1502.md).
+
 ### Rolling-ball sections and nearby blend clips
 
 On 69 checked constant-radius blends, the ellipse spine is

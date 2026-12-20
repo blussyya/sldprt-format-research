@@ -1790,6 +1790,14 @@ Before the detailed CMgr atom graph, [EXP-1109](https://github.com/blussyya/sldp
 [EXP-1112](https://github.com/blussyya/sldprt-research-dump/blob/ec50ddee7f42647c4700d67b9e580fd86bb2a964/knowledge/evidence/2026-12-19_v0.5-EXP1112.md) checks exact native body atoms in the owning configurations. No checked compact-only key occurs in a readable native state. Of the shared keys, 844 occur at the saved head and 2,769 occur only in history. Do not use either roster as an active body list. The [original atlas patch](https://github.com/blussyya/sldprt-research-dump/blob/f1cdfbd677dddb371becb2c2d6c80cd7e13161fb/knowledge/evidence/2026-12-19_v0.5-EXP1111.md) locates 15,588 CMgr bytes without assigning the trailer or second words.
 
 
+
+Two checked CMgr tables put the compact child-parent list
+before the roster. The counted lists and exact induced
+edges agree with the separately checked detailed graph.
+The reverse ordering leaves the bridge and each roster
+entry's second word unassigned.
+[Parent-first lists](https://github.com/blussyya/sldprt-research-dump/blob/08fda3b8982a93f7adc2a576067e73f72c9d800c/knowledge/evidence/2026-12-20_v0.5-EXP1501.md).
+
 ### Cached mass properties and build metadata
 
 [EXP-1116](https://github.com/blussyya/sldprt-research-dump/blob/acc86bd4d666edcf120038c1de176772f7d791c5/knowledge/evidence/2026-12-19_v0.5-EXP1116.md) verifies centroid, volume, area and the centroid-relative inertia layout against independent native boundary integrals in 176 configurations. The CMgr core agrees with the owning native head in all 161 analytically checked cases with an exact Config-N copy. [EXP-1119](https://github.com/blussyya/sldprt-research-dump/blob/b6e0f0f584f6f05123d2f753420c7f7257cbc093/knowledge/evidence/2026-12-19_v0.5-EXP1119.md) uses separately decoded material density to verify the mass in kilograms and all six inertia terms. No display triangles enter the calculation.
