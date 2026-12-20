@@ -166,6 +166,17 @@ checked parts. Two more have the same face counts but disjoint vertex
 sets at 1 nm. The tests select and compare native graphs, not their
 exported triangles.
 
+#### Header2 copy differences
+
+A second counted Unicode CString starts two bytes past the
+file-definition string in the 40 checked original code-15000
+pairs. Removing that counted string makes the two complete
+header streams equal. This is a structural copy difference;
+the string's role is unverified. A typed feature-log match also
+corroborates single-copy selections, but ties competing headers
+in three controls. Do not use the log to break those ties.
+See [EXP-1464](https://github.com/blussyya/sldprt-research-dump/blob/391adbbf2f217f02fca1afd81b69fc9bd934872f/knowledge/evidence/2026-12-20_v0.5-EXP1464.md).
+
 #### Authority for LocalBodies-only configurations
 
 A LocalBodies graph can be complete even when evidence for the
@@ -730,6 +741,29 @@ directed interval arithmetic. This is below the owning body's
 stored 1e-8 m resolution. It does not bound distance to a common
 intersection where the source vertex lies off the exact supports.
 See [EXP-1462](https://github.com/blussyya/sldprt-research-dump/blob/dc5a9ca928ea2f455145e7b22b1ec0b95363d479/knowledge/evidence/2026-12-20_v0.5-EXP1462.md).
+
+### Plane and cone conics
+
+Use the stored f64 half-angle sine and cosine, plus the cone axis
+and plane normal. Project the cone apex onto the plane and choose
+the planar x axis along the projected cone axis. The restriction
+is a quadratic of form `lambda*x^2 + y^2 + 2*M*x + Q = 0`.
+Test the sign of lambda from the exact input words. Keep the native
+cone sheet, the hyperbola component where applicable and the
+directed vertex interval. All 1,460 admitted edges passed this
+analytic branch check. Two source vertex discrepancies exceed
+1 nm but lie within their own stored tolerances; preserve them.
+See [EXP-1463](https://github.com/blussyya/sldprt-research-dump/blob/4610552632fe249ee4c9eb6f34b56221125713f0/knowledge/evidence/2026-12-20_v0.5-EXP1463.md).
+
+### Segmented periodic face boundaries
+
+Full isocircles can be split into many FINs without changing their
+band winding. On a cylinder, closed hole loops remove occupied
+axial intervals. Nine checked faces admit 44 holes; one requires
+two separate occupied axial intervals at some azimuths. Analytic
+FIN height extrema check each open cell. Event grouping and
+on-boundary queries retain separate tolerances.
+See [EXP-1466](https://github.com/blussyya/sldprt-research-dump/blob/a9142a068e43107635657fe14ba3651123c6032a/knowledge/evidence/2026-12-20_v0.5-EXP1466.md).
 
 ### Native and display geometry
 
