@@ -253,6 +253,14 @@ both fields and rejects shifted alternatives. The earlier
 naming link can name a different FACE on the same BODY.
 A matching sibling payload does not select it as current.
 
+A four-row ResolvedFeatures release list stores a native
+`ATOM_ID_2001` at +11 in each row. Match the body in the
+same numeric configuration and check the saved history.
+[EXP-1651](https://github.com/blussyya/sldprt-research-dump/blob/5d5aa660c9d91c32a719c60553a722d89575b45f/knowledge/evidence/scripts/EXP1651/EXP1651.md) finds the atom
+in all 14 checked histories but in only four current
+body sets. This field does not select the active body
+or name one exact historical stage.
+
 [EXP-1640](https://github.com/blussyya/sldprt-research-dump/blob/f7061567906186300e0d916f9de43e437e82c4bb/knowledge/evidence/scripts/EXP1640/EXP1640.md)
 refuses interpreting the word immediately before the
 checked ModelHeader bounds as a body count. It is 1
@@ -1443,6 +1451,22 @@ word is 10 nm in those cases. All 18 checked distances
 are below it and still strictly nonzero. The two families
 do not support filling null local slots or changing a
 stored point to enforce closure.
+
+[EXP-1652](https://github.com/blussyya/sldprt-research-dump/blob/5d5aa660c9d91c32a719c60553a722d89575b45f/knowledge/evidence/scripts/EXP1652/EXP1652.md) bounds the
+entire period of twelve stored B-curves against their
+opposite planes at less than 5.347365 × 10⁻¹⁵ m.
+The one-sided seam gap is a separate 3D measurement
+below 2.15626 × 10⁻¹⁹ m. Both kinds of local tolerance
+contain literal null words. The plane discrepancy
+remains nonzero, even where the seam closes exactly.
+
+[EXP-1653](https://github.com/blussyya/sldprt-research-dump/blob/5d5aa660c9d91c32a719c60553a722d89575b45f/knowledge/evidence/scripts/EXP1653/EXP1653.md) checks two
+literal LINEs on distinct pairs of exact common
+supports. Their stored parameter segments differ from
+the actual FIN vertex segments by [2⁻⁶⁰, 2⁻⁵⁹) m and
+[2⁻⁵⁷, 2⁻⁵⁶) m in Hausdorff distance. The proof uses
+the unmodified direction and explicit limits. Exact
+carrier incidence does not settle the finite trim.
 
 ### Preserve raw geometry words before reconstruction
 
