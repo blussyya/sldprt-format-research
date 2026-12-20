@@ -457,10 +457,11 @@ circular GEOMETRIC_OWNER rings. A self-ring is not an
 unterminated list. Stored owner hooks do not establish
 a finite interval or authorize replacing an EDGE carrier.
 
-The latest [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/6c619e086e4768ff3163ce5d002644f1bf771dde/knowledge/evidence/scripts/EXP1755/EXP1755.md)
-leaves 456,146 bytes within declared, coarsely classified
-fields in the same 289 ordinary frames. This is storage
-coverage, not a count of supported shapes.
+The latest [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/ce96c3f89a5d601540376c9cd4ed239079756251/knowledge/evidence/scripts/EXP1760/EXP1760.md)
+leaves 418,972 coarse bytes within declared fields in
+the same 289 ordinary frames. The native curve array
+pointers do not establish a spline's finite trim. This
+is storage coverage, not a count of supported shapes.
 
 [EXP-1753](https://github.com/blussyya/sldprt-research-dump/blob/6c619e086e4768ff3163ce5d002644f1bf771dde/knowledge/evidence/scripts/EXP1753/EXP1753.md) checks the BODY-owned
 attribute LIST and its single pointer block. The occupied
@@ -656,7 +657,18 @@ extends the three positives to complete native traces.
 Hold V at the corresponding saved knot-domain boundary;
 the exact plane numerator vanishes on every occupied U
 cell. Holding U instead leaves a nonzero open V cell.
-This does not identify the finite EDGE cut or orientation.
+
+[EXP-1761](https://github.com/blussyya/sldprt-research-dump/blob/696066f39e3821082ac0e42762c391bca7a93f66/knowledge/evidence/scripts/EXP1761/EXP1761.md)
+proves these traces exhaust the three literal spline–plane
+intersections in their recorded domains. The plane
+numerator factors into the signed V offset from the saved
+boundary times a U polynomial with no roots there.
+On EDGE 5848, both saved FIN points are exactly coplanar
+but lie nowhere on that whole intersection. One FIN on
+each of 5554 and 6847 already fails its plane equation.
+The tested carriers do not supply unchanged finite cuts
+for these edges. This does not choose a kernel tolerance
+or rule out other source representations.
 
 ### ResolvedFeatures one-face bodies
 
