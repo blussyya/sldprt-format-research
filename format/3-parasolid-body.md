@@ -59,12 +59,16 @@ name can differ, after a rename), so pick the ModelHeader that matches it best. 
 online parts where it matters, the match is exact for one configuration and at most 0.874 for
 any other ([EXP-084][exp084]).
 
-Files from before about SolidWorks 2020 have no ModelHeader streams, and no field has been found
-that names the active configuration. The saved mesh can pick the geometry, though. Keep the
-configurations whose native body has as many faces as the DisplayLists stream. Of those, keep the
-ones whose box (every vertex, plus the extremes of every edge) equals the union of the display's
-per-face boxes ([bounding record](2-display-mesh.md#bounding-record-132-bytes)) within 1e-8 m.
-The reference reader on `main` still takes the lowest N; this rule is on its `dev` branch.
+Earlier tests used the saved mesh to choose a configuration when ModelHeader
+was absent. The counted active row in CMgrHdr2 can supply native evidence
+without those streams. Check it with CMgr and the save stamp at ModelStamps
++4, and compare Header2 with ModelHeader when both exist. Keep conflicting
+evidence unresolved.
+
+For the earlier mesh comparison, keep native configurations whose face counts
+match DisplayLists. Then compare the box (vertices and edge extremes) with
+the union of the display's [per-face boxes](2-display-mesh.md#bounding-record-132-bytes)
+within 1e-8 m. This tests agreement with a saved mesh, which may be stale.
 
 Blind-checked on the six multi-configuration online parts without ModelHeader
 ([EXP-094][exp094], [EXP-097][exp097]). It leaves one geometry in each. The nearest rejected
@@ -146,6 +150,21 @@ keying edges by node_id gave the solid a sheet's line ([EXP-085][exp085]).
 Do not use the first partition packet as an exact geometry fingerprint. In the five repeated-packet groups in the original corpus, the packet had no faces and the assembled bodies differed. Ten files with saved display faces agreed with the assembled native face counts and ID multisets. See [EXP-388](https://github.com/blussyya/sldprt-research-dump/blob/8e430a49d9294060cca1dfad538bd50459ee8a6b/knowledge/evidence/2026-12-17_v0.5-EXP388.md).
 
 An exact comparison needs the active edge and vertex data, including trim controls. One code-9000 pair had identical built face and body descriptors, but 99 vertex coordinates and 132 trim control coordinates differed. Its different saved triangles do not establish different tessellation of an identical native body. See [EXP-389](https://github.com/blussyya/sldprt-research-dump/blob/8e430a49d9294060cca1dfad538bd50459ee8a6b/knowledge/evidence/2026-12-17_v0.5-EXP389.md).
+
+
+#### Native-only membership controls
+
+The [native-only comparison](https://github.com/blussyya/sldprt-research-dump/blob/5d3e27b0ba0698faa921351fd892289d742ef0b7/knowledge/evidence/2026-12-20_v0.5-EXP1448.md)
+finds face-bearing graphs in 215 of 217 original parts and 999 of 1,000
+independent parts. Thirty-four original parts have faces only in
+LocalBodies. Requiring an explicit membership value of one would drop
+2,775 faces in eight originals; ignoring a value of zero would add
+2,442 faces in six. A missing field does not say that a body is excluded.
+
+Using the lowest native configuration changes face counts in three
+checked parts. Two more have the same face counts but disjoint vertex
+sets at 1 nm. The tests select and compare native graphs, not their
+exported triangles.
 
 ### LocalBodies entries
 
