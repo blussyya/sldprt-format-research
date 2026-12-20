@@ -950,6 +950,19 @@ uniqueness between samples. Two duplicate saves share a contrary
 chart witness.
 See [EXP-1477](https://github.com/blussyya/sldprt-research-dump/blob/d75e094b27f29a240f754c2befe9663df460fc38/knowledge/evidence/2026-12-20_v0.5-EXP1477.md).
 
+
+Six checked nonrational offset cases now have continuous
+unique-root certificates over their native vertex parameter
+spans. Crop the original spline derivative nets to each box.
+Check the normalized cross term and its derivative,
+opposite signs on the box faces, and a shared root in each
+bracket overlap. An offset sign flip can also yield a root
+chain; its endpoints miss the stored data by about 4 mm in
+the control. The archived vertex agreement is a separate
+selection guard.
+[EXP-1503](https://github.com/blussyya/sldprt-research-dump/blob/ee229013b348491b7244bebd6fa08b3a361a4db9/knowledge/evidence/2026-12-20_v0.5-EXP1503.md)
+does not extend the result to a full offset face.
+
 On 348 checked BLEND_BOUND/offset edges, the boundary selector
 is the other operand index from the matching offset support.
 Eight distinct node pairs have identical native parameters,
