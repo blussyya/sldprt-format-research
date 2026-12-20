@@ -63,7 +63,12 @@ Earlier tests used the saved mesh to choose a configuration when ModelHeader
 was absent. The counted active row in CMgrHdr2 can supply native evidence
 without those streams. Check it with CMgr and the save stamp at ModelStamps
 +4, and compare Header2 with ModelHeader when both exist. Keep conflicting
-evidence unresolved.
+evidence unresolved. Do not substitute a CMgr atom
+graph for active membership. [EXP-1564](https://github.com/blussyya/sldprt-research-dump/blob/51367ab734dfcdd977a41e01d45d446ca58c373f/knowledge/evidence/EXP1564.md)
+finds ten all-short tables that match the same
+configuration's current-plus-earlier native atom
+set. None matches the current set alone, and five
+also tie all readable siblings.
 
 For the earlier mesh comparison, keep native configurations whose face counts
 match DisplayLists. Then compare the box (vertices and edge extremes) with
@@ -1211,6 +1216,18 @@ isolate the common roots of all three homogeneous
 coordinate equations. The cut is inferred within that
 basis domain; the file does not store trim words for it.
 
+Do not use the whole basis by default.
+[EXP-1566](https://github.com/blussyya/sldprt-research-dump/blob/3c4c0440b7c2eba748b23091e868075b9c6a28b4/knowledge/evidence/EXP1566.md) finds five exact proper cuts
+joined to actual EDGE vertices. Four cut at interior
+knots. The fifth starts at an isolated irrational
+cubic root, for which no binary64 word is exact.
+[EXP-1568](https://github.com/blussyya/sldprt-research-dump/blob/588c969c41abe5c6db6ef1d511c1b929dd96b3a7/knowledge/evidence/EXP1568.md) proves each cut lies on its
+owned spline side, but not on the literal cylinder
+on its other side. The measured upper bounds on
+distance to those cylinders are 3.470 × 10⁻¹⁸ m and
+3.1705 × 10⁻¹⁷ m, respectively. Keep the literal
+support records separate.
+
 A FIN may retain a separate nonrational polynomial
 curve in the plane of an exact primary circle.
 [EXP-1548](https://github.com/blussyya/sldprt-research-dump/blob/13d68083eba10d698cca8959d8068c742244320f/knowledge/evidence/EXP1548.md) verifies a common direction and ordered
@@ -1231,6 +1248,12 @@ at `v=0` and four times at `v=1`. The earlier strict
 interior bracket cannot select a boundary root.
 None of the 22 stored EDGE vertices or 22 saved LIMIT
 points lies exactly on its literal support.
+[EXP-1567](https://github.com/blussyya/sldprt-research-dump/blob/0cb3cf19c436a78952be1608d766b292932aa5f0/knowledge/evidence/EXP1567.md) proves 26 more whole
+support sections, including 18 from the independently
+transposed linear-axis pattern in another part.
+None of their 52 actual EDGE vertices lies exactly
+on its section. Six pairs of exact, ordered LIMIT
+points cannot substitute for those source vertices.
 
 Read precision words from their own raw fields.
 [EXP-1562](https://github.com/blussyya/sldprt-research-dump/blob/f5380fbd007905d982ccaa420275cb166c4e49d5/knowledge/evidence/EXP1562.md) distinguishes null EDGE
