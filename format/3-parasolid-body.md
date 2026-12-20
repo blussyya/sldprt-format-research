@@ -1410,6 +1410,17 @@ wrapped EDGE3175 comparison is outside this narrower
 test. The result describes the stored words, not a
 rule to move an endpoint.
 
+[EXP-1638](https://github.com/blussyya/sldprt-research-dump/blob/2feb69b1145a1dbb4a1c8fd11a447a04986dc6d7/knowledge/evidence/scripts/EXP1638/EXP1638.md) binds the open SPUN seams to
+positive saved EDGE and FACE tolerances. Both SP_CURVE
+tolerance-to-original words are null, and these FINs
+have no vertices. [EXP-1639](https://github.com/blussyya/sldprt-research-dump/blob/2feb69b1145a1dbb4a1c8fd11a447a04986dc6d7/knowledge/evidence/scripts/EXP1639/EXP1639.md) finds
+null EDGE, VERTEX and FACE words in nine different exact
+source-disagreement cases. The separate BODY linear
+word is 10 nm in those cases. All 18 checked distances
+are below it and still strictly nonzero. The two families
+do not support filling null local slots or changing a
+stored point to enforce closure.
+
 ### Preserve raw geometry words before reconstruction
 
 [EXP-1596](https://github.com/blussyya/sldprt-research-dump/blob/2b8e1c6052abd7d73ee0630ec813d562c59cfd47/knowledge/evidence/EXP1596.md) preserves the bits of
