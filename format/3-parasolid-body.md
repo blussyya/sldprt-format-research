@@ -309,6 +309,14 @@ solid. Save code alone does not establish that a legacy body can
 or cannot be read.
 See [EXP-1458](https://github.com/blussyya/sldprt-research-dump/blob/c428a5a5f6582983570945237e8b5582906dd4ab/knowledge/evidence/2026-12-20_v0.5-EXP1458.md).
 
+The empty selected head in `06b5063b` still encloses two
+separately framed archived wire curves in ResolvedFeatures.
+[EXP-1664](https://github.com/blussyya/sldprt-research-dump/blob/ecd815eeb1c25999220a507dbdec4defc39bc873/knowledge/evidence/scripts/EXP1664/EXP1664.md)
+verifies their full open Bézier domains and bit-exact
+endpoint incidence. Their unresolved document links do
+not enter those local curve checks. Keep the curve
+records separate from current selected geometry.
+
 A bare named root does not establish numeric configuration
 0. In code-629 `ab35db15`, the counted Definition
 name binds the physical root stream that holds a complete
