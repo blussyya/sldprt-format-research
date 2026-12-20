@@ -846,6 +846,15 @@ knot insertion on the finite interval. The bound separates
 both roots; it does not make an off-support stored vertex exact.
 See [EXP-1485](https://github.com/blussyya/sldprt-research-dump/blob/3a7f69edf560392d10a4ef6dbbdc658b236f19ae/knowledge/evidence/2026-12-20_v0.5-EXP1485.md).
 
+
+An apparent opposite endpoint sign can come from a rounded
+vertex past the real-root interval. On two checked edges,
+the exact homogeneous discriminant has one terminal zero.
+The first branch reaches the merger; the second vertex does
+not establish a second wing. Retain the saved vertex and use
+the analytic terminal bound only where it is certified.
+See [EXP-1487](https://github.com/blussyya/sldprt-research-dump/blob/666a2910da9a3beecf5953b7e4cc6f7284ef81af/knowledge/evidence/2026-12-20_v0.5-EXP1487.md).
+
 ### B-spline offsets and nested boundaries
 
 The checked B-spline offset multiplies the stored distance by
