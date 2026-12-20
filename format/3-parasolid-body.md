@@ -616,9 +616,13 @@ INTERSECTION_DATA record
 Read the companion count and its ordered support slots
 separately. Exact literal plane or axial projections support
 some words; an axial match is not a complete curved-surface
-UV pair. Some start or end T LIMITs have an extra tuple
-whose role remains unknown. These sampled positions do not
-choose a finite branch or establish continuous closure.
+UV pair. [EXP-1741](https://github.com/blussyya/sldprt-research-dump/blob/c3cf1ea8f6f8f4c1bc593eace2ac0dffdba41c8b/knowledge/evidence/scripts/EXP1741/EXP1741.md) checks the stored LIMIT triplets
+against both own CHART rows and native FIN points. Four first
+end-T triplets copy owned FIN positions but do not occur in
+the corresponding CHART. They split evenly between FIN
+signs. Their extra companion-array words remain unassigned.
+The sampled positions do not choose a finite branch or
+establish continuous closure.
 
 ### ResolvedFeatures one-face bodies
 
@@ -1374,6 +1378,22 @@ lie inside the knot domain and 113 saved extended V
 intervals reach past one endpoint. Keep the declared
 ranges separate from the domain supported by those
 knots. Agreement does not recover the face trim.
+
+[EXP-1736](https://github.com/blussyya/sldprt-research-dump/blob/b89187999c8b59fcd13d3ccd12574fb551709475/knowledge/evidence/scripts/EXP1736/EXP1736.md) compares literal
+spline seam boundaries under two exact basis evaluations.
+Two have equal positions and first derivatives, but a
+second derivative differs. Two other periodic-V surfaces
+do not have equal literal boundary positions.
+
+[EXP-1743](https://github.com/blussyya/sldprt-research-dump/blob/01d017a65067272a0b49843d3663ccafe2b618db/knowledge/evidence/scripts/EXP1743/EXP1743.md) traces the latter
+faces to selected Config-0 BODY 2 in `7920fd2d`. On each
+face, one stored UV trim crosses the full V domain at an
+interior U. Its two exact composed 3D endpoints differ
+despite identical saved wrapper endpoints. The other trim
+lies below the literal U domain and was not evaluated.
+Neither a substitute support nor an exact closure rule
+was established. The periodic flag alone does not authorize
+wrapping, replacing a curve, or moving an endpoint.
 
 ### Exact plane-section root rectangles
 
