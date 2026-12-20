@@ -366,6 +366,24 @@ The index is optional, like the LocalBodies geometry map.
 [EXP-1683](https://github.com/blussyya/sldprt-research-dump/blob/e8c260767fe8c621b162b4ba6f27e5421b0322a7/knowledge/evidence/scripts/EXP1683/EXP1683.md) adds the matching archived
 BODY member chains and front and back SHELL face links.
 
+The binary syntax indexes in [EXP-1685](https://github.com/blussyya/sldprt-research-dump/blob/a110a9ec66733f6cb680f5448a671e0e1acb87c6/knowledge/evidence/scripts/EXP1685/EXP1685.md)
+and [EXP-1686](https://github.com/blussyya/sldprt-research-dump/blob/78c42c89c40333def31ed9855d92e77876219ea7/knowledge/evidence/scripts/EXP1686/EXP1686.md)
+derive each native record's end from its stored header,
+schema edits and field widths. They also check each final
+terminator. A width-checked payload can still have an
+unknown meaning; the on-demand syntax maps preserve more
+specific field labels from earlier checks.
+
+For named attributes, resolve the literal definition and
+owner before interpreting the stored array.
+[EXP-1684](https://github.com/blussyya/sldprt-research-dump/blob/7cfebeeab4f15424b445aab20f9160902516e404/knowledge/evidence/scripts/EXP1684/EXP1684.md)
+finds archived links with the same owner and name but
+different payloads. Keep both links. The
+[EXP-1687](https://github.com/blussyya/sldprt-research-dump/blob/6c32a8b394c26a89190edb2109e98edae08bd353/knowledge/evidence/scripts/EXP1687/EXP1687.md) LocalBodies index also
+distinguishes a literal null value pointer, a missing
+attribute and an actual zero scalar. None is a default
+body-selection rule.
+
 In [EXP-1682](https://github.com/blussyya/sldprt-research-dump/blob/22be61c6f4f74da51b96eecca341280d91932a6e/knowledge/evidence/scripts/EXP1682/EXP1682.md), two counted
 VisualStates ranges copy a cut-list atom sequence. Both
 numbered configurations contain the same source sequence,
