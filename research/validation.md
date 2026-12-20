@@ -1858,6 +1858,12 @@ native edge in five replay states. One endpoint differs from
 the native vertex, and the preceding named face does not own
 that line.
 
+The three words after a matched SWIFT reference name have no
+verified role. The first two equal one in all 25 comparisons,
+so their two possible copies cannot be ordered by value. The
+variable word fails the tested schema, configuration and body
+joins. See [EXP-1530](https://github.com/blussyya/sldprt-research-dump/blob/bb4e9c45cee6b07910883956f7db9664ae3e52f2/knowledge/evidence/EXP1530.md).
+
 ### Cached mass properties and build metadata
 
 [EXP-1116](https://github.com/blussyya/sldprt-research-dump/blob/acc86bd4d666edcf120038c1de176772f7d791c5/knowledge/evidence/2026-12-19_v0.5-EXP1116.md) verifies centroid, volume, area and the centroid-relative inertia layout against independent native boundary integrals in 176 configurations. The CMgr core agrees with the owning native head in all 161 analytically checked cases with an exact Config-N copy. [EXP-1119](https://github.com/blussyya/sldprt-research-dump/blob/b6e0f0f584f6f05123d2f753420c7f7257cbc093/knowledge/evidence/2026-12-19_v0.5-EXP1119.md) uses separately decoded material density to verify the mass in kilograms and all six inertia terms. No display triangles enter the calculation.

@@ -1088,6 +1088,17 @@ centre and radius; the cylinder face still names its own
 support. Preserve both source values. The saved body resolution
 does not authorize choosing one or moving either edge.
 
+### Native cone bands with two whole rings
+
+Use the literal ratio of saved sine and cosine for the signed
+slope. In the ring-radius equation, account for the norm of the
+raw axis without changing its stored words. Check the sign as
+well as the squared relation. Positive radii at both checked
+levels exclude the apex between them. [EXP-1529](https://github.com/blussyya/sldprt-research-dump/blob/b273f9f052b48122956479a751d1639f39018883/knowledge/evidence/EXP1529.md) verifies 40
+such bands, all with one ring at the reference level. Another
+920 pass the placement and topology checks but fail the literal
+cone equation. Those cases have no exact band certificate.
+
 ### Native partial arcs on plane faces
 
 Exact loop closure and supported endpoints do not determine
