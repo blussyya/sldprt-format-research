@@ -1509,6 +1509,24 @@ for the verified end-face names. Some values also match under a shifted
 read; the class guard, not numeric coincidence, selects the offset.
 The result does not identify a single active historical state.
 
+#### From-end records before a named feature
+
+In the scoped original gaps, `moFromEndSpec_c` takes 21 bytes, then
+36 bytes of body before the next feature wrapper. Independent literals
+also have a 32-byte body; the short class tags in the original
+170-byte gaps are unverified. No body word has a named role.
+See [EXP-1451](https://github.com/blussyya/sldprt-research-dump/blob/1d24b563af6f086aa3901df42e4959465404adee/knowledge/evidence/2026-12-20_v0.5-EXP1451.md).
+
+#### A thread record tied to a native cylinder
+
+In the checked `moCThreadData_c` record, f64le at +62 is the axial
+span in metres. The XYZ triples at +70 and +94 sit on the rims.
+The next two triples at +118 and +142 repeat the near rim's centre.
+The radius in metres is f64le at +190. The 25 mm D1 copy has no
+verified role. Offsets are from the class declaration. The
+independent fixtures check the internal geometry, not native ownership.
+See [EXP-1452](https://github.com/blussyya/sldprt-research-dump/blob/56925df453c35578e67cc52ff80e29c17370ff29/knowledge/evidence/2026-12-20_v0.5-EXP1452.md).
+
 ### Saved text outlines
 
 One code-18000 `moDimText_c` record stores 14 closed contours after its font. At 36 bytes past the font tail, read the u32 contour count, the u32 piece counts per contour, then a u32 kind and a u32 point count per piece in separate arrays. The points are f64 triples with a zero third coordinate in this example. A placement table follows with a triple, contour count and unit direction per placement, stored in separate arrays. The 11 placement counts sum to 14. The [checked layout](https://github.com/blussyya/sldprt-research-dump/blob/1a6ae0b1627a29134143230108d88f87a87904ae/knowledge/evidence/2026-12-17_v0.5-EXP444.md) gives the boundaries and the negative tests on other versions.
