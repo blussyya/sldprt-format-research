@@ -1276,11 +1276,22 @@ independent binary64 rounding for 95 of 103 discrepant
 LINE edges. Neither comparison authorizes a point
 correction or an effective tolerance rule.
 
+[EXP-1589](https://github.com/blussyya/sldprt-research-dump/blob/91b3c39d8917bcef2ce36541b2bd9c3c4f88f74d/knowledge/evidence/EXP1589.md) checks 156,974 endpoints
+of direct LINEs with two reciprocal FINs and no
+auxiliary FIN curve. The 57,371 nonzero exact
+point-to-line gaps are below their own BODY words.
+Every EDGE and VERTEX tolerance in these admitted
+uses is null; positive words elsewhere in the
+selected solids do not fill those slots. The earlier
+wrapped EDGE3175 comparison is outside this narrower
+test. The result describes the stored words, not a
+rule to move an endpoint.
+
 ### Complete native solids
 
 A complete source certificate checks the selected raw
 BODY, reciprocal solid and exterior shell, and every
-finite boundary. The [whole-solid fixture manifest](https://github.com/blussyya/sldprt-research-dump/blob/c162b09bdc4ee951a3f6f68e887f14d5b2505afa/knowledge/evidence/EXP1584.md)
+finite boundary. The [whole-solid fixture manifest](https://github.com/blussyya/sldprt-research-dump/blob/af81ce64dc8939303a95f9185e0e9960cee97818/knowledge/evidence/EXP1590.md)
 separates these proofs from output tests.
 
 For a straight-sided prism, match both exact planar

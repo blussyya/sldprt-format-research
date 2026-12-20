@@ -2308,16 +2308,15 @@ of converted parts.
 
 ## Whole selected native solids
 
-[EXP-1584](https://github.com/blussyya/sldprt-research-dump/blob/c162b09bdc4ee951a3f6f68e887f14d5b2505afa/knowledge/evidence/EXP1584.md) joins 106 exact whole-solid
-certificates across 18 save codes: 47 original
-and 59 independent Net. Twenty-nine are straight
-prisms including the 24 convex hulls, 46 are
-coaxial shells, 26 are straight-sided solids with
-circular holes, and five are untrimmed spheres
-or ring tori. These counts refer to distinct
-file hashes and their verified selected configurations.
-No STEP, STL or output converter test ran as
-part of these certificates.
+[EXP-1590](https://github.com/blussyya/sldprt-research-dump/blob/af81ce64dc8939303a95f9185e0e9960cee97818/knowledge/evidence/EXP1590.md) joins 109 exact whole-solid
+certificates across 19 save codes: 49 original
+and 60 independent Net. It retains the 106
+previously listed fixtures and adds three embedded
+planar boundaries without a prism or convexity
+assumption. The 109 refer to distinct file hashes
+and their verified selected configurations. The
+certificates do not test an output converter,
+STEP or STL.
 
 The [spherical-cap and capsule screen](https://github.com/blussyya/sldprt-research-dump/blob/bfb6b8eb6428276fc278a3b9f08c2f8a85d4f171/knowledge/evidence/EXP1583.md)
 has no selected files with the simple corresponding
