@@ -2318,6 +2318,13 @@ and their verified selected configurations. The
 certificates do not test an output converter,
 STEP or STL.
 
+[EXP-1595](https://github.com/blussyya/sldprt-research-dump/blob/a7ba33e98e6771bd96325af9dc07340dd8daacba/knowledge/evidence/EXP1595.md) adds an independent selected part
+with three exact tube BODYs. It checks all twelve
+faces and twelve rings, and exact separation on
+their common axis. That makes 110 distinct files
+and 112 whole native bodies. The all-plane
+multibody screen found no additional whole files.
+
 The [spherical-cap and capsule screen](https://github.com/blussyya/sldprt-research-dump/blob/bfb6b8eb6428276fc278a3b9f08c2f8a85d4f171/knowledge/evidence/EXP1583.md)
 has no selected files with the simple corresponding
 face inventories. This is not a negative geometry

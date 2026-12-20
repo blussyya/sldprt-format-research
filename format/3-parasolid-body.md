@@ -1287,12 +1287,33 @@ wrapped EDGE3175 comparison is outside this narrower
 test. The result describes the stored words, not a
 rule to move an endpoint.
 
+### Preserve raw geometry words before reconstruction
+
+[EXP-1596](https://github.com/blussyya/sldprt-research-dump/blob/2b8e1c6052abd7d73ee0630ec813d562c59cfd47/knowledge/evidence/EXP1596.md) preserves the bits of
+3,875,368 audited native words as sixteen hex
+digits. A null sentinel is not a geometry value.
+All 3,572,004 finite words also round-trip through
+decimal strings in Node and Python, including a
+literal `-0` spelling. Ordinary JSON numbers lose
+153,411 negative zero signs. The check preserves
+literal stored values, not a reconciled solid.
+[EXP-1592](https://github.com/blussyya/sldprt-research-dump/blob/8473f1b990d23369265c747ace79bb508d31d4eb/knowledge/evidence/EXP1592.md) gives exact counterexamples in both
+directions: two planes and both vertices can
+disagree with the saved LINE, or the planes and
+LINE can disagree with a saved vertex.
+
 ### Complete native solids
 
 A complete source certificate checks the selected raw
 BODY, reciprocal solid and exterior shell, and every
 finite boundary. The [whole-solid fixture manifest](https://github.com/blussyya/sldprt-research-dump/blob/af81ce64dc8939303a95f9185e0e9960cee97818/knowledge/evidence/EXP1590.md)
 separates these proofs from output tests.
+A selected multibody file also needs proof for
+each visible BODY. [EXP-1595](https://github.com/blussyya/sldprt-research-dump/blob/a7ba33e98e6771bd96325af9dc07340dd8daacba/knowledge/evidence/EXP1595.md) checks three separate
+native tubes and proves strictly disjoint intervals
+along their shared raw axis. Their conservative
+bounding boxes overlap, so the boxes do not supply
+that proof.
 
 For a straight-sided prism, match both exact planar
 profiles by a source translation. The source side
