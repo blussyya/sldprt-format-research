@@ -457,12 +457,16 @@ circular GEOMETRIC_OWNER rings. A self-ring is not an
 unterminated list. Stored owner hooks do not establish
 a finite interval or authorize replacing an EDGE carrier.
 
-The latest [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/41f5e44969ec57c5a751e07963e7edce962a8cc3/knowledge/evidence/scripts/EXP1748/EXP1748.md)
-includes typed native links, LIMIT triplets and rounded
-chart sample words. It leaves 468,874 bytes within
-declared, coarsely classified native fields in the same
-289 ordinary frames. This is storage coverage, not a
-count of supported shapes.
+The latest [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/6c619e086e4768ff3163ce5d002644f1bf771dde/knowledge/evidence/scripts/EXP1755/EXP1755.md)
+leaves 456,146 bytes within declared, coarsely classified
+fields in the same 289 ordinary frames. This is storage
+coverage, not a count of supported shapes.
+
+[EXP-1753](https://github.com/blussyya/sldprt-research-dump/blob/6c619e086e4768ff3163ce5d002644f1bf771dde/knowledge/evidence/scripts/EXP1753/EXP1753.md) checks the BODY-owned
+attribute LIST and its single pointer block. The occupied
+prefix gives all local definition-chain heads, and the
+spare entries are literal nulls. The check does not assign
+meanings or precedence to the attributes.
 
 ### LocalBodies entries
 
@@ -642,6 +646,17 @@ Forty-six had already matched both stored endpoints
 and both owned FIN points exactly. Two archived plane
 sides pass the whole-cell check; neither opposite
 B_SURFACE has an exact support proof.
+
+[EXP-1749](https://github.com/blussyya/sldprt-research-dump/blob/bef9365e915c49fed74ffe88afd3da126b9b260a/knowledge/evidence/scripts/EXP1749/EXP1749.md) finds three
+strictly interior chart samples on selected EDGEs in
+`c292e7e2`: the exact, unrounded spline points satisfy
+the peer plane. Eight other rounded coplanar chart samples
+fail that unrounded test. [EXP-1754](https://github.com/blussyya/sldprt-research-dump/blob/9eff89050d70860a9f2320714a59aa69e9f8f1c9/knowledge/evidence/scripts/EXP1754/EXP1754.md)
+extends the three positives to complete native traces.
+Hold V at the corresponding saved knot-domain boundary;
+the exact plane numerator vanishes on every occupied U
+cell. Holding U instead leaves a nonzero open V cell.
+This does not identify the finite EDGE cut or orientation.
 
 ### ResolvedFeatures one-face bodies
 
