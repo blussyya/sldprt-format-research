@@ -609,6 +609,22 @@ the stored chart. This retains both native T limits on edge 1444.
 distinct endpoints; it excludes near-tangencies outside the
 roundoff bar.
 
+
+### Intersection limits and chart samples
+
+For the [old torus–cylinder examples](https://github.com/blussyya/sldprt-research-dump/blob/2d7053ddcffaa032712a7fcf8154b47654109517/knowledge/evidence/2026-12-20_v0.5-EXP1450.md),
+all 120 charts start and end at their stored LIMIT points after choosing
+the endpoint order. Equal chords and uniform cylinder or torus angles
+do not reproduce their interiors at 1 nm. The rotated shapes and trims
+agree, but corresponding chart points shift along the curve enough to
+change rounded float32 words.
+
+Across the original and independent fixtures, 21,482 of 21,483 measured
+chart points lie within 1 nm of both analytic supports. The one larger
+miss is 1.164 nm on a cylinder–torus pair. This validates the stored
+points in the checked analytic pairs. It does not specify sample
+placement for other support types or recover SolidWorks export triangles.
+
 ## Native-only STEP holdout
 
 On 1,000 paired SLDPRT and STEP samples, the pinned reader outputs a readable STEP for 987 without using the display streams. In 827 pairs, both shapes are valid with the same nonzero solid count, all box limits agree within 10 nm, and the relative area and volume errors are at most 10⁻⁸ under default OCP integration. The same checks at 1 µm and 10⁻⁴ pass on 965 parts. [EXP-447](https://github.com/blussyya/sldprt-research-dump/blob/b42c967c30a5e1cfa3dea2ec201fca856530abb6/knowledge/evidence/2026-12-17_v0.5-EXP447.md) records the failures and [EXP-449](https://github.com/blussyya/sldprt-research-dump/blob/b42c967c30a5e1cfa3dea2ec201fca856530abb6/knowledge/evidence/2026-12-17_v0.5-EXP449.md) tests the active configuration on the seven ambiguous inputs. The checks do not compare display triangles.
