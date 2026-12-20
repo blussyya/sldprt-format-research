@@ -2299,7 +2299,8 @@ of ten primary LINEs. Seven have other native EDGE candidates.
 [EXP-1633](https://github.com/blussyya/sldprt-research-dump/blob/303bc68c696c3a09a81672cc1a1e893d8cfe2d6f/knowledge/evidence/scripts/EXP1633/EXP1633.md) verifies eight against both
 literal plane supports and checks the finite clip on one side
 of each. The companion faces have multiple loops and were
-not clipped by that test. [EXP-1632](https://github.com/blussyya/sldprt-research-dump/blob/303bc68c696c3a09a81672cc1a1e893d8cfe2d6f/knowledge/evidence/scripts/EXP1632/EXP1632.md)
+not clipped by that test. [One later two-sided check](https://github.com/blussyya/sldprt-research-dump/blob/295e43849d5c3d0ba5a49bf439d444d4c4c17bf5/knowledge/evidence/scripts/EXP1634/EXP1634.md)
+includes four strictly nested circular holes. [EXP-1632](https://github.com/blussyya/sldprt-research-dump/blob/303bc68c696c3a09a81672cc1a1e893d8cfe2d6f/knowledge/evidence/scripts/EXP1632/EXP1632.md)
 gives three exact curved support branches but proves their
 stored endpoints do not belong to those branches. Neither
 result chooses a numerical tolerance for native conversion.

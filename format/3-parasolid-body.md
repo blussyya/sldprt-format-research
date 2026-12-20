@@ -253,6 +253,15 @@ solid. Save code alone does not establish that a legacy body can
 or cannot be read.
 See [EXP-1458](https://github.com/blussyya/sldprt-research-dump/blob/c428a5a5f6582983570945237e8b5582906dd4ab/knowledge/evidence/2026-12-20_v0.5-EXP1458.md).
 
+A bare named root does not establish numeric configuration
+0. In code-629 `ab35db15`, the counted Definition
+name binds the physical root stream that holds a complete
+14-face transmit. No numbered native source is present.
+The code-1950 control has both a numeric manager and
+a physical `Config-0-Body`; the code-1500 control has the
+manager without a recognized native body.
+[EXP-1635](https://github.com/blussyya/sldprt-research-dump/blob/ae1a5ca1773958589396a4d30c3a6c023f1c5ca0/knowledge/evidence/scripts/EXP1635/EXP1635.md).
+
 ### LocalBodies entries
 
 A `LocalBodies` stream is a `u32le` entry count, then that many entries. All 41 streams (in 40
@@ -1178,6 +1187,16 @@ nonintersection on 2,320 such faces. Do not infer a finite trim
 for inexact, touching, or otherwise untested loops from link
 closure alone.
 
+[EXP-1634](https://github.com/blussyya/sldprt-research-dump/blob/295e43849d5c3d0ba5a49bf439d444d4c4c17bf5/knowledge/evidence/scripts/EXP1634/EXP1634.md) clips both finite
+planar faces of Net `580d8676` to their intersection.
+They meet only along EDGE 87. Its opposite FINs connect
+unchanged vertices 12 and 72. Four closed circle holes
+lie strictly inside one face and away from the shared edge.
+The check refuses seven other face pairs.
+For the refused `a395b70c` loop, [EXP-1637](https://github.com/blussyya/sldprt-research-dump/blob/ae1a5ca1773958589396a4d30c3a6c023f1c5ca0/knowledge/evidence/scripts/EXP1637/EXP1637.md)
+separates all eight saved arc endpoints from their own
+circles even though the four LINE sides agree exactly.
+
 ### Native cylinder bands with two whole rings
 
 The two rings need direct native circles, reciprocal FINs in
@@ -1210,6 +1229,16 @@ its exact major radius requires more than 53 significand
 bits. Eighteen code-17000 profiles in
 [EXP-1611](https://github.com/blussyya/sldprt-research-dump/blob/b0124b1184ece540e46e826ac107cc009f64be3d/knowledge/evidence/2026-12-20_v0.5-EXP1611.md)
 cannot use a literal binary64 TORUS radius without a change.
+On 17 vertexless FIN edges in `a4ecc6f5`, the two saved
+wrapper points agree but the literal SPUN chart falls
+2.4493e-16 radians short of a full turn. The opposed
+PLANE chart is a nonconstant polynomial on its first
+active cell and cannot trace that same circle there.
+Six other edges fail the strict frame check.
+[EXP-1636](https://github.com/blussyya/sldprt-research-dump/blob/fefb68f12eb05bbd3403537ba45bcec7abd4d251/knowledge/evidence/scripts/EXP1636/EXP1636.md) preserves the
+original charts and bounds the seam discrepancy. Do not
+replace their stated angle span with exact 2π to close it.
+
 A nominal spherical support does not prove ring incidence:
 [EXP-1613](https://github.com/blussyya/sldprt-research-dump/blob/9fa14ab1b7ad5b1f15f3579e12064545e7465aa8/knowledge/evidence/2026-12-20_v0.5-EXP1613.md)
 bounds every point of one saved ring strictly outside the
