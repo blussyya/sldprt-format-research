@@ -718,6 +718,20 @@ writer triangle order, and float32 output quantization is a
 separate operation.
 See [EXP-1456](https://github.com/blussyya/sldprt-research-dump/blob/97061c1755e86523bc645c92c0d10946b03b845f/knowledge/evidence/2026-12-20_v0.5-EXP1456.md).
 
+
+### Nonparallel cuts in the torus meridian angle
+
+The cylinder azimuth may barely change along an EDGE. Use the
+torus meridian angle as the free coordinate and solve the
+cylinder constraint in the other angle. The saved vertex rays
+give the bounds, and the ordered support senses give direction.
+A strict derivative and opposite face signs certify a unique
+root inside each overlapping box. The stored vertices can also
+fit the complementary arc; keep the original sense and use
+in-range chart points only as independent checks.
+[EXP-1490](https://github.com/blussyya/sldprt-research-dump/blob/38fd498f5a26f46f7b91f3db8052d2baa0539f39/knowledge/evidence/2026-12-20_v0.5-EXP1490.md)
+adds 21 scoped finite cuts to the parallel and perpendicular results.
+
 ### Plane and B-spline trims
 
 With positive rational weights, the signed plane-distance numerator
