@@ -1864,6 +1864,20 @@ so their two possible copies cannot be ordered by value. The
 variable word fails the tested schema, configuration and body
 joins. See [EXP-1530](https://github.com/blussyya/sldprt-research-dump/blob/bb4e9c45cee6b07910883956f7db9664ae3e52f2/knowledge/evidence/EXP1530.md).
 
+The SWIFT release word matches a History row in all 11
+original and 10 independent comparisons. The low three
+build-date bytes occur in that row in 11 originals and nine
+independent streams. Two independent matches use an earlier
+date in the same row. One stream has no matching date. This
+does not assign the fourth byte or select the latest save.
+See [EXP-1533](https://github.com/blussyya/sldprt-research-dump/blob/37311faef92f38a9bea51e4afbd75e94219f55e7/knowledge/evidence/EXP1533.md).
+
+The literal edge-radius class joins four native FIN side
+pairs in five replay states. A separately saved scalar has
+the same radius bits as 12 result cylinders in three other
+states. Neither join assigns the class's component slot.
+See [EXP-1531](https://github.com/blussyya/sldprt-research-dump/blob/db4fd8f7f850e7161595a82b388f2773d2d4156f/knowledge/evidence/EXP1531.md).
+
 ### Cached mass properties and build metadata
 
 [EXP-1116](https://github.com/blussyya/sldprt-research-dump/blob/acc86bd4d666edcf120038c1de176772f7d791c5/knowledge/evidence/2026-12-19_v0.5-EXP1116.md) verifies centroid, volume, area and the centroid-relative inertia layout against independent native boundary integrals in 176 configurations. The CMgr core agrees with the owning native head in all 161 analytically checked cases with an exact Config-N copy. [EXP-1119](https://github.com/blussyya/sldprt-research-dump/blob/b6e0f0f584f6f05123d2f753420c7f7257cbc093/knowledge/evidence/2026-12-19_v0.5-EXP1119.md) uses separately decoded material density to verify the mass in kilograms and all six inertia terms. No display triangles enter the calculation.

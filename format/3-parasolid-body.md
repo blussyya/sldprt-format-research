@@ -1044,6 +1044,13 @@ certifies 21 of 53 selected edges, 12 across multiple cells.
 The nine single-cell and 12 shared-cell proofs do not select
 every branch or validate unsupported closed or periodic cuts.
 
+[EXP-1534](https://github.com/blussyya/sldprt-research-dump/blob/3e46e219cb9129bd97bb2298aae0a6777a298c7e/knowledge/evidence/EXP1534.md) splits the polynomial in both spline coordinates. Seven
+additional edges have a continuous, oriented root through 186
+knot cells. Every stored EDGE vertex and every wrapper point
+fails the literal cylinder equation. The certified branch
+extends to the proposed spline-domain ends; neither that
+domain nor the nearby points prove the original trim bounds.
+
 ### Native plane faces with holes
 
 Follow the literal FACE, LOOP, FIN, EDGE and vertex pointers.
@@ -1098,6 +1105,24 @@ levels exclude the apex between them. [EXP-1529](https://github.com/blussyya/sld
 such bands, all with one ring at the reference level. Another
 920 pass the placement and topology checks but fail the literal
 cone equation. Those cases have no exact band certificate.
+
+[EXP-1532](https://github.com/blussyya/sldprt-research-dump/blob/c1713e17a13a664c3694eda1c7888b9ec72def5f/knowledge/evidence/EXP1532.md) proves a positive distance for all 938 mismatching
+ring incidences under the same literal slope. The orthogonal
+distance to the unbounded positive cone is at most
+1.29 × 10⁻¹⁵ m. That distance does not identify the closest
+point on a finite face. A direct support on the opposite FIN
+contains 787 of those rings exactly.
+
+### Constant-round blend contacts
+
+A checked blend against a cylinder can give two separated
+analytic radius-shift branches. [EXP-1536](https://github.com/blussyya/sldprt-research-dump/blob/c02191311a28caa9032dcd3de8b4bb8fcd771709/knowledge/experiments/EXP1536.md) finds eight contacts
+where both EDGE vertices and all four saved limits favor the
+same branch. Seven other contacts have conflicting witnesses.
+The saved vertices and limits differ from the selected
+branch by up to 3.301 nm in the originals and 0.2480 nm in
+the independent set. Those are same-azimuth distances. The
+branch test does not recover a finite cut or set a tolerance.
 
 ### Native partial arcs on plane faces
 
