@@ -1164,6 +1164,50 @@ order fits the endpoint pairs better than swapping them.
 The EDGE vertices can still differ from the positions
 of the evaluated trim. Two of the 39 ring spans exceed one period and 37 fall
 short. Do not force exact closure.
+[EXP-1546](https://github.com/blussyya/sldprt-research-dump/blob/b6dbca0351cd474d5a2e8eafa19e1ff30ff8283b/knowledge/evidence/EXP1546.md) tests 255 nonorthogonal source frames.
+The endpoint evidence does not support one general
+choice of frame to orthogonalize. The three exact
+incident plane joins favor retaining the axis on
+those cases only; the archived endpoints still
+differ from the resulting circles.
+
+### Native ellipse support and trim
+
+A direct wrapped ellipse supplies two saved parameter
+words. [EXP-1547](https://github.com/blussyya/sldprt-research-dump/blob/f41eb6f9f93e1fb1814f826bfdf14775e6ab7e17/knowledge/evidence/EXP1547.md) verifies the direction on 40 such edges.
+Its whole-locus tests prove 59 exact plane incidences
+for orthogonal source frames, but none of 625 checked
+cylinder incidences is an exact match.
+
+An exact plane/cylinder section can be constructed
+from the two literal surfaces when its projected axes
+meet the source guards. [EXP-1551](https://github.com/blussyya/sldprt-research-dump/blob/3eed3b862aa913ce293554b46a3b900053ab3f45/knowledge/evidence/EXP1551.md) verifies 29 such
+sections. Every derived minor radius agrees with the
+archived ellipse, and every major radius differs.
+The full-curve upper bound is 1.176 × 10⁻¹⁴ m in
+the originals and 2.103 × 10⁻¹⁷ m in the independent
+set. A supported section does not replace the stored
+curve or identify an unwritten trim.
+
+### Exact finite B-curves and separate FIN carriers
+
+Restrict a direct rational B-curve by its saved
+TRIMMED_CURVE parameters. Check the homogeneous
+support equation in every occupied Bernstein piece.
+[EXP-1552](https://github.com/blussyya/sldprt-research-dump/blob/138d6aed03d133e68752248d64ce6c53ee8c6090/knowledge/evidence/EXP1552.md) finds two exact finite plane-supported
+curves whose wrapper points and actual EDGE vertices
+all match. Another 503 unwrapped basis domains match
+a plane and both ordered EDGE vertices. A whole
+basis-domain check does not recover an explicit trim.
+
+A FIN may retain a separate nonrational polynomial
+curve in the plane of an exact primary circle.
+[EXP-1548](https://github.com/blussyya/sldprt-research-dump/blob/13d68083eba10d698cca8959d8068c742244320f/knowledge/evidence/EXP1548.md) verifies a common direction and ordered
+endpoint join on 40 carriers, but none is exactly
+the circle. Four additional carriers reverse under
+the tested sense rule. Retain both records; neither
+close points nor LOOP incidence makes the two
+geometric carriers identical.
 
 ### Native and display geometry
 

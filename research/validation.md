@@ -1897,6 +1897,26 @@ lists match, one same-owner list does not, and two match
 only a neighboring owner. A matching list does not
 always name a unique archive owner.
 
+A component can repeat a native body atom without
+selecting its saved state. [EXP-1545](https://github.com/blussyya/sldprt-research-dump/blob/bbd11e0c5e0eace3cc2a41401460f73d3af2add2/knowledge/evidence/EXP1545.md) verifies five
+such words against the indexed feature and the exact
+same-body face name. The matching face also occurs
+in other replay states.
+
+A repeat appearance body is not a body selector.
+[EXP-1549](https://github.com/blussyya/sldprt-research-dump/blob/ac0d0e977d7e4139989c335c5dd4a94c0529b175/knowledge/evidence/EXP1549.md) finds 82 ordinary Config-0 occurrences
+of each checked 152-byte CMgr appearance body.
+A distinct literal face-reference prefix has one
+archive counterpart but does not identify a native
+face owner.
+
+A nested RF selector can choose a reference plane
+rather than a native face. [EXP-1550](https://github.com/blussyya/sldprt-research-dump/blob/6105323ba203ce5d48992a50fb9da19a6ed7452a/knowledge/evidence/EXP1550.md) checks three
+same-configuration LWDATA placements. The origins
+and translations are bit-exact. One rotation word
+differs only in the sign of zero. The adjoining
+stamp stays unassigned.
+
 ### Cached mass properties and build metadata
 
 [EXP-1116](https://github.com/blussyya/sldprt-research-dump/blob/acc86bd4d666edcf120038c1de176772f7d791c5/knowledge/evidence/2026-12-19_v0.5-EXP1116.md) verifies centroid, volume, area and the centroid-relative inertia layout against independent native boundary integrals in 176 configurations. The CMgr core agrees with the owning native head in all 161 analytically checked cases with an exact Config-N copy. [EXP-1119](https://github.com/blussyya/sldprt-research-dump/blob/b6e0f0f584f6f05123d2f753420c7f7257cbc093/knowledge/evidence/2026-12-19_v0.5-EXP1119.md) uses separately decoded material density to verify the mass in kilograms and all six inertia terms. No display triangles enter the calculation.
