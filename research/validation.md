@@ -1814,6 +1814,20 @@ XML checks support the name and table framing; the two saved
 strings cannot always be assigned evaluated and unevaluated roles.
 See [EXP-1505](https://github.com/blussyya/sldprt-research-dump/blob/8263b39d21101827665b4f91765f50b6336813f6/knowledge/evidence/2026-12-20_v0.5-EXP1505.md).
 
+Three full counted strings in a short external-document record
+can match a separately typed `moExtObject_c` in the same Config-N
+or ResolvedFeatures stream. Match the numeric configuration and
+its declaration before accepting a copy. Two independent examples
+match only a sibling and do not qualify. This does not identify
+the short class number or the words after the copied text.
+See [EXP-1517](https://github.com/blussyya/sldprt-research-dump/blob/b768a8d776abc276af4e3eea9cde6ea415eedb23/knowledge/evidence/EXP1517.md).
+
+A literal `moSwiftSchemaRef_c` can copy the node name from
+byte 43 of the same configuration's typed
+`SWIFT/ConfigN-Schema1` stream. The checked copy is not the
+configuration name or alias. The three words after it remain
+unassigned. See [EXP-1518](https://github.com/blussyya/sldprt-research-dump/blob/1d676e8e30310235cf43d0a9d7ed976f735204cf/knowledge/evidence/EXP1518.md).
+
 ### Cached mass properties and build metadata
 
 [EXP-1116](https://github.com/blussyya/sldprt-research-dump/blob/acc86bd4d666edcf120038c1de176772f7d791c5/knowledge/evidence/2026-12-19_v0.5-EXP1116.md) verifies centroid, volume, area and the centroid-relative inertia layout against independent native boundary integrals in 176 configurations. The CMgr core agrees with the owning native head in all 161 analytically checked cases with an exact Config-N copy. [EXP-1119](https://github.com/blussyya/sldprt-research-dump/blob/b6e0f0f584f6f05123d2f753420c7f7257cbc093/knowledge/evidence/2026-12-19_v0.5-EXP1119.md) uses separately decoded material density to verify the mass in kilograms and all six inertia terms. No display triangles enter the calculation.

@@ -1044,6 +1044,25 @@ certifies 21 of 53 selected edges, 12 across multiple cells.
 The nine single-cell and 12 shared-cell proofs do not select
 every branch or validate unsupported closed or periodic cuts.
 
+### Native plane faces with holes
+
+Follow the literal FACE, LOOP, FIN, EDGE and vertex pointers.
+A closed line loop needs the same vertex IDs as its neighbors.
+A full circle on one FIN may have no stored vertex. Use the
+plane, face and curve senses with exact signed winding to
+identify the outer loop. The first saved loop is not the outer
+on 2,895 of the 3,762 incidence-qualified plane faces in
+[EXP-1515](https://github.com/blussyya/sldprt-research-dump/blob/d8458b7fbd8762bab860ac17b87777902b91c465/knowledge/evidence/EXP1515.md).
+
+Exact containment proceeds only when the circle centres and
+any polygon vertices lie on the saved plane. Check the raw
+curve placement too. Compare disk distances in exact dyadic
+arithmetic, with strictly convex supporting half-planes for
+a polygon outer. [EXP-1516](https://github.com/blussyya/sldprt-research-dump/blob/a8147e78ac728b6c429b1d0f2db103edeb095569/knowledge/evidence/EXP1516.md) proves strict containment and
+nonintersection on 2,320 such faces. Do not infer a finite trim
+for inexact, touching, or otherwise untested loops from link
+closure alone.
+
 ### Native and display geometry
 
 A usable saved DisplayList supplies a mesh. Native reconstruction
