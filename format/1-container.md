@@ -1509,6 +1509,16 @@ for the verified end-face names. Some values also match under a shifted
 read; the class guard, not numeric coincidence, selects the offset.
 The result does not identify a single active historical state.
 
+#### Between a projection direction and its saved length
+
+In the checked 56-byte form, offsets +28 through +35 hold four
+variable u16le words. A counted empty Unicode CString is at +44;
+a 4-byte zero word and four FF bytes follow it. The word meanings
+remain open. One Net record differs in the first 28 bytes.
+Four original attachments match native straight edges, but that
+does not establish a general coordinate frame.
+See [EXP-1459](https://github.com/blussyya/sldprt-research-dump/blob/770adf3275e0140add82d429cc3ca75038d48d19/knowledge/evidence/2026-12-20_v0.5-EXP1459.md).
+
 #### From-end records before a named feature
 
 In the scoped original gaps, `moFromEndSpec_c` takes 21 bytes, then

@@ -183,6 +183,16 @@ It identified all 16 unmarked solids in the scoped LocalBodies-only
 group. It does not select the active configuration.
 See [EXP-1455](https://github.com/blussyya/sldprt-research-dump/blob/17a39981e85d388ceb457f5961bfe13f913b232e/knowledge/evidence/2026-12-20_v0.5-EXP1455.md).
 
+#### Empty native heads and missing sources
+
+A verified empty head is distinct from a file with no recognized
+native stream. Check the same configuration's LocalBodies before
+returning an empty-face result. An empty face-bearing head can
+coexist with embedded feature wires; those do not form a finished
+solid. Save code alone does not establish that a legacy body can
+or cannot be read.
+See [EXP-1458](https://github.com/blussyya/sldprt-research-dump/blob/c428a5a5f6582983570945237e8b5582906dd4ab/knowledge/evidence/2026-12-20_v0.5-EXP1458.md).
+
 ### LocalBodies entries
 
 A `LocalBodies` stream is a `u32le` entry count, then that many entries. All 41 streams (in 40
@@ -686,6 +696,40 @@ positions, not the whole nonparallel edge. Neither method needs
 writer triangle order, and float32 output quantization is a
 separate operation.
 See [EXP-1456](https://github.com/blussyya/sldprt-research-dump/blob/97061c1755e86523bc645c92c0d10946b03b845f/knowledge/evidence/2026-12-20_v0.5-EXP1456.md).
+
+### Plane and B-spline trims
+
+With positive rational weights, the signed plane-distance numerator
+has the original surface knot vectors. A monotone numerator along
+one axis and opposite signs at the two bounds certify one crossing
+for all parameters inside the other axis interval. The same test
+can follow knot insertion in an endpoint-derived rectangle.
+Certifying a root does not prove the saved EDGE uses it: compare
+with ordered vertices and any independent chart witnesses.
+See [EXP-1457](https://github.com/blussyya/sldprt-research-dump/blob/32d51f022078da1256069fc5a508b6ccc1585c06/knowledge/evidence/2026-12-20_v0.5-EXP1457.md).
+
+### Periodic bands and perpendicular axes
+
+Oriented FIN loops distinguish a torus band from its complement
+when both boundaries are full isocircles. Non-simple multi-FIN
+boundaries are outside that check. A tangent terminal trace
+retains the original vertex; it does not replace it with a
+nearby Newton root.
+See [EXP-1460](https://github.com/blussyya/sldprt-research-dump/blob/4089def56821c7236d2e57900eb7f5f3e85f3727/knowledge/evidence/2026-12-20_v0.5-EXP1460.md).
+
+An exact perpendicular-axis intersection has a nested square-root
+form in the torus meridian angle. The checked signs and full
+interval bounds cover 25 independent EDGE cuts; 23 more have only
+a certified prefix. The gap to a saved vertex does not bound the
+shape of a missing segment.
+See [EXP-1461](https://github.com/blussyya/sldprt-research-dump/blob/d03ef0d0c51335ca9a89ef1e1e9ad7dbe8471697/knowledge/evidence/2026-12-20_v0.5-EXP1461.md).
+
+In the 70 checked mixed-limit edges, the short final bridge to the
+original vertex stays within 3.296e-14 m of each analytic support by
+directed interval arithmetic. This is below the owning body's
+stored 1e-8 m resolution. It does not bound distance to a common
+intersection where the source vertex lies off the exact supports.
+See [EXP-1462](https://github.com/blussyya/sldprt-research-dump/blob/dc5a9ca928ea2f455145e7b22b1ec0b95363d479/knowledge/evidence/2026-12-20_v0.5-EXP1462.md).
 
 ### Native and display geometry
 
