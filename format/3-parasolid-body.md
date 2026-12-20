@@ -384,6 +384,17 @@ distinguishes a literal null value pointer, a missing
 attribute and an actual zero scalar. None is a default
 body-selection rule.
 
+[EXP-1693](https://github.com/blussyya/sldprt-research-dump/blob/6759b2f02177d356c697697c40e23a035e13635c/knowledge/evidence/scripts/EXP1693/EXP1693.md)
+checks that seven optional indexes are disjoint in
+289 ordinary LocalBodies frames. They leave 5,702,877
+coarse bytes, all within declared native payload
+([EXP-1688](https://github.com/blussyya/sldprt-research-dump/blob/487e54583fff1172b12e1637449813a785785bde/knowledge/evidence/scripts/EXP1688/EXP1688.md)).
+Complete byte positions do not settle the meanings of
+those payloads. In [EXP-1691](https://github.com/blussyya/sldprt-research-dump/blob/a11dff6ece2d17ed6a80b2168cb802fc6067d4c6/knowledge/evidence/scripts/EXP1691/EXP1691.md),
+a null primary EDGE carrier can have a nonnull member
+FIN carrier. Keep it as a candidate; the pointer does
+not verify a usable substitute trim.
+
 In [EXP-1682](https://github.com/blussyya/sldprt-research-dump/blob/22be61c6f4f74da51b96eecca341280d91932a6e/knowledge/evidence/scripts/EXP1682/EXP1682.md), two counted
 VisualStates ranges copy a cut-list atom sequence. Both
 numbered configurations contain the same source sequence,
@@ -551,6 +562,18 @@ Typed replay also passes the graph checks in all 1,277 indexed delta sections, i
 In a wide intersection sample, the eleven values are XYZ, U₁, U₂, V₁, V₂, the three tangent components and the chart parameter. Use the surface order from the intersection; both coordinates of a pair can be null. The tangent projection rule recovers 8,437 later chart steps from the header and sampled positions and tangents. The surface checks use the live state of each incident surface, not the finished model's surface by default. [Wide intersection checks](https://github.com/blussyya/sldprt-research-dump/blob/a5c40c7d2c2be98d62c8a2b5c3a88d345d976efb/knowledge/evidence/2026-12-17_v0.5-EXP663.md).
 
 A compact chart can share bit-identical ordered XYZ, the same header and the same ordered support definitions with a wide chart elsewhere in its partition history. In 566 matches the wide columns agree exactly. In 13 others the UV presence differs, but the chart parameter agrees within 10⁻¹². This does not supply wide columns for a compact chart without an observed copy. [Compact and wide chart comparison](https://github.com/blussyya/sldprt-research-dump/blob/a261419a08f9a5d67d8fbbd2c6afc149384c98aa/knowledge/evidence/2026-12-17_v0.5-EXP665.md).
+
+Ordinary LocalBodies and archived ResolvedFeatures also
+store compact three-double CHART rows beside a separate
+INTERSECTION_DATA record
+([EXP-1689](https://github.com/blussyya/sldprt-research-dump/blob/77715b61d77dcb1248d72ddca75c092804bf1eac/knowledge/evidence/scripts/EXP1689/EXP1689.md),
+[EXP-1692](https://github.com/blussyya/sldprt-research-dump/blob/e65d510fb509ba5fdef06d065a3edbc4975119d3/knowledge/evidence/scripts/EXP1692/EXP1692.md)).
+Read the companion count and its ordered support slots
+separately. Exact literal plane or axial projections support
+some words; an axial match is not a complete curved-surface
+UV pair. Some start or end T LIMITs have an extra tuple
+whose role remains unknown. These sampled positions do not
+choose a finite branch or establish continuous closure.
 
 ### ResolvedFeatures one-face bodies
 
@@ -1652,6 +1675,14 @@ the stored BODY linear-resolution word (about 10 nm).
 Keep those fields distinct. The comparison does not make
 the saved points coincide with their carriers and does not
 choose a repair tolerance.
+
+Across the broader 289-frame LocalBodies cohort,
+[EXP-1690](https://github.com/blussyya/sldprt-research-dump/blob/2b04a8a41869b3306900a5a6e0d21c1399e22cfc/knowledge/evidence/scripts/EXP1690/EXP1690.md)
+finds that every positive FACE tolerance word equals
+its same-frame BODY linear-resolution word. The positive
+EDGE and VERTEX words are larger. Keep their separate
+raw values and nulls. This does not establish an
+effective tolerance or interpretation of BODY.res_size.
 
 ### Complete native solids
 
