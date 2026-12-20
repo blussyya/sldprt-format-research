@@ -316,6 +316,15 @@ name binds the physical root stream that holds a complete
 The code-1950 control has both a numeric manager and
 a physical `Config-0-Body`; the code-1500 control has the
 manager without a recognized native body.
+
+[EXP-1661](https://github.com/blussyya/sldprt-research-dump/blob/67e8e62f5126a8bd4e9d19a90b6ce7904edd8c29/knowledge/evidence/scripts/EXP1661/EXP1661.md) locates the
+earlier typed density parameter at body +20 in code
+629, 1500 and 1950, and +24 in the eleven checked
+code-3400 records. The code-1500 `uoPart_c` payload
+ends with ten zero bytes; the code-1950 payload
+has 38 bytes and a separate native body. Neither
+the material value nor the terminal shape selects
+the native source.
 [EXP-1635](https://github.com/blussyya/sldprt-research-dump/blob/ae1a5ca1773958589396a4d30c3a6c023f1c5ca0/knowledge/evidence/scripts/EXP1635/EXP1635.md).
 
 ### LocalBodies entries
@@ -1526,6 +1535,16 @@ FIN senses choose the finite band. The two raw faces have
 the same section-node alias but different verified owners
 and different literal radii. No cap or material REGION
 follows from either open body.
+
+Across the same 29 one-face curved sheet candidates,
+the other thirteen [cylindrical sectors](https://github.com/blussyya/sldprt-research-dump/blob/5ec7a5aa47b321d65c7f10251645df6c7e28c63d/knowledge/evidence/scripts/EXP1659/EXP1659.md),
+ten [cone sheets](https://github.com/blussyya/sldprt-research-dump/blob/3b5fd137f8b16f6bcab5f6232ac8c83f3ac45a57/knowledge/evidence/scripts/EXP1660/EXP1660.md) and four
+[spin sheets](https://github.com/blussyya/sldprt-research-dump/blob/8ccced9b362e20873eba3324700b34739f55aaa8/knowledge/evidence/scripts/EXP1663/EXP1663.md) fail exact unchanged
+boundary checks. Readable reciprocal topology is a
+separate result from exact geometric closure. Some of
+the carriers agree with the surface and still miss a
+literal vertex. The checks do not predict a kernel's
+tolerance or justify moving a source point.
 
 ### Complete native solids
 
