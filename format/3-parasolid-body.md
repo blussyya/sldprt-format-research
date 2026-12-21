@@ -2162,6 +2162,29 @@ The other chart rows do not establish a shared
 role for their coarse words. Saved terminals
 alone do not bind actual FIN endpoints.
 
+[EXP-2108](https://github.com/blussyya/sldprt-research-dump/blob/ece4faf53a9a8090dee8e60801ea8127d815ce1f/knowledge/evidence/scripts/EXP2108/EXP2108.md)
+rereads the four actual attached EDGE records.
+One has a simple exact finite path: lift the
+unchanged rational section along the unit sweep
+to the literal plane at each U. Its ten spans
+join exactly and have no self-crossing. Both
+ordered FIN points equal the two clamped ends
+and their saved L LIMITs; both attached loop
+vertex walks close. Its final saved UV still
+does not evaluate to the final saved XYZ.
+Three other edges retain literal endpoint
+conflicts. The proof is local to one optional
+frame and does not certify either FACE or BODY.
+
+[EXP-2109](https://github.com/blussyya/sldprt-research-dump/blob/ece4faf53a9a8090dee8e60801ea8127d815ce1f/knowledge/evidence/scripts/EXP2109/EXP2109.md)
+adds literal cylinder XYZ-cell exclusions to
+a native spline UV-cell check. All 2,147 joined
+rows fail at least one necessary condition.
+Four independent rows admit a cylinder point
+in their saved cells, but have no joint spline
+witness. A cylinder-only witness cannot locate
+a spline trim or identify its saved parameters.
+
 [EXP-2106](https://github.com/blussyya/sldprt-research-dump/blob/09d4679510de4feb592517ac93215842cf052359/knowledge/evidence/scripts/EXP2106/EXP2106.md)
 finds eight XYZ rounding cells containing exact
 points on both an unchanged plane and cone in one
