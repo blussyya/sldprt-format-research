@@ -924,12 +924,13 @@ axis. A FIN's alternate curve is not a substitute
 for the attached face carrier.
 
 Across the common 1,214-file selected roster,
-[EXP-1948](https://github.com/blussyya/sldprt-research-dump/blob/a459625997db18a354f23a8eb20997750540e459/knowledge/evidence/scripts/EXP1948/EXP1948.md)
-finds at least one strict LINE, CIRCLE or PLANE
-exclusion in 728 files. A file without an exclusion
-can have untested records or overlapping cell
-intervals. These are scoped source checks, not an
-arbitrary-file success or failure rate.
+[EXP-2017](https://github.com/blussyya/sldprt-research-dump/blob/f0f9d4d07f5fb3a7ddf412bb61757ceab31252cd/knowledge/evidence/scripts/EXP2017/EXP2017.md)
+finds a strict LINE, CIRCLE, PLANE or CYLINDER
+exclusion in 734 files. Adding the owned-cylinder
+comparison accounts for six more files than the
+earlier three-carrier test. A file without a strict
+result may have untested records or overlapping
+cells. This is not an arbitrary-file failure rate.
 
 Some mismatches do have a local exact in-cell
 witness. [EXP-1947](https://github.com/blussyya/sldprt-research-dump/blob/a459625997db18a354f23a8eb20997750540e459/knowledge/evidence/scripts/EXP1947/EXP1947.md)
@@ -972,6 +973,15 @@ literal cylinder and ring frames. Fourteen axial
 LINE generators lie outside their own cylinders
 along the entire finite segment. The two earlier
 full-ring cylindrical sheet certificates stay separate.
+
+The [joint rounding-cell check](https://github.com/blussyya/sldprt-research-dump/blob/f0f9d4d07f5fb3a7ddf412bb61757ceab31252cd/knowledge/evidence/scripts/EXP2018/EXP2018.md)
+keeps the literal cylinder, circle radii and axes fixed.
+For all 26 generators a transverse point exists inside
+the same cells for both saved POINTs and the LINE
+origin. That includes all 14 literal misses. This
+explains how rounding could permit the local joins;
+it does not show how the writer computed them, change
+the source or certify an unchanged sheet.
 
 The [rolling-ball cone axis check](https://github.com/blussyya/sldprt-research-dump/blob/5f929c8028caf9338b37e9c12a1ac5c0c71b9a30/knowledge/evidence/scripts/EXP2002/EXP2002.md)
 constructs a common line within the stored origin

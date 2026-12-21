@@ -390,10 +390,22 @@ more than one face in saved states, so the word
 cannot select the owner alone. Independent Net
 checks admit no additional copy under those guards.
 
-The [extracted-stream ledger](https://github.com/blussyya/sldprt-research-dump/blob/15692f2397b955a5dc1886db21e3727d96fe6e30/knowledge/evidence/scripts/EXP2004/EXP2004.md)
-leaves 3,703,394 outside bytes in ResolvedFeatures,
-within 6,670,701 extracted outside bytes. The separately
+The [extracted-stream ledger](https://github.com/blussyya/sldprt-research-dump/blob/a1dfe6ec599a41271540515fc62171f6ee7dbeee/knowledge/evidence/scripts/EXP2014/EXP2014.md)
+leaves 3,702,752 outside bytes in ResolvedFeatures,
+within 6,667,295 extracted outside bytes. The separately
 expanded archive has a different offset space.
+
+### Terminal exploded-view manager
+
+In the [checked 231-byte terminal form](https://github.com/blussyya/sldprt-research-dump/blob/a1dfe6ec599a41271540515fc62171f6ee7dbeee/knowledge/evidence/scripts/EXP2014/EXP2014.md),
+the ordinary Config-N tail opens with a literal
+`moPrtExplViewManager_c` declaration. Count from that
+declaration. The u32 at +87 and the u32 at +99 can
+match one release/build pair in History. Both words
+match in 76 Original and 335 independent Net records.
+An exact pair often refers to an earlier entry, so
+do not use it as the final save code, the active
+configuration flag or a geometry transform.
 
 ### Cut-list property tables
 
