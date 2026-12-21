@@ -716,9 +716,9 @@ strictly above the maximum; neither stored
 state byte distinguishes the two body types
 here.
 
-The [exact native body inventory](https://github.com/blussyya/sldprt-research-dump/blob/8f41c5019ce5a60b0e29acd529f39c2f9e4f44e7/knowledge/evidence/scripts/EXP2080/EXP2080.md)
+The [exact native body inventory](https://github.com/blussyya/sldprt-research-dump/blob/1037e18eb7fc2ef2d27f0457c7e449c669f9fef2/knowledge/evidence/scripts/EXP2082/EXP2082.md)
 joins the selected certificates without opening model
-files. It contains 131 solid BODYs in 129 files
+files. It contains 133 solid BODYs in 131 files
 across 19 save codes, plus 15 open sheet BODYs in
 five other files. The inventory tests neither a
 converter nor arbitrary files.
@@ -730,6 +730,10 @@ edges distinguish its quarter arcs from their
 complements. The seven faces have complete
 incidence from both stored REGION shell routes.
 The direct BODY shell roster alone is incomplete.
+[EXP-2081](https://github.com/blussyya/sldprt-research-dump/blob/1037e18eb7fc2ef2d27f0457c7e449c669f9fef2/knowledge/evidence/scripts/EXP2081/EXP2081.md)
+checks the same dimensions and finite geometry in
+two distinct code-15000 archives. The matching
+signature does not prove shared save ancestry.
 
 [EXP-1954](https://github.com/blussyya/sldprt-research-dump/blob/de03294624f3859ee8db65ff6e6a0c7dcdcd348f/knowledge/evidence/scripts/EXP1954/EXP1954.md)
 certifies a rounded-end prism with a through-hole.
@@ -2079,6 +2083,18 @@ witnesses. Two others match the axial word but
 have disjoint radial intervals. The four
 nonunit Original frames stay coarse. The extra
 terminal tuple does not identify a finite cut.
+
+[EXP-2079](https://github.com/blussyya/sldprt-research-dump/blob/c487e5671aaf3f64fe67a64db1008b693ecf8df7/knowledge/evidence/scripts/EXP2079/EXP2079.md)
+checks the ordered spline-side parameters of four
+code-4 intersections in one Original frame. In
+2,114 of 2,147 rows, the full saved UV rounding
+box cannot reproduce the saved XYZ box under
+the literal spline interpretation. Thirty-two
+central misses are not decided over their boxes,
+and one row fails the domain check. Five ends
+still fail the spline test despite their exact
+stored LIMIT/CHART XYZ copy. Do not infer a new
+parameter field or finite trim from these rows.
 
 ### Literal offset trim disagreement
 

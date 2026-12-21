@@ -457,8 +457,23 @@ and within the next named-node boundary. This
 assigns 456 string bytes. The rest of those tails
 does not receive a role.
 
-The extracted ledger leaves 3,694,940 outside bytes
-in ResolvedFeatures within 6,656,346 extracted outside
+[EXP-2075](https://github.com/blussyya/sldprt-research-dump/blob/c487e5671aaf3f64fe67a64db1008b693ecf8df7/knowledge/evidence/scripts/EXP2075/EXP2075.md)
+checks three copied document strings against one
+literal source in the same numbered configuration.
+Two Original windows give 448 new bytes. A Net
+sibling-only counterexample rules out selecting
+a configuration from the strings alone.
+
+[EXP-2077](https://github.com/blussyya/sldprt-research-dump/blob/c487e5671aaf3f64fe67a64db1008b693ecf8df7/knowledge/evidence/scripts/EXP2077/EXP2077.md)
+reads the point, three basis columns and their
+negative projection in two absolute reference
+records. The code-15000 point matches a literal
+native POINT; the code-16000 point does not.
+Neither record identifies a native face or
+feature owner. The added fields take 344 bytes.
+
+The extracted ledger leaves 3,694,596 outside bytes
+in ResolvedFeatures within 6,655,554 extracted outside
 bytes. Ordinary Config-N still accounts for 813,884.
 The separately expanded archive has a different
 offset space.
