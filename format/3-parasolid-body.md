@@ -499,6 +499,22 @@ boundary in the saved graph. EDGE 602 has an opposing
 torus that excludes both saved endpoints. Neither
 result certifies a new whole BODY.
 
+[EXP-1797](https://github.com/blussyya/sldprt-research-dump/blob/14a33804a3a22fd7f75ac6c041e5ad20a6f43293/knowledge/evidence/scripts/EXP1797/EXP1797.md)
+proves the four retained UV traces of FACE 646 join
+to a simple loop in their chart. At two joins the
+evaluated traces coincide with each other and disagree
+with the stored VERTEX POINTs. The positive precision
+words in [EXP-1799](https://github.com/blussyya/sldprt-research-dump/blob/6584c9573d901ffd0cab959c53c2fabe8a722aec/knowledge/evidence/scripts/EXP1799/EXP1799.md)
+do not select a tolerance or precedence.
+
+[EXP-1802](https://github.com/blussyya/sldprt-research-dump/blob/9ad21bff69cd79c57cf0dc1bd1260e2274f04e97/knowledge/evidence/scripts/EXP1802/EXP1802.md)
+finds two code-3400 files with an exact finite FIN
+trace on PLANE 1507. It meets the saved vertices but
+lies strictly to one side of the opposing plane. The
+other FIN's distinct trace lies in both planes
+and misses both saved vertices. Do not replace the
+two retained descriptions with one exact shared edge.
+
 ### LocalBodies entries
 
 A `LocalBodies` stream is a `u32le` entry count, then that many entries. All 41 streams (in 40
