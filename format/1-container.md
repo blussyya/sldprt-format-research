@@ -412,9 +412,24 @@ Read the nested prefix at gap +4 in the checked
 224- and 232-byte layouts. The header copy does not
 transfer the following name or a topology owner.
 
-The [extracted-stream ledger](https://github.com/blussyya/sldprt-research-dump/blob/8e2bdca324e8df0b6e25b9c40e65832724284ba3/knowledge/evidence/scripts/EXP2036/EXP2036.md)
-leaves 3,695,952 outside bytes in ResolvedFeatures,
-within 6,658,127 extracted outside bytes. Ordinary
+The [nested child check](https://github.com/blussyya/sldprt-research-dump/blob/d4622f46db86482a7fdc62391c1283a0a4cf7ab1/knowledge/evidence/scripts/EXP2038/EXP2038.md)
+locates a short `moExtObject_c` tag and two ordered
+preloaded string handles at nested-header +46. In
+21 code-9000 records, the ordinary same-numbered
+archive resolves both handles, and an earlier literal
+FR repeats all six bytes. The parent tag and the
+remaining fields are still unassigned.
+
+Two [saved poses](https://github.com/blussyya/sldprt-research-dump/blob/d4622f46db86482a7fdc62391c1283a0a4cf7ab1/knowledge/evidence/scripts/EXP2040/EXP2040.md)
+repeat a typed reference plane's origin by bits.
+The Original record negates the literal normal;
+the independent Net record keeps its sign. The
+preceding stamped topology name does not identify
+either reference plane as a native FACE.
+
+The [extracted-stream ledger](https://github.com/blussyya/sldprt-research-dump/blob/d4622f46db86482a7fdc62391c1283a0a4cf7ab1/knowledge/evidence/scripts/EXP2040/EXP2040.md)
+leaves 3,695,778 outside bytes in ResolvedFeatures,
+within 6,657,953 extracted outside bytes. Ordinary
 Config-N accounts for 814,197 of those bytes. The
 separately expanded archive has a different offset space.
 

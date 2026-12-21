@@ -2426,6 +2426,26 @@ endpoints: 12 round to the stored word and 41 are
 different representable words. That diagnostic does
 not replace a saved parameter or certify the body.
 
+### Inward components and separate exterior failures
+
+[EXP-2037](https://github.com/blussyya/sldprt-research-dump/blob/d4622f46db86482a7fdc62391c1283a0a4cf7ab1/knowledge/evidence/scripts/EXP2037/EXP2037.md)
+checks a closed inward cylinder and two disk faces on
+one BODY in `010d17d5`. Exact coaxial rims, planes
+and opposed FIN uses bound that component. On a
+separate exterior shell, a saved POINT misses its
+literal PLANE. The component proof does not certify
+containment in an exact whole solid. Three other
+checked BODYs consist of touching outward boxes
+and contain no inward box.
+
+[EXP-2039](https://github.com/blussyya/sldprt-research-dump/blob/d4622f46db86482a7fdc62391c1283a0a4cf7ab1/knowledge/evidence/scripts/EXP2039/EXP2039.md)
+finds ten code-2 chart rows on two Net planes whose
+ordered UV and XYZ rounding cells admit a common
+point. Swapped, sign-flipped and displaced pairs fail.
+A cylinder tail pair separately matches the projected
+first saved T point, not the second. Neither test gives
+a general code-2 rule or a finite trim.
+
 ### Spline boundary sections and stored precision roles
 
 On one planar face in `c292e7e2`, all eleven
