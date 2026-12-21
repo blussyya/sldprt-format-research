@@ -207,6 +207,17 @@ rows. Ten Net headers cannot supply the independent scope
 under the checked parser. Preserve the middle word as
 corroboration, not a selection rule.
 
+Ten formerly withheld Net files use a shorter
+[code-3800 header](https://github.com/blussyya/sldprt-research-dump/blob/b80b989c3de47d6b09c120b04d532ba2baa4a9e7/knowledge/evidence/scripts/EXP1813/EXP1813.md). Read the
+single CMgrHdr2 row through its last counted
+field; this layout stores neither the later
+four-byte row tail nor the four-byte footer.
+The literal active flag, separate CMgr roster
+and sole ordinary native configuration agree on
+ID 0 without consulting ModelStamps. Its middle
+word separately agrees in all ten. This check
+has no code-3800 configuration with siblings.
+
 #### Authority for LocalBodies-only configurations
 
 A LocalBodies graph can be complete even when evidence for the
@@ -476,6 +487,27 @@ attribute LIST and its single pointer block. The occupied
 prefix gives all local definition-chain heads, and the
 spare entries are literal nulls. The check does not assign
 meanings or precedence to the attributes.
+
+A [BODY roster audit](https://github.com/blussyya/sldprt-research-dump/blob/6a67fba2a7300d092b40505f08c89e0bbae65acb/knowledge/evidence/scripts/EXP1803/EXP1803.md) distinguishes
+a literal null from a nonnull archived link
+whose target is not in the frame. Do not attach
+the unresolved next or previous links to a
+neighboring LocalBodies section. In 999
+independent ordinary partitions, the WORLD
+head and reciprocal links reach the complete
+same-frame BODY list. Direct BODY-owned POINT
+lists differ from the POINTs owned by boundary
+VERTEX records.
+
+The [BODY type check](https://github.com/blussyya/sldprt-research-dump/blob/9ad21bff69cd79c57cf0dc1bd1260e2274f04e97/knowledge/evidence/scripts/EXP1800/EXP1800.md) matches code 1
+to faces and a solid REGION and code 3 to faces
+and only void regions in this archive. It does
+not attest physical closure. The [highest ID
+word](https://github.com/blussyya/sldprt-research-dump/blob/40262f59ee60a88580fe5055cde3b80feb4b30fe/knowledge/evidence/scripts/EXP1804/EXP1804.md) bounds the positive declared
+node IDs, not transport indices. It can be
+strictly above the maximum; neither stored
+state byte distinguishes the two body types
+here.
 
 The [exact native body inventory](https://github.com/blussyya/sldprt-research-dump/blob/b5e50c948dc9563b4f70f2fe8b3cdda6ead9aac0/knowledge/evidence/scripts/EXP1769/EXP1769.md)
 joins the separate selected certificates without opening
@@ -1064,6 +1096,20 @@ are distinct from those LIMITs and also miss the literal
 cone. The stored precision words do not make either record
 exact or assign a repair rule.
 
+The [compact chart check](https://github.com/blussyya/sldprt-research-dump/blob/40262f59ee60a88580fe5055cde3b80feb4b30fe/knowledge/evidence/scripts/EXP1805/EXP1805.md) binds each
+qualified INTERSECTION to its own two ordered
+supports, LIMITs, CHART and companion record.
+A shared H node can be both limits. A minus
+sense does not imply reversed sample rows.
+[The LIMIT term-use byte](https://github.com/blussyya/sldprt-research-dump/blob/451a97c6c589fb0d5a19c02f4629cbe362f6db01/knowledge/evidence/scripts/EXP1807/EXP1807.md) is `F`
+on six T ends; known FIN coincidences occur in
+both directions, so that byte cannot choose
+one FIN. Ordered axial companion words can
+match different [binary64 rounding
+alternatives](https://github.com/blussyya/sldprt-research-dump/blob/451a97c6c589fb0d5a19c02f4629cbe362f6db01/knowledge/evidence/scripts/EXP1806/EXP1806.md) with nonunit axes. Do
+not choose a general projection or tolerance
+from the stored chart samples.
+
 ### Swept section and cylinder trims
 
 For an orthogonal cylinder axis and sweep, invert each LIMIT on the
@@ -1486,6 +1532,23 @@ lies below the literal U domain and was not evaluated.
 Neither a substitute support nor an exact closure rule
 was established. The periodic flag alone does not authorize
 wrapping, replacing a curve, or moving an endpoint.
+
+Read [the eight spline interval marker
+bytes](https://github.com/blussyya/sldprt-research-dump/blob/451a97c6c589fb0d5a19c02f4629cbe362f6db01/knowledge/evidence/scripts/EXP1808/EXP1808.md) separately from their numeric
+endpoints. A B byte does not require equality
+to the native knot bound. P repeats on two Net
+periodic surfaces with exact seam failures.
+[Form and self-intersection codes](https://github.com/blussyya/sldprt-research-dump/blob/1bcf27c977d118e6f5e130b682a22bcb5be8303f/knowledge/evidence/scripts/EXP1809/EXP1809.md)
+are saved enum bytes; the checked control grids
+all have affine rank three, so that rank alone
+does not distinguish the form codes or settle
+closure.
+
+Five formerly withheld [B-curve owner
+links](https://github.com/blussyya/sldprt-research-dump/blob/1bcf27c977d118e6f5e130b682a22bcb5be8303f/knowledge/evidence/scripts/EXP1810/EXP1810.md) point to a SWEPT_SURF whose
+section directly names the same B_CURVE. This
+identifies the section dependency without
+proving a selected trim.
 
 ### Exact plane-section root rectangles
 
