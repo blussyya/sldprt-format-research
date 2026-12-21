@@ -531,6 +531,13 @@ boundary in the saved graph. EDGE 602 has an opposing
 torus that excludes both saved endpoints. Neither
 result certifies a new whole BODY.
 
+The open peer of EDGE 705 has one retained vertex-chain
+link to a FIN on a different EDGE at the same VERTEX.
+[EXP-1825](https://github.com/blussyya/sldprt-research-dump/blob/cc20cb92291265b4240e3fbb5731963703674fe7/knowledge/evidence/scripts/EXP1825/EXP1825.md) records the null loop, forward, backward and
+curve slots and the fifth, nonnull slot. Do not require the
+five-null historical dummy encoding to recognize this
+checked open boundary.
+
 [EXP-1797](https://github.com/blussyya/sldprt-research-dump/blob/14a33804a3a22fd7f75ac6c041e5ad20a6f43293/knowledge/evidence/scripts/EXP1797/EXP1797.md)
 proves the four retained UV traces of FACE 646 join
 to a simple loop in their chart. At two joins the
@@ -1564,6 +1571,28 @@ all have affine rank three, so that rank alone
 does not distinguish the form codes or settle
 closure.
 
+[EXP-1821](https://github.com/blussyya/sldprt-research-dump/blob/cc20cb92291265b4240e3fbb5731963703674fe7/knowledge/evidence/scripts/EXP1821/EXP1821.md) reads the remaining four
+original/extended interval fields even where a value
+does not equal the native knot bound. The historical
+reference describes extension, so equality to the
+native knots is not the field definition. The saved
+D marker also does not prove an exact collapse:
+[EXP-1827](https://github.com/blussyya/sldprt-research-dump/blob/2a9e286e5effe69c58ae98b2de2ae125cc616497/knowledge/evidence/scripts/EXP1827/EXP1827.md) finds eleven collapsed Original
+boundaries and nine with nonzero literal variation.
+
+[EXP-1831](https://github.com/blussyya/sldprt-research-dump/blob/6b517495e0f60784ade0c1fe2e0f71c7c4eb72ca/knowledge/evidence/scripts/EXP1831/EXP1831.md) proves literal straight
+rulings on 28 archived form-9 grids and all 347
+form-11 grids. In 313 form-11 grids the whole
+profile pair also has one fixed nonzero translation.
+The other 34 retain straight individual rulings;
+[EXP-1834](https://github.com/blussyya/sldprt-research-dump/blob/bc20710529147d1b51830bfde43fc9c12e9f3c6f/knowledge/evidence/scripts/EXP1834/EXP1834.md) proves their displacement is
+nonconstant, even though the difference is tiny.
+In the other fourteen form-9 grids, [EXP-1833](https://github.com/blussyya/sldprt-research-dump/blob/bc20710529147d1b51830bfde43fc9c12e9f3c6f/knowledge/evidence/scripts/EXP1833/EXP1833.md)
+finds exact nonstraight sections in both literal
+parameter directions. This does not exclude a
+different ruled parameterization. The form byte
+cannot replace the stored spline or verify a face.
+
 The [periodic-U FACE 81 check](https://github.com/blussyya/sldprt-research-dump/blob/4466294cc72fbb028fb6fe2cf018f1ffd8381f58/knowledge/evidence/scripts/EXP1812/EXP1812.md)
 proves that the two literal U boundary profiles
 share position and first derivative. None of the
@@ -1574,7 +1603,11 @@ parameters and leave those bounds. In
 meets both literal saved endpoints; the peer
 plane frames fail the exact orthonormality guard.
 Periodic profile equality does not certify a
-closed finite trim.
+closed finite trim. [EXP-1830](https://github.com/blussyya/sldprt-research-dump/blob/2a9e286e5effe69c58ae98b2de2ae125cc616497/knowledge/evidence/scripts/EXP1830/EXP1830.md)
+also excludes rounding alone for the eight checked
+peer plane-to-point uses. The normal and each point
+and origin word may vary within its own closed
+binary64 cell; the residual signs remain nonzero.
 
 Five formerly withheld [B-curve owner
 links](https://github.com/blussyya/sldprt-research-dump/blob/1bcf27c977d118e6f5e130b682a22bcb5be8303f/knowledge/evidence/scripts/EXP1810/EXP1810.md) point to a SWEPT_SURF whose
