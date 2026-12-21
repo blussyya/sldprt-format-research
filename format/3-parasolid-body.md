@@ -89,6 +89,15 @@ places all 13 changed bytes in the fourth stage
 header word. All seven paired replay steps give identical
 typed states within their own pairs, without making the raw history equal.
 
+[EXP-1967](https://github.com/blussyya/sldprt-research-dump/blob/3181e5bf51ef3a9394cfe35e0ad3d0000ff53104/knowledge/evidence/scripts/EXP1967/EXP1967.md)
+checks 556 unresolved LocalBodies BODY links.
+Where the ordinary first Partition is readable
+and unique, looking up the same numbers finds
+no BODY. Keep transport indices local to
+their transmit.
+The valid reciprocal WORLD rosters in the separate
+Net cohort do not resolve those missing targets.
+
 [EXP-1942](https://github.com/blussyya/sldprt-research-dump/blob/75885c870bfbf72ded193bf4e5488f351d0889eb/knowledge/evidence/scripts/EXP1942/EXP1942.md)
 applies the already verified short active header
 to the narrow Net metadata screen. It passes
@@ -562,12 +571,20 @@ circular GEOMETRIC_OWNER rings. A self-ring is not an
 unterminated list. Stored owner hooks do not establish
 a finite interval or authorize replacing an EDGE carrier.
 
-The [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/972eb2d13891039fe57eb8620c2854594204c909/knowledge/evidence/scripts/EXP1933/EXP1933.md)
-leaves 88,096 coarse bytes within declared native
-fields in the same 289 ordinary LocalBodies frames.
-Each added interval has its own frame and declared
-field check. This is an offset inventory, not a
+The [combined LocalBodies offset audit](https://github.com/blussyya/sldprt-research-dump/blob/a817b747fb5048456ea5de45b92cddee263481c1/knowledge/evidence/scripts/EXP1969/EXP1969.md)
+leaves 78,451 coarse bytes within declared native
+fields in the same 289 frames. Each removal is an
+exact field interval. This is a byte index, not a
 percentage of the whole format.
+
+An encoded null is not a missing declaration.
+[EXP-1968](https://github.com/blussyya/sldprt-research-dump/blob/a817b747fb5048456ea5de45b92cddee263481c1/knowledge/evidence/scripts/EXP1968/EXP1968.md)
+verifies nulls at 498 REGION attribute-group
+pointers and 146 separate optional frame slots.
+The frame slots do not identify a transform.
+[EXP-1966](https://github.com/blussyya/sldprt-research-dump/blob/3181e5bf51ef3a9394cfe35e0ad3d0000ff53104/knowledge/evidence/scripts/EXP1966/EXP1966.md)
+separates vertexless FIN successor nulls from
+the nulls that actually terminate VERTEX chains.
 
 [EXP-1927](https://github.com/blussyya/sldprt-research-dump/blob/cf57e3831d09acb558f27d6f522e31ec243df23f/knowledge/evidence/scripts/EXP1927/EXP1927.md)
 reads three angular words on an ordered nonorthogonal
@@ -578,6 +595,17 @@ The saved sample is still off both tested carriers.
 Neither set of observations selects a whole-frame
 normalization or turns a sampled curve into an
 exact shared trim.
+
+[EXP-1956](https://github.com/blussyya/sldprt-research-dump/blob/02ae9563ac5091f50fd8f3d8f9607dc677ee8734/knowledge/evidence/scripts/EXP1956/EXP1956.md)
+identifies six compact sweep travel words. Unit
+axis projection agrees with the ordered word.
+A separate exact evaluation of the literal B-curve
+section at the saved parameters also falls inside
+all three saved XYZ rounding cells. The held-out
+Net source confirms the same rounded XYZ check
+on 166 ordered rows. Keep projection-only
+cases unassigned. A sample match does not choose
+a continuous trim.
 
 The [four-column check](https://github.com/blussyya/sldprt-research-dump/blob/03ca0719838d703a804b985729e5857483a39b8a/knowledge/evidence/scripts/EXP1878/EXP1878.md)
 and [single-support pair check](https://github.com/blussyya/sldprt-research-dump/blob/03ca0719838d703a804b985729e5857483a39b8a/knowledge/evidence/scripts/EXP1882/EXP1882.md)
@@ -644,17 +672,30 @@ strictly above the maximum; neither stored
 state byte distinguishes the two body types
 here.
 
-The [exact native body inventory](https://github.com/blussyya/sldprt-research-dump/blob/cf57e3831d09acb558f27d6f522e31ec243df23f/knowledge/evidence/scripts/EXP1928/EXP1928.md)
+The [exact native body inventory](https://github.com/blussyya/sldprt-research-dump/blob/3181e5bf51ef3a9394cfe35e0ad3d0000ff53104/knowledge/evidence/scripts/EXP1971/EXP1971.md)
 joins the selected certificates without opening model
-files. It contains 118 solid BODYs in 116 files across
-19 save codes, plus 15 open sheet BODYs in five other
-files. The two independently held-out solids use
-only unchanged native geometry: one six-plane
-convex solid and one cylinder with two planar caps.
-Three other held-out parts have complete reciprocal
-topology but fail literal support checks; they are
-not counted. The inventory tests neither a converter
-nor arbitrary files.
+files. It contains 124 solid BODYs in 122 files
+across 19 save codes, plus 15 open sheet BODYs in
+five other files. The inventory tests neither a
+converter nor arbitrary files.
+
+[EXP-1954](https://github.com/blussyya/sldprt-research-dump/blob/de03294624f3859ee8db65ff6e6a0c7dcdcd348f/knowledge/evidence/scripts/EXP1954/EXP1954.md)
+certifies a rounded-end prism with a through-hole.
+[EXP-1960](https://github.com/blussyya/sldprt-research-dump/blob/02ae9563ac5091f50fd8f3d8f9607dc677ee8734/knowledge/evidence/scripts/EXP1960/EXP1960.md)
+certifies a stadium extrusion with a nested stadium
+slot. Both use the actual finite cap and wall traces.
+
+[EXP-1964](https://github.com/blussyya/sldprt-research-dump/blob/0a6cf5daff87db94ecec9acf2c718f5232093038/knowledge/evidence/scripts/EXP1964/EXP1964.md)
+and [EXP-1970](https://github.com/blussyya/sldprt-research-dump/blob/3181e5bf51ef3a9394cfe35e0ad3d0000ff53104/knowledge/evidence/scripts/EXP1970/EXP1970.md)
+check circular plates with four, six and seven
+through-bores. The actual cap loops give the ring
+count and the ordered owned surfaces give the
+orientation and axial pairing. Check each bore disk
+against the outer disk and every other bore disk.
+The same axial translation preserves those exact
+comparisons. Another saved plate fails both its
+literal cylinder and cap-plane incidence at one
+unchanged ring, so it stays out of the inventory.
 
 [EXP-1923](https://github.com/blussyya/sldprt-research-dump/blob/e5416712c2318c08b023b6057befe400454c7a1a/knowledge/evidence/scripts/EXP1923/EXP1923.md)
 adds an exact half-cylinder from selected Config-0
