@@ -55,9 +55,10 @@ without the size word, wraps the 2011 `DisplayLists__ZLB` stream
 **First, which configuration.** A part keeps a `Config-N-Partition` for every configuration that
 was rebuilt, and they can be quite different: one online part has configurations 0 to 3 with 378,
 318, 777 and 13 faces, and its mesh shows 13. The one to read is the one active at save time.
-`Header2` is a copy of that configuration's `Contents/Config-N-ModelHeader` (only the document
-name can differ, after a rename). Compare exact Header2 and ModelHeader bytes where
-both exist. Similarity is not a tie-breaker. On two early online parts one header
+`Header2` can exactly copy that configuration's `Contents/Config-N-ModelHeader`.
+The feature-log prefix can also agree when the full streams differ.
+Compare whole Header2 and ModelHeader bytes where both exist.
+Similarity alone is not a tie-breaker. On two early online parts one header
 match was exact and none of the others was (see [EXP-084][exp084]).
 
 Earlier tests used the saved mesh to choose a configuration when ModelHeader
@@ -96,6 +97,17 @@ code-3800 cases documented earlier. One of those
 heads is bodyless. The unique active flag in the
 remaining file is not an independently unique
 stamp; keep the different checks separate.
+
+[EXP-1953](https://github.com/blussyya/sldprt-research-dump/blob/a459625997db18a354f23a8eb20997750540e459/knowledge/evidence/scripts/EXP1953/EXP1953.md)
+corroborates Config 3 in that last file through the
+40 typed feature logs in its `Config-3` archive.
+The first 2,804 bytes of `Header2` match the
+embedded header after accounting for its 84 local
+class references. No separate ModelHeader exists.
+Other files have identical log copies in multiple
+embedded headers, so log equality does not select
+the active number by itself. This Config 3 body
+still has a strictly inconsistent literal LINE endpoint.
 
 For the earlier mesh comparison, keep native configurations whose face counts
 match DisplayLists. Then compare the box (vertices and edge extremes) with
@@ -841,9 +853,35 @@ Use the reciprocal POINT and VERTEX named by the
 actual FIN. A point borrowed from another trim is not
 evidence of incidence.
 
-Each result is a point/carrier test. It does not set
-a tolerance or prove that an entire finite edge,
-loop or body can be reproduced.
+[EXP-1950](https://github.com/blussyya/sldprt-research-dump/blob/a459625997db18a354f23a8eb20997750540e459/knowledge/evidence/scripts/EXP1950/EXP1950.md)
+excludes 17,129 owned CYLINDER FIN-point uses.
+Its radial equation does not assume a unit stored
+axis. A FIN's alternate curve is not a substitute
+for the attached face carrier.
+
+Across the common 1,214-file selected roster,
+[EXP-1948](https://github.com/blussyya/sldprt-research-dump/blob/a459625997db18a354f23a8eb20997750540e459/knowledge/evidence/scripts/EXP1948/EXP1948.md)
+finds at least one strict LINE, CIRCLE or PLANE
+exclusion in 728 files. A file without an exclusion
+can have untested records or overlapping cell
+intervals. These are scoped source checks, not an
+arbitrary-file success or failure rate.
+
+Some mismatches do have a local exact in-cell
+witness. [EXP-1947](https://github.com/blussyya/sldprt-research-dump/blob/a459625997db18a354f23a8eb20997750540e459/knowledge/evidence/scripts/EXP1947/EXP1947.md)
+constructs one shared origin and two point
+parameters at the unchanged LINE direction in
+17,325 edges. These hypothetical coordinates
+do not identify the writer's choices or prove that
+a larger loop could use them together.
+
+Exact endpoint comparisons do not settle
+whether two trims follow the same finite curve.
+[EXP-1951](https://github.com/blussyya/sldprt-research-dump/blob/032fd1e71fefe9ab2f955b0e88cbe4a7a71f7cd1/knowledge/evidence/scripts/EXP1951/EXP1951.md)
+finds only isolated plane contacts along two
+quadratic cylindrical FIN trims. Those traces
+cannot share an open arc with that plane.
+No receiver tolerance or source edit follows.
 
 ### LocalBodies entries
 
