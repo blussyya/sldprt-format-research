@@ -346,6 +346,17 @@ returning an empty-face result. An empty face-bearing head can
 coexist with embedded feature wires; those do not form a finished
 solid. Save code alone does not establish that a legacy body can
 or cannot be read.
+[EXP-1894](https://github.com/blussyya/sldprt-research-dump/blob/45c79d283e1cf6e187949bbb1e82ff4b6f5a1e2c/knowledge/evidence/scripts/EXP1894/EXP1894.md)
+shows that two legacy transmits can retain every direct
+geometry link despite seven unresolved roster links.
+[EXP-1898](https://github.com/blussyya/sldprt-research-dump/blob/81b10e8ff3f2161ef9e05ee5952bc261fc745329/knowledge/evidence/scripts/EXP1898/EXP1898.md)
+proves one exact planar disk in the code-1950 archive.
+Its only boundary is an owned full circle with two
+literal null vertex slots. This certifies the local
+face, not the neighboring cylinder or the rest of the
+BODY. The code-1500 envelope remains unrecognized, not
+a verified empty shape.
+
 See [EXP-1458](https://github.com/blussyya/sldprt-research-dump/blob/c428a5a5f6582983570945237e8b5582906dd4ab/knowledge/evidence/2026-12-20_v0.5-EXP1458.md).
 
 The empty selected head in `06b5063b` still encloses two
@@ -486,8 +497,8 @@ circular GEOMETRIC_OWNER rings. A self-ring is not an
 unterminated list. Stored owner hooks do not establish
 a finite interval or authorize replacing an EDGE carrier.
 
-The [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/6839ba2f1291880079b773c067062c77ae78f3db/knowledge/evidence/scripts/EXP1888/EXP1888.md)
-leaves 91,850 coarse bytes within declared native
+The [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/cdbaf56eea2c9d535af9a87fc6feaf1c409dc3ce/knowledge/evidence/scripts/EXP1902/EXP1902.md)
+leaves 89,814 coarse bytes within declared native
 fields in the same 289 ordinary LocalBodies frames.
 Each added interval has its own frame and declared
 field check. This is an offset inventory, not a
@@ -528,6 +539,15 @@ head and reciprocal links reach the complete
 same-frame BODY list. Direct BODY-owned POINT
 lists differ from the POINTs owned by boundary
 VERTEX records.
+
+[EXP-1892](https://github.com/blussyya/sldprt-research-dump/blob/cdbaf56eea2c9d535af9a87fc6feaf1c409dc3ce/knowledge/evidence/scripts/EXP1892/EXP1892.md)
+finds 50 literal pure translations in nine separate
+WORLD transform lists. Every translation has one or
+more exact opposites in its own list. No tested
+BODY.ref_instance or REGION.frame selects one, and
+no typed reference from outside its
+WORLD list names one. Do not treat the first saved transform
+as the selected BODY's placement.
 
 The [independent REGION and SHELL check](https://github.com/blussyya/sldprt-research-dump/blob/a4b6d8d39780fb750b045ad687cc2a797f61ac16/knowledge/evidence/scripts/EXP1874/EXP1874.md)
 finds 1,579 literal null REGION.owner slots and 548
@@ -1651,6 +1671,16 @@ lies below the literal U domain and was not evaluated.
 Neither a substitute support nor an exact closure rule
 was established. The periodic flag alone does not authorize
 wrapping, replacing a curve, or moving an endpoint.
+
+[EXP-1899](https://github.com/blussyya/sldprt-research-dump/blob/81b10e8ff3f2161ef9e05ee5952bc261fc745329/knowledge/evidence/scripts/EXP1899/EXP1899.md)
+checks the whole transverse knot cell of both code-5000
+faces. An exact sign persists through the cell for
+one component of position and each of the first two
+derivatives, so no matching U gives seam equality.
+Two other faces agree in position and first derivative.
+On the Original face, each of the 138 transverse cells
+has a second-derivative counterexample. The local
+mismatches do not select another periodic interval.
 
 Read [the eight spline interval marker
 bytes](https://github.com/blussyya/sldprt-research-dump/blob/451a97c6c589fb0d5a19c02f4629cbe362f6db01/knowledge/evidence/scripts/EXP1808/EXP1808.md) separately from their numeric
