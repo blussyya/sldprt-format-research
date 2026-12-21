@@ -716,12 +716,20 @@ strictly above the maximum; neither stored
 state byte distinguishes the two body types
 here.
 
-The [exact native body inventory](https://github.com/blussyya/sldprt-research-dump/blob/e287b8c7a89adae14a966851f0b9b96a298864d5/knowledge/evidence/scripts/EXP2026/EXP2026.md)
+The [exact native body inventory](https://github.com/blussyya/sldprt-research-dump/blob/8f41c5019ce5a60b0e29acd529f39c2f9e4f44e7/knowledge/evidence/scripts/EXP2080/EXP2080.md)
 joins the selected certificates without opening model
-files. It contains 130 solid BODYs in 128 files
+files. It contains 131 solid BODYs in 129 files
 across 19 save codes, plus 15 open sheet BODYs in
 five other files. The inventory tests neither a
 converter nor arbitrary files.
+
+[EXP-2078](https://github.com/blussyya/sldprt-research-dump/blob/8f41c5019ce5a60b0e29acd529f39c2f9e4f44e7/knowledge/evidence/scripts/EXP2078/EXP2078.md)
+certifies the literal quarter-rounded corner of
+a selected code-4700 prism. The oriented cap
+edges distinguish its quarter arcs from their
+complements. The seven faces have complete
+incidence from both stored REGION shell routes.
+The direct BODY shell roster alone is incomplete.
 
 [EXP-1954](https://github.com/blussyya/sldprt-research-dump/blob/de03294624f3859ee8db65ff6e6a0c7dcdcd348f/knowledge/evidence/scripts/EXP1954/EXP1954.md)
 certifies a rounded-end prism with a through-hole.
@@ -913,6 +921,16 @@ mixed-edge plane cases. All eight saved endpoints
 still miss their literal plane. Existence of an
 in-cell frame is not a choice of new geometry or a
 claim about the writer.
+
+Two [six-face Original bodies](https://github.com/blussyya/sldprt-research-dump/blob/ac4e35bacc13abe8a2de446d7d9cb3775daeb861/knowledge/evidence/scripts/EXP2074/EXP2074.md)
+have closed incidence but 32 off-carrier FIN uses.
+With line carriers fixed, seven of 16 point
+rounding boxes miss the entire line; nine
+have exact interior witnesses. Two of the 16
+circle boxes miss the radius with the circle
+fixed. Allowing all source carrier words their
+own cells gives no exclusion in these tests.
+Those overlaps do not prove a joint finite cut.
 
 In the independent public crane hook,
 [EXP-1886](https://github.com/blussyya/sldprt-research-dump/blob/6839ba2f1291880079b773c067062c77ae78f3db/knowledge/evidence/scripts/EXP1886/EXP1886.md)
@@ -2052,6 +2070,15 @@ cone axes are not coaxial, and the checked meridian
 comparison misses the stored rounding cells. Keep
 the 32 range bytes coarse; a cylinder match is not
 a finite blend or an order witness for an equal pair.
+
+[EXP-2073](https://github.com/blussyya/sldprt-research-dump/blob/ac4e35bacc13abe8a2de446d7d9cb3775daeb861/knowledge/evidence/scripts/EXP2073/EXP2073.md)
+checks the ordered cylinder slots in a code-3
+CHART companion. Three Net parameter rows have
+joint angle, axial and XYZ rounding-cell
+witnesses. Two others match the axial word but
+have disjoint radial intervals. The four
+nonunit Original frames stay coarse. The extra
+terminal tuple does not identify a finite cut.
 
 ### Literal offset trim disagreement
 

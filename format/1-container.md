@@ -449,8 +449,16 @@ does not corroborate a thickness or a feature owner
 in any guarded thin-spec payload. The 18 bytes after
 each thin-spec declaration stay unassigned.
 
+The [configuration stamp tail](https://github.com/blussyya/sldprt-research-dump/blob/d32a05806d6bf813e293bce075a867078256147a/knowledge/evidence/scripts/EXP2076/EXP2076.md)
+contains two empty Unicode CStrings in 57 checked
+Original windows, with 69 of 70 bounded Net matches.
+Read the pair 144 bytes after the copied stamp ends
+and within the next named-node boundary. This
+assigns 456 string bytes. The rest of those tails
+does not receive a role.
+
 The extracted ledger leaves 3,694,940 outside bytes
-in ResolvedFeatures within 6,656,802 extracted outside
+in ResolvedFeatures within 6,656,346 extracted outside
 bytes. Ordinary Config-N still accounts for 813,884.
 The separately expanded archive has a different
 offset space.
