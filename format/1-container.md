@@ -337,6 +337,21 @@ two rows (two f64s and one u32 each), then one more u32. The rows
 can differ even within one style. [EXP-550](https://github.com/blussyya/sldprt-research-dump/blob/d368db5c2f25cd9f36fe7c82a9d4ada2f2281c79/knowledge/evidence/2026-12-17_v0.5-EXP550.md) checks
 their placement; the field meanings and units remain open.
 
+[EXP-2115](https://github.com/blussyya/sldprt-research-dump/blob/5e2b809eb0e159214b70981fb4a1b170ec1b4dba/knowledge/evidence/scripts/EXP2115/EXP2115.md)
+finds a little-endian u16 count of five, 204 bytes after
+a checked drafting exclusion unit CString. Five nonempty
+counted Unicode strings follow and end at the first checked
+font. The layout repeats in 67 Original windows at codes
+16000 through 19000 and in three Net files. The string list
+does not identify a setting or its effect.
+
+In [EXP-2120](https://github.com/blussyya/sldprt-research-dump/blob/1078e8c0bdad8a5cb6b8e4546c163373d1d378ed/knowledge/evidence/scripts/EXP2120/EXP2120.md),
+right-fenced 17-byte packets and left-fenced 12-byte packets
+copy earlier typed packets in the same numbered archive.
+Read only the form that matches both its local boundary and
+the independent complete copy. The mode words and remaining
+bytes in the gaps have no assigned application meaning.
+
 ### Counted references before a GUID
 
 The [checked topology-reference records](https://github.com/blussyya/sldprt-research-dump/blob/e4a233dc5971ae73e1be722ab14a7830d77ef195/knowledge/evidence/scripts/EXP1998/EXP1998.md)
@@ -1704,6 +1719,32 @@ finds one little-endian integer for the verified sketch names and two
 for the verified end-face names. Some values also match under a shifted
 read; the class guard, not numeric coincidence, selects the offset.
 The result does not identify a single active historical state.
+
+#### Projected-line component copies
+
+A literal `moPLineProject_c` in code 16000 contains the exact
+79-byte body of an earlier typed `moCompFace_c` in the same
+ResolvedFeatures stream. Both records carry the same local
+class and naming scope. That scope reaches several native
+faces. The code-8000 form copies three shorter bodies under
+two different naming pairs, so the body bits alone cannot
+supply the type or owner. [EXP-2114](https://github.com/blussyya/sldprt-research-dump/blob/5e2b809eb0e159214b70981fb4a1b170ec1b4dba/knowledge/evidence/scripts/EXP2114/EXP2114.md)
+gives the type guards and the independent comparisons.
+
+#### Literal chooser and component wrappers
+
+The [chooser declarations](https://github.com/blussyya/sldprt-research-dump/blob/665def420929bf50a40ad97ad7cc1a94a5269e21/knowledge/evidence/scripts/EXP2122/EXP2122.md)
+end 6 bytes before the checked topology prefix for
+`moContourChooser_c` and 2 bytes before it for the other
+three checked classes. Count the literal class text and
+verify both boundaries. The packed body scope is not
+established in the nine Original declarations.
+
+Four other [literal wrappers](https://github.com/blussyya/sldprt-research-dump/blob/40e42d480c3656e123ad4295ff71263dad85c973/knowledge/evidence/scripts/EXP2128/EXP2128.md)
+end before the checked component and topology prefixes.
+The line and single-face placement recurs in independent
+Net files. Neither the class text nor the following prefix
+assigns the nested native owner.
 
 #### Between a projection direction and its saved length
 

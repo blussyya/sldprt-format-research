@@ -2190,7 +2190,11 @@ spline-profile edges also have no exact projection
 root for either actual FIN point, even though both
 saved L LIMITs lie exactly on the plane. The
 ordinary first transmit in the file with the
-optional positive is empty.
+optional positive is empty. The five [wrapped
+primary cases](https://github.com/blussyya/sldprt-research-dump/blob/901b50b2c90d4bafe2a660204cad18e13ff250378/knowledge/evidence/scripts/EXP2117/EXP2117.md)
+also refuse: both actual FIN points and both
+stored trim points miss the complete saved sweep
+in every case.
 
 [EXP-2111](https://github.com/blussyya/sldprt-research-dump/blob/80f602b2a1011da1405b851e0fcfa388595c689a/knowledge/evidence/scripts/EXP2111/EXP2111.md)
 tests 150 direct swept-cylinder EDGEs in one
@@ -2230,6 +2234,42 @@ give the same point. The saved centre equals one
 actual FIN point, and both actual FIN points remain
 off the literal supports. The calculation does not
 repair an endpoint or assign a sampled UV word.
+
+In the [archived owner census](https://github.com/blussyya/sldprt-research-dump/blob/f5c727a7fc5252b9bbef4c03c6f7f6f635a6b14f/knowledge/evidence/scripts/EXP2123/EXP2123.md),
+236 of 269 coarse chart records bind to the same
+two physical face supports. Only 14 of the 232
+with two actual POINTs match both stored XYZ and L
+LIMIT endpoints. Test the actual loops and surface
+IDs rather than following a chart by type alone.
+
+Four [declared and incident cone pairs](https://github.com/blussyya/sldprt-research-dump/blob/1078e8c0bdad8a5cb6b8e4546c163373d1d378ed/knowledge/evidence/scripts/EXP2124/EXP2124.md)
+share their literal origin and axis but differ in
+radius and angle. They meet at one exact ring.
+All saved chart boxes miss that ring's axial
+height, and every actual FIN point misses both
+cones. Rebinding an owner does not choose an
+exact endpoint or fix the stored chart.
+
+The [blind-bore primary control](https://github.com/blussyya/sldprt-research-dump/blob/f5c727a7fc5252b9bbef4c03c6f7f6f635a6b14f/knowledge/evidence/scripts/EXP2121/EXP2121.md)
+has three exact cone-to-cylinder join rings and
+three actual isolated apex FIN loops. The saved
+tip POINTs miss their literal cones. Each exact
+mathematical apex needs an X coordinate whose
+reduced denominator has an odd factor, so no
+binary64 word equals it. The mouth rings also
+miss their cap plane. Complete topology does not
+remove those geometry conflicts.
+
+The [broader apex census](https://github.com/blussyya/sldprt-research-dump/blob/517a7c0d50a95b3df17fa2700ddd6fddfc6ebe5b/knowledge/evidence/scripts/EXP2130/EXP2130.md)
+finds 700 non-dyadic mathematical apex points
+among 734 admitted isolated loops. The other 34
+are exact saved POINTs. [The placement audit](https://github.com/blussyya/sldprt-research-dump/blob/0df6a99751e8b3af6391cf8a98c7334899ed60ee/knowledge/evidence/scripts/EXP2131/EXP2131.md)
+compares each recorded point with the nearest
+possible binary64 point. Of the 700 non-exact
+points, 276 attain that minimum distance and 424
+do not. The VERTEX and FACE precision words are
+literal null. The BODY resolution is separately
+stored and does not supply an acceptance rule.
 
 [EXP-2085](https://github.com/blussyya/sldprt-research-dump/blob/75e72f54555f4971526dfac8a96daea17141d1b9/knowledge/evidence/scripts/EXP2085/EXP2085.md)
 checks a code-4400 body with four literal null
