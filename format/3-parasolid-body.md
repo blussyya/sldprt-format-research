@@ -486,12 +486,24 @@ circular GEOMETRIC_OWNER rings. A self-ring is not an
 unterminated list. Stored owner hooks do not establish
 a finite interval or authorize replacing an EDGE carrier.
 
-The [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/0ec7e970ee6d4047db0bb0135a724bf87cfaf103/knowledge/evidence/scripts/EXP1779/EXP1779.md)
-leaves 247,731 coarse bytes within declared fields in
-the same 289 ordinary frames before the later sparse
-curve and surface indexes. Its companion-array labels
-identify ordered sampled fields, not exact support
-membership, finite trim or a tolerance.
+The [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/6839ba2f1291880079b773c067062c77ae78f3db/knowledge/evidence/scripts/EXP1888/EXP1888.md)
+leaves 91,850 coarse bytes within declared native
+fields in the same 289 ordinary LocalBodies frames.
+Each added interval has its own frame and declared
+field check. This is an offset inventory, not a
+percentage of the whole format.
+
+The [four-column check](https://github.com/blussyya/sldprt-research-dump/blob/03ca0719838d703a804b985729e5857483a39b8a/knowledge/evidence/scripts/EXP1878/EXP1878.md)
+and [single-support pair check](https://github.com/blussyya/sldprt-research-dump/blob/03ca0719838d703a804b985729e5857483a39b8a/knowledge/evidence/scripts/EXP1882/EXP1882.md)
+identify ordered component slots even when different
+rows witness the two components. The new slot labels
+do not assert numeric agreement, finite trims or a
+receiver tolerance. The [owner ring audit](https://github.com/blussyya/sldprt-research-dump/blob/03ca0719838d703a804b985729e5857483a39b8a/knowledge/evidence/scripts/EXP1881/EXP1881.md)
+checks reciprocal auxiliary links without choosing a
+replacement geometric carrier. The [trim pointer audit](https://github.com/blussyya/sldprt-research-dump/blob/6839ba2f1291880079b773c067062c77ae78f3db/knowledge/evidence/scripts/EXP1884/EXP1884.md)
+checks direct owners, anchored reciprocal lists with
+literal end slots, and 22 typed SP_CURVE basis
+references. It adds no finite trim certificate.
 
 The [surface child-pointer check](https://github.com/blussyya/sldprt-research-dump/blob/b8851c1989672af252dc93d8fabae519fafca73b/knowledge/evidence/scripts/EXP1781/EXP1781.md)
 binds B_SURFACE to its own NURBS_SURF and SURFACE_DATA.
@@ -517,6 +529,16 @@ same-frame BODY list. Direct BODY-owned POINT
 lists differ from the POINTs owned by boundary
 VERTEX records.
 
+The [independent REGION and SHELL check](https://github.com/blussyya/sldprt-research-dump/blob/a4b6d8d39780fb750b045ad687cc2a797f61ac16/knowledge/evidence/scripts/EXP1874/EXP1874.md)
+finds 1,579 literal null REGION.owner slots and 548
+omitted slots in the selected Net frames. All 2,132
+SHELL.edge and SHELL.vertex slots are literal null,
+including bodies with populated member rosters. A
+null shell head does not establish an empty body.
+The [typed BODY root audit](https://github.com/blussyya/sldprt-research-dump/blob/a4b6d8d39780fb750b045ad687cc2a797f61ac16/knowledge/evidence/scripts/EXP1871/EXP1871.md)
+binds the separate saved attribute LIST roots
+without assigning attribute meaning or precedence.
+
 The [BODY type check](https://github.com/blussyya/sldprt-research-dump/blob/9ad21bff69cd79c57cf0dc1bd1260e2274f04e97/knowledge/evidence/scripts/EXP1800/EXP1800.md) matches code 1
 to faces and a solid REGION and code 3 to faces
 and only void regions in this archive. It does
@@ -527,13 +549,17 @@ strictly above the maximum; neither stored
 state byte distinguishes the two body types
 here.
 
-The [exact native body inventory](https://github.com/blussyya/sldprt-research-dump/blob/b5e50c948dc9563b4f70f2fe8b3cdda6ead9aac0/knowledge/evidence/scripts/EXP1769/EXP1769.md)
-joins the separate selected certificates without opening
-model files. It contains 114 solid BODYs and 15 open sheet
-BODYs, keyed to their controlling scope. A source proof
-with a sole selected BODY can establish its identity
-without a persisted native node index. The inventory
-does not test a converter or all files.
+The [exact native body inventory](https://github.com/blussyya/sldprt-research-dump/blob/a16222ced19a6c0e6e9cb69d9012e413c63e955e/knowledge/evidence/scripts/EXP1876/EXP1876.md)
+joins the selected certificates without opening model
+files. It contains 116 solid BODYs in 114 files across
+19 save codes, plus 15 open sheet BODYs in five other
+files. The two independently held-out solids use
+only unchanged native geometry: one six-plane
+convex solid and one cylinder with two planar caps.
+Three other held-out parts have complete reciprocal
+topology but fail literal support checks; they are
+not counted. The inventory tests neither a converter
+nor arbitrary files.
 
 [EXP-1788](https://github.com/blussyya/sldprt-research-dump/blob/bff9760e312b04714bd74a80475527bdcaf60e6e/knowledge/evidence/scripts/EXP1788/EXP1788.md)
 checks 58 FIN-owned trims on 32 selected edges with a
@@ -609,6 +635,31 @@ each face, yet its cylinder arc is strictly short of a turn.
 Its peer spline joins at its own endpoints but has exact
 interior points off the cylinder ([EXP-1849](https://github.com/blussyya/sldprt-research-dump/blob/0a479f84413aa95034d4d00a94238e4a44f79695/knowledge/evidence/scripts/EXP1849/EXP1849.md)). Preserving
 the loop graph does not authorize adding a full turn.
+
+[EXP-1851](https://github.com/blussyya/sldprt-research-dump/blob/ed371843b7dc6da3adab9517d8c77d53f1a2e2e4/knowledge/evidence/scripts/EXP1851/EXP1851.md)
+bounds both complete EDGE 11 trims within
+2.475000000003 µm of each other, below the saved
+positive EDGE word of about 2.5 µm. The literal
+cylinder arc still does not close. Both traces must
+remain distinct; no receiving tolerance follows.
+
+[EXP-1861](https://github.com/blussyya/sldprt-research-dump/blob/e012b31fa6b4c7fc4a4d822e3cd3079571b1c875/knowledge/evidence/scripts/EXP1861/EXP1861.md)
+constructs an exact shared orthonormal frame inside
+the saved binary64 rounding cells for each of four
+mixed-edge plane cases. All eight saved endpoints
+still miss their literal plane. Existence of an
+in-cell frame is not a choice of new geometry or a
+claim about the writer.
+
+In the independent public crane hook,
+[EXP-1886](https://github.com/blussyya/sldprt-research-dump/blob/6839ba2f1291880079b773c067062c77ae78f3db/knowledge/evidence/scripts/EXP1886/EXP1886.md)
+proves the opposite result for three required native
+incidences. All 68 one-use and 100 two-point interval
+tests overlap. A shared-variable rational certificate
+excludes the three incidences together over the full
+closed rounding cells. More evaluation precision alone
+cannot resolve that literal representation. This does
+not select a repair or a receiver tolerance.
 
 ### LocalBodies entries
 
@@ -1754,6 +1805,13 @@ level and raw winding, not archive order.
 under these rules. Swapping levels or reversing the face sense
 fails on every passing case. The test gives no longitudinal seam
 parameter copies and does not convert mismatched radii.
+
+[EXP-1854](https://github.com/blussyya/sldprt-research-dump/blob/1911830e1f00464c1c0c6e49fe69ba5876c7e208/knowledge/evidence/scripts/EXP1854/EXP1854.md)
+checks 4,625 exact bands in independent Net parts.
+Both rings follow the product of FACE and CYLINDER
+sense in every band. FACE sense alone fails all
+907 minus-CYLINDER cases. This rule is checked only
+for the admitted direct two-ring scopes.
 
 [EXP-1713](https://github.com/blussyya/sldprt-research-dump/blob/398df817a93aeda1e6d5534b4710ea87a6f01526/knowledge/evidence/scripts/EXP1713/EXP1713.md)
 proves exact two-support inclusion for 78 vertexless
