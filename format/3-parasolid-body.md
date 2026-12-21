@@ -571,8 +571,8 @@ circular GEOMETRIC_OWNER rings. A self-ring is not an
 unterminated list. Stored owner hooks do not establish
 a finite interval or authorize replacing an EDGE carrier.
 
-The [combined LocalBodies offset audit](https://github.com/blussyya/sldprt-research-dump/blob/bdafc4f372d50718c6606f05235e4b3f6d9b53e6/knowledge/evidence/scripts/EXP1977/EXP1977.md)
-leaves 78,029 coarse bytes within declared native
+The [combined LocalBodies offset audit](https://github.com/blussyya/sldprt-research-dump/blob/70afc04ab4c4819d55415faf26becce6b4cac955/knowledge/evidence/scripts/EXP2029/EXP2029.md)
+leaves 77,976 coarse bytes within declared native
 fields in the same 289 frames. Each removal is an
 exact field interval. This is a byte index, not a
 percentage of the whole format.
@@ -585,6 +585,13 @@ The frame slots do not identify a transform.
 [EXP-1966](https://github.com/blussyya/sldprt-research-dump/blob/3181e5bf51ef3a9394cfe35e0ad3d0000ff53104/knowledge/evidence/scripts/EXP1966/EXP1966.md)
 separates vertexless FIN successor nulls from
 the nulls that actually terminate VERTEX chains.
+
+[EXP-2027](https://github.com/blussyya/sldprt-research-dump/blob/13d02cb9bde54e751e0ce3d4c6e653f1586517ea/knowledge/evidence/scripts/EXP2027/EXP2027.md)
+checks three standalone vertex loops in optional
+frames. Their FIN has a literal `?` sense and null
+edge, peer and curve pointers. The vertex and point
+are present. This shape alone proves neither a
+geometric apex nor a complete surface.
 
 [EXP-1927](https://github.com/blussyya/sldprt-research-dump/blob/cf57e3831d09acb558f27d6f522e31ec243df23f/knowledge/evidence/scripts/EXP1927/EXP1927.md)
 reads three angular words on an ordered nonorthogonal
@@ -1947,6 +1954,15 @@ is support index `1 - boundary` in the ordered
 blend array. The owning INTERSECTION independently
 names that exact surface in four Original and 14 Net
 cases. Direct indexing fails all 18.
+
+Read the two rolling-ball range words in the order of
+the base supports, not the order of the spine's
+surface array. A negative surface sense reverses the
+normal-offset direction. [EXP-2029](https://github.com/blussyya/sldprt-research-dump/blob/70afc04ab4c4819d55415faf26becce6b4cac955/knowledge/evidence/scripts/EXP2029/EXP2029.md)
+reproduces two cylinder radii exactly and checks four
+held-out signed cylinder pairs. The paired Original
+cones' literal axis lines differ from the base axes.
+The saved offsets do not establish an exact blend patch.
 
 The [range check](https://github.com/blussyya/sldprt-research-dump/blob/bdafc4f372d50718c6606f05235e4b3f6d9b53e6/knowledge/evidence/scripts/EXP1980/EXP1980.md)
 finds an exact signed cylinder radius difference
