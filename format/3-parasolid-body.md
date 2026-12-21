@@ -2280,6 +2280,33 @@ miss their opposing analytic carrier before a
 p-curve is evaluated. Selecting one of the saved
 FIN curves cannot remove that conflict.
 
+### Cone intersections and conflicting stored circles
+
+Of 696 checked vertexless edges whose saved CIRCLE radius and
+literal cone disagree, [257 cone-plane contacts](https://github.com/blussyya/sldprt-research-dump/blob/303126cb5b66d10cc71db789d1cc204eb2a8b4df/knowledge/evidence/scripts/EXP2137/EXP2137.md)
+have an exact common circle at the saved centre with another
+radius. A further [405 circles](https://github.com/blussyya/sldprt-research-dump/blob/62b0e99eed0c9b683296152c5f85fe749fd7d13d/knowledge/evidence/scripts/EXP2138/EXP2138.md)
+have a different axial height. The two nonparallel plane cases
+have [complete ellipses](https://github.com/blussyya/sldprt-research-dump/blob/03e731db50f482464bff0d7cac8b3af0c2858094/knowledge/evidence/scripts/EXP2140/EXP2140.md).
+Another [21 cylinders with offset parallel axes](https://github.com/blussyya/sldprt-research-dump/blob/3e1e8430d9a052a300a0dab1013054ed370573df/knowledge/evidence/scripts/EXP2141/EXP2141.md)
+give simple nonplanar loops. Their two radial branches meet at
+both axial extrema. Both checked frame interpretations agree on the shown
+positive-nappe intersection in all 685 cases.
+
+The 11 nonunit cylinder frames need an explicit interpretation.
+[Ten coaxial cases](https://github.com/blussyya/sldprt-research-dump/blob/6fc7c54083fc503fbe964ed773d1650165d13c3a/knowledge/evidence/scripts/EXP2145/EXP2145.md)
+give a circle in the axis-line model and a nonplanar loop in the
+raw affine model. The remaining [oblique case](https://github.com/blussyya/sldprt-research-dump/blob/cfc4368aa42e313c872cfa1aec0d6fcdcf8ae74b/knowledge/evidence/scripts/EXP2146/EXP2146.md)
+has a different exact positive-nappe loop in each model. The
+checks do not pick a cylinder rule for nonunit frames.
+
+Each tested archived circle lies off the saved cone throughout.
+The exact support intersections therefore demonstrate what
+the carrier equations permit, not what the unchanged archived
+EDGE, bounded FACE or BODY represents. A reader can preserve the
+original curve and both support records even where it cannot
+certify a consistent finite boundary.
+
 ### Literal offset trim disagreement
 
 Keep the 2D chart sense separate from the basis surface sense.

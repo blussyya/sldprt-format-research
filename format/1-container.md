@@ -1746,6 +1746,12 @@ The line and single-face placement recurs in independent
 Net files. Neither the class text nor the following prefix
 assigns the nested native owner.
 
+Five [literal edge-name declarations](https://github.com/blussyya/sldprt-research-dump/blob/62b0e99eed0c9b683296152c5f85fe749fd7d13d/knowledge/evidence/scripts/EXP2133/EXP2133.md)
+mark 119 bytes in ResolvedFeatures. The checked native suffixes
+do not identify the owner. Three Net declarations share the
+form but carry zero where the Original words differ. Read
+the class text independently from the following unknowns.
+
 #### Between a projection direction and its saved length
 
 In the checked 56-byte form, offsets +28 through +35 hold four
