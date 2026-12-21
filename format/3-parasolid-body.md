@@ -457,12 +457,19 @@ circular GEOMETRIC_OWNER rings. A self-ring is not an
 unterminated list. Stored owner hooks do not establish
 a finite interval or authorize replacing an EDGE carrier.
 
-The latest [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/7d6298f16a9c25e5b01110ef441aba52c162c0d8/knowledge/evidence/scripts/EXP1766/EXP1766.md)
-leaves 379,072 coarse bytes within declared fields in
-the same 289 ordinary frames. The checked SP_CURVE
-dependencies do not select a finite trim, and the
-compact CHART header does not select a tolerance. This
-is storage coverage, not a count of supported shapes.
+The [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/0ec7e970ee6d4047db0bb0135a724bf87cfaf103/knowledge/evidence/scripts/EXP1779/EXP1779.md)
+leaves 247,731 coarse bytes within declared fields in
+the same 289 ordinary frames before the later sparse
+curve and surface indexes. Its companion-array labels
+identify ordered sampled fields, not exact support
+membership, finite trim or a tolerance.
+
+The [surface child-pointer check](https://github.com/blussyya/sldprt-research-dump/blob/b8851c1989672af252dc93d8fabae519fafca73b/knowledge/evidence/scripts/EXP1781/EXP1781.md)
+binds B_SURFACE to its own NURBS_SURF and SURFACE_DATA.
+The [alternate-form check](https://github.com/blussyya/sldprt-research-dump/blob/497d20f09a3188e1e5398da65baffd4b0ca11872/knowledge/evidence/scripts/EXP1782/EXP1782.md)
+finds all four saved form pointers null in that scope.
+These checks identify stored fields without adding an
+alternate carrier or another certified native shape.
 
 [EXP-1753](https://github.com/blussyya/sldprt-research-dump/blob/6c619e086e4768ff3163ce5d002644f1bf771dde/knowledge/evidence/scripts/EXP1753/EXP1753.md) checks the BODY-owned
 attribute LIST and its single pointer block. The occupied
