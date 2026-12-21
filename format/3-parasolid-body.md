@@ -553,8 +553,19 @@ at about 7.5 nm. [EXP-1817](https://github.com/blussyya/sldprt-research-dump/blo
 allows every checked saved real to vary within its
 binary64 rounding cell. The gap still exceeds
 7.4999994 nm in both files under that planar model.
-The native positive precision words do not specify
-whether a kernel should accept or modify the pair.
+The [Siemens XT reference](https://ww3.cad.de/foren/ubb/uploads/Rainer%2BSchulze/XT_Format_April_2008_tcm73-62642.pdf#page=32)
+gives a separate representation for a tolerant
+EDGE: each FIN keeps its own trimmed SP-curve,
+with no primary EDGE curve. Named edge and
+vertex tolerance fields bound the stored
+geometry. [EXP-1824](https://github.com/blussyya/sldprt-research-dump/blob/6a9973ed6e851678f6741687e0e4b4f465c654ef/knowledge/evidence/scripts/EXP1824/EXP1824.md) checks both complete
+trace directions and the four endpoints in each
+of these cases against those saved values. Both
+cases pass the tested bounds without moving
+either trim or any vertex. This preserves two
+native curve descriptions of one topological
+edge. It does not certify a single exact curve,
+an export accuracy target, or a kernel result.
 
 ### LocalBodies entries
 
