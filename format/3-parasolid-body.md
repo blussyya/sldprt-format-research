@@ -76,6 +76,18 @@ native head and reject a different sibling. Nearly
 equal sibling bounds can still tie, so the extent
 does not replace the active row.
 
+The [tied stamp census](https://github.com/blussyya/sldprt-research-dump/blob/48befaeef10eda4119c69afd3d31aceb9faba8c7/knowledge/evidence/scripts/EXP1916/EXP1916.md)
+finds 21 same-file groups across 14 files. Only
+four groups have more than one ordinary source.
+Five of the nine tested source pairs differ in
+saved native point or radius fingerprints despite
+matching node counts. Two inactive code-6000 pairs
+have byte-identical first transmits and differing
+later delta bytes. [EXP-1918](https://github.com/blussyya/sldprt-research-dump/blob/48befaeef10eda4119c69afd3d31aceb9faba8c7/knowledge/evidence/scripts/EXP1918/EXP1918.md)
+places all 13 changed bytes in the fourth stage
+header word. All seven paired replay steps give identical
+typed states within their own pairs, without making the raw history equal.
+
 For the earlier mesh comparison, keep native configurations whose face counts
 match DisplayLists. Then compare the box (vertices and edge extremes) with
 the union of the display's [per-face boxes](2-display-mesh.md#bounding-record-132-bytes)
@@ -601,9 +613,9 @@ strictly above the maximum; neither stored
 state byte distinguishes the two body types
 here.
 
-The [exact native body inventory](https://github.com/blussyya/sldprt-research-dump/blob/a16222ced19a6c0e6e9cb69d9012e413c63e955e/knowledge/evidence/scripts/EXP1876/EXP1876.md)
+The [exact native body inventory](https://github.com/blussyya/sldprt-research-dump/blob/e5416712c2318c08b023b6057befe400454c7a1a/knowledge/evidence/scripts/EXP1925/EXP1925.md)
 joins the selected certificates without opening model
-files. It contains 116 solid BODYs in 114 files across
+files. It contains 117 solid BODYs in 115 files across
 19 save codes, plus 15 open sheet BODYs in five other
 files. The two independently held-out solids use
 only unchanged native geometry: one six-plane
@@ -612,6 +624,17 @@ Three other held-out parts have complete reciprocal
 topology but fail literal support checks; they are
 not counted. The inventory tests neither a converter
 nor arbitrary files.
+
+[EXP-1923](https://github.com/blussyya/sldprt-research-dump/blob/e5416712c2318c08b023b6057befe400454c7a1a/knowledge/evidence/scripts/EXP1923/EXP1923.md)
+adds an exact half-cylinder from selected Config-0
+in Original code-4700 part `9d2882cf`. Its four faces
+are two half-disks, a meridian rectangle and the
+half-cylinder wall. The saved FIN senses select
+both proper semicircles. The opposite arcs fail.
+The stored axes and normals are exactly unit vectors; four
+unchanged vertices join the two caps by their
+literal generators. No full-ring assumption,
+tolerance, or mesh is needed.
 
 [EXP-1788](https://github.com/blussyya/sldprt-research-dump/blob/bff9760e312b04714bd74a80475527bdcaf60e6e/knowledge/evidence/scripts/EXP1788/EXP1788.md)
 checks 58 FIN-owned trims on 32 selected edges with a
@@ -626,6 +649,14 @@ checks their reciprocal FINs. EDGE 705 is an exact open
 boundary in the saved graph. EDGE 602 has an opposing
 torus that excludes both saved endpoints. Neither
 result certifies a new whole BODY.
+
+[EXP-1924](https://github.com/blussyya/sldprt-research-dump/blob/50afa7dbbda368218366944ecec70f1017f057d3/knowledge/evidence/scripts/EXP1924/EXP1924.md)
+checks all 29 adjacent joins of the two trims.
+Exact position and first derivative agree at every
+join. None of the 31 stored-parameter cell traces
+is affine. The EDGE 602 spline trim crosses the
+opposing torus locus in two cells; the literal
+torus contains none of the full cells.
 
 The open peer of EDGE 705 has one retained vertex-chain
 link to a FIN on a different EDGE at the same VERTEX.
@@ -834,6 +865,19 @@ Each change starts with typed nodes to insert, then two `0001` words. Read pairs
 and 16-bit type to remove. Stop at a null pointer (`0001`). A leading `0004` here encodes index 3.
 Read the next 32-bit word, then the replacement nodes to two `0001` words. The word before the
 replacements can exceed their count. Don't use it to locate the end.
+
+[EXP-1919](https://github.com/blussyya/sldprt-research-dump/blob/25bd8fd190a94107ac68135e35270fd347b5d14d/knowledge/evidence/scripts/EXP1919/EXP1919.md)
+checks the first two type 4 header words in 8,575
+nonterminal stages. They bound removals, then
+insertions on main stages. On forks they bound
+insertions, then removals. The list sentinels still
+define the ends. The third word never exceeds the
+separate word before the replacement list, but
+can exceed the list length. The fourth is positive
+and unique among nonterminal stages in each checked
+section. It does not identify the configuration
+stamp or replay ordinal. The final word
+is nonmonotonic along some successor links.
 
 Read each type's schema declaration on first use within the delta stream. The base may never have
 used that type. Each pointer in the node fields has an extra tag byte, 0 or 1 in this sample.
