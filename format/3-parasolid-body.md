@@ -547,6 +547,15 @@ other FIN's distinct trace lies in both planes
 and misses both saved vertices. Do not replace the
 two retained descriptions with one exact shared edge.
 
+[EXP-1815](https://github.com/blussyya/sldprt-research-dump/blob/4466294cc72fbb028fb6fe2cf018f1ffd8381f58/knowledge/evidence/scripts/EXP1815/EXP1815.md) bounds the least
+separation across both complete affine FIN traces
+at about 7.5 nm. [EXP-1817](https://github.com/blussyya/sldprt-research-dump/blob/93b66a6d24da17f86d8b0f445759664f8bcfca73/knowledge/evidence/scripts/EXP1817/EXP1817.md)
+allows every checked saved real to vary within its
+binary64 rounding cell. The gap still exceeds
+7.4999994 nm in both files under that planar model.
+The native positive precision words do not specify
+whether a kernel should accept or modify the pair.
+
 ### LocalBodies entries
 
 A `LocalBodies` stream is a `u32le` entry count, then that many entries. All 41 streams (in 40
@@ -1543,6 +1552,18 @@ are saved enum bytes; the checked control grids
 all have affine rank three, so that rank alone
 does not distinguish the form codes or settle
 closure.
+
+The [periodic-U FACE 81 check](https://github.com/blussyya/sldprt-research-dump/blob/4466294cc72fbb028fb6fe2cf018f1ffd8381f58/knowledge/evidence/scripts/EXP1812/EXP1812.md)
+proves that the two literal U boundary profiles
+share position and first derivative. None of the
+nine EDGEs repeats on that face. Two stored UV
+trims start at opposite U bounds at different V
+parameters and leave those bounds. In
+[EXP-1816](https://github.com/blussyya/sldprt-research-dump/blob/93b66a6d24da17f86d8b0f445759664f8bcfca73/knowledge/evidence/scripts/EXP1816/EXP1816.md), neither trim
+meets both literal saved endpoints; the peer
+plane frames fail the exact orthonormality guard.
+Periodic profile equality does not certify a
+closed finite trim.
 
 Five formerly withheld [B-curve owner
 links](https://github.com/blussyya/sldprt-research-dump/blob/1bcf27c977d118e6f5e130b682a22bcb5be8303f/knowledge/evidence/scripts/EXP1810/EXP1810.md) point to a SWEPT_SURF whose
