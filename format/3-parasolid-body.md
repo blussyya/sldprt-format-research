@@ -672,9 +672,9 @@ strictly above the maximum; neither stored
 state byte distinguishes the two body types
 here.
 
-The [exact native body inventory](https://github.com/blussyya/sldprt-research-dump/blob/c42341fb20171cb35bf571a4d1614e83f23ea85e/knowledge/evidence/scripts/EXP1999/EXP1999.md)
+The [exact native body inventory](https://github.com/blussyya/sldprt-research-dump/blob/15692f2397b955a5dc1886db21e3727d96fe6e30/knowledge/evidence/scripts/EXP2006/EXP2006.md)
 joins the selected certificates without opening model
-files. It contains 126 solid BODYs in 124 files
+files. It contains 127 solid BODYs in 125 files
 across 19 save codes, plus 15 open sheet BODYs in
 five other files. The inventory tests neither a
 converter nor arbitrary files.
@@ -711,6 +711,14 @@ levels. The literal side walls connect the assigned cap
 loops. Both swapped terminal-cap pairings fail the exact
 vertex checks. These certificates use unchanged source
 incidence and native topology, not mesh or export parity.
+
+[EXP-2005](https://github.com/blussyya/sldprt-research-dump/blob/15692f2397b955a5dc1886db21e3727d96fe6e30/knowledge/evidence/scripts/EXP2005/EXP2005.md)
+checks an exact rectangular plate with nine through
+bores and four internal annular shoulders. The saved
+shoulder pairs have different radii at the same level.
+Their winding matches the literal change in section.
+All nine maximal bore envelopes lie inside the outer
+profile and their 36 pairwise separations are strict.
 
 [EXP-1923](https://github.com/blussyya/sldprt-research-dump/blob/e5416712c2318c08b023b6057befe400454c7a1a/knowledge/evidence/scripts/EXP1923/EXP1923.md)
 adds an exact half-cylinder from selected Config-0
@@ -957,6 +965,22 @@ have both FIN points on the peer plane but one point
 has no root anywhere on its saved spline. Fourteen
 edges have a saved FIN point off the peer plane. The
 41 finite edges do not certify the whole BODY.
+
+The [cylindrical sector check](https://github.com/blussyya/sldprt-research-dump/blob/5f929c8028caf9338b37e9c12a1ac5c0c71b9a30/knowledge/evidence/scripts/EXP2001/EXP2001.md)
+refuses all 13 selected open sheets even with exact
+literal cylinder and ring frames. Fourteen axial
+LINE generators lie outside their own cylinders
+along the entire finite segment. The two earlier
+full-ring cylindrical sheet certificates stay separate.
+
+The [rolling-ball cone axis check](https://github.com/blussyya/sldprt-research-dump/blob/5f929c8028caf9338b37e9c12a1ac5c0c71b9a30/knowledge/evidence/scripts/EXP2002/EXP2002.md)
+constructs a common line within the stored origin
+rounding cells while preserving the axis direction.
+The literal source origins do not share that line.
+The published-sign meridian fails even with the
+independent word cells widened, and the other sign
+has no joint proof. The range words stay coarse;
+no origin or radius is repaired.
 
 ### LocalBodies entries
 

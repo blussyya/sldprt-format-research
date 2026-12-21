@@ -337,6 +337,26 @@ two rows (two f64s and one u32 each), then one more u32. The rows
 can differ even within one style. [EXP-550](https://github.com/blussyya/sldprt-research-dump/blob/d368db5c2f25cd9f36fe7c82a9d4ada2f2281c79/knowledge/evidence/2026-12-17_v0.5-EXP550.md) checks
 their placement; the field meanings and units remain open.
 
+### Counted references before a GUID
+
+The [checked topology-reference records](https://github.com/blussyya/sldprt-research-dump/blob/e4a233dc5971ae73e1be722ab14a7830d77ef195/knowledge/evidence/scripts/EXP1998/EXP1998.md)
+contain a counted leading null and ordered archive
+reference forms. Count from the first nonnull reference:
+the little-endian u32 at −30 includes the null u16 at
+−2. A short reference below `0x7fff` takes two bytes.
+An extended reference has `0x7fff` followed by a
+non-class u32 index. Accept only the exact footer and
+counted GUID fences. These checks establish 806
+Original lists and 177 independent Net lists. No Net
+example in the checked cohort uses the extended form.
+
+An [earlier-copy comparison](https://github.com/blussyya/sldprt-research-dump/blob/5f929c8028caf9338b37e9c12a1ac5c0c71b9a30/knowledge/evidence/scripts/EXP2003/EXP2003.md)
+finds all 8,271 earlier copies of these Original
+lists before a different GUID. A full list copy does
+not identify a GUID or a native topology object.
+The strict allocation replays do not reach the
+tested targets. The footer and GUID owner stay unknown.
+
 ### Copies beside a dimension record
 
 The [width-282 dimension check](https://github.com/blussyya/sldprt-research-dump/blob/342dd0d5d6d5f7184e12af88f209dbd36fb35885/knowledge/evidence/scripts/EXP1990/EXP1990.md)
@@ -361,9 +381,18 @@ to the literal plane, with different FACE senses.
 The recovered tuple can match more than one native
 FACE. It is not a selector or a replacement carrier.
 
-The [extracted-stream ledger](https://github.com/blussyya/sldprt-research-dump/blob/3d70621bc43beca1e2b84050a36fc71fe1b086cf/knowledge/evidence/scripts/EXP1994/EXP1994.md)
-leaves 3,723,450 outside bytes in ResolvedFeatures,
-within 6,690,757 extracted outside bytes. The separately
+The [type-74 name-word check](https://github.com/blussyya/sldprt-research-dump/blob/15692f2397b955a5dc1886db21e3727d96fe6e30/knowledge/evidence/scripts/EXP2004/EXP2004.md)
+binds 31 saved copies to the same numbered native
+FACE naming records. The full short-class, context,
+FR, document, feature and second must agree in the
+archive. The exact type and word can still match
+more than one face in saved states, so the word
+cannot select the owner alone. Independent Net
+checks admit no additional copy under those guards.
+
+The [extracted-stream ledger](https://github.com/blussyya/sldprt-research-dump/blob/15692f2397b955a5dc1886db21e3727d96fe6e30/knowledge/evidence/scripts/EXP2004/EXP2004.md)
+leaves 3,703,394 outside bytes in ResolvedFeatures,
+within 6,670,701 extracted outside bytes. The separately
 expanded archive has a different offset space.
 
 ### Cut-list property tables

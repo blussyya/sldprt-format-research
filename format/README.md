@@ -44,17 +44,19 @@ For incomplete fields and native geometry limits, see [Open questions](../resear
 ## Two ways to get the geometry
 
 A part may have both a saved DisplayList mesh and a native body. They serve different outputs.
-The mesh can be stale or absent and is not a ground truth for the native geometry.
+Check the requested configuration and currency before using a saved mesh. Use the native path
+separately when the saved mesh is stale, missing or unusable. Neither the saved mesh nor an STL
+export establishes exact native geometry.
 
 | | display mesh | Parasolid body |
 |---|---|---|
 | stream | DisplayLists | selected native Partition and applicable LocalBodies |
-| what you get | triangles, normals, boundary edges, surface type | exact surfaces, curves, topology |
-| curved faces | facets, with boundary points on chords | exact |
+| what you get | triangles, normals, boundary edges, surface type | stored surfaces, curves, topology record links |
+| curved faces | facets, with boundary points on chords | literal analytic or spline carriers and finite trims, where verified |
 | good for | saved-mesh extraction, viewing | native geometry and optional tessellation where supported |
-| SolidWorks 2011 | mesh and bounding boxes, no surface record | the full body |
-| before 2011 | mesh and bounding boxes | the full body |
-| link | face and edge IDs are the same numbers in both | |
+| SolidWorks 2011 | mesh and bounding boxes, no surface record | native body where present and read |
+| before 2011 | mesh and bounding boxes | native body where present and read |
+| link | face and edge IDs can join the two paths in a verified configuration | check owner, ID and saved scope |
 
 The mesh got decoded first. It had no spec anywhere, and the partition looked like random bytes.
 It turned out to be compressed, not encrypted. [History](../research/history.md) has the whole
@@ -66,10 +68,12 @@ story, including what we got wrong on the way.
   big-endian in Parasolid binary (except one Parasolid 9 file, see page 5).
 - Every number comes from the test corpus and can be reproduced. Each one links to the experiment
   that produced it in the [research dump][dump], or is re-checked by the converter's test suite.
-- "The corpus" is 73 files: 25 SolidWorks 2011 and 24 SolidWorks 2022 models built for this
-  project, each with SolidWorks' own STEP, STL, X_T and X_B exports and a log of every face's
-  surface type, plus 24 real parts (21 modern, 3 older than 2011).
-- "Verified" means verified on that corpus. It's not a promise about every file SolidWorks has
-  ever written.
+- The early corpus has 73 files: 25 SolidWorks 2011 and 24 SolidWorks 2022 control models with
+  reference exports and face logs, plus 24 real parts. Later experiments state which separate
+  Original, Net or public fixture sets they examined.
+- The [current native-only inventory](3-parasolid-body.md) separates complete solid and sheet
+  certificates from individual fields, curves and faces. Literal stored points and carriers can
+  disagree. Do not treat the source checks as an exact converter-output test or a claim about
+  every file SolidWorks has written.
 
 [dump]: https://github.com/blussyya/sldprt-research-dump/tree/main/knowledge/evidence
