@@ -427,11 +427,25 @@ the independent Net record keeps its sign. The
 preceding stamped topology name does not identify
 either reference plane as a native FACE.
 
-The [extracted-stream ledger](https://github.com/blussyya/sldprt-research-dump/blob/9be4ee2166552db2966f16fec3f7cca956167e16/knowledge/evidence/scripts/EXP2044/EXP2044.md)
-leaves 3,695,074 outside bytes in ResolvedFeatures
-within 6,656,936 extracted outside bytes. Ordinary
-Config-N accounts for 813,884 of those bytes. The
-separately expanded archive has a different offset space.
+In the [two checked deletion records](https://github.com/blussyya/sldprt-research-dump/blob/141109c0c999ec21d32a6a04e57f756b86a28a41/knowledge/evidence/scripts/EXP2051/EXP2051.md),
+the u32le word 13 bytes after the literal class
+declaration matches a native BODY atom in the
+same numbered configuration. The next word can
+match another atom in a different historical view.
+Neither word supplies a unique deletion target
+or chooses an active body.
+
+A [separate delete-face declaration](https://github.com/blussyya/sldprt-research-dump/blob/c8c22dac8474a0c8f24f88ba8dfaeedf8c70e372/knowledge/evidence/scripts/EXP2057/EXP2057.md)
+supplies 21 literal class bytes. Its repeated following
+word does not match a typed FACE ID or native FACE
+index in the checked states. Do not reuse the
+delete-body offset for this record.
+
+The extracted ledger leaves 3,694,997 outside bytes
+in ResolvedFeatures within 6,656,859 extracted outside
+bytes. Ordinary Config-N still accounts for 813,884.
+The separately expanded archive has a different
+offset space.
 
 The [face-radius declaration check](https://github.com/blussyya/sldprt-research-dump/blob/e287b8c7a89adae14a966851f0b9b96a298864d5/knowledge/evidence/scripts/EXP2024/EXP2024.md)
 adds two literal ResolvedFeatures class declarations.

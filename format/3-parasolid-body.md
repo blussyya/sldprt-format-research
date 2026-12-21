@@ -219,6 +219,15 @@ checked parts. Two more have the same face counts but disjoint vertex
 sets at 1 nm. The tests select and compare native graphs, not their
 exported triangles.
 
+In [36 bodyless ordinary heads](https://github.com/blussyya/sldprt-research-dump/blob/fac1d6cc0b7ad9f4bdd692b1b379d190bec00a1a/knowledge/evidence/scripts/EXP2048/EXP2048.md),
+the first native WORLD has a literal null BODY root.
+All 311 checked stages of their ordinary histories
+stay bodyless. Thirty-four scopes have a separate
+same-numbered LocalBodies source. Check its stored
+membership and archived source independently;
+neither the empty head nor a complete local topology
+certifies a selected finite solid.
+
 #### Header2 copy differences
 
 A second counted Unicode CString starts two bytes past the
@@ -321,6 +330,14 @@ in `a4ecc6f5` ([EXP-1847](https://github.com/blussyya/sldprt-research-dump/blob/
 owned faces have a stored endpoint off their checked carrier
 ([EXP-1848](https://github.com/blussyya/sldprt-research-dump/blob/0a479f84413aa95034d4d00a94238e4a44f79695/knowledge/evidence/scripts/EXP1848/EXP1848.md)). Keep archive membership, complete incidence
 and an exact finite shape as separate checks.
+
+The [Multi-CAD membership controls](https://github.com/blussyya/sldprt-research-dump/blob/c8c22dac8474a0c8f24f88ba8dfaeedf8c70e372/knowledge/evidence/scripts/EXP2056/EXP2056.md)
+identify the result owner for all 16 unmarked local
+solids. Two same-class results store member 1.
+Separate member-0 solids share the same native
+BODY state and type words. An import owner or a
+known selected configuration does not supply
+the absent membership value.
 
 #### Counted feature logs
 
@@ -1650,6 +1667,15 @@ within 1 nm; the two refusals show why both reconstructed limits and
 native vertices need checks.
 See [EXP-1453](https://github.com/blussyya/sldprt-research-dump/blob/b347bb118072bbb1d14feaf16c435a2e60390075/knowledge/evidence/2026-12-20_v0.5-EXP1453.md).
 
+For the 20 [checked LINE edges](https://github.com/blussyya/sldprt-research-dump/blob/141109c0c999ec21d32a6a04e57f756b86a28a41/knowledge/evidence/scripts/EXP2054/EXP2054.md)
+in `273a8d53`, 13 lie on both untrimmed swept
+supports. Seven are disjoint from one of their
+literal peers. [EXP-2059](https://github.com/blussyya/sldprt-research-dump/blob/c8c22dac8474a0c8f24f88ba8dfaeedf8c70e372/knowledge/evidence/scripts/EXP2059/EXP2059.md)
+rules out the last four by checking for common
+roots of the two transverse cubics on each closed
+section cell. No finite face domain follows from
+the shared-line cases.
+
 ### Torus and cylinder trims at tangency
 
 The ordered support normals and stored senses selected the
@@ -1766,6 +1792,14 @@ directed interval arithmetic. This is below the owning body's
 stored 1e-8 m resolution. It does not bound distance to a common
 intersection where the source vertex lies off the exact supports.
 See [EXP-1462](https://github.com/blussyya/sldprt-research-dump/blob/dc5a9ca928ea2f455145e7b22b1ec0b95363d479/knowledge/evidence/2026-12-20_v0.5-EXP1462.md).
+
+[EXP-2052](https://github.com/blussyya/sldprt-research-dump/blob/271cbcb915b4a3b62792e0fbb6e9e4bd76b6d640/knowledge/evidence/scripts/EXP2052/EXP2052.md)
+checks two saved ELLIPSE edges on perpendicular
+cylinders with skew axes and unequal radii.
+No plane can contain an open common arc on those
+unchanged carriers. A different planar ellipse
+frame or trim cannot fix that source geometry.
+A nonplanar intersection remains untested.
 
 ### Plane and cone conics
 
@@ -2483,6 +2517,32 @@ point. Swapped, sign-flipped and displaced pairs fail.
 A cylinder tail pair separately matches the projected
 first saved T point, not the second. Neither test gives
 a general code-2 rule or a finite trim.
+
+### Explicit spline extensions
+
+[EXP-2049](https://github.com/blussyya/sldprt-research-dump/blob/ede77481a26b5e12eb3d635109fb15a8872d545c/knowledge/evidence/scripts/EXP2049/EXP2049.md)
+reads 22 planar U-extension cells on 15 B_SURFACE
+faces. They are linear in U and meet the original
+domain exactly in position. The two literal tangent
+planes differ at every checked boundary point.
+Keep the explicit stored extension; extrapolating
+the original-side tangent produces a different
+surface.
+
+[EXP-2055](https://github.com/blussyya/sldprt-research-dump/blob/3927bec8cc0235eaf92dc937d4df78faa461dd49/knowledge/evidence/scripts/EXP2055/EXP2055.md)
+finds eight archived XYZ triplets with identical
+rounded words under these two different evaluations.
+None equals an unchanged FIN point. Rounded chart
+agreement cannot choose the extent law or certify
+a finite trim.
+
+The [full-cell bound](https://github.com/blussyya/sldprt-research-dump/blob/f048fbee60c4b909fc33cfdbc5093ae99f00bae2/knowledge/evidence/scripts/EXP2058/EXP2058.md)
+reaches its exact maximum at a far-edge corner.
+For these 22 cells, the maximum squared difference
+from the tangent law is positive and less than
+2⁻¹¹⁷ m². This is a source-interpretation bound,
+not a tolerance, and does not make either law
+interchangeable with the other.
 
 ### Spline boundary sections and stored precision roles
 
