@@ -571,7 +571,7 @@ circular GEOMETRIC_OWNER rings. A self-ring is not an
 unterminated list. Stored owner hooks do not establish
 a finite interval or authorize replacing an EDGE carrier.
 
-The [combined LocalBodies offset audit](https://github.com/blussyya/sldprt-research-dump/blob/70afc04ab4c4819d55415faf26becce6b4cac955/knowledge/evidence/scripts/EXP2029/EXP2029.md)
+The [combined LocalBodies offset audit](https://github.com/blussyya/sldprt-research-dump/blob/8e2bdca324e8df0b6e25b9c40e65832724284ba3/knowledge/evidence/scripts/EXP2029/EXP2029.md)
 leaves 77,976 coarse bytes within declared native
 fields in the same 289 frames. Each removal is an
 exact field interval. This is a byte index, not a
@@ -1958,10 +1958,12 @@ cases. Direct indexing fails all 18.
 Read the two rolling-ball range words in the order of
 the base supports, not the order of the spine's
 surface array. A negative surface sense reverses the
-normal-offset direction. [EXP-2029](https://github.com/blussyya/sldprt-research-dump/blob/70afc04ab4c4819d55415faf26becce6b4cac955/knowledge/evidence/scripts/EXP2029/EXP2029.md)
-reproduces two cylinder radii exactly and checks four
-held-out signed cylinder pairs. The paired Original
-cones' literal axis lines differ from the base axes.
+normal-offset direction. [EXP-2029](https://github.com/blussyya/sldprt-research-dump/blob/8e2bdca324e8df0b6e25b9c40e65832724284ba3/knowledge/evidence/scripts/EXP2029/EXP2029.md)
+reproduces two radius coefficients exactly and checks
+four held-out signed cylinder pairs at the stored
+coefficient level. The paired Original cones' literal
+axis lines differ from the base axes. The complete
+carrier test in EXP1980 still refuses the whole pairs.
 The saved offsets do not establish an exact blend patch.
 
 The [range check](https://github.com/blussyya/sldprt-research-dump/blob/bdafc4f372d50718c6606f05235e4b3f6d9b53e6/knowledge/evidence/scripts/EXP1980/EXP1980.md)
@@ -2412,6 +2414,17 @@ Another 409 unit-direction candidates fail an exact endpoint check.
 tries the normalized-direction law on 949 nonunit wrappers. None
 matches both ordered endpoint pairs. Do not replace the stored line
 direction or use either check to certify its adjacent faces.
+
+[EXP-2035](https://github.com/blussyya/sldprt-research-dump/blob/8e2bdca324e8df0b6e25b9c40e65832724284ba3/knowledge/evidence/scripts/EXP2035/EXP2035.md)
+checks a selected body with 60 LINE-backed trim wrappers.
+All 240 endpoint and incident-plane uses are exact.
+Three literal LINEs still meet both their owned planes
+at only one point each, so no finite common cut exists
+on those edges. The separate unit-direction cases
+admit exact alternate parameters for the unchanged
+endpoints: 12 round to the stored word and 41 are
+different representable words. That diagnostic does
+not replace a saved parameter or certify the body.
 
 ### Spline boundary sections and stored precision roles
 

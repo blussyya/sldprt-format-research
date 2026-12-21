@@ -390,9 +390,31 @@ more than one face in saved states, so the word
 cannot select the owner alone. Independent Net
 checks admit no additional copy under those guards.
 
-The [extracted-stream ledger](https://github.com/blussyya/sldprt-research-dump/blob/e287b8c7a89adae14a966851f0b9b96a298864d5/knowledge/evidence/scripts/EXP2024/EXP2024.md)
-leaves 3,702,704 outside bytes in ResolvedFeatures,
-within 6,664,879 extracted outside bytes. Ordinary
+The [short-reference fence check](https://github.com/blussyya/sldprt-research-dump/blob/9e124e2a8f98040dc3fce2481cc46922912b9eb0/knowledge/evidence/scripts/EXP2033/EXP2033.md)
+locates four literal zero bytes at the end of the
+checked 4- and 8-byte gaps. Their width as a field
+and their role remain unknown. Do not apply the rule
+to wider gaps.
+
+In a [checked 44-byte variant](https://github.com/blussyya/sldprt-research-dump/blob/0ce88832902c1062a1ad69718bb41653227b0150/knowledge/evidence/scripts/EXP2034/EXP2034.md),
+two 20-byte names share the same FR, document,
+feature and saved second. Their final words are 1 and
+2. Each joins a distinct type-72 FACE name on the
+same BODY in the exact numbered source. The faces
+do not share a boundary edge. The independent FR
+and document anchors do not allocate the leading
+short class or choose an active state.
+
+The [nested reference check](https://github.com/blussyya/sldprt-research-dump/blob/8e2bdca324e8df0b6e25b9c40e65832724284ba3/knowledge/evidence/scripts/EXP2036/EXP2036.md)
+matches 21 complete 40-byte prefixes to separately
+framed references in their own code-9000 streams.
+Read the nested prefix at gap +4 in the checked
+224- and 232-byte layouts. The header copy does not
+transfer the following name or a topology owner.
+
+The [extracted-stream ledger](https://github.com/blussyya/sldprt-research-dump/blob/8e2bdca324e8df0b6e25b9c40e65832724284ba3/knowledge/evidence/scripts/EXP2036/EXP2036.md)
+leaves 3,695,952 outside bytes in ResolvedFeatures,
+within 6,658,127 extracted outside bytes. Ordinary
 Config-N accounts for 814,197 of those bytes. The
 separately expanded archive has a different offset space.
 
