@@ -352,6 +352,23 @@ Read only the form that matches both its local boundary and
 the independent complete copy. The mode words and remaining
 bytes in the gaps have no assigned application meaning.
 
+### Framed drafting and light names
+
+The [drafting-standard frame](https://github.com/blussyya/sldprt-research-dump/blob/76b19b56ef5b0741004c4c4461c3aca65c5410bb/knowledge/evidence/scripts/EXP2144/EXP2144.md)
+contains a counted Unicode name in 149 checked Original
+Config-N gaps. Require the complete prefix before reading
+one of the three observed name offsets. The empty equation
+count does not own these strings or identify how the standard
+affects the application.
+
+The [ordinary light roster](https://github.com/blussyya/sldprt-research-dump/blob/8a9b05eb24d090f7251ca6d33148c08778a6263e/knowledge/evidence/scripts/EXP2149/EXP2149.md)
+binds 284 archived names to the checked configuration layout.
+Read the full counted environment list and confirm the adjacent
+feature-name fences against independently indexed Keywords.
+A saved light name need not equal its feature title. The
+complete literal directional class qualifies where present;
+the following short tags and light body values stay unassigned.
+
 ### Counted references before a GUID
 
 The [checked topology-reference records](https://github.com/blussyya/sldprt-research-dump/blob/e4a233dc5971ae73e1be722ab14a7830d77ef195/knowledge/evidence/scripts/EXP1998/EXP1998.md)
@@ -1751,6 +1768,18 @@ mark 119 bytes in ResolvedFeatures. The checked native suffixes
 do not identify the owner. Three Net declarations share the
 form but carry zero where the Original words differ. Read
 the class text independently from the following unknowns.
+
+Three more [literal chooser declarations](https://github.com/blussyya/sldprt-research-dump/blob/fe4ac142e0c28d03ec2e158f57b63e3eea3dbf7c/knowledge/evidence/scripts/EXP2150/EXP2150.md)
+end two bytes before a checked topology header. One preceding
+three-word list has complete framing, but none of its 27
+same-configuration native sources corroborates the candidate
+owner or members. Read the literal declaration separately
+from the unresolved payload.
+
+One [plane-reference declaration](https://github.com/blussyya/sldprt-research-dump/blob/e0a79950c8f1a4983688e32d855c87f39dddb69e/knowledge/evidence/scripts/EXP2143/EXP2143.md)
+has both a complete native archive class and an independent
+following feature boundary. Only its 18 declaration bytes
+are mapped; its attached plane and payload remain unknown.
 
 #### Between a projection direction and its saved length
 

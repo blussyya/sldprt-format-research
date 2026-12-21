@@ -2307,6 +2307,42 @@ EDGE, bounded FACE or BODY represents. A reader can preserve the
 original curve and both support records even where it cannot
 certify a consistent finite boundary.
 
+### Exact miter branches and saved ring conflicts
+
+Two [correlated miter saves](https://github.com/blussyya/sldprt-research-dump/blob/591d381af87f4eb08a51e8be0f3e95978851f6ad/knowledge/evidence/scripts/EXP2148/EXP2148.md)
+have four distinct exact half-ellipse boundaries on their
+unchanged cylinder supports. Each alternative joins the original
+FIN points and agrees with both FIN senses. The archived ellipse
+has a different major radius, outside the closest binary64
+encoding of the required irrational value. The exact alternative
+does not preserve that archived curve.
+
+In the [974-edge direct-ring check](https://github.com/blussyya/sldprt-research-dump/blob/fe4ac142e0c28d03ec2e158f57b63e3eea3dbf7c/knowledge/evidence/scripts/EXP2156/EXP2156.md),
+415 saved CIRCLEs had exact full-locus inclusion on both actual
+supports under the unit-frame guards. Rechecking both unit and
+nonunit frames with [three separate model combinations](https://github.com/blussyya/sldprt-research-dump/blob/c725aba1da31707856c6acac96b465dc4d616cf0/knowledge/evidence/scripts/EXP2160/EXP2160.md)
+finds 643 ring-to-FACE uses whose strict mismatch survives
+all three. Each of the 83 selected ring-only candidates has
+at least one of those common failures. This is a scoped native
+geometry refusal rather than a general file failure rate.
+
+A [selected-source radius witness](https://github.com/blussyya/sldprt-research-dump/blob/8a9b05eb24d090f7251ca6d33148c08778a6263e/knowledge/evidence/scripts/EXP2155/EXP2155.md)
+joins two RF words to a unique actual FACE and its literal
+CYLINDER radius or TORUS minor radius. The other 29 Net and
+all 221 Original words identify no unique selected face under
+the same test. Read selection from the independent archive
+metadata; do not choose a body by radius alone.
+
+At those shared conflicts, the [local precision slots](https://github.com/blussyya/sldprt-research-dump/blob/564ebce136ad913691f707d1552d58a075964308/knowledge/evidence/scripts/EXP2162/EXP2162.md)
+are null on both the EDGE and FACE. An [independent rounding
+test](https://github.com/blussyya/sldprt-research-dump/blob/564ebce136ad913691f707d1552d58a075964308/knowledge/evidence/scripts/EXP2164/EXP2164.md)
+still excludes a common radius for 151 coaxial cylinder uses
+and a plane incidence in 56 cases even with both normals
+allowed to vary in their source rounding cells. Another 102
+plane uses admit a local in-cell incidence, not a consistent
+whole geometry. The default BODY number does not remove any
+literal source conflict or define an output tolerance.
+
 ### Literal offset trim disagreement
 
 Keep the 2D chart sense separate from the basis surface sense.
