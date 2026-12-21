@@ -88,6 +88,15 @@ places all 13 changed bytes in the fourth stage
 header word. All seven paired replay steps give identical
 typed states within their own pairs, without making the raw history equal.
 
+[EXP-1942](https://github.com/blussyya/sldprt-research-dump/blob/75885c870bfbf72ded193bf4e5488f351d0889eb/knowledge/evidence/scripts/EXP1942/EXP1942.md)
+applies the already verified short active header
+to the narrow Net metadata screen. It passes
+999 of 1,000 files, including the same ten
+code-3800 cases documented earlier. One of those
+heads is bodyless. The unique active flag in the
+remaining file is not an independently unique
+stamp; keep the different checks separate.
+
 For the earlier mesh comparison, keep native configurations whose face counts
 match DisplayLists. Then compare the box (vertices and edge extremes) with
 the union of the display's [per-face boxes](2-display-mesh.md#bounding-record-132-bytes)
@@ -668,6 +677,14 @@ does not select a face, archive document or
 saved configuration. The union adds 692 bytes
 in the extracted stream atlas only.
 
+[EXP-1941](https://github.com/blussyya/sldprt-research-dump/blob/769591d4d64d7ef427c40e898259b4d333fd763c/knowledge/evidence/scripts/EXP1941/EXP1941.md)
+checks 118 two-byte short class tags from 32
+Original streams. It uses the stream-local
+allocation witness and a separate native name
+check. The short word alone can collide with a
+different class in another stream. No global
+tag table or active-owner rule follows.
+
 [EXP-1788](https://github.com/blussyya/sldprt-research-dump/blob/bff9760e312b04714bd74a80475527bdcaf60e6e/knowledge/evidence/scripts/EXP1788/EXP1788.md)
 checks 58 FIN-owned trims on 32 selected edges with a
 literal null EDGE.curve. Each trim references a p-curve
@@ -785,6 +802,15 @@ change. This proves feasibility in the tested
 incidence model, not where the saved values came
 from. It does not normalize every frame, prove
 a finite wedge or permit a geometry edit.
+
+[EXP-1939](https://github.com/blussyya/sldprt-research-dump/blob/f71057e4e8e342c7381694b48d5b319320f571af/knowledge/evidence/scripts/EXP1939/EXP1939.md)
+constructs two distinct local assignments
+inside the same source cells. Both satisfy
+all 36 checked incidences, 14 unit directions
+and seven exact secondary frames. Those
+conditions do not uniquely select the latent
+values. The unchanged literal wedge still
+fails the point/carrier test.
 
 ### LocalBodies entries
 
@@ -1173,6 +1199,16 @@ plausible but unproven.
 | 100 | TRANSFORM | `rotation_matrix` (9 doubles), `translation_vector`, `scale`, `flag`, `perspective_vector` |
 | 86 | VECTOR_VALUES | a list of vectors (on cosmetic threads, [page 2](2-display-mesh.md#cosmetic-threads)) |
 | 70, 74, 79–84, 98 | LIST, POINTER_LIS_BLOCK, attributes and value arrays | |
+
+[EXP-1937](https://github.com/blussyya/sldprt-research-dump/blob/f71057e4e8e342c7381694b48d5b319320f571af/knowledge/evidence/scripts/EXP1937/EXP1937.md)
+verifies eight `ATTRIB_DEF.actions` bytes in
+the declared physical order: rotation, scale,
+translation, reflection, split, merge, transfer,
+change. The linked machine-readable table names
+the nominal unsigned action codes. The bytes
+were already covered by EXP1712; no interval
+is added. A stored code is not a demonstration
+of an editor's mutation behavior.
 
 The one-byte U/V knot-type codes are separate
 from the U/V closure and periodic flags.
