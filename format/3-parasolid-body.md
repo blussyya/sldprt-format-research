@@ -541,8 +541,8 @@ circular GEOMETRIC_OWNER rings. A self-ring is not an
 unterminated list. Stored owner hooks do not establish
 a finite interval or authorize replacing an EDGE carrier.
 
-The [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/8602fcba4aa2f92437bf08577be87e5230231de2/knowledge/evidence/scripts/EXP1929/EXP1929.md)
-leaves 89,782 coarse bytes within declared native
+The [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/972eb2d13891039fe57eb8620c2854594204c909/knowledge/evidence/scripts/EXP1933/EXP1933.md)
+leaves 88,096 coarse bytes within declared native
 fields in the same 289 ordinary LocalBodies frames.
 Each added interval has its own frame and declared
 field check. This is an offset inventory, not a
@@ -659,6 +659,15 @@ own BODY's last-feature attribute. Do not use a
 name tuple from the other save as a geometry or
 configuration key.
 
+[EXP-1934](https://github.com/blussyya/sldprt-research-dump/blob/b6f4d102b349f2aee0ef7cf1f619334813e6dc41/knowledge/evidence/scripts/EXP1934/EXP1934.md)
+places the literal declaration and null context
+of 22 ResolvedFeatures face-name wrappers. Their
+stamped suffix corroborates the wrapper form.
+Eleven also match a sibling Partition; the wrapper
+does not select a face, archive document or
+saved configuration. The union adds 692 bytes
+in the extracted stream atlas only.
+
 [EXP-1788](https://github.com/blussyya/sldprt-research-dump/blob/bff9760e312b04714bd74a80475527bdcaf60e6e/knowledge/evidence/scripts/EXP1788/EXP1788.md)
 checks 58 FIN-owned trims on 32 selected edges with a
 literal null EDGE.curve. Each trim references a p-curve
@@ -766,6 +775,16 @@ excludes the three incidences together over the full
 closed rounding cells. More evaluation precision alone
 cannot resolve that literal representation. This does
 not select a repair or a receiver tolerance.
+
+The [wedge control](https://github.com/blussyya/sldprt-research-dump/blob/972eb2d13891039fe57eb8620c2854594204c909/knowledge/evidence/scripts/EXP1935/EXP1935.md)
+has a different result. One exact assignment
+strictly inside the separate binary64 rounding
+cells satisfies all 36 checked point/carrier
+incidences at once. Six hypothetical words
+change. This proves feasibility in the tested
+incidence model, not where the saved values came
+from. It does not normalize every frame, prove
+a finite wedge or permit a geometry edit.
 
 ### LocalBodies entries
 
@@ -1154,6 +1173,18 @@ plausible but unproven.
 | 100 | TRANSFORM | `rotation_matrix` (9 doubles), `translation_vector`, `scale`, `flag`, `perspective_vector` |
 | 86 | VECTOR_VALUES | a list of vectors (on cosmetic threads, [page 2](2-display-mesh.md#cosmetic-threads)) |
 | 70, 74, 79–84, 98 | LIST, POINTER_LIS_BLOCK, attributes and value arrays | |
+
+The one-byte U/V knot-type codes are separate
+from the U/V closure and periodic flags.
+[EXP-1933](https://github.com/blussyya/sldprt-research-dump/blob/972eb2d13891039fe57eb8620c2854594204c909/knowledge/evidence/scripts/EXP1933/EXP1933.md)
+checks both type-code positions in 843 Original
+surface records. Five stored code-4 axes are
+nominally quasi-uniform, but their distinct knots
+cannot form an exact arithmetic progression
+even within independent binary64 rounding cells.
+Read the actual knots and multiplicities for
+domains and evaluation. Do not make a stored
+code choose a different knot sequence.
 
 Every surface and curve has the common geometry fields (`node_id`, `owner`, `next`, `previous`,
 `geometric_owner`, `sense`). Coordinates are in **metres**. A face's outward side is the surface
