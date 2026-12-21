@@ -235,6 +235,24 @@ It identified all 16 unmarked solids in the scoped LocalBodies-only
 group. It does not select the active configuration.
 See [EXP-1455](https://github.com/blussyya/sldprt-research-dump/blob/17a39981e85d388ceb457f5961bfe13f913b232e/knowledge/evidence/2026-12-20_v0.5-EXP1455.md).
 
+[EXP-1842](https://github.com/blussyya/sldprt-research-dump/blob/71c08279a8d1e172e277698529bb5325a5b9843e/knowledge/evidence/scripts/EXP1842/EXP1842.md) binds five explicit member-one BODY atoms to
+unique checked archive frames where the ordinary primary source
+had no faces. None of the atoms recurs in the 46 checked ordinary
+delta states. In [EXP-1843](https://github.com/blussyya/sldprt-research-dump/blob/5a94dc41351bb6d4d3ee73930c654b09fb0d4ece/knowledge/evidence/scripts/EXP1843/EXP1843.md), two solid BODYs pass closed
+incidence and one sheet passes open incidence, including all
+owned vertex links. The two solid rosters require both
+`REGION.shell` heads, not just `BODY.shell`. The other two
+sheets fail the vertex-link test.
+
+None of the three topology passes supplies an unchanged exact
+boundary. The two endpoints of one saved LINE already exclude
+the sheet ([EXP-1846](https://github.com/blussyya/sldprt-research-dump/blob/0a479f84413aa95034d4d00a94238e4a44f79695/knowledge/evidence/scripts/EXP1846/EXP1846.md)).
+All 50 owned endpoints of the 25 direct LINEs miss their carriers
+in `a4ecc6f5` ([EXP-1847](https://github.com/blussyya/sldprt-research-dump/blob/0a479f84413aa95034d4d00a94238e4a44f79695/knowledge/evidence/scripts/EXP1847/EXP1847.md)). In `c292e7e2`, 458 of 529
+owned faces have a stored endpoint off their checked carrier
+([EXP-1848](https://github.com/blussyya/sldprt-research-dump/blob/0a479f84413aa95034d4d00a94238e4a44f79695/knowledge/evidence/scripts/EXP1848/EXP1848.md)). Keep archive membership, complete incidence
+and an exact finite shape as separate checks.
+
 #### Counted feature logs
 
 [EXP-1601](https://github.com/blussyya/sldprt-research-dump/blob/9ebad99919cb4c70ff7470fa645b1f6283627c7b/knowledge/evidence/EXP1601.md) checks a separate
@@ -574,6 +592,24 @@ native curve descriptions of one topological
 edge. It does not certify a single exact curve,
 an export accuracy target, or a kernel result.
 
+[EXP-1840](https://github.com/blussyya/sldprt-research-dump/blob/062f4f7bb85dbce1788a6d79c7be3f17abda2c55/knowledge/evidence/scripts/EXP1840/EXP1840.md) finds two more planar tolerant pairs, both EDGE 1233.
+Their whole-trace separation is about 8.078 nm, below their stored
+EDGE word of about 13.078 nm; all four endpoint checks per pair
+also pass their own saved VERTEX bounds. Eight other planar pairs
+fail the exact-frame guard on at least one side. Of ten withheld
+frames, [EXP-1845](https://github.com/blussyya/sldprt-research-dump/blob/5a94dc41351bb6d4d3ee73930c654b09fb0d4ece/knowledge/evidence/scripts/EXP1845/EXP1845.md) excludes exact orthonormality within the
+stored rounding cells for three and constructs in-cell witnesses
+for seven. It does not pick an import frame.
+
+[EXP-1844](https://github.com/blussyya/sldprt-research-dump/blob/5a94dc41351bb6d4d3ee73930c654b09fb0d4ece/knowledge/evidence/scripts/EXP1844/EXP1844.md) recovers four exact finite axial traces and five
+proper circular arcs from owned CYLINDER FIN p-curves. All
+18 saved trim-point uses on those nine traces differ from the
+evaluated ends. The vertexless EDGE 11 is a one-edge loop on
+each face, yet its cylinder arc is strictly short of a turn.
+Its peer spline joins at its own endpoints but has exact
+interior points off the cylinder ([EXP-1849](https://github.com/blussyya/sldprt-research-dump/blob/0a479f84413aa95034d4d00a94238e4a44f79695/knowledge/evidence/scripts/EXP1849/EXP1849.md)). Preserving
+the loop graph does not authorize adding a full turn.
+
 ### LocalBodies entries
 
 A `LocalBodies` stream is a `u32le` entry count, then that many entries. All 41 streams (in 40
@@ -743,6 +779,11 @@ positions round to all three recorded coordinates. None of
 those spline point evaluations equals the saved XYZ exactly.
 Use the rounding witnesses to identify the words, not as
 intersection or closure checks.
+
+[EXP-1837](https://github.com/blussyya/sldprt-research-dump/blob/9da0350b9dcd3a1ef5198954a8efbabe4d5eabec/knowledge/evidence/scripts/EXP1837/EXP1837.md) excludes independent UV and XYZ rounding
+alone for 1,995 of the 2,910 chart misses while literal controls
+and knots stay fixed. All 39 rounded positive controls overlap;
+so do the remaining 915 misses. An overlap is inconclusive.
 
 [EXP-1747](https://github.com/blussyya/sldprt-research-dump/blob/41f5e44969ec57c5a751e07963e7edce962a8cc3/knowledge/evidence/scripts/EXP1747/EXP1747.md) tests the
 interior of 207 archived rational trims against their
@@ -1586,12 +1627,19 @@ form-11 grids. In 313 form-11 grids the whole
 profile pair also has one fixed nonzero translation.
 The other 34 retain straight individual rulings;
 [EXP-1834](https://github.com/blussyya/sldprt-research-dump/blob/bc20710529147d1b51830bfde43fc9c12e9f3c6f/knowledge/evidence/scripts/EXP1834/EXP1834.md) proves their displacement is
-nonconstant, even though the difference is tiny.
+nonconstant. [EXP-1835](https://github.com/blussyya/sldprt-research-dump/blob/392064c9140e89ec183c40665a2ce44205745b2b/knowledge/evidence/scripts/EXP1835/EXP1835.md) excludes even an in-cell fixed
+coefficient translation for 31 of those 34 grids under the tested
+common-weight form.
 In the other fourteen form-9 grids, [EXP-1833](https://github.com/blussyya/sldprt-research-dump/blob/bc20710529147d1b51830bfde43fc9c12e9f3c6f/knowledge/evidence/scripts/EXP1833/EXP1833.md)
 finds exact nonstraight sections in both literal
-parameter directions. This does not exclude a
-different ruled parameterization. The form byte
-cannot replace the stored spline or verify a face.
+parameter directions. [EXP-1836](https://github.com/blussyya/sldprt-research-dump/blob/392064c9140e89ec183c40665a2ce44205745b2b/knowledge/evidence/scripts/EXP1836/EXP1836.md) finds positive
+Gaussian curvature at regular points on four of those grids.
+No regular straight ruling passes through such a point.
+The 51 positive samples retain their sign in the tested
+control and weight rounding cells with fixed knots
+([EXP-1838](https://github.com/blussyya/sldprt-research-dump/blob/9da0350b9dcd3a1ef5198954a8efbabe4d5eabec/knowledge/evidence/scripts/EXP1838/EXP1838.md)). The other ten grids have no such positive
+witness in this check. The form byte does not replace the
+stored spline or identify a finite face.
 
 The [periodic-U FACE 81 check](https://github.com/blussyya/sldprt-research-dump/blob/4466294cc72fbb028fb6fe2cf018f1ffd8381f58/knowledge/evidence/scripts/EXP1812/EXP1812.md)
 proves that the two literal U boundary profiles
