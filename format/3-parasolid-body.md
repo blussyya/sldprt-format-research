@@ -812,6 +812,39 @@ conditions do not uniquely select the latent
 values. The unchanged literal wedge still
 fails the point/carrier test.
 
+### Rounding cells for direct native incidences
+
+A fixed binary64 endpoint can miss its stored carrier
+even if evaluation is exact. To test whether independent
+coordinate rounding could account for the miss,
+enclose each unrounded component by the closed
+midpoints to its adjacent binary64 values. Keep ties.
+A strict sign in the resulting exact interval excludes
+the incidence throughout those cells. An overlap leaves
+the question open.
+
+[EXP-1943](https://github.com/blussyya/sldprt-research-dump/blob/037e91aeaec574b368065eb1677c9c74b3d6a51c/knowledge/evidence/scripts/EXP1943/EXP1943.md)
+excludes 24,044 direct LINE endpoint incidences.
+Cancelling the shared origin in the two-endpoint
+test excludes 413 edges even when both endpoint
+tests overlap. [EXP-1944](https://github.com/blussyya/sldprt-research-dump/blob/e061808e30abc92fd97fda9d099128b5151dc182/knowledge/evidence/scripts/EXP1944/EXP1944.md)
+excludes 18,402 direct CIRCLE endpoint incidences and
+132 edges through the shared-center or shared-radius
+equations. These tests use the owners and endpoints
+stored in the selected native graph.
+
+[EXP-1945](https://github.com/blussyya/sldprt-research-dump/blob/47069333e65ac9005cdb20af4784d399f1027bdc/knowledge/evidence/scripts/EXP1945/EXP1945.md)
+excludes 21,788 own-FIN incidences on direct PLANE
+carriers. A finite zero origin still describes a valid
+plane; those tests contribute 1,263 exclusions.
+Use the reciprocal POINT and VERTEX named by the
+actual FIN. A point borrowed from another trim is not
+evidence of incidence.
+
+Each result is a point/carrier test. It does not set
+a tolerance or prove that an entire finite edge,
+loop or body can be reproduced.
+
 ### LocalBodies entries
 
 A `LocalBodies` stream is a `u32le` entry count, then that many entries. All 41 streams (in 40
