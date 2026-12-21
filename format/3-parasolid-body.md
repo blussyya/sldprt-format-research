@@ -632,10 +632,12 @@ The [combined LocalBodies offset audit](https://github.com/blussyya/sldprt-resea
 leaves 77,976 coarse bytes within declared native
 fields in the same 289 frames. The [seven later
 chart pairs](https://github.com/blussyya/sldprt-research-dump/blob/01e08416fb638bad0212c0a15c3565d6c7d641ee/knowledge/evidence/scripts/EXP2084/EXP2084.md)
-assign another 112 optional expanded bytes, leaving
-77,864 coarse bytes. Each removal is an exact
-field interval. These counts are not a percentage
-of the whole format.
+assign 112 optional expanded bytes. [Four later
+sweep U words](https://github.com/blussyya/sldprt-research-dump/blob/fc4c185b1b00c5a26a6e5a27762a7d48137ddcbe/knowledge/evidence/scripts/EXP2107/EXP2107.md)
+assign 32 more, leaving 77,832 coarse bytes,
+including 70,784 in INTERSECTION_DATA. Each removal
+is an exact field interval. These counts are not a
+percentage of the whole format.
 
 An encoded null is not a missing declaration.
 [EXP-1968](https://github.com/blussyya/sldprt-research-dump/blob/a817b747fb5048456ea5de45b92cddee263481c1/knowledge/evidence/scripts/EXP1968/EXP1968.md)
@@ -2140,6 +2142,32 @@ equal to either actual FIN endpoint. Three edges
 also have a strict off-plane endpoint witness.
 A whole support trace does not choose a finite
 native cut or extend the original interval.
+[EXP-2100](https://github.com/blussyya/sldprt-research-dump/blob/612960ef61d4e528495d4423a59ebdaffc425d8c/knowledge/evidence/scripts/EXP2100/EXP2100.md)
+also excludes the other 12 actual FIN endpoints
+from that exact common trace in both intervals.
+They lie on the literal plane but do not occur
+on the fixed-V spline. Seven reconstructed
+controls recover the expected exact parameters.
+
+A code-4 swept chart supplies a different witness.
+[EXP-2107](https://github.com/blussyya/sldprt-research-dump/blob/fc4c185b1b00c5a26a6e5a27762a7d48137ddcbe/knowledge/evidence/scripts/EXP2107/EXP2107.md)
+finds four exact terminals in one code-11000
+optional frame. Evaluate the literal rational
+section and add the stored V times the unit sweep
+direction. At each saved U the plane gives the
+same exact V, and the evaluated position equals
+both the saved XYZ and its own L LIMIT. An
+independent basis sum agrees with de Boor.
+The other chart rows do not establish a shared
+role for their coarse words. Saved terminals
+alone do not bind actual FIN endpoints.
+
+[EXP-2106](https://github.com/blussyya/sldprt-research-dump/blob/09d4679510de4feb592517ac93215842cf052359/knowledge/evidence/scripts/EXP2106/EXP2106.md)
+finds eight XYZ rounding cells containing exact
+points on both an unchanged plane and cone in one
+other frame. This is a point-existence result
+inside each cell, not equality to the saved
+centre or evidence for continuous finite trims.
 
 [EXP-2085](https://github.com/blussyya/sldprt-research-dump/blob/75e72f54555f4971526dfac8a96daea17141d1b9/knowledge/evidence/scripts/EXP2085/EXP2085.md)
 checks a code-4400 body with four literal null
