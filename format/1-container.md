@@ -441,8 +441,16 @@ word does not match a typed FACE ID or native FACE
 index in the checked states. Do not reuse the
 delete-body offset for this record.
 
-The extracted ledger leaves 3,694,997 outside bytes
-in ResolvedFeatures within 6,656,859 extracted outside
+The [thin-spec check](https://github.com/blussyya/sldprt-research-dump/blob/5f581740e48ddaf72e0d3f1aa8311cb95218ab07/knowledge/evidence/scripts/EXP2068/EXP2068.md)
+assigns 57 literal class bytes to two `moThinSpec_c`
+declarations and one `moFromEndSpec_c` declaration.
+A [typed thickness comparison](https://github.com/blussyya/sldprt-research-dump/blob/8f4058feb87363b645258c1555bf5cbde865553e/knowledge/evidence/scripts/EXP2072/EXP2072.md)
+does not corroborate a thickness or a feature owner
+in any guarded thin-spec payload. The 18 bytes after
+each thin-spec declaration stay unassigned.
+
+The extracted ledger leaves 3,694,940 outside bytes
+in ResolvedFeatures within 6,656,802 extracted outside
 bytes. Ordinary Config-N still accounts for 813,884.
 The separately expanded archive has a different
 offset space.

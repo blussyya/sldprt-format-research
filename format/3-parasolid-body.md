@@ -284,6 +284,14 @@ check passes in Config 0 and refuses Config 1.
 Do not use a stamp or native count as a
 geometry comparison or cache key.
 
+One [early property-only scope check](https://github.com/blussyya/sldprt-research-dump/blob/466ef22deaea41b9db0c98c243f214a1dfa9946e/knowledge/evidence/scripts/EXP2062/EXP2062.md)
+finds 56 extra numbered property streams, all exact
+copies of Config 6's properties. Only Config 6 has an
+ordinary numbered configuration and its own native
+Partition. The presence of a Properties stream is not
+evidence of a separately readable native body. The
+independent Net controls have no such sibling scopes.
+
 #### Early feature names and native ownership
 
 [EXP-2044](https://github.com/blussyya/sldprt-research-dump/blob/9be4ee2166552db2966f16fec3f7cca956167e16/knowledge/evidence/scripts/EXP2044/EXP2044.md)
@@ -1846,6 +1854,14 @@ That second circle cannot share even an open arc
 with the stored torus. The proof keeps its saved
 nonunit frame and does not infer a corrected rim.
 
+[EXP-2064](https://github.com/blussyya/sldprt-research-dump/blob/466ef22deaea41b9db0c98c243f214a1dfa9946e/knowledge/evidence/scripts/EXP2064/EXP2064.md)
+finds three native spline edges on paired cylinder
+faces whose two exact support equations share no
+root on their 20 closed knot cells. Neither support
+contains an open interval of the saved curves.
+The check does not exclude cylinder intersections
+away from those curves.
+
 ### Plane and torus EDGE direction
 
 On the checked plane-torus components, the same vertices can
@@ -2544,7 +2560,48 @@ from the tangent law is positive and less than
 not a tolerance, and does not make either law
 interchangeable with the other.
 
+### Periodic spline seam limits
+
+[EXP-2061](https://github.com/blussyya/sldprt-research-dump/blob/365c321dd4fdbd126d0566fe9c93cc2b6007d8ca/knowledge/evidence/scripts/EXP2061/EXP2061.md)
+checks ten literal periodic, closed axes at the two
+stored knot-domain limits. Two agree in position and
+first derivative across their paired seam. A third
+agrees in position and tangent plane where regular,
+but its saved derivative differs. In the other seven
+one unchanged coordinate stays strictly separated at
+every matching transverse parameter. Read the flags
+as stored; they do not guarantee exact seam closure
+or choose a finite wrap.
+
+A [separate derivative replay](https://github.com/blussyya/sldprt-research-dump/blob/8f4058feb87363b645258c1555bf5cbde865553e/knowledge/evidence/scripts/EXP2070/EXP2070.md)
+checks the same Original seam from its LocalBodies frame.
+Derivative control polygons and direct de Boor evaluation
+agree on all 138 transverse cells.
+
+[EXP-2065](https://github.com/blussyya/sldprt-research-dump/blob/229a74b65006376e328e9f5bb048a2c5b717450b/knowledge/evidence/scripts/EXP2065/EXP2065.md)
+follows the actual Net trim around its closed native
+spline seam. The entire trim lies on that spline and
+closes exactly, but it does not lie on its opposing
+cylinder. Two Original affine trims also fail their
+opposing planes. [Exact root isolation](https://github.com/blussyya/sldprt-research-dump/blob/8f4058feb87363b645258c1555bf5cbde865553e/knowledge/evidence/scripts/EXP2071/EXP2071.md)
+finds four cylinder contacts and three plane contacts
+on those three trims. None is at a stored limit or
+knot, and none supplies an open shared arc.
+
 ### Spline boundary sections and stored precision roles
+
+[EXP-2066](https://github.com/blussyya/sldprt-research-dump/blob/5f581740e48ddaf72e0d3f1aa8311cb95218ab07/knowledge/evidence/scripts/EXP2066/EXP2066.md)
+certifies 20 ordered finite edges of BODY 2
+in Original `9cc04b03` from literal swept sections
+on both native carriers. Sixty-nine more sections
+stay strictly off their opposing cap planes over
+their whole stored domains. The 31 remaining
+plane identities do not match both ordered clamped
+ends. For 12 of those, both saved FIN points lie on
+the plane, but [all tested closed knot cells](https://github.com/blussyya/sldprt-research-dump/blob/5f581740e48ddaf72e0d3f1aa8311cb95218ab07/knowledge/evidence/scripts/EXP2069/EXP2069.md)
+exclude one of the two points from the stored
+spline. Changing the cut interval cannot recover
+that endpoint. No complete face or solid follows.
 
 On one planar face in `c292e7e2`, all eleven
 PLANE/B_SURFACE intersections are exact spline
