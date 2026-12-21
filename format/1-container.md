@@ -479,9 +479,13 @@ native naming records. The four pairs account
 for 32 more bytes. The following word does not
 identify a single-word FACE or EDGE leaf.
 
-The extracted ledger leaves 3,694,564 outside bytes
-in ResolvedFeatures within 6,655,522 extracted outside
-bytes. Ordinary Config-N still accounts for 813,884.
+The [reconciled extracted ledger](https://github.com/blussyya/sldprt-research-dump/blob/1db11cdba1dd50aa30266b6ef2a0525f98b5bae7/knowledge/evidence/scripts/EXP2095/EXP2095.md)
+leaves 3,694,564 outside bytes in ResolvedFeatures
+within 6,655,222 extracted outside bytes. Ordinary
+Config-N accounts for 813,584 after locating 300
+external-object class and count bytes in
+[matched embedded headers](https://github.com/blussyya/sldprt-research-dump/blob/1db11cdba1dd50aa30266b6ef2a0525f98b5bae7/knowledge/evidence/scripts/EXP2093/EXP2093.md).
+The adjacent 216 bytes remain outside.
 The separately expanded archive has a different
 offset space.
 

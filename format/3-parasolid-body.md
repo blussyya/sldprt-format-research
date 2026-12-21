@@ -2128,6 +2128,19 @@ corroborates those ordered words, not an
 instruction to extend a finite trim. None of the
 same-domain centre tests supplies a joint witness.
 
+[EXP-2097](https://github.com/blussyya/sldprt-research-dump/blob/3a0d3c31a315cbf41a910e0a0ea87912f1f59eb9/knowledge/evidence/scripts/EXP2097/EXP2097.md)
+proves the observed fixed-V boundary is the
+only plane-contact trace on each of the seven
+checked spline strips. The equality holds over
+all ten original and 23 explicitly extended U
+span uses. It certifies the literal carriers.
+In the same seven edges, [EXP-2090](https://github.com/blussyya/sldprt-research-dump/blob/2e9ceecb76eb89caf42c40efca46fc3f14fa0112/knowledge/evidence/scripts/EXP2090/EXP2090.md)
+finds null FIN curve slots and no saved LIMIT
+equal to either actual FIN endpoint. Three edges
+also have a strict off-plane endpoint witness.
+A whole support trace does not choose a finite
+native cut or extend the original interval.
+
 [EXP-2085](https://github.com/blussyya/sldprt-research-dump/blob/75e72f54555f4971526dfac8a96daea17141d1b9/knowledge/evidence/scripts/EXP2085/EXP2085.md)
 checks a code-4400 body with four literal null
 primary EDGE slots. Both attached FIN records
@@ -2803,6 +2816,14 @@ fail exact circular endpoint incidence
 [EXP-1679](https://github.com/blussyya/sldprt-research-dump/blob/3ae7e04a001a979978fcd0fb55ae28a66adcc334/knowledge/evidence/scripts/EXP1679/EXP1679.md)).
 
 The last three have no vertices on their direct CIRCLE FINs.
+The [single-face conical sheet check](https://github.com/blussyya/sldprt-research-dump/blob/2e9ceecb76eb89caf42c40efca46fc3f14fa0112/knowledge/evidence/scripts/EXP2096/EXP2096.md)
+covers ten LocalBodies frames in one Original file
+with only Header2 selection authority. All 20 saved
+straight carriers fail to lie on the written cone
+over an open interval. This does not mark all ten
+frames as currently visible, or evaluate the other
+single-face carrier classes.
+
 [EXP-1680](https://github.com/blussyya/sldprt-research-dump/blob/3ae7e04a001a979978fcd0fb55ae28a66adcc334/knowledge/evidence/scripts/EXP1680/EXP1680.md) checks their remaining source constraints.
 Two cap rings miss their cone sections under both checked
 axis-sign conventions. Two explicit point-only sphere
