@@ -579,6 +579,11 @@ In [EXP-1682](https://github.com/blussyya/sldprt-research-dump/blob/22be61c6f4f7
 VisualStates ranges copy a cut-list atom sequence. Both
 numbered configurations contain the same source sequence,
 so the copied words cannot select either one.
+[EXP-2110](https://github.com/blussyya/sldprt-research-dump/blob/c72c7ecbd4e89de7ac0f6301dee0f470271d9f64/knowledge/evidence/scripts/EXP2110/EXP2110.md)
+matches three preceding words to the first three
+BODY atoms in those same numbered histories. The
+ten-item VisualStates list records a chronological
+sequence, not ten simultaneously active bodies.
 
 A bare named root does not establish numeric configuration
 0. In code-629 `ab35db15`, the counted Definition
@@ -2176,6 +2181,29 @@ Three other edges retain literal endpoint
 conflicts. The proof is local to one optional
 frame and does not certify either FACE or BODY.
 
+The [ordinary primary scope](https://github.com/blussyya/sldprt-research-dump/blob/9371dfea130fca29ce5487e8055ce96e879fe130/knowledge/evidence/scripts/EXP2113/EXP2113.md)
+is different. It has seven direct swept-plane
+INTERSECTION EDGEs; only five bind their declared
+supports to both attached faces. Each such edge
+has an actual FIN point off its plane. Four
+spline-profile edges also have no exact projection
+root for either actual FIN point, even though both
+saved L LIMITs lie exactly on the plane. The
+ordinary first transmit in the file with the
+optional positive is empty.
+
+[EXP-2111](https://github.com/blussyya/sldprt-research-dump/blob/80f602b2a1011da1405b851e0fcfa388595c689a/knowledge/evidence/scripts/EXP2111/EXP2111.md)
+tests 150 direct swept-cylinder EDGEs in one
+selected code-13000 body. Two exact spline
+evaluators reproduce 110 chart positions from
+the saved sweep parameters. None lies on its
+literal cylinder, and all 300 actual FIN endpoint
+uses miss the opposing carrier. Twenty-two
+FIN rounding boxes exclude the fixed cylinder.
+The other 278 boxes admit a cylinder point while
+their stored centres still miss. That does not
+give a joint sweep-and-cylinder point or a trim.
+
 [EXP-2109](https://github.com/blussyya/sldprt-research-dump/blob/ece4faf53a9a8090dee8e60801ea8127d815ce1f/knowledge/evidence/scripts/EXP2109/EXP2109.md)
 adds literal cylinder XYZ-cell exclusions to
 a native spline UV-cell check. All 2,147 joined
@@ -2191,6 +2219,17 @@ points on both an unchanged plane and cone in one
 other frame. This is a point-existence result
 inside each cell, not equality to the saved
 centre or evidence for continuous finite trims.
+
+[EXP-2116](https://github.com/blussyya/sldprt-research-dump/blob/2c9f122f47d48a6313d809e9902f386ca7065b93/knowledge/evidence/scripts/EXP2116/EXP2116.md)
+finds one ring-torus and cylinder chart cell with
+a joint point under each of two explicit cylinder
+interpretations. An exact square-root branch stays
+inside the saved XYZ box while the torus residual
+changes sign. The two interpretations need not
+give the same point. The saved centre equals one
+actual FIN point, and both actual FIN points remain
+off the literal supports. The calculation does not
+repair an endpoint or assign a sampled UV word.
 
 [EXP-2085](https://github.com/blussyya/sldprt-research-dump/blob/75e72f54555f4971526dfac8a96daea17141d1b9/knowledge/evidence/scripts/EXP2085/EXP2085.md)
 checks a code-4400 body with four literal null
