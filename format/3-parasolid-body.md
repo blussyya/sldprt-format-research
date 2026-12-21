@@ -672,9 +672,9 @@ strictly above the maximum; neither stored
 state byte distinguishes the two body types
 here.
 
-The [exact native body inventory](https://github.com/blussyya/sldprt-research-dump/blob/3181e5bf51ef3a9394cfe35e0ad3d0000ff53104/knowledge/evidence/scripts/EXP1971/EXP1971.md)
+The [exact native body inventory](https://github.com/blussyya/sldprt-research-dump/blob/c42341fb20171cb35bf571a4d1614e83f23ea85e/knowledge/evidence/scripts/EXP1999/EXP1999.md)
 joins the selected certificates without opening model
-files. It contains 124 solid BODYs in 122 files
+files. It contains 126 solid BODYs in 124 files
 across 19 save codes, plus 15 open sheet BODYs in
 five other files. The inventory tests neither a
 converter nor arbitrary files.
@@ -696,6 +696,21 @@ The same axial translation preserves those exact
 comparisons. Another saved plate fails both its
 literal cylinder and cap-plane incidence at one
 unchanged ring, so it stays out of the inventory.
+
+[EXP-1992](https://github.com/blussyya/sldprt-research-dump/blob/3d70621bc43beca1e2b84050a36fc71fe1b086cf/knowledge/evidence/scripts/EXP1992/EXP1992.md)
+checks an exact multilevel solid with three separated
+cylindrical columns. At each of five plane levels the
+oriented cap regions equal the change in occupied disks.
+Seven positive-area joins connect the sections; reversed
+cap signs fail the same test.
+
+[EXP-1997](https://github.com/blussyya/sldprt-research-dump/blob/c42341fb20171cb35bf571a4d1614e83f23ea85e/knowledge/evidence/scripts/EXP1997/EXP1997.md)
+checks a rectangular plate with four through-bores and
+two disjoint rectangular projections at different saved
+levels. The literal side walls connect the assigned cap
+loops. Both swapped terminal-cap pairings fail the exact
+vertex checks. These certificates use unchanged source
+incidence and native topology, not mesh or export parity.
 
 [EXP-1923](https://github.com/blussyya/sldprt-research-dump/blob/e5416712c2318c08b023b6057befe400454c7a1a/knowledge/evidence/scripts/EXP1923/EXP1923.md)
 adds an exact half-cylinder from selected Config-0
@@ -934,6 +949,14 @@ finds four exactly coplanar knot cells, but no
 contiguous run contains both unchanged endpoints.
 An exact support or two exact boundary points
 does not certify an exact common finite trim.
+
+The [next selected spline solid](https://github.com/blussyya/sldprt-research-dump/blob/342dd0d5d6d5f7184e12af88f209dbd36fb35885/knowledge/evidence/scripts/EXP1988/EXP1988.md)
+has 41 exact finite primary edges with both literal
+auxiliary FIN curve pointers null. Another 17 edges
+have both FIN points on the peer plane but one point
+has no root anywhere on its saved spline. Fourteen
+edges have a saved FIN point off the peer plane. The
+41 finite edges do not certify the whole BODY.
 
 ### LocalBodies entries
 

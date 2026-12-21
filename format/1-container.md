@@ -337,6 +337,35 @@ two rows (two f64s and one u32 each), then one more u32. The rows
 can differ even within one style. [EXP-550](https://github.com/blussyya/sldprt-research-dump/blob/d368db5c2f25cd9f36fe7c82a9d4ada2f2281c79/knowledge/evidence/2026-12-17_v0.5-EXP550.md) checks
 their placement; the field meanings and units remain open.
 
+### Copies beside a dimension record
+
+The [width-282 dimension check](https://github.com/blussyya/sldprt-research-dump/blob/342dd0d5d6d5f7184e12af88f209dbd36fb35885/knowledge/evidence/scripts/EXP1990/EXP1990.md)
+locates two binary64 copies of the same PMI-checked
+parameter in 13 scoped records. Count from the end of
+the four stored zero point triples. Read offsets +94
+and +118 only inside the verified 130-byte gap before
+the short favorite tag. Twelve source values are u32
+integers represented as binary64 here; the other source
+is a bit-exact binary64 copy. Unequal and zero pairs
+also occur, so the framing alone does not supply a
+role. Ninety-seven held-out integer pairs repeat the
+local short-parameter comparison without a PMI join.
+
+A separate [width-332 pose check](https://github.com/blussyya/sldprt-research-dump/blob/3d70621bc43beca1e2b84050a36fc71fe1b086cf/knowledge/evidence/scripts/EXP1991/EXP1991.md)
+finds the stored origin and FACE-directed normal at
+gap offsets +104 and +128 before the counted feature
+name. Require the exact scoped native saved-name
+attribute. The Original and independent Net records
+include opposite and same-directed normals relative
+to the literal plane, with different FACE senses.
+The recovered tuple can match more than one native
+FACE. It is not a selector or a replacement carrier.
+
+The [extracted-stream ledger](https://github.com/blussyya/sldprt-research-dump/blob/3d70621bc43beca1e2b84050a36fc71fe1b086cf/knowledge/evidence/scripts/EXP1994/EXP1994.md)
+leaves 3,723,450 outside bytes in ResolvedFeatures,
+within 6,690,757 extracted outside bytes. The separately
+expanded archive has a different offset space.
+
 ### Cut-list property tables
 
 Some ResolvedFeatures archives store a u32 row count and the
