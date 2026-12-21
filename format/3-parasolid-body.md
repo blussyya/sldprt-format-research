@@ -292,6 +292,16 @@ Partition. The presence of a Properties stream is not
 evidence of a separately readable native body. The
 independent Net controls have no such sibling scopes.
 
+[EXP-2086](https://github.com/blussyya/sldprt-research-dump/blob/11c43bf4acb85eb1e40c7ec21573a603388d42dc/knowledge/evidence/scripts/EXP2086/EXP2086.md)
+finds the shared Header2 inside 49 Original
+numbered configuration archives and 606 Net
+archives. Its parsed prefix agrees after adding
+two only to the typed short class references.
+Two Original files match both numbered siblings;
+only Config 1 carries the independent active
+flag in either. A parsed embedded copy alone
+cannot choose the active configuration.
+
 #### Early feature names and native ownership
 
 [EXP-2044](https://github.com/blussyya/sldprt-research-dump/blob/9be4ee2166552db2966f16fec3f7cca956167e16/knowledge/evidence/scripts/EXP2044/EXP2044.md)
@@ -303,6 +313,16 @@ Use the five-word shape only where the saved type and
 fields agree. The code-1950 source uses a two-word
 FACE name and does not supply this stamp join.
 Provenance does not certify a closed boundary.
+
+In `4df87793`, the [native result owner](https://github.com/blussyya/sldprt-research-dump/blob/11c43bf4acb85eb1e40c7ec21573a603388d42dc/knowledge/evidence/scripts/EXP2087/EXP2087.md)
+matches the typed Config-0 base feature and
+Header2 creation log in all four FACE names.
+There is still no independent active flag or
+stamp. [Its archived carrier check](https://github.com/blussyya/sldprt-research-dump/blob/11c43bf4acb85eb1e40c7ec21573a603388d42dc/knowledge/evidence/scripts/EXP2088/EXP2088.md)
+finds a whole circle off its own cap plane and
+no shared open sphere arc under either tested
+frame interpretation. Do not promote that local
+solid from the header and feature joins.
 
 #### Authority for LocalBodies-only configurations
 
@@ -610,9 +630,12 @@ a finite interval or authorize replacing an EDGE carrier.
 
 The [combined LocalBodies offset audit](https://github.com/blussyya/sldprt-research-dump/blob/8e2bdca324e8df0b6e25b9c40e65832724284ba3/knowledge/evidence/scripts/EXP2029/EXP2029.md)
 leaves 77,976 coarse bytes within declared native
-fields in the same 289 frames. Each removal is an
-exact field interval. This is a byte index, not a
-percentage of the whole format.
+fields in the same 289 frames. The [seven later
+chart pairs](https://github.com/blussyya/sldprt-research-dump/blob/01e08416fb638bad0212c0a15c3565d6c7d641ee/knowledge/evidence/scripts/EXP2084/EXP2084.md)
+assign another 112 optional expanded bytes, leaving
+77,864 coarse bytes. Each removal is an exact
+field interval. These counts are not a percentage
+of the whole format.
 
 An encoded null is not a missing declaration.
 [EXP-1968](https://github.com/blussyya/sldprt-research-dump/blob/a817b747fb5048456ea5de45b92cddee263481c1/knowledge/evidence/scripts/EXP1968/EXP1968.md)
@@ -2095,6 +2118,24 @@ and one row fails the domain check. Five ends
 still fail the spline test despite their exact
 stored LIMIT/CHART XYZ copy. Do not infer a new
 parameter field or finite trim from these rows.
+
+Seven [plane and spline chart rows](https://github.com/blussyya/sldprt-research-dump/blob/01e08416fb638bad0212c0a15c3565d6c7d641ee/knowledge/evidence/scripts/EXP2084/EXP2084.md)
+have exact solved parameters and saved XYZ
+rounding-cell witnesses on their literal spline
+only in its stored extended domain. Each lies
+outside the original interval. That comparison
+corroborates those ordered words, not an
+instruction to extend a finite trim. None of the
+same-domain centre tests supplies a joint witness.
+
+[EXP-2085](https://github.com/blussyya/sldprt-research-dump/blob/75e72f54555f4971526dfac8a96daea17141d1b9/knowledge/evidence/scripts/EXP2085/EXP2085.md)
+checks a code-4400 body with four literal null
+primary EDGE slots. Both attached FIN records
+at each seam contain typed curves on their own
+surfaces. All eight unchanged endpoint uses
+miss their opposing analytic carrier before a
+p-curve is evaluated. Selecting one of the saved
+FIN curves cannot remove that conflict.
 
 ### Literal offset trim disagreement
 

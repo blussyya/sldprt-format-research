@@ -472,8 +472,15 @@ native POINT; the code-16000 point does not.
 Neither record identifies a native face or
 feature owner. The added fields take 344 bytes.
 
-The extracted ledger leaves 3,694,596 outside bytes
-in ResolvedFeatures within 6,655,554 extracted outside
+[EXP-2083](https://github.com/blussyya/sldprt-research-dump/blob/75e72f54555f4971526dfac8a96daea17141d1b9/knowledge/evidence/scripts/EXP2083/EXP2083.md)
+checks one feature ID and saved second in each
+of four historical GUID records against typed
+native naming records. The four pairs account
+for 32 more bytes. The following word does not
+identify a single-word FACE or EDGE leaf.
+
+The extracted ledger leaves 3,694,564 outside bytes
+in ResolvedFeatures within 6,655,522 extracted outside
 bytes. Ordinary Config-N still accounts for 813,884.
 The separately expanded archive has a different
 offset space.
