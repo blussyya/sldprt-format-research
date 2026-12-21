@@ -571,8 +571,8 @@ circular GEOMETRIC_OWNER rings. A self-ring is not an
 unterminated list. Stored owner hooks do not establish
 a finite interval or authorize replacing an EDGE carrier.
 
-The [combined LocalBodies offset audit](https://github.com/blussyya/sldprt-research-dump/blob/a817b747fb5048456ea5de45b92cddee263481c1/knowledge/evidence/scripts/EXP1969/EXP1969.md)
-leaves 78,451 coarse bytes within declared native
+The [combined LocalBodies offset audit](https://github.com/blussyya/sldprt-research-dump/blob/bdafc4f372d50718c6606f05235e4b3f6d9b53e6/knowledge/evidence/scripts/EXP1977/EXP1977.md)
+leaves 78,029 coarse bytes within declared native
 fields in the same 289 frames. Each removal is an
 exact field interval. This is a byte index, not a
 percentage of the whole format.
@@ -924,6 +924,17 @@ quadratic cylindrical FIN trims. Those traces
 cannot share an open arc with that plane.
 No receiver tolerance or source edit follows.
 
+The [swept-section check](https://github.com/blussyya/sldprt-research-dump/blob/bdafc4f372d50718c6606f05235e4b3f6d9b53e6/knowledge/evidence/scripts/EXP1979/EXP1979.md)
+finds 44 primary spline boundaries that exactly
+match their literal SWEPT support. Forty-nine of
+their actual FIN POINT uses still miss the opposite
+planes. For the 16 edges with both points on their
+peer plane, [EXP-1982](https://github.com/blussyya/sldprt-research-dump/blob/bdafc4f372d50718c6606f05235e4b3f6d9b53e6/knowledge/evidence/scripts/EXP1982/EXP1982.md)
+finds four exactly coplanar knot cells, but no
+contiguous run contains both unchanged endpoints.
+An exact support or two exact boundary points
+does not certify an exact common finite trim.
+
 ### LocalBodies entries
 
 A `LocalBodies` stream is a `u32le` entry count, then that many entries. All 41 streams (in 40
@@ -1090,7 +1101,12 @@ INTERSECTION_DATA record
 Read the companion count and its ordered support slots
 separately. Exact literal plane or axial projections support
 some words; an axial match is not a complete curved-surface
-UV pair. [EXP-1741](https://github.com/blussyya/sldprt-research-dump/blob/c3cf1ea8f6f8f4c1bc593eace2ac0dffdba41c8b/knowledge/evidence/scripts/EXP1741/EXP1741.md) checks the stored LIMIT triplets
+UV pair. [EXP-1977](https://github.com/blussyya/sldprt-research-dump/blob/bdafc4f372d50718c6606f05235e4b3f6d9b53e6/knowledge/evidence/scripts/EXP1977/EXP1977.md)
+verifies 38 exact stored null-double words in
+this companion data, with 1,068 held-out Net
+controls. Do not treat a literal zero as null or
+use a null marker to identify an unproved U/V role.
+[EXP-1741](https://github.com/blussyya/sldprt-research-dump/blob/c3cf1ea8f6f8f4c1bc593eace2ac0dffdba41c8b/knowledge/evidence/scripts/EXP1741/EXP1741.md) checks the stored LIMIT triplets
 against both own CHART rows and native FIN points. Four first
 end-T triplets copy owned FIN positions but do not occur in
 the corresponding CHART. They split evenly between FIN
@@ -1856,6 +1872,22 @@ Eight distinct node pairs have identical native parameters,
 rather than the same pointer. The opposing FINs and exact
 support joins do not prove the entire blend patch.
 See [EXP-1478](https://github.com/blussyya/sldprt-research-dump/blob/ba5383506b9c403af6e880aa877d9ccf86061848/knowledge/evidence/2026-12-20_v0.5-EXP1478.md).
+
+[EXP-1974](https://github.com/blussyya/sldprt-research-dump/blob/7cf523b07e56b2bf82859259ef1833b36065352d/knowledge/evidence/scripts/EXP1974/EXP1974.md)
+reads a signed big-endian short. Its bound surface
+is support index `1 - boundary` in the ordered
+blend array. The owning INTERSECTION independently
+names that exact surface in four Original and 14 Net
+cases. Direct indexing fails all 18.
+
+The [range check](https://github.com/blussyya/sldprt-research-dump/blob/bdafc4f372d50718c6606f05235e4b3f6d9b53e6/knowledge/evidence/scripts/EXP1980/EXP1980.md)
+finds an exact signed cylinder radius difference
+for both checked Original blends. Neither full
+ordered support pair is verified. The two corresponding
+cone axes are not coaxial, and the checked meridian
+comparison misses the stored rounding cells. Keep
+the 32 range bytes coarse; a cylinder match is not
+a finite blend or an order witness for an equal pair.
 
 ### Literal offset trim disagreement
 
