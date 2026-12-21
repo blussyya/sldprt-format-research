@@ -352,6 +352,23 @@ Read only the form that matches both its local boundary and
 the independent complete copy. The mode words and remaining
 bytes in the gaps have no assigned application meaning.
 
+### Part-root name and release
+
+The [ordinary part-root prefix](https://github.com/blussyya/sldprt-research-dump/blob/0c7ff6ae1dbb28f68a810ddeb65a4193b89e5ba5/knowledge/evidence/scripts/EXP2165/EXP2165.md)
+contains a complete literal `moNodeName_c` and a counted name
+behind the guarded `moPart_c` sizes. In many files the name
+matches the PART file stem, including siblings that share that
+document. A separate little-endian word agrees with a checked
+History release in 167 Original cases. It need not match the
+current or first saved release.
+
+In [six active/sibling comparisons](https://github.com/blussyya/sldprt-research-dump/blob/318d3c771b51672b1f29d0576afd4d9009487ec8/knowledge/evidence/scripts/EXP2170/EXP2170.md),
+the complete root prefix repeats. The complete numbered
+ModelHeader matches Header2 only in the selected configuration;
+the parsed prefix alone ties one checked Net pair. The actual
+selection in those cases comes from the independently checked
+CMgrHdr2 flag.
+
 ### Framed drafting and light names
 
 The [drafting-standard frame](https://github.com/blussyya/sldprt-research-dump/blob/76b19b56ef5b0741004c4c4461c3aca65c5410bb/knowledge/evidence/scripts/EXP2144/EXP2144.md)

@@ -2343,6 +2343,21 @@ plane uses admit a local in-cell incidence, not a consistent
 whole geometry. The default BODY number does not remove any
 literal source conflict or define an output tolerance.
 
+Among [237 exact directed CIRCLE arcs](https://github.com/blussyya/sldprt-research-dump/blob/70f595475b174f134a1dc1c50c8c2fc296d0524a/knowledge/evidence/scripts/EXP2166/EXP2166.md),
+both actual saved FIN points lie on the literal circle and
+both attached supports contain the complete circle. The
+stored reciprocal senses agree on the simple arc. These local
+proofs do not settle the other edges. In [one mixed source](https://github.com/blussyya/sldprt-research-dump/blob/318d3c771b51672b1f29d0576afd4d9009487ec8/knowledge/evidence/scripts/EXP2171/EXP2171.md),
+all eight circles pass, while 14 complete LINE uses either
+cross their literal plane once or miss it entirely.
+
+The [shared-plane rounding check](https://github.com/blussyya/sldprt-research-dump/blob/65fece558eb6c5cb04032f634da42c863e13e845/knowledge/evidence/scripts/EXP2168/EXP2168.md)
+finds four groups whose rings admit an in-cell plane one
+at a time but cannot share a single such plane. Each centre
+and the shared origin gets its own saved coordinate box.
+The shared normal gets one box, not a separate choice for
+every edge. The inference does not replace a stored plane.
+
 ### Literal offset trim disagreement
 
 Keep the 2D chart sense separate from the basis surface sense.
@@ -3101,6 +3116,14 @@ saved chart coordinates as holdouts where available. A native reader
 can approximate supported geometry to a chosen mesh tolerance
 without reproducing the writer's triangle order. Equal display
 meshes do not establish equal native trims or active body membership.
+
+[Three native source certificates](https://github.com/blussyya/sldprt-research-dump/blob/b0079f0d0a7500e67a4702be741c758903c915e5/knowledge/evidence/scripts/EXP2173/EXP2173.md)
+come from directories without a known DisplayLists name:
+`f750218b` (six planar faces), `d472197d` (four-face tube)
+and `5a8321d3` (23-face plate with nine bores). These are
+native-only regression source controls, not converted-output
+tests. In other files, a named entry does not say whether a
+saved mesh is present or usable.
 
 ## Native-only STEP holdout
 
