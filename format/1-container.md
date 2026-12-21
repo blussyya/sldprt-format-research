@@ -390,22 +390,36 @@ more than one face in saved states, so the word
 cannot select the owner alone. Independent Net
 checks admit no additional copy under those guards.
 
-The [extracted-stream ledger](https://github.com/blussyya/sldprt-research-dump/blob/a1dfe6ec599a41271540515fc62171f6ee7dbeee/knowledge/evidence/scripts/EXP2014/EXP2014.md)
-leaves 3,702,752 outside bytes in ResolvedFeatures,
-within 6,667,295 extracted outside bytes. The separately
-expanded archive has a different offset space.
+The [extracted-stream ledger](https://github.com/blussyya/sldprt-research-dump/blob/e287b8c7a89adae14a966851f0b9b96a298864d5/knowledge/evidence/scripts/EXP2024/EXP2024.md)
+leaves 3,702,704 outside bytes in ResolvedFeatures,
+within 6,664,879 extracted outside bytes. Ordinary
+Config-N accounts for 814,197 of those bytes. The
+separately expanded archive has a different offset space.
+
+The [face-radius declaration check](https://github.com/blussyya/sldprt-research-dump/blob/e287b8c7a89adae14a966851f0b9b96a298864d5/knowledge/evidence/scripts/EXP2024/EXP2024.md)
+adds two literal ResolvedFeatures class declarations.
+Their saved names can point to different native plane
+faces or to a cylinder. The cylinder join does not
+supply a radius field in the surrounding bytes.
 
 ### Terminal exploded-view manager
 
-In the [checked 231-byte terminal form](https://github.com/blussyya/sldprt-research-dump/blob/a1dfe6ec599a41271540515fc62171f6ee7dbeee/knowledge/evidence/scripts/EXP2014/EXP2014.md),
-the ordinary Config-N tail opens with a literal
-`moPrtExplViewManager_c` declaration. Count from that
-declaration. The u32 at +87 and the u32 at +99 can
-match one release/build pair in History. Both words
-match in 76 Original and 335 independent Net records.
-An exact pair often refers to an earlier entry, so
-do not use it as the final save code, the active
-configuration flag or a geometry transform.
+Read the [four checked terminal forms](https://github.com/blussyya/sldprt-research-dump/blob/ac3fd7a75a7bfa07cef055f33b1d38918f0438a5/knowledge/evidence/scripts/EXP2021/EXP2021.md)
+only after the literal `moPrtExplViewManager_c` declaration.
+The 199- and 203-byte forms put the release word at +83
+and the build word at +95. The 223- and 231-byte forms
+use +87 and +99. These positions count from the start
+of the declaration. Both words match the same typed
+History entry in 217 of 221 Original and 765 of 804 Net
+records. The low three bytes hold the checked build code.
+The earlier History entry often matches instead of the
+final one. This pair is not an active flag or transform.
+
+A [separate same-configuration check](https://github.com/blussyya/sldprt-research-dump/blob/bd724125e00290c1486f265e5a28e5c9f5da826f/knowledge/evidence/scripts/EXP2023/EXP2023.md)
+compared the manager words with the ordinary standard
+and annotation view rosters. No fixed word copies a
+varying tested count or view identifier reliably in the
+held-out data. Exploded-view-specific fields remain unassigned.
 
 ### Cut-list property tables
 

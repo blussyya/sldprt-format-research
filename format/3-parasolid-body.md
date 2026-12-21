@@ -672,9 +672,9 @@ strictly above the maximum; neither stored
 state byte distinguishes the two body types
 here.
 
-The [exact native body inventory](https://github.com/blussyya/sldprt-research-dump/blob/15692f2397b955a5dc1886db21e3727d96fe6e30/knowledge/evidence/scripts/EXP2006/EXP2006.md)
+The [exact native body inventory](https://github.com/blussyya/sldprt-research-dump/blob/e287b8c7a89adae14a966851f0b9b96a298864d5/knowledge/evidence/scripts/EXP2026/EXP2026.md)
 joins the selected certificates without opening model
-files. It contains 127 solid BODYs in 125 files
+files. It contains 130 solid BODYs in 128 files
 across 19 save codes, plus 15 open sheet BODYs in
 five other files. The inventory tests neither a
 converter nor arbitrary files.
@@ -719,6 +719,17 @@ shoulder pairs have different radii at the same level.
 Their winding matches the literal change in section.
 All nine maximal bore envelopes lie inside the outer
 profile and their 36 pairwise separations are strict.
+
+[EXP-2025](https://github.com/blussyya/sldprt-research-dump/blob/e287b8c7a89adae14a966851f0b9b96a298864d5/knowledge/evidence/scripts/EXP2025/EXP2025.md)
+checks three saves of one capped cone at codes 4700 and
+15000. The conical wall has a standalone apex FIN with
+a real vertex and null EDGE, auxiliary carrier and peer
+FIN. Its other loop and the disk share the full circular
+rim with opposite uses. The stored sine-to-cosine ratio
+gives exactly zero radius at the unchanged apex and
+the saved rim radius at the cap. Do not normalize the
+angle pair or turn the apex into a zero-length edge.
+These are three source certificates for one geometry.
 
 [EXP-1923](https://github.com/blussyya/sldprt-research-dump/blob/e5416712c2318c08b023b6057befe400454c7a1a/knowledge/evidence/scripts/EXP1923/EXP1923.md)
 adds an exact half-cylinder from selected Config-0
