@@ -485,6 +485,20 @@ with a sole selected BODY can establish its identity
 without a persisted native node index. The inventory
 does not test a converter or all files.
 
+[EXP-1788](https://github.com/blussyya/sldprt-research-dump/blob/bff9760e312b04714bd74a80475527bdcaf60e6e/knowledge/evidence/scripts/EXP1788/EXP1788.md)
+checks 58 FIN-owned trims on 32 selected edges with a
+literal null EDGE.curve. Each trim references a p-curve
+on the saved incident FACE surface. Keep the two FIN
+paths separate; neither is a default EDGE carrier.
+
+[EXP-1790](https://github.com/blussyya/sldprt-research-dump/blob/f8b9faf9f047ebd7c8bf9898f6ae4ca8c310948e/knowledge/evidence/scripts/EXP1790/EXP1790.md)
+checks two finite curves on their own B_SURFACEs with
+exact owned endpoints. [EXP-1791](https://github.com/blussyya/sldprt-research-dump/blob/51d2459ce5c9854be935a9a9e8d98d70cefa45e9/knowledge/evidence/scripts/EXP1791/EXP1791.md)
+checks their reciprocal FINs. EDGE 705 is an exact open
+boundary in the saved graph. EDGE 602 has an opposing
+torus that excludes both saved endpoints. Neither
+result certifies a new whole BODY.
+
 ### LocalBodies entries
 
 A `LocalBodies` stream is a `u32le` entry count, then that many entries. All 41 streams (in 40
