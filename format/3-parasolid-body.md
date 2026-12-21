@@ -541,12 +541,22 @@ circular GEOMETRIC_OWNER rings. A self-ring is not an
 unterminated list. Stored owner hooks do not establish
 a finite interval or authorize replacing an EDGE carrier.
 
-The [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/cdbaf56eea2c9d535af9a87fc6feaf1c409dc3ce/knowledge/evidence/scripts/EXP1902/EXP1902.md)
-leaves 89,814 coarse bytes within declared native
+The [combined offset audit](https://github.com/blussyya/sldprt-research-dump/blob/8602fcba4aa2f92437bf08577be87e5230231de2/knowledge/evidence/scripts/EXP1929/EXP1929.md)
+leaves 89,782 coarse bytes within declared native
 fields in the same 289 ordinary LocalBodies frames.
 Each added interval has its own frame and declared
 field check. This is an offset inventory, not a
 percentage of the whole format.
+
+[EXP-1927](https://github.com/blussyya/sldprt-research-dump/blob/cf57e3831d09acb558f27d6f522e31ec243df23f/knowledge/evidence/scripts/EXP1927/EXP1927.md)
+reads three angular words on an ordered nonorthogonal
+cylinder frame. The projected reference fits all
+three; the unprojected angle fails two. [EXP-1929](https://github.com/blussyya/sldprt-research-dump/blob/8602fcba4aa2f92437bf08577be87e5230231de2/knowledge/evidence/scripts/EXP1929/EXP1929.md)
+reads one angular word in a two-word companion.
+The saved sample is still off both tested carriers.
+Neither set of observations selects a whole-frame
+normalization or turns a sampled curve into an
+exact shared trim.
 
 The [four-column check](https://github.com/blussyya/sldprt-research-dump/blob/03ca0719838d703a804b985729e5857483a39b8a/knowledge/evidence/scripts/EXP1878/EXP1878.md)
 and [single-support pair check](https://github.com/blussyya/sldprt-research-dump/blob/03ca0719838d703a804b985729e5857483a39b8a/knowledge/evidence/scripts/EXP1882/EXP1882.md)
@@ -613,9 +623,9 @@ strictly above the maximum; neither stored
 state byte distinguishes the two body types
 here.
 
-The [exact native body inventory](https://github.com/blussyya/sldprt-research-dump/blob/e5416712c2318c08b023b6057befe400454c7a1a/knowledge/evidence/scripts/EXP1925/EXP1925.md)
+The [exact native body inventory](https://github.com/blussyya/sldprt-research-dump/blob/cf57e3831d09acb558f27d6f522e31ec243df23f/knowledge/evidence/scripts/EXP1928/EXP1928.md)
 joins the selected certificates without opening model
-files. It contains 117 solid BODYs in 115 files across
+files. It contains 118 solid BODYs in 116 files across
 19 save codes, plus 15 open sheet BODYs in five other
 files. The two independently held-out solids use
 only unchanged native geometry: one six-plane
@@ -635,6 +645,19 @@ The stored axes and normals are exactly unit vectors; four
 unchanged vertices join the two caps by their
 literal generators. No full-ring assumption,
 tolerance, or mesh is needed.
+
+The [fixed source screen](https://github.com/blussyya/sldprt-research-dump/blob/cf57e3831d09acb558f27d6f522e31ec243df23f/knowledge/evidence/scripts/EXP1926/EXP1926.md)
+certifies the same literal placed boundary in
+code-15000 part `6c850643`. It counts as another
+source file, not an independent shape. The compared
+Net scopes contain no half-cylinder that meets
+this roster. [EXP-1931](https://github.com/blussyya/sldprt-research-dump/blob/8602fcba4aa2f92437bf08577be87e5230231de2/knowledge/evidence/scripts/EXP1931/EXP1931.md)
+finds four matching FACE owners with different
+native name tuples across these two saves.
+Their feature words stay consistent with their
+own BODY's last-feature attribute. Do not use a
+name tuple from the other save as a geometry or
+configuration key.
 
 [EXP-1788](https://github.com/blussyya/sldprt-research-dump/blob/bff9760e312b04714bd74a80475527bdcaf60e6e/knowledge/evidence/scripts/EXP1788/EXP1788.md)
 checks 58 FIN-owned trims on 32 selected edges with a
