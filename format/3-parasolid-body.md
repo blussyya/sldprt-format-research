@@ -217,6 +217,21 @@ and sole ordinary native configuration agree on
 ID 0 without consulting ModelStamps. Its middle
 word separately agrees in all ten. This check
 has no code-3800 configuration with siblings.
+[EXP-1907](https://github.com/blussyya/sldprt-research-dump/blob/bf683bfa75b6f212ba86df838b932e72f96d8ad4/knowledge/evidence/scripts/EXP1907/EXP1907.md)
+rereads their typed ordinary primary transmits:
+nine hold one rooted BODY, and one has an empty
+native head. The latter does not prove the part
+has no other saved state.
+
+[EXP-1912](https://github.com/blussyya/sldprt-research-dump/blob/bad69ac3a37101fa38e2752d39a90f05c8f5e525/knowledge/evidence/scripts/EXP1912/EXP1912.md)
+checks part `fcc559b2` in its two individually
+numbered configurations. They share a stamp
+and the same typed native counts. A rim
+radius changes at FACE 61 while its cylinder
+radius stays the same. The exact finite-band
+check passes in Config 0 and refuses Config 1.
+Do not use a stamp or native count as a
+geometry comparison or cache key.
 
 #### Authority for LocalBodies-only configurations
 
@@ -333,6 +348,14 @@ The scalar agrees exactly in 221 Original and 31 independent
 Net rows. The zero field and nearby short tag have no
 assigned meaning, and the radius alone cannot select a face.
 
+[EXP-1908](https://github.com/blussyya/sldprt-research-dump/blob/96e4f16ce9f2945e6829da9f15ec988f5d69d42e/knowledge/evidence/scripts/EXP1908/EXP1908.md)
+reproduces paired centre and diagonal copies in three
+code-13000 feature records. Both tuples equal a
+separately typed literal box in the same stream.
+None of the tested native states supplies that box.
+The copy relation names 192 extracted bytes, not a
+BODY owner or a current shape.
+
 [EXP-1640](https://github.com/blussyya/sldprt-research-dump/blob/f7061567906186300e0d916f9de43e437e82c4bb/knowledge/evidence/scripts/EXP1640/EXP1640.md)
 refuses interpreting the word immediately before the
 checked ModelHeader bounds as a body count. It is 1
@@ -352,10 +375,19 @@ geometry link despite seven unresolved roster links.
 [EXP-1898](https://github.com/blussyya/sldprt-research-dump/blob/81b10e8ff3f2161ef9e05ee5952bc261fc745329/knowledge/evidence/scripts/EXP1898/EXP1898.md)
 proves one exact planar disk in the code-1950 archive.
 Its only boundary is an owned full circle with two
-literal null vertex slots. This certifies the local
-face, not the neighboring cylinder or the rest of the
-BODY. The code-1500 envelope remains unrecognized, not
-a verified empty shape.
+literal null vertex slots. [EXP-1905](https://github.com/blussyya/sldprt-research-dump/blob/d6298c8670cb5b1ca19485d449ec1a6694ecc553/knowledge/evidence/scripts/EXP1905/EXP1905.md)
+separately proves the neighboring cylinder band.
+Both of its full rims are exactly coaxial and have
+the saved cylinder radius. The opposite planar
+face has a coplanar full rim and a 60-segment loop
+strictly off its own literal plane
+([EXP-1909](https://github.com/blussyya/sldprt-research-dump/blob/d34d21ccc2d2c944579f37c58b662148079ba2e9/knowledge/evidence/scripts/EXP1909/EXP1909.md)).
+[EXP-1911](https://github.com/blussyya/sldprt-research-dump/blob/bf683bfa75b6f212ba86df838b932e72f96d8ad4/knowledge/evidence/scripts/EXP1911/EXP1911.md)
+excludes coplanarity even with in-cell variation
+of the tested point and plane words. Keep the
+verified disk and band separate from the refused
+planar face. The code-1500 envelope remains
+unrecognized, not a verified empty shape.
 
 See [EXP-1458](https://github.com/blussyya/sldprt-research-dump/blob/c428a5a5f6582983570945237e8b5582906dd4ab/knowledge/evidence/2026-12-20_v0.5-EXP1458.md).
 
