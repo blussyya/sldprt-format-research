@@ -275,6 +275,18 @@ check passes in Config 0 and refuses Config 1.
 Do not use a stamp or native count as a
 geometry comparison or cache key.
 
+#### Early feature names and native ownership
+
+[EXP-2044](https://github.com/blussyya/sldprt-research-dump/blob/9be4ee2166552db2966f16fec3f7cca956167e16/knowledge/evidence/scripts/EXP2044/EXP2044.md)
+matches the old Config-N node name and ID to the
+separate Header2 log. In one code-3400 Original and
+ten independent Net parts, the named feature and its
+created second also match typed owned FACE names.
+Use the five-word shape only where the saved type and
+fields agree. The code-1950 source uses a two-word
+FACE name and does not supply this stamp join.
+Provenance does not certify a closed boundary.
+
 #### Authority for LocalBodies-only configurations
 
 A LocalBodies graph can be complete even when evidence for the
@@ -1618,6 +1630,14 @@ alternatives](https://github.com/blussyya/sldprt-research-dump/blob/451a97c6c589
 not choose a general projection or tolerance
 from the stored chart samples.
 
+An exact orthonormal cylinder permits a separate
+[simultaneous chart-cell test](https://github.com/blussyya/sldprt-research-dump/blob/d9f15662fc647fcacb0185e1f77538f6000e9b30/knowledge/evidence/scripts/EXP2043/EXP2043.md).
+Of 94 checked Original rows with a coarse word,
+93 exclude the unchanged cylinder. The remaining
+row admits either sign of zero. Do not assign its
+sign or fill untested fields from the passing control
+rows.
+
 ### Swept section and cylinder trims
 
 For an orthogonal cylinder axis and sweep, invert each LIMIT on the
@@ -1783,6 +1803,14 @@ edges. The rest retain uncertified intervals or discrepancies.
 See [EXP-1467](https://github.com/blussyya/sldprt-research-dump/blob/66fa512e64d8745d69a664d1a3f9df97fcf20986/knowledge/evidence/2026-12-20_v0.5-EXP1467.md),
 [EXP-1472](https://github.com/blussyya/sldprt-research-dump/blob/17691520a8923fb9003c3072635aa439158a6840/knowledge/evidence/2026-12-20_v0.5-EXP1472.md)
 and [EXP-1474](https://github.com/blussyya/sldprt-research-dump/blob/34c5b5dbfdc12953855dfa1143d30b905ce1541b/knowledge/evidence/2026-12-20_v0.5-EXP1474.md).
+
+[EXP-2045](https://github.com/blussyya/sldprt-research-dump/blob/d9f15662fc647fcacb0185e1f77538f6000e9b30/knowledge/evidence/scripts/EXP2045/EXP2045.md)
+checks two saved torus sectors with planar caps.
+One entire meridian rim lies on the literal torus;
+the other has a strict nonzero quartic witness.
+That second circle cannot share even an open arc
+with the stored torus. The proof keeps its saved
+nonunit frame and does not infer a corrected rim.
 
 ### Plane and torus EDGE direction
 
@@ -2425,6 +2453,16 @@ admit exact alternate parameters for the unchanged
 endpoints: 12 round to the stored word and 41 are
 different representable words. That diagnostic does
 not replace a saved parameter or certify the body.
+
+### Rims in distinct planes
+
+[EXP-2041](https://github.com/blussyya/sldprt-research-dump/blob/0696e16dfc9307ea3c5699c8a15ba08addfe005a/knowledge/evidence/scripts/EXP2041/EXP2041.md)
+finds three planar faces whose two full rim circles
+lie in distinct parallel planes. No alternative plane
+can contain either pair. Both selected bodies have
+reciprocal rings, and their cylindrical bands pass
+separate exact checks. No whole-body certificate
+follows from those bands.
 
 ### Inward components and separate exterior failures
 

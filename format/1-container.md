@@ -427,10 +427,10 @@ the independent Net record keeps its sign. The
 preceding stamped topology name does not identify
 either reference plane as a native FACE.
 
-The [extracted-stream ledger](https://github.com/blussyya/sldprt-research-dump/blob/d4622f46db86482a7fdc62391c1283a0a4cf7ab1/knowledge/evidence/scripts/EXP2040/EXP2040.md)
-leaves 3,695,778 outside bytes in ResolvedFeatures,
-within 6,657,953 extracted outside bytes. Ordinary
-Config-N accounts for 814,197 of those bytes. The
+The [extracted-stream ledger](https://github.com/blussyya/sldprt-research-dump/blob/9be4ee2166552db2966f16fec3f7cca956167e16/knowledge/evidence/scripts/EXP2044/EXP2044.md)
+leaves 3,695,074 outside bytes in ResolvedFeatures
+within 6,656,936 extracted outside bytes. Ordinary
+Config-N accounts for 813,884 of those bytes. The
 separately expanded archive has a different offset space.
 
 The [face-radius declaration check](https://github.com/blussyya/sldprt-research-dump/blob/e287b8c7a89adae14a966851f0b9b96a298864d5/knowledge/evidence/scripts/EXP2024/EXP2024.md)
@@ -1124,6 +1124,14 @@ Read the u16 list tag and region count. A `moSketchRegion_c` declaration or reus
 The region slots give the same ordered P-number cycle as a following chain in 542 original and 286 SLDPRT-Net regions. Shifting the slots by one matches 140 and 73. A region need not have a chain, and these checks do not distinguish an outer boundary from a hole. See [EXP-486](https://github.com/blussyya/sldprt-research-dump/blob/4f7dcbd511abf295af7534c5f3d89fd7e24490f8/knowledge/evidence/2026-12-17_v0.5-EXP486.md).
 
 If a literal region list reaches a literal chain class through the checked count prefix, derive the region class index from the chain index. Count each region instance, inner list and non-null handle instance. Count a separate index for each literal handle class. Subtract that total plus one from the chain class index. It matches the short region tag in all 38 direct checks. [EXP-499](https://github.com/blussyya/sldprt-research-dump/blob/0574177b763b79075690635b105e3f222f6d4306/knowledge/evidence/2026-12-17_v0.5-EXP499.md) uses this to locate 507 further lists.
+
+An [extension-line indicator list](https://github.com/blussyya/sldprt-research-dump/blob/d9f15662fc647fcacb0185e1f77538f6000e9b30/knowledge/evidence/scripts/EXP2042/EXP2042.md)
+can end 24 zero bytes before the typed region.
+Read its preceding little-endian u32 count and
+check it against the complete sequence of indicators.
+The older Boolean interpretation of the second word
+does not transfer, and the short entries do not select
+a sketch owner.
 
 ### Ordered sketch chains
 
