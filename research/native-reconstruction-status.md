@@ -22,26 +22,26 @@ Ten other quadratic peer p-curves remain inside their saved support domains. Twe
 
 Five of those ten edges in Original `60f84235` have a saved peer point farther from the entire opposing finite planar trim than their own EDGE word, under both explicit chart models. At EDGE 3295 the disagreement persists when the saved words vary within their rounding cells, provided the perturbed planar trim remains inside its knot domain and uses the raw affine chart. The conditional distance still exceeds 0.501388 µm against a saved 0.5 µm word. [Five finite refusals][finite] · [Rounding-cell scope][finite-rounding]
 
-A sixth edge in the same ten-case set admits a complete pairing of its distinct FIN traces. EDGE 4174 stays below its own saved 500,000 pm EDGE word, with upper bounds of 499,988 pm for the affine chart and 499,989 pm after unit scaling. Each trace uses its own attained projection range, and both actual peer knot cells enter the proof. Four edges in the ten-case set remain undecided. [Complete correspondence][finite-positive]
+A sixth edge in the same ten-case set admits a complete pairing of its distinct FIN traces. EDGE 4174 stays below its own saved 500,000 pm EDGE word, with upper bounds of 499,988 pm for the affine chart and 499,989 pm after unit scaling. Each trace uses its own attained projection range, and both actual peer knot cells enter the proof. Three more full correspondences pass under both charts. Their unit-scaled ceilings range from 499,985 to 499,996 pm against the same archived word. EDGE 8150 alone remains undecided in this ten-case set. [First complete correspondence][finite-positive] · [Three additional correspondences][finite-three]
 
 ## Use bounded positives and negatives
 
 The three exact source solids with no known named DisplayLists entry are `f750218b` (six planar faces), `d472197d` (four-face tube) and `5a8321d3` (plate with nine bores and four shoulders). These are native-input regression fixtures. An absent known stream name cannot establish absence of every other representation. No output is tested here. [Directory and source proofs][native-only]
 
-Two outside-inventory Net faces have complete exact planar boundary rosters: nested stadiums at `7cfc0b37` FACE 299, and a convex four-line outer loop with one strictly interior stadium at `fa725a5a` FACE 283. The exact loop proofs preserve the original vertices and carriers. They do not certify the filled face, whole BODY or converter output. [Nested stadiums][stadium] · [Straight-edged outer loop][polygon]
+Two outside-inventory Net faces have complete exact planar boundary rosters: nested stadiums at `7cfc0b37` FACE 299, and a convex four-line outer loop with one strictly interior stadium at `fa725a5a` FACE 283. The 16 boundary edges lie exactly on both incident supports and preserve their original vertices and carriers. They do not certify the filled face, whole BODY or converter output. [Nested stadiums][stadium] · [Straight-edged outer loop][polygon] · [Both incident supports][opposite]
 
 There is no byte-identical certificate transfer among 1,139 comparable ordinary native primaries. All 26 same-length pairs with one certified source and one unadmitted source also have different literal geometry words, independent of record order. These checks neither rule out transformed congruence nor admit it as byte identity. [Transmit comparison][same] · [Geometry-word comparison][geometry]
 
 ## Keep the byte ledger separate
 
-The verified extracted ledger has 6,623,925 outside bytes, including 3,693,804 in ResolvedFeatures and 783,047 in ordinary Config-N. The latest passes add guarded feature and topology-name declarations, 95 four-byte empty strings and two typed native name triples. Their neighboring payloads and the semantic role of the empty string stay open. The static expanded, LocalBodies and INTERSECTION_DATA ledgers use different offset scopes and are not a whole-format percentage. [Ledger][ledger]
+The verified extracted ledger has 6,622,885 outside bytes, including 3,692,764 in ResolvedFeatures and 783,047 in ordinary Config-N. The latest check adds the first four bytes of 260 saved RF name gaps. Matching an owned same-numbered native suffix does not choose a unique face or active state. The neighboring sixteen bytes stay outside. The static expanded, LocalBodies and INTERSECTION_DATA ledgers use different offset scopes and are not a whole-format percentage. [Ledger][ledger]
 
 [inventory]: https://github.com/blussyya/sldprt-research-dump/blob/1037e18eb7fc2ef2d27f0457c7e449c669f9fef2/knowledge/evidence/scripts/EXP2082/EXP2082.md
 [native-only]: https://github.com/blussyya/sldprt-research-dump/blob/b0079f0d0a7500e67a4702be741c758903c915e5/knowledge/evidence/scripts/EXP2173/EXP2173.md
 [member]: https://github.com/blussyya/sldprt-research-dump/blob/14b1ec28a05477afec8012ce0e7a15afe3607103/knowledge/evidence/scripts/EXP2185/EXP2185.md
 [precision]: https://github.com/blussyya/sldprt-research-dump/blob/62c4b0283fbd95690e132fd0f255e6598eeb2411/knowledge/evidence/scripts/EXP2182/EXP2182.md
 [same]: https://github.com/blussyya/sldprt-research-dump/blob/5cfac39300841de3e385b9215a433eb7fe35eb02/knowledge/evidence/scripts/EXP2187/EXP2187.md
-[ledger]: https://github.com/blussyya/sldprt-research-dump/blob/00a77315b7e3a5dc8f03f1f0a2bb27f1e52bf122/knowledge/evidence/scripts/EXP2200/EXP2200.md
+[ledger]: https://github.com/blussyya/sldprt-research-dump/blob/d3335d217381806afaa6117cdedf50b1faae0304/knowledge/evidence/scripts/EXP2218/EXP2218.md
 [geometry]: https://github.com/blussyya/sldprt-research-dump/blob/a9f10811ebc5107743b14926090d1805f4750d06/knowledge/evidence/scripts/EXP2190/EXP2190.md
 [legacy]: https://github.com/blussyya/sldprt-research-dump/blob/a9f10811ebc5107743b14926090d1805f4750d06/knowledge/evidence/scripts/EXP2191/EXP2191.md
 [pairs]: https://github.com/blussyya/sldprt-research-dump/blob/a9f10811ebc5107743b14926090d1805f4750d06/knowledge/evidence/scripts/EXP2192/EXP2192.md
@@ -56,3 +56,5 @@ The verified extracted ledger has 6,623,925 outside bytes, including 3,693,804 i
 [finite-positive]: https://github.com/blussyya/sldprt-research-dump/blob/93e6572794ed3b3d6d29dc80b11ed83d614e872a/knowledge/evidence/scripts/EXP2212/EXP2212.md
 [stadium]: https://github.com/blussyya/sldprt-research-dump/blob/93e6572794ed3b3d6d29dc80b11ed83d614e872a/knowledge/evidence/scripts/EXP2213/EXP2213.md
 [polygon]: https://github.com/blussyya/sldprt-research-dump/blob/93e6572794ed3b3d6d29dc80b11ed83d614e872a/knowledge/evidence/scripts/EXP2214/EXP2214.md
+[finite-three]: https://github.com/blussyya/sldprt-research-dump/blob/94b7f44972ccd3d065207dfe23f1da99f1b5592e/knowledge/evidence/scripts/EXP2217/EXP2217.md
+[opposite]: https://github.com/blussyya/sldprt-research-dump/blob/ad047a6e92b4d639a08584939844d78111dbd385/knowledge/evidence/scripts/EXP2216/EXP2216.md
