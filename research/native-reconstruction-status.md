@@ -8,6 +8,8 @@ A usable saved DisplayList can supply a mesh. Without one, start with the indepe
 
 In one four-configuration part, both BODYs named by the cross-configuration face references carry the same native atom, membership and last modifier. Those words cannot choose between the two configurations. Only Config-3 has both the active flag and a complete ModelHeader equal to Header2. In five additional non-face or unresolved cases, none has competing numbered native primaries: two have completed empty primaries, two have readable legacy solids without an independently selected numbered configuration, and one has no recognized ordinary carrier. [Configuration evidence][member] · [Legacy and empty carriers][legacy]
 
+The code-629 named `Default` root has no independently selected numbered configuration. Both saved REGION shell routes reach all 14 faces and the complete reciprocal-loop check reaches every owned edge and vertex. Nevertheless, 26 actual FIN point uses miss their planes. On three faces no single plane fits even if the POINT coordinates vary anywhere inside their saved signed binary64 rounding cells. The unresolved BODY sibling links stay literal. All 74 checked local tolerance words are null. The observed misses are below the separate BODY resolution, which does not supply a local tolerance. [Legacy owned topology and supports][legacy-points] · [Coordinate-cell exclusions][legacy-cells] · [Owned tolerance words][legacy-tolerance]
+
 ## Distinguish incompatible regular edges from tolerant pairs
 
 Thirteen of 16 checked no-named-display parts have a regular primary-edge FIN-to-plane conflict even when the stored words vary within their independent binary64 rounding cells. The implicated local precision words are null. Increasing tessellation density cannot settle that source conflict. [Regular and tolerant FIN comparison][precision] The three remaining files in that plane check admit a compatible exact incidence model inside their binary64 rounding cells for the checked 14 POINTs and 42 uses. Unit and perpendicular reference directions round back to the saved words on all 17 scoped planes. One case needs an in-cell latent normal change and fails if its normal words are held literal. This establishes compatibility, not the actual unrounded geometry. [Fixed-normal limits][rounding] · [Latent frame witnesses][latent]
@@ -42,14 +44,14 @@ For the 3,661 mismatched literal FIN-to-plane uses in the thirteen Original sour
 
 ## Keep the byte ledger separate
 
-The verified extracted ledger has 6,621,331 outside bytes, including 3,691,210 in ResolvedFeatures and 783,047 in ordinary Config-N. The most recent additions classify two saved stamp words in 144 Original RF windows and the latest saved release between two counted lists in 179 windows. The copied stamp has multiple possible native faces; the release word does not name an active state. The adjacent word ranges remain unassigned. The static expanded, LocalBodies and INTERSECTION_DATA ledgers use different offset scopes and are not a whole-format percentage. [Ledger][ledger]
+The verified extracted ledger has 6,621,275 outside bytes, including 3,691,154 in ResolvedFeatures and 783,047 in ordinary Config-N. Recent additions classify two saved stamp words in 144 Original RF windows and the latest saved release between two counted lists in 179 windows. A separate 56-byte range exactly repeats the preceding named feature's tail; the copy does not add a new interpretation of its individual fields. The copied stamp has multiple possible native faces; the release word does not name an active state. The adjacent word ranges remain unassigned. The static expanded, LocalBodies and INTERSECTION_DATA ledgers use different offset scopes and are not a whole-format percentage. [Ledger][ledger]
 
 [inventory]: https://github.com/blussyya/sldprt-research-dump/blob/1037e18eb7fc2ef2d27f0457c7e449c669f9fef2/knowledge/evidence/scripts/EXP2082/EXP2082.md
 [native-only]: https://github.com/blussyya/sldprt-research-dump/blob/b0079f0d0a7500e67a4702be741c758903c915e5/knowledge/evidence/scripts/EXP2173/EXP2173.md
 [member]: https://github.com/blussyya/sldprt-research-dump/blob/14b1ec28a05477afec8012ce0e7a15afe3607103/knowledge/evidence/scripts/EXP2185/EXP2185.md
 [precision]: https://github.com/blussyya/sldprt-research-dump/blob/62c4b0283fbd95690e132fd0f255e6598eeb2411/knowledge/evidence/scripts/EXP2182/EXP2182.md
 [same]: https://github.com/blussyya/sldprt-research-dump/blob/5cfac39300841de3e385b9215a433eb7fe35eb02/knowledge/evidence/scripts/EXP2187/EXP2187.md
-[ledger]: https://github.com/blussyya/sldprt-research-dump/blob/4aaf449b8ec62536fa1a7436e82ed304c49609e6/knowledge/evidence/scripts/EXP2252/EXP2252.md
+[ledger]: https://github.com/blussyya/sldprt-research-dump/blob/dfe0d61ee26f7201bec962f814a9e863e7ed7d82/knowledge/evidence/scripts/EXP2256/EXP2256.md
 [geometry]: https://github.com/blussyya/sldprt-research-dump/blob/a9f10811ebc5107743b14926090d1805f4750d06/knowledge/evidence/scripts/EXP2190/EXP2190.md
 [legacy]: https://github.com/blussyya/sldprt-research-dump/blob/a9f10811ebc5107743b14926090d1805f4750d06/knowledge/evidence/scripts/EXP2191/EXP2191.md
 [pairs]: https://github.com/blussyya/sldprt-research-dump/blob/a9f10811ebc5107743b14926090d1805f4750d06/knowledge/evidence/scripts/EXP2192/EXP2192.md
@@ -78,3 +80,6 @@ The verified extracted ledger has 6,621,331 outside bytes, including 3,691,210 i
 [full-roster-refusal]: https://github.com/blussyya/sldprt-research-dump/blob/2b87f252e42398201e6a7780be6c89c965ea0a63/knowledge/evidence/scripts/EXP2244/EXP2244.md
 [plane-cells]: https://github.com/blussyya/sldprt-research-dump/blob/68f2b42fedc5373ae4188916b1f5796333ffad08/knowledge/evidence/scripts/EXP2246/EXP2246.md
 [unit-cell-exclusions]: https://github.com/blussyya/sldprt-research-dump/blob/68f2b42fedc5373ae4188916b1f5796333ffad08/knowledge/evidence/scripts/EXP2248/EXP2248.md
+[legacy-points]: https://github.com/blussyya/sldprt-research-dump/blob/4c014578ee32f61244e40ea611dbd5207378e07b/knowledge/evidence/scripts/EXP2255/EXP2255.md
+[legacy-cells]: https://github.com/blussyya/sldprt-research-dump/blob/ae816d2a1e6e74ca9919daa465b5c831f6be620a/knowledge/evidence/scripts/EXP2258/EXP2258.md
+[legacy-tolerance]: https://github.com/blussyya/sldprt-research-dump/blob/27e7c361688b29e75e21907d988b3c88ef98e449/knowledge/evidence/scripts/EXP2260/EXP2260.md
