@@ -83,7 +83,7 @@ with the test corpus. This repo keeps only the cleaned-up results.
 If you use what's in here, in code, a paper, a write-up or a port, credit it like this:
 
 > SLDPRT format research by blussyya, https://github.com/blussyya/sldprt-format-research,
-> licensed under CC BY-SA 4.0.
+> licensed under CC BY-NC-SA 4.0.
 
 ```bibtex
 @misc{sldprt-format-research,
@@ -91,22 +91,22 @@ If you use what's in here, in code, a paper, a write-up or a port, credit it lik
   title  = {SLDPRT format research},
   year   = {2026},
   url    = {https://github.com/blussyya/sldprt-format-research},
-  note   = {Licensed under CC BY-SA 4.0}
+  note   = {Licensed under CC BY-NC-SA 4.0}
 }
 ```
 
 ## License
 
-The documentation is licensed under [Creative Commons Attribution-ShareAlike 4.0](LICENSE)
-(CC BY-SA 4.0). You can copy, adapt and share it, including commercially, as long as you credit it
-(see above), link to the license, say what you changed, and release anything you build from the
-docs themselves under the same license.
+The documentation is licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0](LICENSE)
+(CC BY-NC-SA 4.0). You can copy, adapt and share it for noncommercial purposes if you credit it
+(see above), link to the license, say what you changed, and share adaptations under the same license.
 
 The code is a separate project, [solidworks-converters](https://github.com/blussyya/solidworks-converters),
 under Apache-2.0.
 
 Earlier versions of this repo, which had the code and the docs together, were released under the
-MIT License, and those copies stay under MIT.
+MIT License, and those copies stay under MIT. Documentation previously released
+under CC BY-SA 4.0 remains available under those terms.
 
 The facts themselves (stream names, the GUID, field layouts, numbers) belong to the files, not to
 anyone. What the license covers is this write-up of them.
