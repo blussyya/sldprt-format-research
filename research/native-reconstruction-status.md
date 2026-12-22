@@ -28,7 +28,9 @@ A sixth edge in the same ten-case set admits a complete pairing of its distinct 
 
 The three exact source solids with no known named DisplayLists entry are `f750218b` (six planar faces), `d472197d` (four-face tube) and `5a8321d3` (plate with nine bores and four shoulders). These are native-input regression fixtures. An absent known stream name cannot establish absence of every other representation. No output is tested here. [Directory and source proofs][native-only]
 
-Two outside-inventory Net faces have complete exact planar boundary rosters: nested stadiums at `7cfc0b37` FACE 299, and a convex four-line outer loop with one strictly interior stadium at `fa725a5a` FACE 283. The 16 boundary edges lie exactly on both incident supports and preserve their original vertices and carriers. They do not certify the filled face, whole BODY or converter output. [Nested stadiums][stadium] · [Straight-edged outer loop][polygon] · [Both incident supports][opposite]
+Two Net faces have complete exact oriented planar regions with holes: nested stadiums at `7cfc0b37` FACE 299, and a convex four-line outer loop with an internal stadium at `fa725a5a` FACE 283. Their 16 boundary edges lie exactly on both incident supports. Their raw FACE and PLANE senses select the material side without changing a stored coordinate or normal. [Nested stadiums][stadium] · [Straight-edged outer loop][polygon] · [Both incident supports][opposite] · [Verified orientation][plane-regions]
+
+The same finite trim checks certify 61 cylinder half-faces in 23 independent Net files and 41 finite planar quadrilaterals that share 72 of their saved generators. These are face results. Only one of those 23 files has every cylinder face covered. Its complete two-sided shell and reciprocal topology still leave 12 saved FIN-point uses off their literal planes across six faces. That file does not join the exact whole-solid inventory. [Cylinder cohort][half-cylinder-cohort] · [Planar neighbors][planar-neighbors] · [Whole-roster refusal][full-roster-refusal]
 
 There is no byte-identical certificate transfer among 1,139 comparable ordinary native primaries. All 26 same-length pairs with one certified source and one unadmitted source also have different literal geometry words, independent of record order. These checks neither rule out transformed congruence nor admit it as byte identity. [Transmit comparison][same] · [Geometry-word comparison][geometry]
 
@@ -68,3 +70,7 @@ The verified extracted ledger has 6,622,841 outside bytes, including 3,692,720 i
 [centre-cells]: https://github.com/blussyya/sldprt-research-dump/blob/ce26cc1123aa932759764874793b6e1eb046aafd/knowledge/evidence/scripts/EXP2228/EXP2228.md
 [late-control]: https://github.com/blussyya/sldprt-research-dump/blob/47dee5ad4a51b667909dd9a75bcdc4ea57a68c66/knowledge/evidence/scripts/EXP2230/EXP2230.md
 [late-precision]: https://github.com/blussyya/sldprt-research-dump/blob/f97559e454d71b32d0f5b2d6372612a97177768c/knowledge/evidence/scripts/EXP2233/EXP2233.md
+[plane-regions]: https://github.com/blussyya/sldprt-research-dump/blob/7ba9698313b7f929eb76d2414022a25dd4435d05/knowledge/evidence/scripts/EXP2239/EXP2239.md
+[half-cylinder-cohort]: https://github.com/blussyya/sldprt-research-dump/blob/1bc74617ad0db96dcf4e7a850bff7bdde4557b74/knowledge/evidence/scripts/EXP2242/EXP2242.md
+[planar-neighbors]: https://github.com/blussyya/sldprt-research-dump/blob/2b87f252e42398201e6a7780be6c89c965ea0a63/knowledge/evidence/scripts/EXP2245/EXP2245.md
+[full-roster-refusal]: https://github.com/blussyya/sldprt-research-dump/blob/2b87f252e42398201e6a7780be6c89c965ea0a63/knowledge/evidence/scripts/EXP2244/EXP2244.md
