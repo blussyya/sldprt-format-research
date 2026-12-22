@@ -20,11 +20,15 @@ The [Parasolid XT Format Reference, April 2008, pp. 36–39](https://ww3.cad.de/
 
 Ten other quadratic peer p-curves remain inside their saved support domains. Twenty-two spans cross 38 knots at irrational parameters. One narrow bracket around a crossing has a rigorous peer-curve diameter below 2 pm. The bound does not compare the opposite curve, close the whole trim or set an output tolerance. [Quadratic knot crossings][crossings] · [Local bracket bound][bracket]
 
-Five of those ten edges in Original `60f84235` have a saved peer point farther from the entire opposing finite planar trim than their own EDGE word, under both explicit chart models. At EDGE 3295 the disagreement persists when the saved words vary within their rounding cells, provided the perturbed planar trim remains inside its knot domain and uses the raw affine chart. The conditional distance still exceeds 0.501388 µm against a saved 0.5 µm word. The finite trim comparison leaves the other five edges undecided. [Five finite refusals][finite] · [Rounding-cell scope][finite-rounding]
+Five of those ten edges in Original `60f84235` have a saved peer point farther from the entire opposing finite planar trim than their own EDGE word, under both explicit chart models. At EDGE 3295 the disagreement persists when the saved words vary within their rounding cells, provided the perturbed planar trim remains inside its knot domain and uses the raw affine chart. The conditional distance still exceeds 0.501388 µm against a saved 0.5 µm word. [Five finite refusals][finite] · [Rounding-cell scope][finite-rounding]
+
+A sixth edge in the same ten-case set admits a complete pairing of its distinct FIN traces. EDGE 4174 stays below its own saved 500,000 pm EDGE word, with upper bounds of 499,988 pm for the affine chart and 499,989 pm after unit scaling. Each trace uses its own attained projection range, and both actual peer knot cells enter the proof. Four edges in the ten-case set remain undecided. [Complete correspondence][finite-positive]
 
 ## Use bounded positives and negatives
 
 The three exact source solids with no known named DisplayLists entry are `f750218b` (six planar faces), `d472197d` (four-face tube) and `5a8321d3` (plate with nine bores and four shoulders). These are native-input regression fixtures. An absent known stream name cannot establish absence of every other representation. No output is tested here. [Directory and source proofs][native-only]
+
+Two outside-inventory Net faces have complete exact planar boundary rosters: nested stadiums at `7cfc0b37` FACE 299, and a convex four-line outer loop with one strictly interior stadium at `fa725a5a` FACE 283. The exact loop proofs preserve the original vertices and carriers. They do not certify the filled face, whole BODY or converter output. [Nested stadiums][stadium] · [Straight-edged outer loop][polygon]
 
 There is no byte-identical certificate transfer among 1,139 comparable ordinary native primaries. All 26 same-length pairs with one certified source and one unadmitted source also have different literal geometry words, independent of record order. These checks neither rule out transformed congruence nor admit it as byte identity. [Transmit comparison][same] · [Geometry-word comparison][geometry]
 
@@ -49,3 +53,6 @@ The verified extracted ledger has 6,623,925 outside bytes, including 3,693,804 i
 [bracket]: https://github.com/blussyya/sldprt-research-dump/blob/04c4ba820eae11394c703b4b9608af74baa23882/knowledge/evidence/scripts/EXP2203/EXP2203.md
 [finite]: https://github.com/blussyya/sldprt-research-dump/blob/d98c3a27045883a833b6df061ff4667cbf303682/knowledge/evidence/scripts/EXP2208/EXP2208.md
 [finite-rounding]: https://github.com/blussyya/sldprt-research-dump/blob/d98c3a27045883a833b6df061ff4667cbf303682/knowledge/evidence/scripts/EXP2209/EXP2209.md
+[finite-positive]: https://github.com/blussyya/sldprt-research-dump/blob/93e6572794ed3b3d6d29dc80b11ed83d614e872a/knowledge/evidence/scripts/EXP2212/EXP2212.md
+[stadium]: https://github.com/blussyya/sldprt-research-dump/blob/93e6572794ed3b3d6d29dc80b11ed83d614e872a/knowledge/evidence/scripts/EXP2213/EXP2213.md
+[polygon]: https://github.com/blussyya/sldprt-research-dump/blob/93e6572794ed3b3d6d29dc80b11ed83d614e872a/knowledge/evidence/scripts/EXP2214/EXP2214.md
