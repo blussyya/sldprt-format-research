@@ -32,6 +32,8 @@ Two Net faces have complete exact oriented planar regions with holes: nested sta
 
 The same finite trim checks certify 61 cylinder half-faces in 23 independent Net files and 41 finite planar quadrilaterals that share 72 of their saved generators. These are face results. Only one of those 23 files has every cylinder face covered. Its complete two-sided shell and reciprocal topology still leave 12 saved FIN-point uses off their literal planes across six faces. That file does not join the exact whole-solid inventory. [Cylinder cohort][half-cylinder-cohort] · [Planar neighbors][planar-neighbors] · [Whole-roster refusal][full-roster-refusal]
 
+In that partially certified file, the unchanged points of all six refused planes are exactly coplanar. An origin and a freely scaled normal can round back to the stored values. The unique point-derived unit normal misses a stored component's rounding cell on every face, and each literal transverse axis fails perpendicularity. Four of twelve literal off-carrier LINEs also fail their unit direction cells even though all twelve anchors can fit. These are fixed-point diagnostics, not permission to choose a latent model or adjust a tolerance. [Plane compatibility][plane-cells] · [Unit-frame and line exclusions][unit-cell-exclusions]
+
 There is no byte-identical certificate transfer among 1,139 comparable ordinary native primaries. All 26 same-length pairs with one certified source and one unadmitted source also have different literal geometry words, independent of record order. These checks neither rule out transformed congruence nor admit it as byte identity. [Transmit comparison][same] · [Geometry-word comparison][geometry]
 
 All sixteen selected code-18000 primaries in the current Original cohort have an unchanged literal geometry conflict. Thirteen concern a FIN POINT and its plane; the other three concern finite circle endpoints or vertexless circle loci. This does not make the files unreadable or rule out behavior under saved native tolerances. A separately authored public code-18000 plate has exact endpoint-to-carrier discrepancies too. [Independent public control][late-control] With fixed axis directions, 28 of 67 scoped radius groups still fail when both centre and radius words vary within their rounding cells. [Late-save cohort][late-cohort] · [Centre and radius cells][centre-cells]
@@ -40,14 +42,14 @@ For the 3,661 mismatched literal FIN-to-plane uses in the thirteen Original sour
 
 ## Keep the byte ledger separate
 
-The verified extracted ledger has 6,622,841 outside bytes, including 3,692,720 in ResolvedFeatures and 783,047 in ordinary Config-N. Two recent passes add native suffix words in 260 saved RF name gaps and 11 counted empty CStrings at separate feature boundaries. The strings’ application role remains open. Matching an owned same-numbered native suffix does not choose a unique face or active state. The neighboring sixteen bytes stay outside. The static expanded, LocalBodies and INTERSECTION_DATA ledgers use different offset scopes and are not a whole-format percentage. [Ledger][ledger]
+The verified extracted ledger has 6,621,331 outside bytes, including 3,691,210 in ResolvedFeatures and 783,047 in ordinary Config-N. The most recent additions classify two saved stamp words in 144 Original RF windows and the latest saved release between two counted lists in 179 windows. The copied stamp has multiple possible native faces; the release word does not name an active state. The adjacent word ranges remain unassigned. The static expanded, LocalBodies and INTERSECTION_DATA ledgers use different offset scopes and are not a whole-format percentage. [Ledger][ledger]
 
 [inventory]: https://github.com/blussyya/sldprt-research-dump/blob/1037e18eb7fc2ef2d27f0457c7e449c669f9fef2/knowledge/evidence/scripts/EXP2082/EXP2082.md
 [native-only]: https://github.com/blussyya/sldprt-research-dump/blob/b0079f0d0a7500e67a4702be741c758903c915e5/knowledge/evidence/scripts/EXP2173/EXP2173.md
 [member]: https://github.com/blussyya/sldprt-research-dump/blob/14b1ec28a05477afec8012ce0e7a15afe3607103/knowledge/evidence/scripts/EXP2185/EXP2185.md
 [precision]: https://github.com/blussyya/sldprt-research-dump/blob/62c4b0283fbd95690e132fd0f255e6598eeb2411/knowledge/evidence/scripts/EXP2182/EXP2182.md
 [same]: https://github.com/blussyya/sldprt-research-dump/blob/5cfac39300841de3e385b9215a433eb7fe35eb02/knowledge/evidence/scripts/EXP2187/EXP2187.md
-[ledger]: https://github.com/blussyya/sldprt-research-dump/blob/16f9618a09f70451da98add10e33d7a6c4437be5/knowledge/evidence/scripts/EXP2237/EXP2237.md
+[ledger]: https://github.com/blussyya/sldprt-research-dump/blob/4aaf449b8ec62536fa1a7436e82ed304c49609e6/knowledge/evidence/scripts/EXP2252/EXP2252.md
 [geometry]: https://github.com/blussyya/sldprt-research-dump/blob/a9f10811ebc5107743b14926090d1805f4750d06/knowledge/evidence/scripts/EXP2190/EXP2190.md
 [legacy]: https://github.com/blussyya/sldprt-research-dump/blob/a9f10811ebc5107743b14926090d1805f4750d06/knowledge/evidence/scripts/EXP2191/EXP2191.md
 [pairs]: https://github.com/blussyya/sldprt-research-dump/blob/a9f10811ebc5107743b14926090d1805f4750d06/knowledge/evidence/scripts/EXP2192/EXP2192.md
@@ -74,3 +76,5 @@ The verified extracted ledger has 6,622,841 outside bytes, including 3,692,720 i
 [half-cylinder-cohort]: https://github.com/blussyya/sldprt-research-dump/blob/1bc74617ad0db96dcf4e7a850bff7bdde4557b74/knowledge/evidence/scripts/EXP2242/EXP2242.md
 [planar-neighbors]: https://github.com/blussyya/sldprt-research-dump/blob/2b87f252e42398201e6a7780be6c89c965ea0a63/knowledge/evidence/scripts/EXP2245/EXP2245.md
 [full-roster-refusal]: https://github.com/blussyya/sldprt-research-dump/blob/2b87f252e42398201e6a7780be6c89c965ea0a63/knowledge/evidence/scripts/EXP2244/EXP2244.md
+[plane-cells]: https://github.com/blussyya/sldprt-research-dump/blob/68f2b42fedc5373ae4188916b1f5796333ffad08/knowledge/evidence/scripts/EXP2246/EXP2246.md
+[unit-cell-exclusions]: https://github.com/blussyya/sldprt-research-dump/blob/68f2b42fedc5373ae4188916b1f5796333ffad08/knowledge/evidence/scripts/EXP2248/EXP2248.md
