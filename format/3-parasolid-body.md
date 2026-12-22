@@ -3057,6 +3057,21 @@ EDGE and VERTEX words are larger. Keep their separate
 raw values and nulls. This does not establish an
 effective tolerance or interpretation of BODY.res_size.
 
+[EXP-2182](https://github.com/blussyya/sldprt-research-dump/blob/62c4b0283fbd95690e132fd0f255e6598eeb2411/knowledge/evidence/scripts/EXP2182/EXP2182.md) finds regular primary-edge FIN-to-plane
+mismatches in all 16 checked no-named-display files, with null
+local EDGE, own FACE and own VERTEX precision words. Thirteen
+still have an excluded incidence when the stored words vary
+inside their independent binary64 rounding cells. An interval
+that contains zero does not prove a joint fit.
+
+Treat the 56 uses with no primary EDGE curve and two own-surface
+SP trims separately. All 56 checked vertex-to-plane distances
+are below the respective positive VERTEX words. That is a minimum
+distance to the support and says nothing about the finite FIN curve.
+In [EXP-2183](https://github.com/blussyya/sldprt-research-dump/blob/62c4b0283fbd95690e132fd0f255e6598eeb2411/knowledge/evidence/scripts/EXP2183/EXP2183.md), both tested planar p-curves are periodic;
+the saved trim XYZ and FIN vertices miss their literal plane.
+No curve-wide or peer FIN agreement is claimed.
+
 ### Complete native solids
 
 A complete source certificate checks the selected raw
@@ -3124,6 +3139,16 @@ and `5a8321d3` (23-face plate with nine bores). These are
 native-only regression source controls, not converted-output
 tests. In other files, a named entry does not say whether a
 saved mesh is present or usable.
+
+An exact analytical intersection is not enough to certify a saved
+finite edge. [EXP-2176](https://github.com/blussyya/sldprt-research-dump/blob/a06f1aac9c58d42533a072f2037793f964aa91b3/knowledge/evidence/scripts/EXP2176/EXP2176.md) compares three explicit models of
+177 nonunit ellipses; none produces a finite cut on both attached
+supports. [EXP-2177](https://github.com/blussyya/sldprt-research-dump/blob/a06f1aac9c58d42533a072f2037793f964aa91b3/knowledge/evidence/scripts/EXP2177/EXP2177.md) gives three exact skew-cylinder support
+loops whose stored endpoints miss both cylinders. In
+[EXP-2180](https://github.com/blussyya/sldprt-research-dump/blob/bb9e94bdf7528543db6220b45b9ba47dcbe35cb7/knowledge/evidence/scripts/EXP2180/EXP2180.md), the actual spline meets both unchanged FIN
+points, yet intersects its attached torus exactly once in the open
+interval and cannot be a common arc. Retain these as separate source
+and support checks.
 
 ## Native-only STEP holdout
 

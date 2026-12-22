@@ -352,6 +352,22 @@ Read only the form that matches both its local boundary and
 the independent complete copy. The mode words and remaining
 bytes in the gaps have no assigned application meaning.
 
+In the guarded 18-byte gap before the paired font modes, the
+first little-endian word matches every nonzero same-file
+Definition drafting enum in the checked Original records.
+The independent check repeats the match with 20 GB exceptions.
+There are also 18 Original disagreements with the zero ANSI enum.
+[EXP-2178](https://github.com/blussyya/sldprt-research-dump/blob/bb9e94bdf7528543db6220b45b9ba47dcbe35cb7/knowledge/evidence/scripts/EXP2178/EXP2178.md) gives the flanks and displacement controls.
+The match does not establish a field width, a general copy rule,
+or an application setting.
+
+An exact native face name does not bind an archive document
+pointer. In two [independent allocation checks](https://github.com/blussyya/sldprt-research-dump/blob/bb9e94bdf7528543db6220b45b9ba47dcbe35cb7/knowledge/evidence/scripts/EXP2179/EXP2179.md),
+the same-numbered raw native FACE owner and final attribute word
+agree with the candidate, while the ordinary archive prefix stops
+before the document reference is resolved. Leave the document
+pointer distinct from the native topology join.
+
 ### Part-root name and release
 
 The [ordinary part-root prefix](https://github.com/blussyya/sldprt-research-dump/blob/0c7ff6ae1dbb28f68a810ddeb65a4193b89e5ba5/knowledge/evidence/scripts/EXP2165/EXP2165.md)
