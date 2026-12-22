@@ -38,14 +38,14 @@ For the 3,661 mismatched literal FIN-to-plane uses in the thirteen Original sour
 
 ## Keep the byte ledger separate
 
-The verified extracted ledger has 6,622,885 outside bytes, including 3,692,764 in ResolvedFeatures and 783,047 in ordinary Config-N. The latest check adds the first four bytes of 260 saved RF name gaps. Matching an owned same-numbered native suffix does not choose a unique face or active state. The neighboring sixteen bytes stay outside. The static expanded, LocalBodies and INTERSECTION_DATA ledgers use different offset scopes and are not a whole-format percentage. [Ledger][ledger]
+The verified extracted ledger has 6,622,841 outside bytes, including 3,692,720 in ResolvedFeatures and 783,047 in ordinary Config-N. Two recent passes add native suffix words in 260 saved RF name gaps and 11 counted empty CStrings at separate feature boundaries. The strings’ application role remains open. Matching an owned same-numbered native suffix does not choose a unique face or active state. The neighboring sixteen bytes stay outside. The static expanded, LocalBodies and INTERSECTION_DATA ledgers use different offset scopes and are not a whole-format percentage. [Ledger][ledger]
 
 [inventory]: https://github.com/blussyya/sldprt-research-dump/blob/1037e18eb7fc2ef2d27f0457c7e449c669f9fef2/knowledge/evidence/scripts/EXP2082/EXP2082.md
 [native-only]: https://github.com/blussyya/sldprt-research-dump/blob/b0079f0d0a7500e67a4702be741c758903c915e5/knowledge/evidence/scripts/EXP2173/EXP2173.md
 [member]: https://github.com/blussyya/sldprt-research-dump/blob/14b1ec28a05477afec8012ce0e7a15afe3607103/knowledge/evidence/scripts/EXP2185/EXP2185.md
 [precision]: https://github.com/blussyya/sldprt-research-dump/blob/62c4b0283fbd95690e132fd0f255e6598eeb2411/knowledge/evidence/scripts/EXP2182/EXP2182.md
 [same]: https://github.com/blussyya/sldprt-research-dump/blob/5cfac39300841de3e385b9215a433eb7fe35eb02/knowledge/evidence/scripts/EXP2187/EXP2187.md
-[ledger]: https://github.com/blussyya/sldprt-research-dump/blob/d3335d217381806afaa6117cdedf50b1faae0304/knowledge/evidence/scripts/EXP2218/EXP2218.md
+[ledger]: https://github.com/blussyya/sldprt-research-dump/blob/16f9618a09f70451da98add10e33d7a6c4437be5/knowledge/evidence/scripts/EXP2237/EXP2237.md
 [geometry]: https://github.com/blussyya/sldprt-research-dump/blob/a9f10811ebc5107743b14926090d1805f4750d06/knowledge/evidence/scripts/EXP2190/EXP2190.md
 [legacy]: https://github.com/blussyya/sldprt-research-dump/blob/a9f10811ebc5107743b14926090d1805f4750d06/knowledge/evidence/scripts/EXP2191/EXP2191.md
 [pairs]: https://github.com/blussyya/sldprt-research-dump/blob/a9f10811ebc5107743b14926090d1805f4750d06/knowledge/evidence/scripts/EXP2192/EXP2192.md
