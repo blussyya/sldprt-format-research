@@ -20,6 +20,8 @@ The [Parasolid XT Format Reference, April 2008, pp. 36–39](https://ww3.cad.de/
 
 Ten other quadratic peer p-curves remain inside their saved support domains. Twenty-two spans cross 38 knots at irrational parameters. One narrow bracket around a crossing has a rigorous peer-curve diameter below 2 pm. The bound does not compare the opposite curve, close the whole trim or set an output tolerance. [Quadratic knot crossings][crossings] · [Local bracket bound][bracket]
 
+Five of those ten edges in Original `60f84235` have a saved peer point farther from the entire opposing finite planar trim than their own EDGE word, under both explicit chart models. At EDGE 3295 the disagreement persists when the saved words vary within their rounding cells, provided the perturbed planar trim remains inside its knot domain and uses the raw affine chart. The conditional distance still exceeds 0.501388 µm against a saved 0.5 µm word. The finite trim comparison leaves the other five edges undecided. [Five finite refusals][finite] · [Rounding-cell scope][finite-rounding]
+
 ## Use bounded positives and negatives
 
 The three exact source solids with no known named DisplayLists entry are `f750218b` (six planar faces), `d472197d` (four-face tube) and `5a8321d3` (plate with nine bores and four shoulders). These are native-input regression fixtures. An absent known stream name cannot establish absence of every other representation. No output is tested here. [Directory and source proofs][native-only]
@@ -45,3 +47,5 @@ The verified extracted ledger has 6,623,925 outside bytes, including 3,693,804 i
 [latent]: https://github.com/blussyya/sldprt-research-dump/blob/04c4ba820eae11394c703b4b9608af74baa23882/knowledge/evidence/scripts/EXP2202/EXP2202.md
 [crossings]: https://github.com/blussyya/sldprt-research-dump/blob/00a77315b7e3a5dc8f03f1f0a2bb27f1e52bf122/knowledge/evidence/scripts/EXP2197/EXP2197.md
 [bracket]: https://github.com/blussyya/sldprt-research-dump/blob/04c4ba820eae11394c703b4b9608af74baa23882/knowledge/evidence/scripts/EXP2203/EXP2203.md
+[finite]: https://github.com/blussyya/sldprt-research-dump/blob/d98c3a27045883a833b6df061ff4667cbf303682/knowledge/evidence/scripts/EXP2208/EXP2208.md
+[finite-rounding]: https://github.com/blussyya/sldprt-research-dump/blob/d98c3a27045883a833b6df061ff4667cbf303682/knowledge/evidence/scripts/EXP2209/EXP2209.md
