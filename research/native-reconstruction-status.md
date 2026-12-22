@@ -116,6 +116,10 @@ The closest exact CIRCLE–cylinder point is less than 6 attometres from stored 
 
 An exact frame refusal can still leave a necessary endpoint check. Of 167 other checked direct ELLIPSE edges, 81 have a saved vertex cell entirely off the literal centre/normal plane. On 24 edges the raw-affine and geometric models have that same plane, and both fail. Neither a passing cell nor a shared plane supplies a finite arc. [Ellipse endpoint exclusions][ellipse-plane-cells]
 
+The later native checks distinguish two explicit ellipse interpretations: raw stored axes and a geometric normal-plane frame. Closed coordinate cells and exact plane sections leave individually compatible endpoints on some edges. The actual opposing supports still prevent exact native joins on the checked cohort. All 167 cases fail the raw-affine interpretation; 166 fail the geometric interpretation with literal endpoint, plane or unit-axis cylinder evidence. The last refusal uses the stated geometric equation for a nonunit cylinder. These are scoped literal contradictions, not a loss of accuracy from tessellation or proof of the writer's preferred convention. [Exact ellipse sections][ellipse-section-extrema] · [Distinct rejection stages][ellipse-source-rollup]
+
+Fourteen previously withheld vertexless ellipse rims fail a separate plane check under both unchanged frame interpretations. Their actual reciprocal FINs have literal null vertices and overrides. Six earlier refusals serve as repeated controls, not new counts. [Vertexless ellipse peers][ellipse-vertexless-peers]
+
 Four checked mixed plane/cylinder pairs in the separate code-3400 cohort also fit under their saved EDGE and VERTEX words. Their complete correspondence bounds are about 4 nm and 6 nm under each named chart, not zero or proposed export accuracy. The actual saved plane-endpoint inconsistencies remain. [Legacy mixed finite traces][legacy-mixed-pairs]
 
 ## Keep the byte ledger separate
@@ -248,3 +252,6 @@ An owner-index-like word in 116 same-file RF windows matches a native face or ed
 [ellipse-plane-cells]: https://github.com/blussyya/sldprt-research-dump/tree/60ff2d9a74c8a93a020ad64c72462559c53bcb06/knowledge/evidence/scripts/EXP2413
 [native-precision-census]: https://github.com/blussyya/sldprt-research-dump/tree/60ff2d9a74c8a93a020ad64c72462559c53bcb06/knowledge/evidence/scripts/EXP2412
 [positive-vertex-carriers]: https://github.com/blussyya/sldprt-research-dump/tree/c8827493e7c4beacb79a9c2019ea0d7747f3808e/knowledge/evidence/scripts/EXP2416
+[ellipse-section-extrema]: https://github.com/blussyya/sldprt-research-dump/tree/1ba90399dc7eef54b34a0d301edd143fbe51d971/knowledge/evidence/scripts/EXP2419
+[ellipse-source-rollup]: https://github.com/blussyya/sldprt-research-dump/tree/71c7bbd3feb13cb4ad2db81d42afc2690525e608/knowledge/evidence/scripts/EXP2427
+[ellipse-vertexless-peers]: https://github.com/blussyya/sldprt-research-dump/tree/861d9e7d2988d7200f9a4966b6d9bace59300eb8/knowledge/evidence/scripts/EXP2421
