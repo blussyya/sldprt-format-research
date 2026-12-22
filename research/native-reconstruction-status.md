@@ -1,6 +1,6 @@
 # Native reconstruction checks (2026-12-22)
 
-The exact source inventory contains 133 whole solid BODYs in 131 files across 19 save codes, plus 15 open sheets. These are native source certificates. They do not establish converter output or full SLDPRT format coverage. [Inventory][inventory]
+The exact source inventory contains 133 whole solid BODYs in 131 files across 19 save codes, plus 15 open sheets. These are native source certificates. They do not establish converter output or full SLDPRT format coverage. The checked fixture roster spans 23 save codes; the exact solid inventory spans 19. [Inventory][inventory] · [Version matrix][version-matrix]
 
 ## Select the source before reading its geometry
 
@@ -22,7 +22,7 @@ Ten other quadratic peer p-curves remain inside their saved support domains. Twe
 
 Five of those ten edges in Original `60f84235` have a saved peer point farther from the entire opposing finite planar trim than their own EDGE word, under both explicit chart models. At EDGE 3295 the disagreement persists when the saved words vary within their rounding cells, provided the perturbed planar trim remains inside its knot domain and uses the raw affine chart. The conditional distance still exceeds 0.501388 µm against a saved 0.5 µm word. [Five finite refusals][finite] · [Rounding-cell scope][finite-rounding]
 
-A sixth edge in the same ten-case set admits a complete pairing of its distinct FIN traces. EDGE 4174 stays below its own saved 500,000 pm EDGE word, with upper bounds of 499,988 pm for the affine chart and 499,989 pm after unit scaling. Each trace uses its own attained projection range, and both actual peer knot cells enter the proof. Three more full correspondences pass under both charts. Their unit-scaled ceilings range from 499,985 to 499,996 pm against the same archived word. EDGE 8150 alone remains undecided in this ten-case set. [First complete correspondence][finite-positive] · [Three additional correspondences][finite-three]
+A sixth edge in the same ten-case set admits a complete pairing of its distinct FIN traces. EDGE 4174 stays below its own saved 500,000 pm EDGE word, with upper bounds of 499,988 pm for the affine chart and 499,989 pm after unit scaling. Each trace uses its own attained projection range, and both actual peer knot cells enter the proof. Three more full correspondences pass under both charts. Their unit-scaled ceilings range from 499,985 to 499,996 pm against the same archived word. EDGE 8150 alone remains undecided in this ten-case set. Two complete proposed correspondences fail there. All 26 tested directed points from the second map have another actual point on the opposite trace within the saved word; those local matches do not give a whole correspondence. [Near-point controls][local-pairs] [First complete correspondence][finite-positive] · [Three additional correspondences][finite-three]
 
 ## Use bounded positives and negatives
 
@@ -31,6 +31,8 @@ The three exact source solids with no known named DisplayLists entry are `f75021
 Two outside-inventory Net faces have complete exact planar boundary rosters: nested stadiums at `7cfc0b37` FACE 299, and a convex four-line outer loop with one strictly interior stadium at `fa725a5a` FACE 283. The 16 boundary edges lie exactly on both incident supports and preserve their original vertices and carriers. They do not certify the filled face, whole BODY or converter output. [Nested stadiums][stadium] · [Straight-edged outer loop][polygon] · [Both incident supports][opposite]
 
 There is no byte-identical certificate transfer among 1,139 comparable ordinary native primaries. All 26 same-length pairs with one certified source and one unadmitted source also have different literal geometry words, independent of record order. These checks neither rule out transformed congruence nor admit it as byte identity. [Transmit comparison][same] · [Geometry-word comparison][geometry]
+
+All sixteen selected code-18000 primaries in the current Original cohort have an unchanged literal geometry conflict. Thirteen concern a FIN POINT and its plane; the other three concern finite circle endpoints or vertexless circle loci. This does not make the files unreadable or rule out behavior under saved native tolerances. With fixed axis directions, 28 of 67 scoped radius groups still fail when both centre and radius words vary within their rounding cells. [Late-save cohort][late-cohort] · [Centre and radius cells][centre-cells]
 
 ## Keep the byte ledger separate
 
@@ -58,3 +60,7 @@ The verified extracted ledger has 6,622,885 outside bytes, including 3,692,764 i
 [polygon]: https://github.com/blussyya/sldprt-research-dump/blob/93e6572794ed3b3d6d29dc80b11ed83d614e872a/knowledge/evidence/scripts/EXP2214/EXP2214.md
 [finite-three]: https://github.com/blussyya/sldprt-research-dump/blob/94b7f44972ccd3d065207dfe23f1da99f1b5592e/knowledge/evidence/scripts/EXP2217/EXP2217.md
 [opposite]: https://github.com/blussyya/sldprt-research-dump/blob/ad047a6e92b4d639a08584939844d78111dbd385/knowledge/evidence/scripts/EXP2216/EXP2216.md
+[version-matrix]: https://github.com/blussyya/sldprt-research-dump/blob/379b165d31a4fc00e20f88e5fe73031ed8638774/knowledge/evidence/scripts/EXP2224/EXP2224.md
+[local-pairs]: https://github.com/blussyya/sldprt-research-dump/blob/ce26cc1123aa932759764874793b6e1eb046aafd/knowledge/evidence/scripts/EXP2226/EXP2226.md
+[late-cohort]: https://github.com/blussyya/sldprt-research-dump/blob/ce26cc1123aa932759764874793b6e1eb046aafd/knowledge/evidence/scripts/EXP2229/EXP2229.md
+[centre-cells]: https://github.com/blussyya/sldprt-research-dump/blob/ce26cc1123aa932759764874793b6e1eb046aafd/knowledge/evidence/scripts/EXP2228/EXP2228.md
