@@ -27,6 +27,7 @@ sorry i know that i restructured it multiple times now but this will the last ti
 | which SolidWorks release saved a file | [6. Version history](format/6-version-history.md) |
 | exact STEP and exact volume from the solid | [export/exact-step.md](export/exact-step.md), [export/exact-volume.md](export/exact-volume.md) |
 | what the tests cover | [research/validation.md](research/validation.md) |
+| what is checked for reconstruction without a saved mesh | [Native reconstruction checks](research/native-reconstruction-status.md) |
 | the story, including everything we got wrong | [research/history.md](research/history.md) |
 | what nobody knows yet | [research/open-questions.md](research/open-questions.md) |
 | to run the code | [using-the-code.md](using-the-code.md) |
