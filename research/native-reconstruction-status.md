@@ -42,16 +42,22 @@ All sixteen selected code-18000 primaries in the current Original cohort have an
 
 For the 3,661 mismatched literal FIN-to-plane uses in the thirteen Original sources, every positive own EDGE or VERTEX tolerance exceeds its corresponding checked gap (19 and 28 uses). All FACE words are literal null. Five gaps exceed the separate BODY linear-resolution word. These observations do not choose a replacement for a null field or an exporter tolerance. [Owned local precision][late-precision]
 
+All 19 positive EDGE cases in that scoped set have a literal null EDGE carrier and a separately owned surface trim on each reciprocal FIN. Nine other uses have a positive VERTEX word, a single EDGE-owned trim, and no alternate FIN curves. The two stored trim layouts need different source checks. A point-to-plane comparison alone does not show that the two actual FIN traces agree throughout their finite domains. [Trim ownership][late-trims]
+
+All 19 paired trims in that scope have complete correspondence bounds under both their explicitly tested raw and normalized plane charts. Fourteen stay below 1 pm; the largest upper bound is 140.769 nm on a mixed cylinder/plane pair. All are below their own saved EDGE words, and the evaluated endpoints meet their own VERTEX words. Nine proofs use B_SURFACE arrays whose physical null and zero-multiplicity suffix lies beyond the declared knot count. On two mixed edges the raw affine plane chart does not stay on the literal plane; the projected normalized chart is separate. The original curves and words stay distinct. No chart is selected as the application convention, and no bound sets an export tolerance. [Six complete pairs][six-late-pairs] · [Counted knot prefix][counted-knots] · [Nine further pairs][nine-late-pairs] · [Four cylinder pairs][late-cylinder-pairs]
+
+Four checked mixed plane/cylinder pairs in the separate code-3400 cohort also fit under their saved EDGE and VERTEX words. Their complete correspondence bounds are about 4 nm and 6 nm under each named chart, not zero or proposed export accuracy. The actual saved plane-endpoint inconsistencies remain. [Legacy mixed finite traces][legacy-mixed-pairs]
+
 ## Keep the byte ledger separate
 
-The verified extracted ledger has 6,621,275 outside bytes, including 3,691,154 in ResolvedFeatures and 783,047 in ordinary Config-N. Recent additions classify two saved stamp words in 144 Original RF windows and the latest saved release between two counted lists in 179 windows. A separate 56-byte range exactly repeats the preceding named feature's tail; the copy does not add a new interpretation of its individual fields. The copied stamp has multiple possible native faces; the release word does not name an active state. The adjacent word ranges remain unassigned. The static expanded, LocalBodies and INTERSECTION_DATA ledgers use different offset scopes and are not a whole-format percentage. [Ledger][ledger]
+The verified extracted ledger has 6,621,267 outside bytes, including 3,691,146 in ResolvedFeatures and 783,047 in ordinary Config-N. Recent additions classify two saved stamp words in 144 Original RF windows and the latest saved release between two counted lists in 179 windows. A separate 56-byte range exactly repeats a preceding feature tail. Another eight bytes match a named plane's feature ID and saved second in one file. The Net plane ID agrees in a comparable record but its second does not. The stamps found in the 144-window scope can name multiple native faces, and the release word does not name an active state. The adjacent word ranges remain unassigned. The static expanded, LocalBodies and INTERSECTION_DATA ledgers use different offset scopes and are not a whole-format percentage. [Ledger][ledger]
 
 [inventory]: https://github.com/blussyya/sldprt-research-dump/blob/1037e18eb7fc2ef2d27f0457c7e449c669f9fef2/knowledge/evidence/scripts/EXP2082/EXP2082.md
 [native-only]: https://github.com/blussyya/sldprt-research-dump/blob/b0079f0d0a7500e67a4702be741c758903c915e5/knowledge/evidence/scripts/EXP2173/EXP2173.md
 [member]: https://github.com/blussyya/sldprt-research-dump/blob/14b1ec28a05477afec8012ce0e7a15afe3607103/knowledge/evidence/scripts/EXP2185/EXP2185.md
 [precision]: https://github.com/blussyya/sldprt-research-dump/blob/62c4b0283fbd95690e132fd0f255e6598eeb2411/knowledge/evidence/scripts/EXP2182/EXP2182.md
 [same]: https://github.com/blussyya/sldprt-research-dump/blob/5cfac39300841de3e385b9215a433eb7fe35eb02/knowledge/evidence/scripts/EXP2187/EXP2187.md
-[ledger]: https://github.com/blussyya/sldprt-research-dump/blob/dfe0d61ee26f7201bec962f814a9e863e7ed7d82/knowledge/evidence/scripts/EXP2256/EXP2256.md
+[ledger]: https://github.com/blussyya/sldprt-research-dump/blob/c377ef1dfcba5e880a5e85fbcb44aec546a8105c/knowledge/evidence/scripts/EXP2264/EXP2264.md
 [geometry]: https://github.com/blussyya/sldprt-research-dump/blob/a9f10811ebc5107743b14926090d1805f4750d06/knowledge/evidence/scripts/EXP2190/EXP2190.md
 [legacy]: https://github.com/blussyya/sldprt-research-dump/blob/a9f10811ebc5107743b14926090d1805f4750d06/knowledge/evidence/scripts/EXP2191/EXP2191.md
 [pairs]: https://github.com/blussyya/sldprt-research-dump/blob/a9f10811ebc5107743b14926090d1805f4750d06/knowledge/evidence/scripts/EXP2192/EXP2192.md
@@ -83,3 +89,9 @@ The verified extracted ledger has 6,621,275 outside bytes, including 3,691,154 i
 [legacy-points]: https://github.com/blussyya/sldprt-research-dump/blob/4c014578ee32f61244e40ea611dbd5207378e07b/knowledge/evidence/scripts/EXP2255/EXP2255.md
 [legacy-cells]: https://github.com/blussyya/sldprt-research-dump/blob/ae816d2a1e6e74ca9919daa465b5c831f6be620a/knowledge/evidence/scripts/EXP2258/EXP2258.md
 [legacy-tolerance]: https://github.com/blussyya/sldprt-research-dump/blob/27e7c361688b29e75e21907d988b3c88ef98e449/knowledge/evidence/scripts/EXP2260/EXP2260.md
+[late-trims]: https://github.com/blussyya/sldprt-research-dump/blob/76da837e2ad2facb16e3e926b225224ceb822165/knowledge/evidence/scripts/EXP2265/EXP2265.md
+[six-late-pairs]: https://github.com/blussyya/sldprt-research-dump/blob/bcc9e03b6a447dbbc69c5cc0e4c0a159b846c514/knowledge/evidence/scripts/EXP2266/EXP2266.md
+[legacy-mixed-pairs]: https://github.com/blussyya/sldprt-research-dump/blob/bcc9e03b6a447dbbc69c5cc0e4c0a159b846c514/knowledge/evidence/scripts/EXP2267/EXP2267.md
+[counted-knots]: https://github.com/blussyya/sldprt-research-dump/blob/f2010a704599d1003ee6d307bf8986f0a089fcb6/knowledge/evidence/scripts/EXP2268/EXP2268.md
+[nine-late-pairs]: https://github.com/blussyya/sldprt-research-dump/blob/f2010a704599d1003ee6d307bf8986f0a089fcb6/knowledge/evidence/scripts/EXP2269/EXP2269.md
+[late-cylinder-pairs]: https://github.com/blussyya/sldprt-research-dump/blob/843eb2763365876c67176eb55a57cfb679785e1f/knowledge/evidence/scripts/EXP2270/EXP2270.md
