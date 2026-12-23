@@ -84,6 +84,10 @@ Still open:
   (3,683,372 in RF), distinct from already bounded fields with unknown meanings. Independent
   Net checks reproduce the whole bounded shape in 251 records. The Original short class tags
   and parameter ownership remain unknown. [Bounded fields](https://github.com/blussyya/sldprt-research-dump/blob/4604bee0825b1ef86d5616af7f0dd27fc5791a93/knowledge/evidence/scripts/EXP2512/EXP2512.md).
+- Three between-font gap widths contain one six-byte counted Unicode string at a checked
+  offset (56 Original and 708 Net). Its glyph has no independently checked font-setting role.
+  The 336 additional framed bytes leave 6,610,644 extracted bytes outside, including
+  780,198 ordinary Config-N bytes. [Counted string checks](https://github.com/blussyya/sldprt-research-dump/blob/4093209da88bf63f1346d37ce964012fcfa2eaa6/knowledge/evidence/scripts/EXP2513/EXP2513.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
