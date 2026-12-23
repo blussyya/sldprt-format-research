@@ -1524,6 +1524,18 @@ were already covered by EXP1712; no interval
 is added. A stored code is not a demonstration
 of an editor's mutation behavior.
 
+[EXP-2510](https://github.com/blussyya/sldprt-research-dump/blob/965297922fa0e2e69db8b8d52ebc7aafeb6948b6/knowledge/evidence/scripts/EXP2510/EXP2510.md)
+checks `ATTRIB_DEF.legal_owners` as a declared array of literal 0/1 bytes,
+not a packed bit word. Zero-based positions 2 BODY, 4 FACE, 6 EDGE, 7 VERTEX,
+9 PLANE, 10 B_CURVE and 11 POINT each have an actual typed owner with that
+position as the only set byte. Across 379,009 actual attribute uses in 1,214
+first ordinary histories and their base transmits, every checked use of those
+types has its corresponding byte set. The Original arrays have 14, 16 or 17
+bytes; Net checks 14 or 16. The VERTEX witness is Original-only; the
+sole-set PLANE witness is Net-only. CONE and B_SURFACE remain ambiguous
+between positions 4, 8 and 9. The mask does not choose the active body or
+establish a complete enumeration of legal owner types.
+
 The one-byte U/V knot-type codes are separate
 from the U/V closure and periodic flags.
 [EXP-1933](https://github.com/blussyya/sldprt-research-dump/blob/972eb2d13891039fe57eb8620c2854594204c909/knowledge/evidence/scripts/EXP1933/EXP1933.md)
