@@ -1532,8 +1532,10 @@ position as the only set byte. Across 379,009 actual attribute uses in 1,214
 first ordinary histories and their base transmits, every checked use of those
 types has its corresponding byte set. The Original arrays have 14, 16 or 17
 bytes; Net checks 14 or 16. The VERTEX witness is Original-only; the
-sole-set PLANE witness is Net-only. CONE and B_SURFACE remain ambiguous
-between positions 4, 8 and 9. The mask does not choose the active body or
+sole-set PLANE witness is Net-only. The separate 289 Original LocalBodies frames
+reproduce BODY, FACE, EDGE and VERTEX positions across 104,117 uses, including
+17,186 VERTEX uses. [Archive-local check](https://github.com/blussyya/sldprt-research-dump/blob/b97f2cb3846408f18464ae6082ae62bdc5b2c916/knowledge/evidence/scripts/EXP2511/EXP2511.md).
+CONE and B_SURFACE remain ambiguous between positions 4, 8 and 9. The mask does not choose the active body or
 establish a complete enumeration of legal owner types.
 
 The one-byte U/V knot-type codes are separate
