@@ -783,6 +783,17 @@ comparisons. Another saved plate fails both its
 literal cylinder and cap-plane incidence at one
 unchanged ring, so it stays out of the inventory.
 
+[EXP-2515](https://github.com/blussyya/sldprt-research-dump/blob/d65b1d82c8f347d60d8cada7458a865e9506ef57/knowledge/evidence/scripts/EXP2515/EXP2515.md)
+reopens all four ordinary selected circular plates and checks the whole
+owned ring roster, two caps and outward/inward full-height wall bands.
+All 21 strict bore containment and 48 hole-pair separation tests pass.
+The exact cap-area, signed wall and boundary calculations give equal
+dyadic coefficients of π for the complete solid volume. All 83 local
+FACE and EDGE precision words are physically null. The unchanged
+`495c9dda` comparison still fails both direct carrier tests. These
+four sources were already in the native inventory. No converter
+output is certified by the geometry proof.
+
 [EXP-1992](https://github.com/blussyya/sldprt-research-dump/blob/3d70621bc43beca1e2b84050a36fc71fe1b086cf/knowledge/evidence/scripts/EXP1992/EXP1992.md)
 checks an exact multilevel solid with three separated
 cylindrical columns. At each of five plane levels the
