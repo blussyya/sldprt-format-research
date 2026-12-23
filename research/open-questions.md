@@ -91,8 +91,14 @@ Still open:
 - Two named `moDimTolerance_c` records have 107-byte bodies and fixed distances to a checked
   parameter node. Thirty-one independent Net records in six save codes match that layout.
   The class and bounded body add 258 mapped RF bytes; their mode and variation meanings remain
-  unknown. The extracted outside count is now 6,610,386, of which 3,683,114 bytes are RF.
+  unknown. The extracted outside count at EXP-2517 was 6,610,386, of which 3,683,114 bytes are RF.
   [Tolerance record checks](https://github.com/blussyya/sldprt-research-dump/blob/c6b1c8d9611935b356297f71f314d8dd27ffbbd3/knowledge/evidence/scripts/EXP2517/EXP2517.md).
+- Two triples of saved f64 values between the drafting name and exclusion list obey one exact
+  arithmetic relation through the independently read inline unit angle in 145 Original and
+  583 Net windows. Eleven other windows fail the relation. Two bounded empty CStrings match all
+  739 windows. The new 8,152 Config-N bytes leave 6,602,234 extracted bytes outside, including
+  772,046 ordinary Config-N bytes. The actual setting and its units remain unassigned.
+  [Paired scalar checks](https://github.com/blussyya/sldprt-research-dump/blob/a432822a877567e69ca5a0482818bbeb01ba0838/knowledge/evidence/scripts/EXP2518/EXP2518.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
