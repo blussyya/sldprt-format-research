@@ -3144,6 +3144,19 @@ made of finite plane, cylinder or cone sections.
 [EXP-1581](https://github.com/blussyya/sldprt-research-dump/blob/3df8c5125d5bf8c4a523b5e1638a7fa11d30ad87/knowledge/evidence/EXP1581.md) checks that the complete
 clockwise meridian is a simple cycle. An axis closure
 is used only between the two planar disk caps.
+
+[EXP-2514](https://github.com/blussyya/sldprt-research-dump/blob/5b3d8db80ddd33676033b7dceb667a22be0e50c7/knowledge/evidence/scripts/EXP2514/EXP2514.md)
+checks six cardinal stepped-coaxial solid boundaries using the actual typed ring,
+FIN and face orientations. Each axial slab has one radial material interval;
+adjacent intervals overlap positively. The plane faces tile the exact radial
+symmetric difference at every level. Signed wall, independent slab and full
+boundary volume calculations agree exactly as dyadic rational coefficients
+of π in cubic metres. No source vertex or local precision is used to close a gap.
+The six were already in the whole-solid inventory. `20960ff5` has one separate
+PLANE owned only by WORLD, not a missing BODY boundary face. The noncardinal
+and non-direct-surface-owner controls remain outside this narrower family.
+No converted output is certified by the source proof.
+
 [EXP-1576](https://github.com/blussyya/sldprt-research-dump/blob/768aff4178a077f0a12f0eb55429cc1de4196a31/knowledge/evidence/EXP1576.md) keeps a whole untrimmed
 sphere or ring torus as a separate exact analytic case,
 without invented seam records.
