@@ -104,6 +104,11 @@ Still open:
   earlier triple failures across both sets. Another 2,352 bytes are mapped; the extracted outside
   count is 6,599,882, including 769,694 ordinary Config-N bytes. No geometry precision or unit policy
   is derived from the pair. [Separate pair checks](https://github.com/blussyya/sldprt-research-dump/blob/49f9dd83a2213521046115286fac2409dbac61a1/knowledge/evidence/scripts/EXP2519/EXP2519.md).
+- Three counted empty Unicode strings occur at offsets +47, +53 and +59 after the journal-name
+  end in 205 Definition tails of nine widths. Independent Net supplies 820 checks. The string
+  roles and surrounding words remain unknown. The separate Definition rank leaves 94,571 bytes
+  outside; the extracted outside count across all streams is 6,597,422.
+  [Journal-tail checks](https://github.com/blussyya/sldprt-research-dump/blob/d912635fa519f60a473c50ac19a2de8e186f0ce6/knowledge/evidence/scripts/EXP2520/EXP2520.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
