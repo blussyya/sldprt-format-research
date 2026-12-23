@@ -1203,8 +1203,15 @@ An earlier version of this page left the section unread beyond its frame. The re
 below were checked on 2026-12-17. Which state a feature or a saved view uses remains open.
 
 Start with the expanded second section of `Config-N-Partition`. Read the neutral binary XT header
-and a type 3 record: a big-endian 16-bit type, `ff`, an encoded index, the first stage pointer
-and a 32-bit word of unknown meaning. Then read type 4 records:
+and a type 3 record: a big-endian 16-bit type, `ff`, an encoded root index, the first stage pointer
+and a big-endian signed i32. In 1,214 checked selected first ordinary histories, the root index
+is the greatest stored base transport index plus one, the first stage pointer is the root plus
+one, and this separate i32 equals the base WORLD.highest_id. The final header i32 of the first
+linked stage equals WORLD.current_id. These two WORLD fields differ in 545 files.
+[Root checks](https://github.com/blussyya/sldprt-research-dump/blob/5fcaa8904ce96bdd49cd46ce0792a93302a20001/knowledge/evidence/scripts/EXP2501/EXP2501.md),
+[first stage](https://github.com/blussyya/sldprt-research-dump/blob/4d4ca9686fb2efe0c9f30317398e920a5030ad9c/knowledge/evidence/scripts/EXP2503/EXP2503.md),
+[independent Net checks](https://github.com/blussyya/sldprt-research-dump/blob/5eec9d2ca7ea20d39e8800e82d7ffa23b435329f/knowledge/evidence/scripts/EXP2505/EXP2505.md).
+Then read type 4 records:
 
 | Field | Encoding |
 |---|---|
@@ -1215,6 +1222,13 @@ and a 32-bit word of unknown meaning. Then read type 4 records:
 
 A final pair of big-endian `0001` words follows the records. Read all stages before following the
 links: storage order can differ from replay order.
+
+All 249,663 inserted indexes are new within their own file and distinct from base, root and stage
+indexes. The root, stage and inserted indexes fill the introduced range. All 260,179 introduced
+indexes first appear in increasing order at physical pointer sites, even when node records are
+unsorted. Nine Original base transmits disprove the same ordering requirement for base indexes.
+[Transport index counts](https://github.com/blussyya/sldprt-research-dump/blob/f91b39690279894b9d28a1c482531c4d95dc78aa/knowledge/evidence/scripts/EXP2506/EXP2506.md),
+[first pointer order](https://github.com/blussyya/sldprt-research-dump/blob/34715e87d88ad816a7495e9dfe65c52f2ae9914e/knowledge/evidence/scripts/EXP2507/EXP2507.md).
 
 Each change starts with typed nodes to insert, then two `0001` words. Read pairs of encoded index
 and 16-bit type to remove. Stop at a null pointer (`0001`). A leading `0004` here encodes index 3.
@@ -1235,7 +1249,15 @@ stamp or replay ordinal. The final word
 is nonmonotonic along some successor links.
 
 Read each type's schema declaration on first use within the delta stream. The base may never have
-used that type. Each pointer in the node fields has an extra tag byte, 0 or 1 in this sample.
+used that type. Each pointer in an inserted or rewritten node's fields has an extra tag byte.
+Across 5,795,693 checked physical reads, the byte agrees with the actual resolved target type:
+tag 0 for 19 checked nonnull classes (including CHART, LIMIT, NURBS records, knot arrays,
+attribute-value records and GEOMETRIC_OWNER); tag 1 for 30 checked nonnull classes
+(including BODY, FACE, FIN, VERTEX, geometric carriers, ATTRIBUTE and ATTRIB_DEF) and every
+literal null. Both tags occur on new, rewritten and unchanged targets. All 4,359,597 independent
+Net reads reproduce the Original target-type table without a mismatch. Four Original-only
+types lack a Net witness. Don't infer a target from its tag or extend the table to unobserved
+types. [Target-class table and physical offsets](https://github.com/blussyya/sldprt-research-dump/blob/29166d43a0a4dca032dcab96deb9296f1f6bb837/knowledge/evidence/scripts/EXP2508/EXP2508.md).
 Read 11 big-endian doubles per CHART or LIMIT hvec here, compared with three in the base.
 
 Start with the base nodes. Apply each change in insert, remove, replace order. On the main path
