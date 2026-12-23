@@ -79,6 +79,11 @@ Still open:
   16 Original IDs also occur in another configuration. Three Original nonempty slots have no
   matching row. The checked 172 bytes reduce the extracted outside ledger to 6,614,494 bytes.
   The remaining settings and actual feature ownership stay open. [View membership checks](https://github.com/blussyya/sldprt-research-dump/blob/415ff9d5bac50a4cbd90862de180c4e35faf387c/knowledge/evidence/scripts/EXP2509/EXP2509.md)
+- Eighteen large RF gaps between named parameters contain checked display-shaped fields and
+  History-backed releases. The 3,514 new bytes lower the extracted outside count to 6,610,980
+  (3,683,372 in RF), distinct from already bounded fields with unknown meanings. Independent
+  Net checks reproduce the whole bounded shape in 251 records. The Original short class tags
+  and parameter ownership remain unknown. [Bounded fields](https://github.com/blussyya/sldprt-research-dump/blob/4604bee0825b1ef86d5616af7f0dd27fc5791a93/knowledge/evidence/scripts/EXP2512/EXP2512.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
