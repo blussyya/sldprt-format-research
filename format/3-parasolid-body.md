@@ -3172,6 +3172,18 @@ No converted output is certified by the source proof.
 sphere or ring torus as a separate exact analytic case,
 without invented seam records.
 
+[EXP-2516](https://github.com/blussyya/sldprt-research-dump/blob/a3a3685ad683e0cf19b013a0934f93c1a877b934/knowledge/evidence/scripts/EXP2516/EXP2516.md)
+rechecks the three whole spheres and two ring tori. All have exact cardinal
+frames and a single outward FACE without stored loops. Source volume coefficients
+are exact dyadics multiplied by π or π². The three spheres' derived pole
+coordinates fit binary64 exactly in metres, but the frozen converter's
+trigonometric evaluator differs at 30 of 54 cardinal corner component uses.
+For both ring tori, the exact outer parallel radius and two outer corner
+components cannot be represented as metre binary64 numbers. Keep their
+analytic source values; don't substitute rounded derived radii. The separate
+millimetre scaling check concerns serialization. These evaluations do not
+establish a converted STEP surface or an acceptable output tolerance.
+
 ### Open planar sheets
 
 An open native sheet can carry two reciprocal FINs per
