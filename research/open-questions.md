@@ -73,6 +73,11 @@ Still open:
   evidence do not agree. The [native membership checks](../format/3-parasolid-body.md#native-only-membership-controls)
   include same-face-count controls with different vertices. An equal display count or copied
   stamp does not establish configuration identity.
+- A counted modern RF parameter lead stores an annotation-view ID. Forty-three Original slots
+  and 30 independent Net slots match unique rows in the same-numbered ordinary Config-N table;
+  16 Original IDs also occur in another configuration. Three Original nonempty slots have no
+  matching row. The checked 172 bytes reduce the extracted outside ledger to 6,614,494 bytes.
+  The remaining settings and actual feature ownership stay open. [View membership checks](https://github.com/blussyya/sldprt-research-dump/blob/415ff9d5bac50a4cbd90862de180c4e35faf387c/knowledge/evidence/scripts/EXP2509/EXP2509.md)
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
