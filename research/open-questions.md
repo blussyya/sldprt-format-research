@@ -99,6 +99,11 @@ Still open:
   739 windows. The new 8,152 Config-N bytes leave 6,602,234 extracted bytes outside, including
   772,046 ordinary Config-N bytes. The actual setting and its units remain unassigned.
   [Paired scalar checks](https://github.com/blussyya/sldprt-research-dump/blob/a432822a877567e69ca5a0482818bbeb01ba0838/knowledge/evidence/scripts/EXP2518/EXP2518.md).
+- A separate scalar pair in the width-257 and width-261 drafting windows obeys the same
+  relation in all 147 Original and 410 Net checks. Document XML unit enums do not explain the
+  earlier triple failures across both sets. Another 2,352 bytes are mapped; the extracted outside
+  count is 6,599,882, including 769,694 ordinary Config-N bytes. No geometry precision or unit policy
+  is derived from the pair. [Separate pair checks](https://github.com/blussyya/sldprt-research-dump/blob/49f9dd83a2213521046115286fac2409dbac61a1/knowledge/evidence/scripts/EXP2519/EXP2519.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
