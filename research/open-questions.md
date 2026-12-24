@@ -160,6 +160,16 @@ Still open:
   event. The 1,012-byte proposal leaves Header2 with 53,548 bytes outside and the extracted
   total at 6,576,570.
   [ID and clock checks](https://github.com/blussyya/sldprt-research-dump/blob/34bc697ad3be33acaee5bf826cc505ba5ff63a04/knowledge/evidence/scripts/EXP2528/EXP2528.md).
+- The u32 at byte 22 after the final Header2 ModelStamps word-0 copy matches an independently
+  read Unix second in 122 of 194 Original tails and 377 of 954 Net tails with that word.
+  It does not always match the latest log event. The 488-byte proposal assigns exact-witness
+  words only. [Post-pair clock checks](https://github.com/blussyya/sldprt-research-dump/blob/0bdd52d6b561e1cb8633ebb08e370e1f04c0f752/knowledge/evidence/scripts/EXP2529/EXP2529.md).
+- The whole remaining Header2 stream has a unique nonzero ModelStamps pair beyond the earlier
+  500-byte limit in ten additional Original and 28 Net files. The earlier pre-pair copy is
+  unique in ten and 27 respectively; the existing stamp-gap string reader passes eight and
+  26. Four Original files lack a ModelStamps stream. The new fields cover 1,506 Original bytes;
+  Header2 has 51,554 bytes outside and the extracted total is 6,574,576. The longer anchor
+  search doesn't establish source selection. [Long-header checks](https://github.com/blussyya/sldprt-research-dump/blob/0bdd52d6b561e1cb8633ebb08e370e1f04c0f752/knowledge/evidence/scripts/EXP2530/EXP2530.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
