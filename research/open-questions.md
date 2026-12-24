@@ -434,6 +434,15 @@ Still open:
   allocation claim. Header2 has 45,940 outside bytes and the combined
   extracted total is 6,450,947.
   [Paired part-path and basename checks](https://github.com/blussyya/sldprt-research-dump/blob/23663358d231896c879b32bbdd9f9a2d17e6907f/knowledge/evidence/scripts/EXP2567/EXP2567.md).
+- The path/name pair and immediately preceding external-class tag join the
+  second external-shaped Header2 record to the separately checked stamp
+  gap in 22 Original and 181 Net cases. One other Net record reads with
+  a nonempty inline CString and fails the earlier empty-string guard.
+  The 22 external-class tags add 44 bytes; 88 handle-tag bytes are refined
+  as local class matches and 65 existing Original strings are linked
+  without relabeling them. Header2 has 45,896 outside bytes; the extracted
+  total is 6,450,903.
+  [Second external-shaped record checks](https://github.com/blussyya/sldprt-research-dump/blob/c088e9cd73c1579d87d1d57b7cff6519e016c77c/knowledge/evidence/scripts/EXP2568/EXP2568.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
