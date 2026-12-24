@@ -552,6 +552,14 @@ Still open:
   ModelHeader has 41,604 outside bytes, and the extracted total
   is 6,422,813.
   [Numbered ModelHeader gap strings](https://github.com/blussyya/sldprt-research-dump/blob/5a2a7817d08a21ecc396d1aa70f10f8ef536c2ce/knowledge/evidence/scripts/EXP2582/EXP2582.md).
+- Fixed zero bands beside the final counted string recur in all
+  149 Original and 337 Net numbered ModelHeader gaps. The adjacent
+  eight-byte fenced gap is zero in 149 Original and 336 Net scopes;
+  one Net exception remains outside. The 637 new ranges account
+  for 3,144 bytes with unknown purposes, not a selection or geometry
+  rule. Numbered ModelHeader has 38,460 outside bytes and the
+  extracted total is 6,419,669.
+  [Numbered ModelHeader zero bands](https://github.com/blussyya/sldprt-research-dump/blob/f2334d64b2ffdf423cd953630207cebb9e2f4654/knowledge/evidence/scripts/EXP2583/EXP2583.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
