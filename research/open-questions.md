@@ -247,6 +247,13 @@ Still open:
   boundaries are needed. The 177 Original ranges add 1,058 bytes. CusProps has 38,300
   outside bytes and the extracted total is 6,504,732.
   [Child-presence checks](https://github.com/blussyya/sldprt-research-dump/blob/4b3bf0bd75d5dbd731a93e8b95c7dd7c492b4600/knowledge/evidence/scripts/EXP2541/EXP2541.md).
+- Replaying the bounded zero-child CusProps form (20 Original and 97 Net intervals)
+  identifies five Original and two Net delayed string-element class allocations.
+  Local slots 14 and 15 predict all 39 Original and nine Net later aliases; slot 15
+  has only Original witnesses. The new 158 Original ranges account for 1,020 bytes
+  of opaque string framing, child-presence words and class tags. CusProps has 37,280
+  outside bytes and the extracted total is 6,503,712.
+  [Delayed class allocation checks](https://github.com/blussyya/sldprt-research-dump/blob/ee7dcff6ade7694c878b28a259eb2cf0a6e6cecc/knowledge/evidence/scripts/EXP2542/EXP2542.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
