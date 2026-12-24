@@ -224,6 +224,14 @@ Still open:
   unresolved. The 476 Original tag words map 952 bytes; CusProps has 47,736 outside bytes
   and the extracted total is 6,514,168.
   [Local class allocation checks](https://github.com/blussyya/sldprt-research-dump/blob/df52379f16b2c7e00032c15f185e2bd939a8765d/knowledge/evidence/scripts/EXP2538/EXP2538.md).
+- The numbered configuration XML name dictionaries corroborate 22 additional Original
+  and 120 Net CusProps name occurrences. Combining those with the document dictionary
+  yields complete name-slot censuses for all eight Original and 21 Net checked short
+  lists, as well as 16 additional Original and 25 Net literal counts. The short-list
+  class aliases follow the checked root allocation. None of the short lists has a
+  zero-based word sequence, so those words remain unassigned. The Original proposal
+  adds 360 bytes; CusProps has 47,376 outside bytes and the extracted total is 6,513,808.
+  [Short-list and configuration name checks](https://github.com/blussyya/sldprt-research-dump/blob/2bab94216eb1f61a622947a36452a59fd713481a/knowledge/evidence/scripts/EXP2539/EXP2539.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
