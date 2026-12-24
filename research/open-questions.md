@@ -189,6 +189,15 @@ Still open:
   map 834 Original bytes, with string roles unresolved. Definition has 86,015 bytes outside;
   the extracted total is 6,568,972.
   [Material-property string bounds](https://github.com/blussyya/sldprt-research-dump/blob/b5262154ccce17aa46ecda0ff11dd41a8142c4b6/knowledge/evidence/scripts/EXP2533/EXP2533.md).
+- The CusProps root declaration is reproducible across all 163 Original and 351 Net streams.
+  The checked empty and container forms cover 163 and 350 archives respectively; one Net
+  container has a nonzero fourth prefix word. Exact counted user-defined property-name
+  copies match the same-file XML property and dictionary ID in 727 Original and 1,892 Net
+  guarded occurrences. The preceding words don't establish ID or TypeID roles. The 33,328
+  new Original bytes also include literal class declarations and bounded structural fields;
+  property values remain undecoded. CusProps has 69,212 outside bytes and the extracted
+  total is 6,535,644.
+  [Property archive checks](https://github.com/blussyya/sldprt-research-dump/blob/3f100836f98bcdfdf079edc3a9432bc30e75d9c1/knowledge/evidence/scripts/EXP2534/EXP2534.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
