@@ -343,6 +343,11 @@ Still open:
   word roles outside semantic assignment. CMgr has 496,645 outside bytes;
   the extracted total is 6,473,701.
   [Creation-list terminal framing](https://github.com/blussyya/sldprt-research-dump/blob/4d3c0af94db0b0418488433a0a5d069191d859f3/knowledge/evidence/scripts/EXP2554/EXP2554.md).
+- The earlier bounded CMgr terminal suffixes match the release/width-specific
+  zero-band shapes in 57 Original and 404 Net cases. The 137 Original ranges
+  add 1,414 bytes, with the variable fields and zero-band roles still unknown.
+  CMgr has 495,231 outside bytes and the extracted total is 6,472,287.
+  [Earlier creation-list terminal checks](https://github.com/blussyya/sldprt-research-dump/blob/043403880c83aa70636714fff442cf8a759592a5/knowledge/evidence/scripts/EXP2555/EXP2555.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
