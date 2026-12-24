@@ -586,6 +586,14 @@ Still open:
   ModelHeader has 33,576 outside bytes and the extracted total
   is 6,414,785.
   [Following ModelHeader metadata pairs](https://github.com/blussyya/sldprt-research-dump/blob/db0d34a958e070a7c5e0310f24dddcc3e4ab6996/knowledge/evidence/scripts/EXP2586/EXP2586.md).
+- The four-byte guarded word between each checked CusProps ordinal
+  and name occurs in all 482 Original and 1,232 Net slots from the
+  complete literal list proof. Shifted ordinal/word pairs give zero
+  matches. The word's application role remains unknown; the earlier
+  XML TypeID comparison gives no matches. The 1,928 Original bytes
+  reduce CusProps outside to 19,778 and the combined extracted total
+  to 6,412,857.
+  [CusProps guarded name leads](https://github.com/blussyya/sldprt-research-dump/blob/9446f7e021f1d5b0e695643b50d6000f8ce90056/knowledge/evidence/scripts/EXP2587/EXP2587.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
