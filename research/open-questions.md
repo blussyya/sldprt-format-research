@@ -369,6 +369,14 @@ Still open:
   unassigned. CMgr has 489,115 outside bytes; the extracted total is
   6,466,171.
   [Root build-word checks](https://github.com/blussyya/sldprt-research-dump/blob/0c79384a553bb19d53a594f32e739c7a5106adb2/knowledge/evidence/scripts/EXP2558/EXP2558.md).
+- The literal CMgr root class declaration spans bytes [0,26) in all 216
+  Original and 1,000 independent Net streams. Three Original roots also
+  have a literal node-name class at [26,44); their already checked
+  following strings are not counted again. The 219 Original ranges add
+  5,670 bytes. The sixteen refused configuration-header joins remain
+  unassigned; CMgr has 483,445 outside bytes and the extracted total is
+  6,460,501.
+  [Root class declaration checks](https://github.com/blussyya/sldprt-research-dump/blob/64e1bfef2e2c3ca4caf0a8e136f5303c1f709389/knowledge/evidence/scripts/EXP2559/EXP2559.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
