@@ -348,6 +348,12 @@ Still open:
   add 1,414 bytes, with the variable fields and zero-band roles still unknown.
   CMgr has 495,231 outside bytes and the extracted total is 6,472,287.
   [Earlier creation-list terminal checks](https://github.com/blussyya/sldprt-research-dump/blob/043403880c83aa70636714fff442cf8a759592a5/knowledge/evidence/scripts/EXP2555/EXP2555.md).
+- The checked CMgr release/build-day pair has ten zero bytes between the
+  u16 release and u32 day in 300 Original and 1,078 Net records. The first two
+  extend the checked release read; the remaining eight have no assigned
+  purpose. The 600 Original ranges add 3,000 bytes. CMgr has 492,231 outside
+  bytes; the extracted total is 6,469,287.
+  [Build-pair zero bands](https://github.com/blussyya/sldprt-research-dump/blob/89968f5b362530ae8e0339a5b1d618de291a759a/knowledge/evidence/scripts/EXP2556/EXP2556.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
