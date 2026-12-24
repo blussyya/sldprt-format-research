@@ -460,6 +460,13 @@ Still open:
   Header2 has 44,186 outside bytes and the extracted total is 6,449,193;
   numeric gaps and trailer roles remain unresolved.
   [Alternative trailer variants](https://github.com/blussyya/sldprt-research-dump/blob/b2c45f0358b408761a9e83195946ab29e5197d0b/knowledge/evidence/scripts/EXP2570/EXP2570.md).
+- Fixed zero bands before and after the final counted string in the Header2
+  stamp gap recur in 195 Original and 940 Net frames. The extended suffix
+  adds another four zero bytes. The 628 Original ranges add 2,512
+  unknown-purpose bytes without changing the mapped clock or name/ID
+  fields. Header2 has 41,674 outside bytes; the combined extracted count
+  is 6,446,681.
+  [Stamp-gap zero bands](https://github.com/blussyya/sldprt-research-dump/blob/5e3f58b70c20a816cd9d0a2773b3962e84faf360/knowledge/evidence/scripts/EXP2571/EXP2571.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
