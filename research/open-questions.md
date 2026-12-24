@@ -261,6 +261,13 @@ Still open:
   accounts for 8,636 framing bytes, with word roles unknown. CusProps has 28,644
   outside bytes; the extracted total is 6,495,076.
   [Bridge-prefix and zero-word checks](https://github.com/blussyya/sldprt-research-dump/blob/4a0df2acf0765ddf564d63539e5036a16090364d/knowledge/evidence/scripts/EXP2543/EXP2543.md).
+- An alternate four-frame CusProps interval occurs in 68 Original and 212 Net
+  checked name-slot intervals. Only the leading two opaque string frames, bounded
+  zero word, advanced-property tag and independently witnessed bridge-prefix copy
+  are assigned. The alternate child payload remains outside. The 339 Original
+  ranges add 6,420 bytes, leaving CusProps with 22,224 outside bytes and the
+  extracted total at 6,488,656.
+  [Alternate interval leading-frame checks](https://github.com/blussyya/sldprt-research-dump/blob/8b383999f239b272ba7dabddb4865371630a99ab/knowledge/evidence/scripts/EXP2544/EXP2544.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
