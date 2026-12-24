@@ -411,6 +411,14 @@ Still open:
   trailer's purpose is assigned. Header2 has 49,124 outside bytes;
   the extracted total is 6,454,131.
   [Simple counted-string framing](https://github.com/blussyya/sldprt-research-dump/blob/684b8cbc2ed1240b8dd588f3122abaaee85e6c53/knowledge/evidence/scripts/EXP2564/EXP2564.md).
+- Local class and object allocation replay identifies the simple Header2
+  counted-string lead as a reference to the earlier literal
+  `moCStringHandle_c` in all 166 Original and 757 Net records. The
+  108,267 earlier typed reference checks and every target comparison
+  agree; shifted reads and wrong class indices do not. This refines
+  332 already-bounded bytes, so the extracted outside total stays
+  6,454,131. The string's application role and trailer remain unknown.
+  [CString handle allocation proof](https://github.com/blussyya/sldprt-research-dump/blob/3d97b13e4a40f69a8e688899469060909ced817e/knowledge/evidence/scripts/EXP2565/EXP2565.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
