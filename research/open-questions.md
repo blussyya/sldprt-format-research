@@ -377,6 +377,14 @@ Still open:
   unassigned; CMgr has 483,445 outside bytes and the extracted total is
   6,460,501.
   [Root class declaration checks](https://github.com/blussyya/sldprt-research-dump/blob/64e1bfef2e2c3ca4caf0a8e136f5303c1f709389/knowledge/evidence/scripts/EXP2559/EXP2559.md).
+- Release-specific gaps after the first CMgr named configuration contain
+  fixed zero bands and, in the 12-byte form, an empty CString. The same-ID
+  header and literal class boundary check passes in 204 Original and 982
+  Net records, without inspecting the next object's body. The 368 Original
+  ranges add 1,516 bytes. The variable lead and refused cases remain
+  outside; CMgr has 481,929 outside bytes and the extracted total is
+  6,458,985.
+  [Named-node tail framing](https://github.com/blussyya/sldprt-research-dump/blob/87c035e82372639d1a6d55764949dbb9367446da/knowledge/evidence/scripts/EXP2560/EXP2560.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
