@@ -487,6 +487,15 @@ Still open:
   assigned word roles. CMgr has 476,511 outside bytes and the combined
   extracted total is 6,441,085.
   [Late terminal zero bands](https://github.com/blussyya/sldprt-research-dump/blob/c17745d6df9602817930fb04b19b192ca743ba29/knowledge/evidence/scripts/EXP2574/EXP2574.md).
+- The three oldest standalone Header streams (save codes 629, 1500 and
+  1950) have complete counted string-array and log-list prefixes,
+  including the old CStringArray class name in two cases. All 42 log
+  rows and 66 stamps are readable, with 22 exact History seconds
+  matches. The common grammar also reads 998 modern Net Header2
+  prefixes; 992 reproduce the existing reader's log end. No independent
+  legacy Header occurs in Net. The 3,398 Original bytes leave 565
+  outside in this namespace; the extracted total is 6,437,687.
+  [Standalone legacy Header logs](https://github.com/blussyya/sldprt-research-dump/blob/cf76dbfb73c17424bd8a57a74df53777a120642f/knowledge/evidence/scripts/EXP2575/EXP2575.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
