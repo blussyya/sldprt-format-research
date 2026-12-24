@@ -217,6 +217,13 @@ Still open:
   terminal-word roles unknown. CusProps has 48,688 outside bytes and the extracted total
   is 6,515,120.
   [Final list suffix checks](https://github.com/blussyya/sldprt-research-dump/blob/3ae9d475dc233d0cae80129ae3ba11cf1dd57127/knowledge/evidence/scripts/EXP2537/EXP2537.md).
+- The checked CusProps root allocation assigns the advanced-property class slot 11.
+  All 389 Original and 966 Net bridges use its short tag. When the first string-element
+  class is declared immediately inside the first advanced-property object, slot 13
+  also matches all 87 Original and 30 Net short tags. Other child allocations remain
+  unresolved. The 476 Original tag words map 952 bytes; CusProps has 47,736 outside bytes
+  and the extracted total is 6,514,168.
+  [Local class allocation checks](https://github.com/blussyya/sldprt-research-dump/blob/df52379f16b2c7e00032c15f185e2bd939a8765d/knowledge/evidence/scripts/EXP2538/EXP2538.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
