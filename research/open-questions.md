@@ -281,6 +281,13 @@ Still open:
   outside; ThirdPtySTGStore has 812 outside bytes and the extracted total is
   6,488,522.
   [Nested XML framing](https://github.com/blussyya/sldprt-research-dump/blob/0a11b979379e782eb96d153c8589c8ac9b4a1d15/knowledge/evidence/scripts/EXP2546/EXP2546.md).
+- The 87 checked code-9000 CnfgObjs reference groups each contain an exact
+  18-byte counted `CObject` CString at +36. The 990-stream Net check has one
+  bare counted spelling and no following packet shape. The string role, lead
+  and following word remain unknown. The 87 new Original ranges add 1,566
+  bytes, leaving CnfgObjs with 21,815 outside bytes and the extracted total at
+  6,486,956.
+  [Reference-group string checks](https://github.com/blussyya/sldprt-research-dump/blob/3378f83110e0b69ff4d8c9b6e36f1da0b597349f/knowledge/evidence/scripts/EXP2547/EXP2547.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
