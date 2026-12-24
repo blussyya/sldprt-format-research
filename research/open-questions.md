@@ -404,6 +404,13 @@ Still open:
   ranges add 1,600 unknown-purpose bytes. Header2 has 49,954 outside bytes;
   the extracted total is 6,454,961.
   [Header2 stamp-pair gap](https://github.com/blussyya/sldprt-research-dump/blob/82604fbe327395890ccb714558a98ae10946ea23/knowledge/evidence/scripts/EXP2563/EXP2563.md).
+- The simple Header2 nonempty CString is bounded by a high short lead and
+  the fixed 02 00 00 trailer in 166 Original and 757 Net streams. The
+  332 Original ranges add 830 bytes without labeling the previously
+  checked string again. Neither the short lead's allocation nor the
+  trailer's purpose is assigned. Header2 has 49,124 outside bytes;
+  the extracted total is 6,454,131.
+  [Simple counted-string framing](https://github.com/blussyya/sldprt-research-dump/blob/684b8cbc2ed1240b8dd588f3122abaaee85e6c53/knowledge/evidence/scripts/EXP2564/EXP2564.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
