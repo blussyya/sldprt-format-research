@@ -130,6 +130,11 @@ Still open:
   88,235 outside bytes and all extracted streams have 6,588,382. No native geometry or
   precision rule follows.
   [Environment tuple checks](https://github.com/blussyya/sldprt-research-dump/blob/41be2e4dbf009111d0c7d0db17607df643d33793/knowledge/evidence/scripts/EXP2523/EXP2523.md).
+- Those same 222 Original and 1,038 Net environment copies have a common 39-byte exact
+  extent, from the first transform end through five bytes after the second tuple. An extra byte
+  matches only 174 occurrences; no complete gap matches. The extra 1,386 mapped bytes are copied
+  framing with unresolved field roles. Definition has 86,849 bytes outside; the extracted total
+  is 6,586,996. [Copy extent checks](https://github.com/blussyya/sldprt-research-dump/blob/c43aed11aaf1c89230edc3a5b1796435293a9bde/knowledge/evidence/scripts/EXP2524/EXP2524.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
