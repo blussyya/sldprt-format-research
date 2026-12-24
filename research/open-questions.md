@@ -520,6 +520,12 @@ Still open:
   copy spans add 998 Original bytes. Printing has 404 outside bytes
   and the combined extracted total is 6,434,966.
   [Opaque Printing group copies](https://github.com/blussyya/sldprt-research-dump/blob/029ba656329d974a06af65376767487c237439fc/knowledge/evidence/scripts/EXP2578/EXP2578.md).
+- All 124 Original and 25 independent Net OLE_Item_Data streams
+  consist of exactly four zero bytes. The complete Original extents
+  add 496 bytes and leave zero outside in this specific metadata
+  namespace. The word role remains unknown, and no conclusion about
+  embedded objects follows. The extracted outside count is 6,434,470.
+  [Whole OLE_Item_Data zero words](https://github.com/blussyya/sldprt-research-dump/blob/1df73e71b66a054ff5ae3a422557d74fae054cc9/knowledge/evidence/scripts/EXP2579/EXP2579.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
