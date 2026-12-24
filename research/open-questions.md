@@ -451,6 +451,15 @@ Still open:
   external-shaped framing. Existing labels and outside counts are
   unchanged.
   [Simple external-shaped record checks](https://github.com/blussyya/sldprt-research-dump/blob/408c559f0833bf201b56ba5675546c8ff377b45f/knowledge/evidence/scripts/EXP2569/EXP2569.md).
+- All seven remaining Original longer Header2 shape refusals have trailer
+  05 00 00; three Net variants have 03 00 01. Separate bounded readers
+  recover their counted strings, local class-tag matches and second
+  external-shaped stamp-gap layout, adding 1,710 Original bytes. The
+  final 28 existing string links bring the checked EXP-2527 Original
+  association to 640/640 ranges, without changing their labels.
+  Header2 has 44,186 outside bytes and the extracted total is 6,449,193;
+  numeric gaps and trailer roles remain unresolved.
+  [Alternative trailer variants](https://github.com/blussyya/sldprt-research-dump/blob/b2c45f0358b408761a9e83195946ab29e5197d0b/knowledge/evidence/scripts/EXP2570/EXP2570.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
