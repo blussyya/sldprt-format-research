@@ -177,6 +177,12 @@ Still open:
   or a literal external-document name, but not in every case. The 4,118-byte proposal leaves
   CMgr with 499,229 outside bytes and the extracted total at 6,570,458.
   [Property-list owner checks](https://github.com/blussyya/sldprt-research-dump/blob/38247d396915dc0b73a02d8ade44117c3c52e3f2/knowledge/evidence/scripts/EXP2531/EXP2531.md).
+- Thirteen of 91 checked Original compact CMgr rosters and 24 of 265 Net rosters have a
+  unique complete byte copy later in the same named configuration. Their second row words
+  repeat but remain unexplained. The 21 matching Net parent-pair arrays are previously checked
+  appendices. The Original proposal maps 652 bytes, leaving CMgr with 498,577 outside bytes
+  and the extracted total at 6,569,806.
+  [Roster copy checks](https://github.com/blussyya/sldprt-research-dump/blob/1436986137dfaedb95aa53f54e030afbcd7d8f2c/knowledge/evidence/scripts/EXP2532/EXP2532.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
