@@ -336,6 +336,13 @@ Still open:
   bytes. VisualStates has 265,440 outside bytes; the extracted total is
   6,475,633. The body values and native associations remain unassigned.
   [Resumed inline attribute checks](https://github.com/blussyya/sldprt-research-dump/blob/2aadec154610451803990d059b592b4dd27f8ca9/knowledge/evidence/scripts/EXP2553/EXP2553.md).
+- All 88 Original CMgr creation-list suffixes of the checked late-release
+  widths and one independent Net code-15000 suffix end with the same empty
+  counted CString and fixed zero/FF byte blocks. Shifts fail the exact terminal
+  boundary guard. The 287 Original ranges account for 1,932 bytes, leaving the
+  word roles outside semantic assignment. CMgr has 496,645 outside bytes;
+  the extracted total is 6,473,701.
+  [Creation-list terminal framing](https://github.com/blussyya/sldprt-research-dump/blob/4d3c0af94db0b0418488433a0a5d069191d859f3/knowledge/evidence/scripts/EXP2554/EXP2554.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
