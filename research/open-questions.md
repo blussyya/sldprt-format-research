@@ -141,6 +141,11 @@ Still open:
   other framing variants remain unknown. The checked Original extents map 3,540 bytes;
   Header2 has 60,434 bytes outside and the extracted total is 6,583,456.
   [Counted string bounds](https://github.com/blussyya/sldprt-research-dump/blob/94f8b0d5edc287226761743ac2c94ab01c2ba296/knowledge/evidence/scripts/EXP2525/EXP2525.md).
+- The longer Header2 form fits the counted-string bounds of the external-document reader
+  in 22 of the remaining 29 Original gaps and 184 of 187 independent Net gaps. The check maps
+  1,504 more Original bytes but does not assign the strings' roles or the short lead's class.
+  Header2 has 58,930 bytes outside; the extracted total is 6,581,952.
+  [Long-form checks](https://github.com/blussyya/sldprt-research-dump/blob/018c35ab66bfea1420b4aceb0483c163096c1a74/knowledge/evidence/scripts/EXP2526/EXP2526.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
