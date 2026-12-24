@@ -320,6 +320,14 @@ Still open:
   not assign its body. The 14 Original reference ranges add 28 bytes, leaving
   VisualStates with 266,068 outside bytes and the extracted total at 6,476,261.
   [Literal-boundary attribute checks](https://github.com/blussyya/sldprt-research-dump/blob/89fdbc70ec48f76ef4a2783ce1b319941d4bc530/knowledge/evidence/scripts/EXP2551/EXP2551.md).
+- Seven Original and thirteen Net direct VisualStates continuations use an
+  inline property-attribute class, count 1 and short visual-property class.
+  The Original starts match independent body boundaries. A pair of counted
+  strings and the fixed following marker also checks the Net prefix, without
+  assigning body values or later allocations. The 21 Original header ranges
+  add 56 bytes; VisualStates has 266,012 outside bytes and the extracted total
+  is 6,476,205.
+  [Inline property header checks](https://github.com/blussyya/sldprt-research-dump/blob/672d2101f96b95352f6a91e845c850665161f5f8/knowledge/evidence/scripts/EXP2552/EXP2552.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
