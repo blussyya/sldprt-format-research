@@ -480,6 +480,13 @@ Still open:
   remaining bytes are not assigned by this grammar check; Net has no
   matching XML document. The extracted outside total is 6,445,719.
   [Nested XML tag syntax](https://github.com/blussyya/sldprt-research-dump/blob/e3663287e777b7b1417c600fb479725cdd5ea647/knowledge/evidence/scripts/EXP2573/EXP2573.md).
+- The bounded late CMgr creation-list terminator has three zero bands
+  before its empty CString in 88 Original and one Net scope. A further
+  middle zero band passes 84 Original and the Net scope; four Original
+  middle bands stay outside. The 348 ranges add 4,634 bytes with no
+  assigned word roles. CMgr has 476,511 outside bytes and the combined
+  extracted total is 6,441,085.
+  [Late terminal zero bands](https://github.com/blussyya/sldprt-research-dump/blob/c17745d6df9602817930fb04b19b192ca743ba29/knowledge/evidence/scripts/EXP2574/EXP2574.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
