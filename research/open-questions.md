@@ -354,6 +354,13 @@ Still open:
   purpose. The 600 Original ranges add 3,000 bytes. CMgr has 492,231 outside
   bytes; the extracted total is 6,469,287.
   [Build-pair zero bands](https://github.com/blussyya/sldprt-research-dump/blob/89968f5b362530ae8e0339a5b1d618de291a759a/knowledge/evidence/scripts/EXP2556/EXP2556.md).
+- A counted empty CString and four FF bytes before the copied CMgr header
+  detail recur in 252 Original and 874 Net rows. The longer variant also
+  contains one fixed u32 equal to one. The same-ID header strings and stamps
+  are checked again. The 670 Original ranges add 2,680 bytes; 1,672 of them
+  hold constant words with unknown roles. CMgr has 489,551 outside bytes,
+  the combined extracted total is 6,466,607.
+  [Pre-header framing](https://github.com/blussyya/sldprt-research-dump/blob/15f69051d4ca7f7b9aeec2eadef6d6514ad8998e/knowledge/evidence/scripts/EXP2557/EXP2557.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
