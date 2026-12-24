@@ -443,6 +443,14 @@ Still open:
   without relabeling them. Header2 has 45,896 outside bytes; the extracted
   total is 6,450,903.
   [Second external-shaped record checks](https://github.com/blussyya/sldprt-research-dump/blob/c088e9cd73c1579d87d1d57b7cff6519e016c77c/knowledge/evidence/scripts/EXP2568/EXP2568.md).
+- The simple Header2 external-shaped record and independently bounded
+  stamp-gap strings agree in all 166 Original and 748 of 757 Net
+  scopes. Six early-release and three nonempty-inline-string Net cases
+  remain refused. Together with the longer-form links, 612 of the
+  640 Original EXP-2527 strings have a verified association to the
+  external-shaped framing. Existing labels and outside counts are
+  unchanged.
+  [Simple external-shaped record checks](https://github.com/blussyya/sldprt-research-dump/blob/408c559f0833bf201b56ba5675546c8ff377b45f/knowledge/evidence/scripts/EXP2569/EXP2569.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
