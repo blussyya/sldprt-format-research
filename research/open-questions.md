@@ -170,6 +170,13 @@ Still open:
   26. Four Original files lack a ModelStamps stream. The new fields cover 1,506 Original bytes;
   Header2 has 51,554 bytes outside and the extracted total is 6,574,576. The longer anchor
   search doesn't establish source selection. [Long-header checks](https://github.com/blussyya/sldprt-research-dump/blob/0bdd52d6b561e1cb8633ebb08e370e1f04c0f752/knowledge/evidence/scripts/EXP2530/EXP2530.md).
+- All 59 remaining Original gaps immediately before a literal CMgr property-list class
+  contain a checked counted owner label: 51 document labels and eight configuration labels.
+  Net confirms 409 document and 120 configuration labels; one label names configuration 0
+  after node 1, so that value is refused. The prefix sometimes matches the stored file basename
+  or a literal external-document name, but not in every case. The 4,118-byte proposal leaves
+  CMgr with 499,229 outside bytes and the extracted total at 6,570,458.
+  [Property-list owner checks](https://github.com/blussyya/sldprt-research-dump/blob/38247d396915dc0b73a02d8ade44117c3c52e3f2/knowledge/evidence/scripts/EXP2531/EXP2531.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
