@@ -512,6 +512,14 @@ Still open:
   1,402 Printing bytes and application settings are unassigned.
   The combined extracted outside count is 6,435,964.
   [Printing metadata framing](https://github.com/blussyya/sldprt-research-dump/blob/f3080efc1a12d354ebf0f4254f1a987135d50463/knowledge/evidence/scripts/EXP2577/EXP2577.md).
+- Five Original and two Net longer Printing frames contain identical
+  opaque payloads after both fourth CStrings. Two Original and one Net
+  further frame have identical prefixes with differing final four-byte
+  blocks. The two-byte word before the second group repeats, but no
+  class allocation or application field is assigned. Source and exact
+  copy spans add 998 Original bytes. Printing has 404 outside bytes
+  and the combined extracted total is 6,434,966.
+  [Opaque Printing group copies](https://github.com/blussyya/sldprt-research-dump/blob/029ba656329d974a06af65376767487c237439fc/knowledge/evidence/scripts/EXP2578/EXP2578.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
