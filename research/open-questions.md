@@ -543,6 +543,15 @@ Still open:
   The 4,448 new bytes reduce numbered ModelHeader outside to
   45,450 and the extracted total to 6,426,659.
   [Longer ModelHeader metadata frames](https://github.com/blussyya/sldprt-research-dump/blob/ffc81b97a489169088764cd7ccfbf68a8eebace4/knowledge/evidence/scripts/EXP2581/EXP2581.md).
+- Direct external-object reads corroborate the counted strings between
+  the pinned numbered ModelHeader metadata fences in all 149 Original
+  and 337 of 339 Net cases. Two Net simple forms have different inline
+  strings and a shifted final string start; both remain outside.
+  The 574 new Original string ranges add 3,846 bytes, with no current
+  ModelStamps read or active configuration selection. Numbered
+  ModelHeader has 41,604 outside bytes, and the extracted total
+  is 6,422,813.
+  [Numbered ModelHeader gap strings](https://github.com/blussyya/sldprt-research-dump/blob/5a2a7817d08a21ecc396d1aa70f10f8ef536c2ce/knowledge/evidence/scripts/EXP2582/EXP2582.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
