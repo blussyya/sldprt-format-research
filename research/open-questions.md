@@ -274,6 +274,13 @@ Still open:
   row count four bytes earlier. The name owner-candidate word also lacks a
   universal CMgrHdr2 join. Root and owner roles stay unknown; no atlas change.
   [Direct identifier checks](https://github.com/blussyya/sldprt-research-dump/blob/343cd1fe91853c30b5852ca9f5fb0376a7318e15/knowledge/evidence/scripts/EXP2545/EXP2545.md).
+- The nested ThirdPtySTGStore allocation check closes all 49 Original and
+  605 Net wrappers. The two Original inner streams are complete XML documents;
+  six declaration, whitespace and closing-tag ranges account for 134 bytes.
+  The 17 Net inner streams are not XML-prefix records. Application fields remain
+  outside; ThirdPtySTGStore has 812 outside bytes and the extracted total is
+  6,488,522.
+  [Nested XML framing](https://github.com/blussyya/sldprt-research-dump/blob/0a11b979379e782eb96d153c8589c8ac9b4a1d15/knowledge/evidence/scripts/EXP2546/EXP2546.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
