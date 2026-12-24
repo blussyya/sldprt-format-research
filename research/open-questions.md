@@ -504,6 +504,14 @@ Still open:
   or string roles. The standalone Header outside count is 246 bytes;
   the extracted total is 6,437,368.
   [Legacy Header external-class frames](https://github.com/blussyya/sldprt-research-dump/blob/ae0fbaec722775c702af633ada0fb1e8768cd56a/knowledge/evidence/scripts/EXP2576/EXP2576.md).
+- All eight Original and 20 Net Printing streams have the literal
+  root class and a bounded first counted string. Seven Original and
+  three Net longer forms also have the literal header/footer class and
+  two four-string groups, with an exact fourth-string copy in every
+  case. The new ranges cover 1,404 Original bytes; the remaining
+  1,402 Printing bytes and application settings are unassigned.
+  The combined extracted outside count is 6,435,964.
+  [Printing metadata framing](https://github.com/blussyya/sldprt-research-dump/blob/f3080efc1a12d354ebf0f4254f1a987135d50463/knowledge/evidence/scripts/EXP2577/EXP2577.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
