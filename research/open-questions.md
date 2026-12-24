@@ -146,6 +146,12 @@ Still open:
   1,504 more Original bytes but does not assign the strings' roles or the short lead's class.
   Header2 has 58,930 bytes outside; the extracted total is 6,581,952.
   [Long-form checks](https://github.com/blussyya/sldprt-research-dump/blob/018c35ab66bfea1420b4aceb0483c163096c1a74/knowledge/evidence/scripts/EXP2526/EXP2526.md).
+- The Header2 gap between stamp copies has a release-dependent counted-string layout in
+  all 195 checked Original rows and 940 of 944 Net rows. The nonempty final string equals
+  the unique active CMgrHdr2 name in 119 of 121 Original and 77 of 78 Net cases; the three
+  counterexamples prevent a selection rule. The proposal maps 4,370 Original bytes. Header2
+  has 54,560 bytes outside; the extracted total is 6,577,582.
+  [Stamp-gap string checks](https://github.com/blussyya/sldprt-research-dump/blob/e6c1cb43ad02f3c5dbdae846b31a23816104d586/knowledge/evidence/scripts/EXP2527/EXP2527.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
