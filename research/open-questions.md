@@ -288,6 +288,14 @@ Still open:
   bytes, leaving CnfgObjs with 21,815 outside bytes and the extracted total at
   6,486,956.
   [Reference-group string checks](https://github.com/blussyya/sldprt-research-dump/blob/3378f83110e0b69ff4d8c9b6e36f1da0b597349f/knowledge/evidence/scripts/EXP2547/EXP2547.md).
+- All 87 CObject leads start at checked parameter-record ends. The two fixed
+  zero bands before the counted string account for 3,045 bytes, with roles
+  unknown. The later word equals the initial typed parameter count plus the
+  variable lead byte in the four Original files, but no Net count witness exists.
+  The single Net zero lead has a literal property-helper boundary and no verified
+  preceding parameter boundary. The lead byte and word stay outside. CnfgObjs
+  has 18,770 outside bytes; the extracted total is 6,483,911.
+  [Bounded lead checks](https://github.com/blussyya/sldprt-research-dump/blob/294dd4b5c299f5eb703b25e11ac1db9e7bbdf0df/knowledge/evidence/scripts/EXP2548/EXP2548.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
