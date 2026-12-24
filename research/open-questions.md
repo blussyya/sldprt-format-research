@@ -296,6 +296,16 @@ Still open:
   preceding parameter boundary. The lead byte and word stay outside. CnfgObjs
   has 18,770 outside bytes; the extracted total is 6,483,911.
   [Bounded lead checks](https://github.com/blussyya/sldprt-research-dump/blob/294dd4b5c299f5eb703b25e11ac1db9e7bbdf0df/knowledge/evidence/scripts/EXP2548/EXP2548.md).
+- The direct VisualStates archive replay closes 849 Original and 5,518 Net
+  adjacent feature-component gaps. The short class, count and local object
+  references identify property and state attributes. All 734 Original property
+  and 734 state references (5,001 and 5,014 Net) point to earlier objects of
+  the expected type; shifted and wrong-type controls fail. The 2,158 Original
+  ranges add 6,386 bytes, including 1,840 state-word bytes with unknown roles.
+  VisualStates has 267,332 outside bytes and the extracted total is 6,477,525.
+  This proves archive references only; native ownership and selection remain
+  unresolved.
+  [Direct attribute replay](https://github.com/blussyya/sldprt-research-dump/blob/9a1eead73b90117a5df387951f329246a80bbbc0/knowledge/evidence/scripts/EXP2549/EXP2549.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
