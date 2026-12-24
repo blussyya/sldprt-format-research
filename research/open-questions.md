@@ -426,6 +426,14 @@ Still open:
   certified. Both leads and trailers add 220 Original bytes; Header2 has
   48,904 outside bytes and the extracted total is 6,453,911.
   [Longer CString-handle checks](https://github.com/blussyya/sldprt-research-dump/blob/e17eaeccd3d5465e1e7ef371a730c5517a132c10/knowledge/evidence/scripts/EXP2566/EXP2566.md).
+- A distinct counted part path in the longer Header2 gap has the
+  normalized basename of the later string in all 22 Original and 182
+  of 184 Net forms. The path and the preceding copied short-tag bits
+  place 2,964 new Original bytes. Another 568 existing bytes receive
+  the scoped basename relationship, without an ownership or class
+  allocation claim. Header2 has 45,940 outside bytes and the combined
+  extracted total is 6,450,947.
+  [Paired part-path and basename checks](https://github.com/blussyya/sldprt-research-dump/blob/23663358d231896c879b32bbdd9f9a2d17e6907f/knowledge/evidence/scripts/EXP2567/EXP2567.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
