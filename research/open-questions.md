@@ -474,6 +474,12 @@ Still open:
   The lead role and terminal zero purposes remain unknown. CusProps
   has 21,706 outside bytes and the extracted total is 6,446,163.
   [Literal-list and terminal framing](https://github.com/blussyya/sldprt-research-dump/blob/5f4480abadc224d9cebc4f5457376defa2781580/knowledge/evidence/scripts/EXP2572/EXP2572.md).
+- The two nested ThirdPtySTGStore XML documents have verified tag
+  syntax at 12 element starts and 32 attribute leads, adding 444 Original
+  bytes. Exact payload and chunk identities agree with EXP-2546. The 368
+  remaining bytes are not assigned by this grammar check; Net has no
+  matching XML document. The extracted outside total is 6,445,719.
+  [Nested XML tag syntax](https://github.com/blussyya/sldprt-research-dump/blob/e3663287e777b7b1417c600fb479725cdd5ea647/knowledge/evidence/scripts/EXP2573/EXP2573.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
