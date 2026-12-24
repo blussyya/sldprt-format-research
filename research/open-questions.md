@@ -534,6 +534,15 @@ Still open:
   The numbered ModelHeader outside count is 49,898; the extracted
   total is 6,431,107.
   [Numbered ModelHeader CStringHandle frames](https://github.com/blussyya/sldprt-research-dump/blob/981a19c900e70d27e13140785ed14f6464f7cd44/knowledge/evidence/scripts/EXP2580/EXP2580.md).
+- The remaining 20 Original long pre-boundary numbered ModelHeader
+  forms have bounded external-class and string framing; 13 use the
+  ordinary trailer, seven the alternate forms. Net supplies 71
+  ordinary forms. The local class and paired string checks now cover
+  all 149 Original and 339 Net pinned simple/long scopes, without
+  assigning intervening fields or selecting an active header.
+  The 4,448 new bytes reduce numbered ModelHeader outside to
+  45,450 and the extracted total to 6,426,659.
+  [Longer ModelHeader metadata frames](https://github.com/blussyya/sldprt-research-dump/blob/ffc81b97a489169088764cd7ccfbf68a8eebace4/knowledge/evidence/scripts/EXP2581/EXP2581.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
