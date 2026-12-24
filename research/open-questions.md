@@ -467,6 +467,13 @@ Still open:
   fields. Header2 has 41,674 outside bytes; the combined extracted count
   is 6,446,681.
   [Stamp-gap zero bands](https://github.com/blussyya/sldprt-research-dump/blob/5e3f58b70c20a816cd9d0a2773b3962e84faf360/knowledge/evidence/scripts/EXP2571/EXP2571.md).
+- The checked CusProps literal-list prefix has a two-byte lead word
+  in 44 Original and 70 Net streams. A separate cut-list class terminates
+  with a fully zero suffix in 112 Original and 48 Net streams. Excluding
+  previously mapped suffixes, the two shapes add 518 Original bytes.
+  The lead role and terminal zero purposes remain unknown. CusProps
+  has 21,706 outside bytes and the extracted total is 6,446,163.
+  [Literal-list and terminal framing](https://github.com/blussyya/sldprt-research-dump/blob/5f4480abadc224d9cebc4f5457376defa2781580/knowledge/evidence/scripts/EXP2572/EXP2572.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
