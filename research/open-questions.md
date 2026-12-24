@@ -210,6 +210,13 @@ Still open:
   uninterpreted. The proposed 1,167 Original frames account for 16,490 bytes. CusProps has
   50,738 outside bytes and the extracted total is 6,517,170.
   [Opaque string frame checks](https://github.com/blussyya/sldprt-research-dump/blob/05baacdcf5dcdafecbfda7d61a02511a43dd5c93/knowledge/evidence/scripts/EXP2536/EXP2536.md).
+- The final checked CusProps list slot has two opaque counted strings and a 14- or 22-byte
+  terminal envelope in 27 Original and 40 Net lists. The first 12 terminal bytes copy a
+  checked earlier bridge; missing bridge witnesses and nonzero terminal extensions are
+  refused. The 81 Original frame ranges account for 2,050 bytes, with contents and
+  terminal-word roles unknown. CusProps has 48,688 outside bytes and the extracted total
+  is 6,515,120.
+  [Final list suffix checks](https://github.com/blussyya/sldprt-research-dump/blob/3ae9d475dc233d0cae80129ae3ba11cf1dd57127/knowledge/evidence/scripts/EXP2537/EXP2537.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
