@@ -385,6 +385,13 @@ Still open:
   outside; CMgr has 481,929 outside bytes and the extracted total is
   6,458,985.
   [Named-node tail framing](https://github.com/blussyya/sldprt-research-dump/blob/87c035e82372639d1a6d55764949dbb9367446da/knowledge/evidence/scripts/EXP2560/EXP2560.md).
+- Forty-nine Original and 402 Net CMgr document property labels start
+  20 bytes after the checked creation-list end. The bounded prefix includes
+  twelve zero bytes and a final u32 one; the middle variable word does not
+  match a general property-count or creation-count rule. The 147 Original
+  ranges add 784 bytes of unknown-purpose fixed fields. CMgr has 481,145
+  outside bytes and the extracted total is 6,458,201.
+  [Document property prefix framing](https://github.com/blussyya/sldprt-research-dump/blob/13106777cc087a168a02ace8ae5258cfa3df621f/knowledge/evidence/scripts/EXP2561/EXP2561.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
