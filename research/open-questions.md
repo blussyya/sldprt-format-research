@@ -204,6 +204,12 @@ Still open:
   strings and are refused. The 482 Original ordinal words and 28 count fields map 1,984
   bytes. CusProps has 67,228 outside bytes and the extracted total is 6,533,660.
   [List count and ordinal checks](https://github.com/blussyya/sldprt-research-dump/blob/8424b51b61e390931691b359c1c8dcf7b82f9411/knowledge/evidence/scripts/EXP2535/EXP2535.md).
+- Three counted Unicode string frames occupy 389 Original and 966 Net intervals between
+  consecutive checked CusProps name-slot ordinals. The 18-byte and 43-byte bridges have
+  separate short-tag and literal-class guards; their contents and string payloads remain
+  uninterpreted. The proposed 1,167 Original frames account for 16,490 bytes. CusProps has
+  50,738 outside bytes and the extracted total is 6,517,170.
+  [Opaque string frame checks](https://github.com/blussyya/sldprt-research-dump/blob/05baacdcf5dcdafecbfda7d61a02511a43dd5c93/knowledge/evidence/scripts/EXP2536/EXP2536.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
