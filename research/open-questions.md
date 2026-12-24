@@ -526,6 +526,14 @@ Still open:
   namespace. The word role remains unknown, and no conclusion about
   embedded objects follows. The extracted outside count is 6,434,470.
   [Whole OLE_Item_Data zero words](https://github.com/blussyya/sldprt-research-dump/blob/1df73e71b66a054ff5ae3a422557d74fae054cc9/knowledge/evidence/scripts/EXP2579/EXP2579.md).
+- The numbered ModelHeader short external CStringHandle layout is
+  verified in 129 Original and 268 Net scopes by archive-local class
+  allocation (47,220 earlier typed references). Forty Original string
+  labels already exist; the remaining ranges and the short words add
+  3,363 bytes. No active header or native body selection is performed.
+  The numbered ModelHeader outside count is 49,898; the extracted
+  total is 6,431,107.
+  [Numbered ModelHeader CStringHandle frames](https://github.com/blussyya/sldprt-research-dump/blob/981a19c900e70d27e13140785ed14f6464f7cd44/knowledge/evidence/scripts/EXP2580/EXP2580.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
