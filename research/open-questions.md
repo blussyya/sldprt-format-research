@@ -232,6 +232,14 @@ Still open:
   zero-based word sequence, so those words remain unassigned. The Original proposal
   adds 360 bytes; CusProps has 47,376 outside bytes and the extracted total is 6,513,808.
   [Short-list and configuration name checks](https://github.com/blussyya/sldprt-research-dump/blob/2bab94216eb1f61a622947a36452a59fd713481a/knowledge/evidence/scripts/EXP2539/EXP2539.md).
+- Applying that expanded list census extends the prior CusProps three-string framing
+  to 133 Original and 172 Net intervals, plus nine and 14 terminal suffixes. Everything
+  previously checked in both corpora reproduces. The additional scope has two
+  independently allocated local class aliases and the 12-byte terminal form before a
+  checked short-list header. The Original proposal maps 8,018 bytes, including opaque
+  string frames, not their contents. CusProps has 39,358 outside bytes; the extracted
+  total is 6,505,790.
+  [Expanded list frame checks](https://github.com/blussyya/sldprt-research-dump/blob/a15c93da44735baf619450fe0776acf4cda4b95a/knowledge/evidence/scripts/EXP2540/EXP2540.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
