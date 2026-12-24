@@ -314,6 +314,12 @@ Still open:
   unknown. VisualStates has 266,096 outside bytes and the extracted total is
   6,476,289.
   [Terminal attribute checks](https://github.com/blussyya/sldprt-research-dump/blob/1233cb190ccaf9fa9d16fa57fa56cb00955bd77e/knowledge/evidence/scripts/EXP2550/EXP2550.md).
+- Seven Original and 192 Net direct VisualStates continuations close the
+  two earlier attribute-object references just before a verified following
+  literal component declaration. The check stops at the declaration and does
+  not assign its body. The 14 Original reference ranges add 28 bytes, leaving
+  VisualStates with 266,068 outside bytes and the extracted total at 6,476,261.
+  [Literal-boundary attribute checks](https://github.com/blussyya/sldprt-research-dump/blob/89fdbc70ec48f76ef4a2783ce1b319941d4bc530/knowledge/evidence/scripts/EXP2551/EXP2551.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
