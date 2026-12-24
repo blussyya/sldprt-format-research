@@ -361,6 +361,14 @@ Still open:
   hold constant words with unknown roles. CMgr has 489,551 outside bytes,
   the combined extracted total is 6,466,607.
   [Pre-header framing](https://github.com/blussyya/sldprt-research-dump/blob/15f69051d4ca7f7b9aeec2eadef6d6514ad8998e/knowledge/evidence/scripts/EXP2557/EXP2557.md).
+- Without an earlier CMgr clock-copy witness, the first named-node boundary
+  and matching configuration header still locate a first-History release
+  word in 29 Original and 56 Net files. The nearby build day agrees in 26
+  and 49 cases. Independent counted History and CString checks add 436
+  Original bytes, with earlier widths, unmatched days and refused headers
+  unassigned. CMgr has 489,115 outside bytes; the extracted total is
+  6,466,171.
+  [Root build-word checks](https://github.com/blussyya/sldprt-research-dump/blob/0c79384a553bb19d53a594f32e739c7a5106adb2/knowledge/evidence/scripts/EXP2558/EXP2558.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
