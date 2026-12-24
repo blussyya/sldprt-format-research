@@ -268,6 +268,12 @@ Still open:
   ranges add 6,420 bytes, leaving CusProps with 22,224 outside bytes and the
   extracted total at 6,488,656.
   [Alternate interval leading-frame checks](https://github.com/blussyya/sldprt-research-dump/blob/8b383999f239b272ba7dabddb4865371630a99ab/knowledge/evidence/scripts/EXP2544/EXP2544.md).
+- All 5,801 Original and 817 Net direct VisualStates key second words join the
+  unique same-stream name-ID set. The first root-state word is always 1 in 836
+  tables; fourteen lack that name ID, and each apparent match is repeated at the
+  row count four bytes earlier. The name owner-candidate word also lacks a
+  universal CMgrHdr2 join. Root and owner roles stay unknown; no atlas change.
+  [Direct identifier checks](https://github.com/blussyya/sldprt-research-dump/blob/343cd1fe91853c30b5852ca9f5fb0376a7318e15/knowledge/evidence/scripts/EXP2545/EXP2545.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
