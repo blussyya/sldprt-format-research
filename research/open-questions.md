@@ -419,6 +419,13 @@ Still open:
   332 already-bounded bytes, so the extracted outside total stays
   6,454,131. The string's application role and trailer remain unknown.
   [CString handle allocation proof](https://github.com/blussyya/sldprt-research-dump/blob/3d97b13e4a40f69a8e688899469060909ced817e/knowledge/evidence/scripts/EXP2565/EXP2565.md).
+- The immediate Header2 CString-handle class resolves by the same local
+  replay in 22 Original and 184 Net longer forms, with 36,264 earlier
+  typed reference checks. The later short lead has identical bits but
+  is separated by unparsed records, so its object allocation is not
+  certified. Both leads and trailers add 220 Original bytes; Header2 has
+  48,904 outside bytes and the extracted total is 6,453,911.
+  [Longer CString-handle checks](https://github.com/blussyya/sldprt-research-dump/blob/e17eaeccd3d5465e1e7ef371a730c5517a132c10/knowledge/evidence/scripts/EXP2566/EXP2566.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
