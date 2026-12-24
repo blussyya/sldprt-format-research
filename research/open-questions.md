@@ -392,6 +392,12 @@ Still open:
   ranges add 784 bytes of unknown-purpose fixed fields. CMgr has 481,145
   outside bytes and the extracted total is 6,458,201.
   [Document property prefix framing](https://github.com/blussyya/sldprt-research-dump/blob/13106777cc087a168a02ace8ae5258cfa3df621f/knowledge/evidence/scripts/EXP2561/EXP2561.md).
+- Four two-byte zero bridges around the Definition journal CString triple
+  recur in 205 Original and 939 Net tails, including 119 Net width-139
+  forms. The 820 Original extents add 1,640 bytes of unknown-purpose
+  structure without counting the strings again. Definition has 84,375
+  outside bytes and the extracted total is 6,456,561.
+  [Journal bridge framing](https://github.com/blussyya/sldprt-research-dump/blob/93dcfe3f20ffb7e8ed86928d8a15ac0eee552bfa/knowledge/evidence/scripts/EXP2562/EXP2562.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
