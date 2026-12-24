@@ -240,6 +240,13 @@ Still open:
   string frames, not their contents. CusProps has 39,358 outside bytes; the extracted
   total is 6,505,790.
   [Expanded list frame checks](https://github.com/blussyya/sldprt-research-dump/blob/a15c93da44735baf619450fe0776acf4cda4b95a/knowledge/evidence/scripts/EXP2540/EXP2540.md).
+- The checked CusProps advanced-property lead has u16 zero with no preceding child,
+  or u16 one before a directly framed string-element child, in 45 Original and 69 Net
+  first slots. Another 113 Original and 105 Net bridges have the one-child form.
+  Shifted word reads can match zero or the class schema; the exact class and name
+  boundaries are needed. The 177 Original ranges add 1,058 bytes. CusProps has 38,300
+  outside bytes and the extracted total is 6,504,732.
+  [Child-presence checks](https://github.com/blussyya/sldprt-research-dump/blob/4b3bf0bd75d5dbd731a93e8b95c7dd7c492b4600/knowledge/evidence/scripts/EXP2541/EXP2541.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
