@@ -254,6 +254,13 @@ Still open:
   of opaque string framing, child-presence words and class tags. CusProps has 37,280
   outside bytes and the extracted total is 6,503,712.
   [Delayed class allocation checks](https://github.com/blussyya/sldprt-research-dump/blob/ee7dcff6ade7694c878b28a259eb2cf0a6e6cecc/knowledge/evidence/scripts/EXP2542/EXP2542.md).
+- The checked CusProps bridge has an exact same-list terminal-prefix copy in 527
+  Original and 1,078 Net intervals. A further 120 Net bridges have the pattern
+  without the checked terminal source and receive no copy label. The post-name
+  zero word is bounded before the checked string header. The Original proposal
+  accounts for 8,636 framing bytes, with word roles unknown. CusProps has 28,644
+  outside bytes; the extracted total is 6,495,076.
+  [Bridge-prefix and zero-word checks](https://github.com/blussyya/sldprt-research-dump/blob/4a0df2acf0765ddf564d63539e5036a16090364d/knowledge/evidence/scripts/EXP2543/EXP2543.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
