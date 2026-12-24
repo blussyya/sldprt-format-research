@@ -115,6 +115,13 @@ Still open:
   marker do not identify the pair in general. The 1,308 mapped bytes leave 504,743 CMgr bytes
   outside and 6,596,114 across all extracted streams. No active-source selection follows.
   [CMgr prefix checks](https://github.com/blussyya/sldprt-research-dump/blob/c95a3f791771b544489af61af176f277077a97e2/knowledge/evidence/scripts/EXP2521/EXP2521.md).
+- Counted CMgr prefix strings add 1,396 bytes. Three width-199 prefixes hold a nonempty
+  name whose full extent matches the unique Header2 log-name field in each file. All three
+  have the same text, and Net provides no width-199 witness. The shorter checked layouts
+  supply 1,303 independently checked empty-string occurrences in Net. String roles, feature
+  ownership and active-source selection remain open. The extracted outside count is 6,594,718,
+  including 503,347 CMgr bytes.
+  [Prefix string checks](https://github.com/blussyya/sldprt-research-dump/blob/4f99d87b03705564cabafa14ed9b63356d5f09eb/knowledge/evidence/scripts/EXP2522/EXP2522.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
