@@ -198,6 +198,12 @@ Still open:
   property values remain undecoded. CusProps has 69,212 outside bytes and the extracted
   total is 6,535,644.
   [Property archive checks](https://github.com/blussyya/sldprt-research-dump/blob/3f100836f98bcdfdf079edc3a9432bc30e75d9c1/knowledge/evidence/scripts/EXP2534/EXP2534.md).
+- The first literal CusProps advanced-property list has a count and complete zero-based
+  name-slot ordinal sequence in 28 Original and 45 Net archives after the class and
+  independently witnessed name guards. Two otherwise complete cases have extra name-shaped
+  strings and are refused. The 482 Original ordinal words and 28 count fields map 1,984
+  bytes. CusProps has 67,228 outside bytes and the extracted total is 6,533,660.
+  [List count and ordinal checks](https://github.com/blussyya/sldprt-research-dump/blob/8424b51b61e390931691b359c1c8dcf7b82f9411/knowledge/evidence/scripts/EXP2535/EXP2535.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
