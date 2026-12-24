@@ -577,6 +577,15 @@ Still open:
   or establish configuration selection. Numbered ModelHeader has
   36,223 outside bytes and the extracted total is 6,417,432.
   [Alternate ModelHeader metadata frames](https://github.com/blussyya/sldprt-research-dump/blob/cf8dbfcc9df997b67fbaf32c07d76ec9dba183c9/knowledge/evidence/scripts/EXP2585/EXP2585.md).
+- Nine of fifteen Original and thirteen of fourteen Net directly
+  parsed first ModelHeader records also have a unique following
+  external class and path/basename pair. The 90 additional Original
+  ranges account for 2,647 bytes. Six Original and one Net scope
+  lack a unique pair. The record's intervening fields remain
+  unknown, and no selection or geometry rule is implied. Numbered
+  ModelHeader has 33,576 outside bytes and the extracted total
+  is 6,414,785.
+  [Following ModelHeader metadata pairs](https://github.com/blussyya/sldprt-research-dump/blob/db0d34a958e070a7c5e0310f24dddcc3e4ab6996/knowledge/evidence/scripts/EXP2586/EXP2586.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
