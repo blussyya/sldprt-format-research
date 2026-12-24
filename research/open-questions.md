@@ -306,6 +306,14 @@ Still open:
   This proves archive references only; native ownership and selection remain
   unresolved.
   [Direct attribute replay](https://github.com/blussyya/sldprt-research-dump/blob/9a1eead73b90117a5df387951f329246a80bbbc0/knowledge/evidence/scripts/EXP2549/EXP2549.md).
+- The same direct VisualStates replay closes the final property and state
+  attribute references in 103 Original and 270 Net streams. Each reference
+  addresses an earlier object of the expected type, followed by eight zero bytes
+  at the exact logical stream end. Shortened, extended and shifted controls fail.
+  The 309 Original ranges add 1,236 bytes; the terminal zero-word roles remain
+  unknown. VisualStates has 266,096 outside bytes and the extracted total is
+  6,476,289.
+  [Terminal attribute checks](https://github.com/blussyya/sldprt-research-dump/blob/1233cb190ccaf9fa9d16fa57fa56cb00955bd77e/knowledge/evidence/scripts/EXP2550/EXP2550.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
