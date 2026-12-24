@@ -152,6 +152,14 @@ Still open:
   counterexamples prevent a selection rule. The proposal maps 4,370 Original bytes. Header2
   has 54,560 bytes outside; the extracted total is 6,577,582.
   [Stamp-gap string checks](https://github.com/blussyya/sldprt-research-dump/blob/e6c1cb43ad02f3c5dbdae846b31a23816104d586/knowledge/evidence/scripts/EXP2527/EXP2527.md).
+- The u32 after a uniquely named Header2 stamp-gap configuration equals its numeric CMgrHdr2
+  ID in all 120 Original and 77 Net cases, including one inactive Original configuration.
+  A different u32 before the name has an exact XML modified, History or log Unix-second witness
+  in 133 Original and 239 Net rows. Nonzero ID and clock shift controls have no matches;
+  zero ID controls do. Neither field establishes source precedence or a particular writer
+  event. The 1,012-byte proposal leaves Header2 with 53,548 bytes outside and the extracted
+  total at 6,576,570.
+  [ID and clock checks](https://github.com/blussyya/sldprt-research-dump/blob/34bc697ad3be33acaee5bf826cc505ba5ff63a04/knowledge/evidence/scripts/EXP2528/EXP2528.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
