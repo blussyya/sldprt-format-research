@@ -496,6 +496,14 @@ Still open:
   legacy Header occurs in Net. The 3,398 Original bytes leave 565
   outside in this namespace; the extracted total is 6,437,687.
   [Standalone legacy Header logs](https://github.com/blussyya/sldprt-research-dump/blob/cf76dbfb73c17424bd8a57a74df53777a120642f/knowledge/evidence/scripts/EXP2575/EXP2575.md).
+- The legacy Header suffixes at save codes 629 and 1950 contain the
+  literal external-object and file-definition classes, followed by two
+  bounded counted Unicode strings. The code-1500 suffix lacks the
+  guarded pair. Five literal classes, four opaque strings and two
+  following zero words add 319 bytes, without assigning the bridge
+  or string roles. The standalone Header outside count is 246 bytes;
+  the extracted total is 6,437,368.
+  [Legacy Header external-class frames](https://github.com/blussyya/sldprt-research-dump/blob/ae0fbaec722775c702af633ada0fb1e8768cd56a/knowledge/evidence/scripts/EXP2576/EXP2576.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
