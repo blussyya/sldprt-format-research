@@ -135,6 +135,12 @@ Still open:
   matches only 174 occurrences; no complete gap matches. The extra 1,386 mapped bytes are copied
   framing with unresolved field roles. Definition has 86,849 bytes outside; the extracted total
   is 6,586,996. [Copy extent checks](https://github.com/blussyya/sldprt-research-dump/blob/c43aed11aaf1c89230edc3a5b1796435293a9bde/knowledge/evidence/scripts/EXP2524/EXP2524.md).
+- The second counted Unicode string in Header2 starts two bytes after the file-definition
+  string and ends three bytes before the independently checked pre-pair ModelStamps copy in
+  126 of 155 Original gaps and 757 of 944 independently bounded Net streams. Its role and the
+  other framing variants remain unknown. The checked Original extents map 3,540 bytes;
+  Header2 has 60,434 bytes outside and the extracted total is 6,583,456.
+  [Counted string bounds](https://github.com/blussyya/sldprt-research-dump/blob/94f8b0d5edc287226761743ac2c94ab01c2ba296/knowledge/evidence/scripts/EXP2525/EXP2525.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
