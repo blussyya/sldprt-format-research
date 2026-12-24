@@ -122,6 +122,14 @@ Still open:
   ownership and active-source selection remain open. The extracted outside count is 6,594,718,
   including 503,347 CMgr bytes.
   [Prefix string checks](https://github.com/blussyya/sldprt-research-dump/blob/4f99d87b03705564cabafa14ed9b63356d5f09eb/knowledge/evidence/scripts/EXP2522/EXP2522.md).
+- The nondefault four-f64 tuple after the Definition root transform has an exact second copy
+  two bytes after the checked first transform in a named environment: 197 Original files,
+  222 copies; 982 Net files, 1,038 copies. One fully scoped Net file has no copy. The tuple
+  roles remain unknown; 221 Original environment copies were already bounded. The 197 target
+  extents and one outside source extent account for 6,336 new bytes. Definition now has
+  88,235 outside bytes and all extracted streams have 6,588,382. No native geometry or
+  precision rule follows.
+  [Environment tuple checks](https://github.com/blussyya/sldprt-research-dump/blob/41be2e4dbf009111d0c7d0db17607df643d33793/knowledge/evidence/scripts/EXP2523/EXP2523.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
