@@ -109,6 +109,12 @@ Still open:
   roles and surrounding words remain unknown. The separate Definition rank leaves 94,571 bytes
   outside; the extracted outside count across all streams is 6,597,422.
   [Journal-tail checks](https://github.com/blussyya/sldprt-research-dump/blob/d912635fa519f60a473c50ac19a2de8e186f0ce6/knowledge/evidence/scripts/EXP2520/EXP2520.md).
+- The CMgr prefix contains a release word corroborated by the first History entry in 175 Original
+  and 877 Net files. A separate build-day word matches the same entry in 152 Original and 445
+  Net cases. Six Net release words instead match other entries; the copied clock and the creation
+  marker do not identify the pair in general. The 1,308 mapped bytes leave 504,743 CMgr bytes
+  outside and 6,596,114 across all extracted streams. No active-source selection follows.
+  [CMgr prefix checks](https://github.com/blussyya/sldprt-research-dump/blob/c95a3f791771b544489af61af176f277077a97e2/knowledge/evidence/scripts/EXP2521/EXP2521.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
