@@ -183,6 +183,12 @@ Still open:
   appendices. The Original proposal maps 652 bytes, leaving CMgr with 498,577 outside bytes
   and the extracted total at 6,569,806.
   [Roster copy checks](https://github.com/blussyya/sldprt-research-dump/blob/1436986137dfaedb95aa53f54e030afbcd7d8f2c/knowledge/evidence/scripts/EXP2532/EXP2532.md).
+- The previously bounded Definition PWMaterialProperties_c declarations have four chained
+  six-string groups in three Original records and 55 groups in 36 of 37 Net records.
+  Two unjoined Net shapes are excluded. The counted strings and literal class declarations
+  map 834 Original bytes, with string roles unresolved. Definition has 86,015 bytes outside;
+  the extracted total is 6,568,972.
+  [Material-property string bounds](https://github.com/blussyya/sldprt-research-dump/blob/b5262154ccce17aa46ecda0ff11dd41a8142c4b6/knowledge/evidence/scripts/EXP2533/EXP2533.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
