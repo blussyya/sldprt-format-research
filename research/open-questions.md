@@ -398,6 +398,12 @@ Still open:
   structure without counting the strings again. Definition has 84,375
   outside bytes and the extracted total is 6,456,561.
   [Journal bridge framing](https://github.com/blussyya/sldprt-research-dump/blob/93dcfe3f20ffb7e8ed86928d8a15ac0eee552bfa/knowledge/evidence/scripts/EXP2562/EXP2562.md).
+- The eight-byte gap between the independently checked Header2 stamp copies
+  is zero in all 200 Original and 963 of 964 Net rows. One Net first word
+  equals one, so the band is not unconditionally zero. The 200 Original
+  ranges add 1,600 unknown-purpose bytes. Header2 has 49,954 outside bytes;
+  the extracted total is 6,454,961.
+  [Header2 stamp-pair gap](https://github.com/blussyya/sldprt-research-dump/blob/82604fbe327395890ccb714558a98ae10946ea23/knowledge/evidence/scripts/EXP2563/EXP2563.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
