@@ -674,6 +674,13 @@ Still open:
   Header2 outside falls to 39,269, ModelHeader to 32,816 and the
   extracted total to 6,390,580. The zero-band purposes remain unknown.
   [Post-time metadata zero runs](https://github.com/blussyya/sldprt-research-dump/blob/481303d600c0439b9b45cddbe5c56689996679e8/knowledge/evidence/scripts/EXP2597/EXP2597.md).
+- All 749 Original and 2,012 Net independently witnessed CusProps
+  counted names retain their four-byte guarded lead and four-byte
+  zero trailer. The remaining 41 lead words and 103 zero trailers
+  add 576 Original bytes without interpreting the word roles or
+  property values. CusProps has 18,298 outside bytes and the extracted
+  total is 6,390,004.
+  [CusProps complete guarded name framing](https://github.com/blussyya/sldprt-research-dump/blob/8b875a307afb242bdaa720ce108023cec44e043a/knowledge/evidence/scripts/EXP2598/EXP2598.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
