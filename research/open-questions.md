@@ -651,6 +651,13 @@ Still open:
   6,400,726. The writer event and configuration selection remain
   unknown.
   [Corroborated time copies](https://github.com/blussyya/sldprt-research-dump/blob/273e0d56b7fab70d5a9571d8e5dd1329c3d1f82e/knowledge/evidence/scripts/EXP2594/EXP2594.md).
+- Six zero bands precede the checked Definition journal CString
+  triple in all 205 Original and 939 Net forms. None of the
+  8,610 Original or 39,438 Net candidate four-byte prefix reads
+  matches an available History release, build day or time second.
+  The 6,970 new Original bytes have unknown purposes. Definition
+  has 77,405 outside bytes and the extracted total is 6,393,756.
+  [Definition journal prefix zero bands](https://github.com/blussyya/sldprt-research-dump/blob/402966c874c7ab880c028ca89b7a78fe3d7da6ef/knowledge/evidence/scripts/EXP2595/EXP2595.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
