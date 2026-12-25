@@ -712,6 +712,15 @@ Still open:
   The signature generation mechanism and full key space remain unknown;
   no logical stream was decompressed and the extracted ledger is unchanged.
   [Container signature census](https://github.com/blussyya/sldprt-research-dump/blob/27423b3eb3593bf1f8bcc54f5a1a00c8ddda175d/knowledge/evidence/scripts/EXP2602/EXP2602.md).
+- All 17,024 nonempty legacy OLE directory entries across 39 Original
+  and 339 Net files are reached exactly once from the root. Despite
+  complete reachability, 23 Original and 744 Net sibling trees have
+  unequal black heights. The Original physical directory sector bounds
+  agree exactly with EXP-186. Storage time words have plausible dates,
+  but no exact integral-second History match; one Net storage reverses
+  their usual order. This is directory metadata, not model ownership,
+  and the extracted ledger is unchanged.
+  [OLE directory links and times](https://github.com/blussyya/sldprt-research-dump/blob/842a548fb7aef83969b8ea0dbf55c0983e59fd00/knowledge/evidence/scripts/EXP2603/EXP2603.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
