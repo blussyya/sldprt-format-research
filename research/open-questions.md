@@ -615,6 +615,15 @@ Still open:
   extracted total to 6,403,629. The guard's numeric role remains
   unknown.
   [Remaining CusProps name leads](https://github.com/blussyya/sldprt-research-dump/blob/2e116512a0ef4e458ca60effae34919c2f293238/knowledge/evidence/scripts/EXP2590/EXP2590.md).
+- Five of nine Original and one of 28 Net Header2 windows outside
+  the earlier pair scopes have a checked first external metadata
+  record. Three positives equal a separately parsed same-file
+  numbered ModelHeader in length, complete stream digest and
+  checked extents. There is no selected same-file Net counterpart.
+  The 299 Original bytes reduce Header2 outside to 41,375 and
+  the extracted total to 6,403,330. No active selection follows
+  from the duplicate metadata witness.
+  [First Header2 metadata records](https://github.com/blussyya/sldprt-research-dump/blob/99c65f40721173676a08eb72f2e64f9ccb6c2f4b/knowledge/evidence/scripts/EXP2591/EXP2591.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
