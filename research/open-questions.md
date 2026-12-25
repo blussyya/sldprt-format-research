@@ -761,6 +761,14 @@ Still open:
   and ownership or selection is not established. The 198 new Original
   bytes reduce CMgr outside to 465,475 and extracted outside to 6,385,912.
   [Final named metadata copies](https://github.com/blussyya/sldprt-research-dump/blob/8a3085d499aafbfaafcdfb7ed949ac37759affbf/knowledge/evidence/scripts/EXP2608/EXP2608.md).
+- All eleven Original and 31 independent Net empty-first literal CMgr
+  records with both document-string and final-name copy witnesses also
+  copy the immediately following three-byte Header2 trailer. The source
+  first CString is empty, but the two archives' short-handle tag bits
+  differ in every tested pair. The 33 new Original bytes reduce CMgr
+  outside to 465,442 and extracted outside to 6,385,879. Trailer roles
+  and model ownership or selection remain unknown.
+  [Copied document metadata trailer](https://github.com/blussyya/sldprt-research-dump/blob/d8320ac8c7f3f44e842db3d7e646bf494524c88a/knowledge/evidence/scripts/EXP2609/EXP2609.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
