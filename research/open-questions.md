@@ -727,6 +727,15 @@ Still open:
   EXP-186. No logical payload was extracted; allocation extents do not
   decode their contents. The 6,386,852 extracted outside bytes are unchanged.
   [OLE physical allocation census](https://github.com/blussyya/sldprt-research-dump/blob/c006d1f3dbf6bf583b315f0e16e539b43b888d6c/knowledge/evidence/scripts/EXP2604/EXP2604.md).
+- The physical container census accounts for all 268,112,173 bytes in
+  1,217 distinct Original and independent Net part fixtures, with zero
+  physical allocation gaps or overlaps. All 217 Original physical maps
+  agree with EXP-186 and the 1,000 Net identities and lengths reproduce
+  the exact fixture manifest. Ten independent code-8000 modern files
+  are completely filler-free; the other 829 modern files fit the checked
+  filler bounds. This is physical allocation, not semantic decoding.
+  The extracted outside count remains 6,386,852 bytes.
+  [Complete physical allocation census](https://github.com/blussyya/sldprt-research-dump/blob/7f6748f9e852cecadb0a0fefb49b1fa9dc2daf35/knowledge/evidence/scripts/EXP2605/EXP2605.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
