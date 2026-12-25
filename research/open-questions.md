@@ -600,6 +600,13 @@ Still open:
   roles and intervening fields remain unknown. CMgr outside falls
   to 472,417 bytes and the combined extracted total to 6,408,763.
   [CMgr prefix zero bands](https://github.com/blussyya/sldprt-research-dump/blob/3dc30dec1bd237bad7b2a92709e91baed7d4a823/knowledge/evidence/scripts/EXP2588/EXP2588.md).
+- The 147-byte CMgr prefix has two zero bands between its first
+  counted empty CString and History-corroborated release. All
+  141 Original and 418 of 420 Net scopes pass; two Net release
+  mismatches remain outside. The 4,230 Original bytes reduce
+  CMgr outside to 468,187 and the combined extracted total to
+  6,404,533. The separator byte and zero-band roles are unknown.
+  [CMgr first-prefix zero bands](https://github.com/blussyya/sldprt-research-dump/blob/ff7c2a03b019b228d02f4b36921dd64dc42c74cf/knowledge/evidence/scripts/EXP2589/EXP2589.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
