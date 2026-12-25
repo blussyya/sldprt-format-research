@@ -721,6 +721,12 @@ Still open:
   their usual order. This is directory metadata, not model ownership,
   and the extracted ledger is unchanged.
   [OLE directory links and times](https://github.com/blussyya/sldprt-research-dump/blob/842a548fb7aef83969b8ea0dbf55c0983e59fd00/knowledge/evidence/scripts/EXP2603/EXP2603.md).
+- A metadata-only allocation walk accounts for all 120,919,040 physical
+  bytes in 39 Original and 339 independent Net OLE parts with no gaps or
+  overlap. Each Original merged physical class-range digest matches
+  EXP-186. No logical payload was extracted; allocation extents do not
+  decode their contents. The 6,386,852 extracted outside bytes are unchanged.
+  [OLE physical allocation census](https://github.com/blussyya/sldprt-research-dump/blob/c006d1f3dbf6bf583b315f0e16e539b43b888d6c/knowledge/evidence/scripts/EXP2604/EXP2604.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
