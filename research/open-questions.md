@@ -666,6 +666,14 @@ Still open:
   bytes), with their purposes unknown. Definition has 74,491
   outside bytes and the extracted total is 6,390,842.
   [Definition terminal zero runs](https://github.com/blussyya/sldprt-research-dump/blob/068b8d2e83fa2439728d315e0a9fa8d9e843b145/knowledge/evidence/scripts/EXP2596/EXP2596.md).
+- Four Original-derived zero runs after a corroborated Header2
+  tail time hold in every corresponding Net width. Seven candidates
+  have counterexamples and three have no width counterpart. The
+  accepted runs add 162 Header2 and 100 equal numbered ModelHeader
+  bytes, only where the same timestamp field is already corroborated.
+  Header2 outside falls to 39,269, ModelHeader to 32,816 and the
+  extracted total to 6,390,580. The zero-band purposes remain unknown.
+  [Post-time metadata zero runs](https://github.com/blussyya/sldprt-research-dump/blob/481303d600c0439b9b45cddbe5c56689996679e8/knowledge/evidence/scripts/EXP2597/EXP2597.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
