@@ -745,6 +745,14 @@ Still open:
   The 742 Original metadata bytes reduce CMgr outside to 465,673 and
   the extracted total to 6,386,110.
   [Literal document string bounds](https://github.com/blussyya/sldprt-research-dump/blob/8efb91312b22bed1244639dcf043c5d670fcbe22/knowledge/evidence/scripts/EXP2606/EXP2606.md).
+- Eleven of twelve Original and 36 of 79 independently witnessed Net
+  empty-first CMgr second strings exactly repeat the same-file checked
+  Header2 CString-handle string. All Original positives use code 4700;
+  the code-9000 row differs. Other-file source matches occur in four
+  Original and 30 Net positives, so the 176-byte Original copy witness
+  does not establish document identity or ownership. The existing
+  CString extents and 6,386,110 extracted outside bytes are unchanged.
+  [Empty-first copied metadata](https://github.com/blussyya/sldprt-research-dump/blob/4dc2bfdc867293bb204da15c34518034dece025b/knowledge/evidence/scripts/EXP2607/EXP2607.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
