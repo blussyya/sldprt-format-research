@@ -681,6 +681,13 @@ Still open:
   property values. CusProps has 18,298 outside bytes and the extracted
   total is 6,390,004.
   [CusProps complete guarded name framing](https://github.com/blussyya/sldprt-research-dump/blob/8b875a307afb242bdaa720ce108023cec44e043a/knowledge/evidence/scripts/EXP2598/EXP2598.md).
+- Eight Original and 86 independent Net bounded CMgr records contain
+  an exact path and basename CString pair from previously checked
+  same-file Header2 or numbered ModelHeader records. No pair matches
+  the tested earlier literal CMgr records. The 1,772 Original bytes
+  reduce CMgr outside to 466,415 and the extracted total to 6,388,232.
+  The third string, short class role and document ownership remain unknown.
+  [CMgr paired header strings](https://github.com/blussyya/sldprt-research-dump/blob/ee74aba3fc4e931c3f9ce15d894e7011cde4719b/knowledge/evidence/scripts/EXP2599/EXP2599.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
