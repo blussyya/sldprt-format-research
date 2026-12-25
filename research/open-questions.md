@@ -769,6 +769,7 @@ Still open:
   outside to 465,442 and extracted outside to 6,385,879. Trailer roles
   and model ownership or selection remain unknown.
   [Copied document metadata trailer](https://github.com/blussyya/sldprt-research-dump/blob/d8320ac8c7f3f44e842db3d7e646bf494524c88a/knowledge/evidence/scripts/EXP2609/EXP2609.md).
+- The paired clock-tail CString fences contain no nonempty short-count Unicode CString in 57 Original windows. Across 69 Net windows, 51 complete copies (580 bytes) match the preceding named CMgr node and its matching numeric CMgrHdr2 name, with no sibling-name or shifted matches. No exact History integer-second match occurs under the checked four-byte word or high-word-first FILETIME-floor encodings. The string placements do not determine owner or active selection; the Original extracted ledger is unchanged at 6,385,879 bytes outside. ([EXP-2610](https://github.com/blussyya/sldprt-research-dump/blob/2345aa936fce20293615854d8dec2ac43ff69f0e/knowledge/evidence/scripts/EXP2610/EXP2610.md))
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
