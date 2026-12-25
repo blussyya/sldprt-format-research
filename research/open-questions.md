@@ -704,6 +704,14 @@ Still open:
   The word remains unknown; the already accounted physical ranges and
   the 6,386,852 extracted outside bytes are unchanged.
   [Container date-position word](https://github.com/blussyya/sldprt-research-dump/blob/10ad4c487ec7d458919ae8fc11361908f9b03fb7/knowledge/evidence/scripts/EXP2601/EXP2601.md).
+- The modern container first-word/signature relation holds across 178
+  Original and 661 independent Net files: all 345 same-key pairs share
+  all three signatures, while 351,196 different-key pairs share no
+  corresponding signature. There are 573 distinct keys and triplets.
+  All 36,796 local and central records retain the earlier fixed tuples.
+  The signature generation mechanism and full key space remain unknown;
+  no logical stream was decompressed and the extracted ledger is unchanged.
+  [Container signature census](https://github.com/blussyya/sldprt-research-dump/blob/27423b3eb3593bf1f8bcc54f5a1a00c8ddda175d/knowledge/evidence/scripts/EXP2602/EXP2602.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
