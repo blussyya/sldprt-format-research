@@ -642,6 +642,15 @@ Still open:
   extracted total 6,401,250. No fields after the first differing
   byte are assigned by the prefix rule.
   [Partial header copy bounds](https://github.com/blussyya/sldprt-research-dump/blob/797badf9a6c6d81a689664d7ea11065bb77a821c/knowledge/evidence/scripts/EXP2593/EXP2593.md).
+- The exact complete header equality proof also transfers
+  131 previously corroborated Unix-second fields to equal numbered
+  ModelHeader streams in 96 Original files (242 fields in 191
+  independent Net files). Only earlier History, Header2 log or
+  core XML time witnesses qualify. The 524 Original bytes reduce
+  ModelHeader outside to 32,916 and the extracted total to
+  6,400,726. The writer event and configuration selection remain
+  unknown.
+  [Corroborated time copies](https://github.com/blussyya/sldprt-research-dump/blob/273e0d56b7fab70d5a9571d8e5dd1329c3d1f82e/knowledge/evidence/scripts/EXP2594/EXP2594.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
