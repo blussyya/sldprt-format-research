@@ -624,6 +624,15 @@ Still open:
   the extracted total to 6,403,330. No active selection follows
   from the duplicate metadata witness.
   [First Header2 metadata records](https://github.com/blussyya/sldprt-research-dump/blob/99c65f40721173676a08eb72f2e64f9ccb6c2f4b/knowledge/evidence/scripts/EXP2591/EXP2591.md).
+- Complete Header2 and one numbered ModelHeader stream are
+  byte-identical in 125 of 166 Original and 333 of 351 independent
+  Net files with both types. No file in this scope has two equal
+  numbered streams. Exact copies of already checked metadata
+  strings, tags and trailers add 60 ranges (2,031 bytes) in eight
+  Original files. Header2 has 39,436 outside bytes, ModelHeader
+  33,484 and the extracted total 6,401,299. No active selection,
+  copy direction or native-geometry rule follows from this equality.
+  [Equal header metadata streams](https://github.com/blussyya/sldprt-research-dump/blob/da4d25e53a8226d737ef985c1b048e4673a6e011/knowledge/evidence/scripts/EXP2592/EXP2592.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
