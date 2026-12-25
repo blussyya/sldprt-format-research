@@ -688,6 +688,15 @@ Still open:
   reduce CMgr outside to 466,415 and the extracted total to 6,388,232.
   The third string, short class role and document ownership remain unknown.
   [CMgr paired header strings](https://github.com/blussyya/sldprt-research-dump/blob/ee74aba3fc4e931c3f9ce15d894e7011cde4719b/knowledge/evidence/scripts/EXP2599/EXP2599.md).
+- All 57 remaining Original checked name-gap windows and 1,927
+  independent Net consecutive-name intervals begin with two complete
+  counted Unicode frames. The 1,380 new Original bytes reduce CusProps
+  outside to 16,918 and the extracted total to 6,386,852. An alternate
+  four-frame shape matches neither the tested earlier string-element
+  class tags (0/4 Original, 0/5 Net) nor the checked same-list terminal
+  at its final twelve bytes (0/67 and 0/174). Those fields and all
+  property string meanings remain unassigned.
+  [Remaining guarded name gaps](https://github.com/blussyya/sldprt-research-dump/blob/6b61945e0de113d31635096be9f10982e5e88489/knowledge/evidence/scripts/EXP2600/EXP2600.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
