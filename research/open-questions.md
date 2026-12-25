@@ -607,6 +607,14 @@ Still open:
   CMgr outside to 468,187 and the combined extracted total to
   6,404,533. The separator byte and zero-band roles are unknown.
   [CMgr first-prefix zero bands](https://github.com/blussyya/sldprt-research-dump/blob/ff7c2a03b019b228d02f4b36921dd64dc42c74cf/knowledge/evidence/scripts/EXP2589/EXP2589.md).
+- The remaining complete CusProps lists contain another 226
+  Original and 422 Net guarded name lead words. This includes
+  non-zero-based lists, so the preceding saved words are used
+  only as controls, without assigning ordinal meaning. The 904
+  Original bytes reduce CusProps outside to 18,874 and the combined
+  extracted total to 6,403,629. The guard's numeric role remains
+  unknown.
+  [Remaining CusProps name leads](https://github.com/blussyya/sldprt-research-dump/blob/2e116512a0ef4e458ca60effae34919c2f293238/knowledge/evidence/scripts/EXP2590/EXP2590.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
