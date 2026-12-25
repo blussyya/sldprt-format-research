@@ -736,6 +736,15 @@ Still open:
   filler bounds. This is physical allocation, not semantic decoding.
   The extracted outside count remains 6,386,852 bytes.
   [Complete physical allocation census](https://github.com/blussyya/sldprt-research-dump/blob/7f6748f9e852cecadb0a0fefb49b1fa9dc2daf35/knowledge/evidence/scripts/EXP2605/EXP2605.md).
+- Twelve remaining Original literal CMgr external-document class pairs
+  contain an empty first counted Unicode string and a nonempty second.
+  The independent Net check finds 95 such empty-first forms among 971
+  bounded pairs. Neither the empty-first shape nor the literal class
+  establishes a path/basename or owner. A separate 99-candidate short
+  document scan adds zero exact header or earlier literal pair matches.
+  The 742 Original metadata bytes reduce CMgr outside to 465,673 and
+  the extracted total to 6,386,110.
+  [Literal document string bounds](https://github.com/blussyya/sldprt-research-dump/blob/8efb91312b22bed1244639dcf043c5d670fcbe22/knowledge/evidence/scripts/EXP2606/EXP2606.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
