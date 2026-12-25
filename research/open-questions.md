@@ -633,6 +633,15 @@ Still open:
   33,484 and the extracted total 6,401,299. No active selection,
   copy direction or native-geometry rule follows from this equality.
   [Equal header metadata streams](https://github.com/blussyya/sldprt-research-dump/blob/da4d25e53a8226d737ef985c1b048e4673a6e011/knowledge/evidence/scripts/EXP2592/EXP2592.md).
+- Of the nonidentical header pairs, 43 of 45 Original and 19 of 21
+  Net have an exact common prefix of at least 256 bytes. Only five
+  previously outside Original metadata bytes qualify for copying
+  within these prefixes. A further 44 bytes of already checked
+  empty-string and zero-band framing transfer across complete equal
+  pairs. Header2 has 39,431 outside bytes, ModelHeader 33,440 and the
+  extracted total 6,401,250. No fields after the first differing
+  byte are assigned by the prefix rule.
+  [Partial header copy bounds](https://github.com/blussyya/sldprt-research-dump/blob/797badf9a6c6d81a689664d7ea11065bb77a821c/knowledge/evidence/scripts/EXP2593/EXP2593.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
