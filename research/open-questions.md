@@ -594,6 +594,12 @@ Still open:
   reduce CusProps outside to 19,778 and the combined extracted total
   to 6,412,857.
   [CusProps guarded name leads](https://github.com/blussyya/sldprt-research-dump/blob/9446f7e021f1d5b0e695643b50d6000f8ce90056/knowledge/evidence/scripts/EXP2587/EXP2587.md).
+- Two fixed zero bands lie between the checked CMgr prefix CString
+  and earlier FILETIME copy in all 178 Original and 883 Net prefixes.
+  Their 356 Original ranges account for 4,094 bytes; the zero-byte
+  roles and intervening fields remain unknown. CMgr outside falls
+  to 472,417 bytes and the combined extracted total to 6,408,763.
+  [CMgr prefix zero bands](https://github.com/blussyya/sldprt-research-dump/blob/3dc30dec1bd237bad7b2a92709e91baed7d4a823/knowledge/evidence/scripts/EXP2588/EXP2588.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
