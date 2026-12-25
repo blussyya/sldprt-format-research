@@ -753,6 +753,14 @@ Still open:
   does not establish document identity or ownership. The existing
   CString extents and 6,386,110 extracted outside bytes are unchanged.
   [Empty-first copied metadata](https://github.com/blussyya/sldprt-research-dump/blob/4dc2bfdc867293bb204da15c34518034dece025b/knowledge/evidence/scripts/EXP2607/EXP2607.md).
+- The final counted string of eleven Original and 78 independent Net
+  empty-first literal CMgr document records exactly matches both the
+  preceding named CMgr node and its same-ID CMgrHdr2 name. Twelve Net
+  mismatches instead match a sibling name; the code-9000 Original row
+  also fails the same-name copy. No active flag or current stamp is used,
+  and ownership or selection is not established. The 198 new Original
+  bytes reduce CMgr outside to 465,475 and extracted outside to 6,385,912.
+  [Final named metadata copies](https://github.com/blussyya/sldprt-research-dump/blob/8a3085d499aafbfaafcdfb7ed949ac37759affbf/knowledge/evidence/scripts/EXP2608/EXP2608.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
