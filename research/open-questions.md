@@ -658,6 +658,14 @@ Still open:
   The 6,970 new Original bytes have unknown purposes. Definition
   has 77,405 outside bytes and the extracted total is 6,393,756.
   [Definition journal prefix zero bands](https://github.com/blussyya/sldprt-research-dump/blob/402966c874c7ab880c028ca89b7a78fe3d7da6ef/knowledge/evidence/scripts/EXP2595/EXP2595.md).
+- Ten of eighteen repeated Original zero runs in the final
+  32 bytes of the checked Definition journal tails also pass
+  every Net width-matched comparison. Six original candidate
+  runs have independent counterexamples; two have no matching
+  Net width. Assign only the ten complete runs (2,914 Original
+  bytes), with their purposes unknown. Definition has 74,491
+  outside bytes and the extracted total is 6,390,842.
+  [Definition terminal zero runs](https://github.com/blussyya/sldprt-research-dump/blob/068b8d2e83fa2439728d315e0a9fa8d9e843b145/knowledge/evidence/scripts/EXP2596/EXP2596.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
