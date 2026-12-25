@@ -697,6 +697,13 @@ Still open:
   at its final twelve bytes (0/67 and 0/174). Those fields and all
   property string meanings remain unassigned.
   [Remaining guarded name gaps](https://github.com/blussyya/sldprt-research-dump/blob/6b61945e0de113d31635096be9f10982e5e88489/knowledge/evidence/scripts/EXP2600/EXP2600.md).
+- The modern container's local +10 and central +12 words are exact
+  copies in 7,895 Original and 28,901 independent Net records. Identity,
+  per-byte nibble rotation, byte reversal, half-word swap and first-file-word
+  XOR yield no exact saved History or checked Header2 log timestamp match.
+  The word remains unknown; the already accounted physical ranges and
+  the 6,386,852 extracted outside bytes are unchanged.
+  [Container date-position word](https://github.com/blussyya/sldprt-research-dump/blob/10ad4c487ec7d458919ae8fc11361908f9b03fb7/knowledge/evidence/scripts/EXP2601/EXP2601.md).
 - STL from the B-rep, for parts with no display mesh, doesn't close on every online part yet
   ([EXP-085][exp085], section 7).
 - What makes a save rewrite DisplayLists. In 18 of 175 files the stream is from an older save
