@@ -124,6 +124,16 @@ have no verified name. Nothing decoded in Biography says whether a file was save
 call, a batch job or an interactive session. The new check did not rerun the ModelStamps
 comparison or inspect environment strings.
 
+[EXP-2656](https://github.com/blussyya/sldprt-research-dump/blob/209fb161fa2b4393354a6181111e587b54597af3/knowledge/evidence/scripts/EXP2656/EXP2656.md)
+compares the same controls with the typed `docProps/core.xml` times. Nine modern files have
+that stream; the four SW2011 files do not. The final Biography snapshot's whole second
+equals XML modified in eight of nine modern files, including C23's third record. SW2022 C01
+is one second later. None of the 38 compared snapshots is equal to XML modified at the full
+100 ns FILETIME resolution. Original controlled C10 also has one created-second match, at
+its second record's first snapshot. No reversed or adjacent shifted word pair matches either
+XML time. The final snapshot often corresponds to the stored document modified second;
+it is not a universal copy of that timestamp or proof of a particular save event.
+
 ## Per-feature times
 
 Modern files keep a time per feature in the feature tree, not in Biography ([EXP-111][exp111]):
