@@ -107,9 +107,22 @@ What is named:
 - The first two words of a snapshot form a plausible Windows FILETIME. In five checked files, one
   snapshot's whole seconds equal the first `ModelStamps` word.
 
-The remaining words look like Windows environment and path metadata, and most have no verified
-name. Nothing in the stream says whether a file was saved by an API call, a batch job or an
-interactive session. Checked by a second reader; no blind prove/disprove pass is recorded for it.
+[EXP-2655](https://github.com/blussyya/sldprt-research-dump/blob/c2b85980a2a91728a59b28795166f6f4a2fdf8f4/knowledge/evidence/scripts/EXP2655/EXP2655.md)
+checks 13 user-authored cube controls. All 27 Biography release/build pairs match an independently
+read History row, and every one of the 14 History rows has a Biography witness. In every file,
+the first record's second snapshot, read as low-word-first FILETIME and reduced to whole Unix
+seconds, equals a History time and a typed Header2 Created stamp. Twelve of the 13 second
+records' first snapshots match a Created stamp too. Original controlled C01 does not.
+The second record's second snapshot matches a Created stamp only in SW2011 C10. C23's third
+record matches the upgrade release/build pair, but neither snapshot matches a History or log
+second. Reversed and adjacent shifted clock pairs have no exact matches. Three of these
+controls, including both counterexamples, passed an independent reader's check.
+
+These are time-equality witnesses, not one-to-one save-event records. A History second can be
+from the template; an exact log second may also belong to several stamps. Most remaining words
+have no verified name. Nothing decoded in Biography says whether a file was saved by an API
+call, a batch job or an interactive session. The new check did not rerun the ModelStamps
+comparison or inspect environment strings.
 
 ## Per-feature times
 
