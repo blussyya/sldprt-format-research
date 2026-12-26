@@ -134,6 +134,12 @@ its second record's first snapshot. No reversed or adjacent shifted word pair ma
 XML time. The final snapshot often corresponds to the stored document modified second;
 it is not a universal copy of that timestamp or proof of a particular save event.
 
+## Standard document application properties
+
+On the nine code-15000 cube controls, `docProps/app.xml` is byte-identical and names SOLIDWORKS with `AppVersion` set to `23.0000`. The 2022 executable revision major is 30; this field does not give that revision number. Its own version-number scheme is unknown. Do not substitute it for the saved-release code.
+
+The four code-4700 OLE cubes have both standard SummaryInformation and DocumentSummaryInformation property sets, but none has PIDSI_APPNAME (property ID `0x12`) or GKPIDDSI_VERSION (`0x17`) in the corresponding FMTID section. [EXP-2657](https://github.com/blussyya/sldprt-research-dump/blob/c40ecf69224ed67b8296d02225c561a22e00e282/knowledge/evidence/scripts/EXP2657/EXP2657.md) records the namespace and property-table checks on these 13 controls; other releases remain unchecked.
+
 ## Per-feature times
 
 Modern files keep a time per feature in the feature tree, not in Biography ([EXP-111][exp111]):
