@@ -12,22 +12,31 @@ last save.
 
 ## Release codes
 
-SolidWorks' own API help (`VersionHistory`) lists one code per major release:
+[SolidWorks' API help (`VersionHistory`)](https://help.solidworks.com/2026/English/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IModelDoc2~VersionHistory.html) lists these release codes:
 
 | code | release | | code | release |
 |---|---|---|---|---|
-| 44 | SolidWorks 95 | | 4400 | 2010 |
-| 822 | 98 | | 4700 | 2011 |
-| 1500 | 2000 | | 5000 | 2012 |
-| 1750 | 2001 | | 6000 | 2013 |
-| 1950 | 2001 Plus | | … | +1000 a year |
-| 2200 | 2003 | | 15000 | 2022 |
-| 3400 | 2007 | | 18000 | 2025 |
-| 3800 | 2008 | | 19000 | 2026 |
-| 4100 | 2009 | | | |
+| 44 | SolidWorks 95 | | 3800 | 2008 |
+| 243 | 96 | | 4100 | 2009 |
+| 483 | 97 | | 4400 | 2010 |
+| 629 | 97 Plus | | 4700 | 2011 |
+| 822 | 98 | | 5000 | 2012 |
+| 1008 | 98 Plus | | 6000 | 2013 |
+| 1137 | 99 | | … | +1000 a year |
+| 1500 | 2000 | | 15000 | 2022 |
+| 1750 | 2001 | | 16000 | 2023 |
+| 1950 | 2001 Plus | | 17000 | 2024 |
+| 2200 | 2003 | | 18000 | 2025 |
+| 2500 | 2004 | | 19000 | 2026 |
+| 2800 | 2005 | | | |
+| 3100 | 2006 | | | |
+| 3400 | 2007 | | | |
 
-From 2013 on, release = 2007 + code / 1000. The table has no rows for 96, 97, 2004–2006; a code
-between two rows is reported as the row below with a `+` (plate4's 629 is "SolidWorks 95+").
+For the listed releases from 2013 through 2026, release = 2007 + code / 1000.
+Correction, 2026-12-26: the earlier table called plate4's 629 "SolidWorks 95+".
+The API identifies 629 as SolidWorks 97 Plus; 627 is not listed. Keep its raw
+code rather than assigning an exact release. The official release names do not
+establish reader coverage for every listed code.
 
 ## The History stream
 
@@ -155,7 +164,10 @@ and puts 2025 last, so the last row is the release that wrote the file, not the 
 had it open. Its DisplayLists version is 18000, the 2025 one.
 
 The same reader, run on 136 public parts from GitHub ([EXP-084][exp084]), reads every one and
-gives one or more files for each of these releases. None turned up for 2008, 2009 or 2012 yet.
+gives one or more files for each of these releases. That audit had no parts saved in 2008, 2009
+or 2012. The later [EXP-447 counts](https://github.com/blussyya/sldprt-research-dump/blob/2344796763fa0d5e908330368c1706ade5d49102/knowledge/evidence/scripts/EXP447/counts.json)
+include 10 at code 3800, 6 at 4100 and 119 at 5000. These are sample counts, not a
+claim that every file saved in those releases converts.
 
 | release | code | files |
 |---|---|---|
